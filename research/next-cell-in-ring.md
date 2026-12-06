@@ -42,6 +42,8 @@ The strongest combined translation-unit probe now has **135 normalized instructi
 
 Optimization-flag probes are useful negative evidence: `/Ow` preserves more source memory ordering but disrupts the otherwise exact type-1 allocation and drops the radius temporary; `/O1` and `/Og-` are substantially worse. `/G3`, `/G4` and `/G6` do not change the critical ordering, while `/G5` introduces an additional branch-layout difference. These results continue to indicate ordinary `/O2` generation with translation-unit-sensitive allocation, not a different processor or aliasing flag.
 
+Additional negative probes narrowed the position-pointer problem. Moving the `posp` assignment within the type-2 block does not stop MSVC from scalar-replacing it. Seventy-two synthetic translation-unit contexts also left the natural `SHORT *posp` form unchanged. Making the pointed-to position volatile preserves table-first ordering but incorrectly collapses the update to a single memory `inc`; making the pointer variable itself volatile does materialize `lea`, but also spills and reloads the pointer through the stack. Volatile-qualified cast expressions without a volatile object are optimized away and do not affect the output.
+
 The 135-instruction probe remains a reconstruction heuristic. Relocation operands and compiler register allocation mean it is not a normalized or raw match claim.
 
 ## Comparison status
