@@ -28,14 +28,15 @@
   {
     "id": "PS1-001",
     "title": "Trace the PS1 diagnostic to the single-packet handler",
-    "state": "ready",
-    "owner": "",
+    "state": "review",
+    "owner": "Codex",
     "depends_on": [],
     "scope": [
       "PC RVA 0x0003e890\u20130x0003e8e0",
       "research/ps1-crosscheck.md"
     ],
-    "acceptance": "Establish a PS1 code cross-reference and compare packet-field usage, opcode dispatch, and caller role before upgrading the association."
+    "acceptance": "Establish a PS1 code cross-reference and compare packet-field usage, opcode dispatch, and caller role before upgrading the association.",
+    "result": "Verified both opcode table decodings and the shared RNG reset case. Independent review is pending before promoting the historical PC name. See research/ps1-crosscheck.md."
   },
   {
     "id": "ORACLE-001",

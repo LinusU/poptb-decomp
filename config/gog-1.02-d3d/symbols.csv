@@ -3,7 +3,8 @@ rva,kind,label,identity,evidence
 0x0000c707,instruction,PushObjectBankPath,descriptive,PC-PS1-STRINGS
 0x0003e480,function,ExchangeTurnPackets,descriptive,PC-ENGINE
 0x0003e890,function,DispatchTurnPackets,descriptive,PC-PACKET
-0x0003e8e0,function,DispatchSinglePacket,descriptive,PC-PACKET
+0x0003e8e0,function,DispatchSinglePacket,descriptive,PC-PS1-PACKET
+0x0003f1c7,instruction,ResetPacketRandomSeed,descriptive,PC-PS1-PACKET
 0x0004e940,function,SampleTerrainHeight,descriptive,PC-ENGINE
 0x00086375,instruction,PushLevelTablesPath,descriptive,PC-PS1-STRINGS
 0x00086475,instruction,PushObjectivePath,descriptive,PC-PS1-STRINGS

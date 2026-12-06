@@ -3,5 +3,6 @@
   "PC-ENGINE": "rust-poptb docs/original-engine.md and crates/pop-oracle/src/layout.rs for the identical SHA-256. See upstream/README.md.",
   "PC-PACKET": "PC call site and opcode dispatch examined manually. See research/ps1-crosscheck.md.",
   "PC-PS1-STRINGS": "PC data and instruction references verified against strings present in the supplied PS1 prototype. See research/ps1-crosscheck.md.",
-  "PC-D3D-NOTES": "OpenPopTB Direct3D notes, checked against the function inventory. See upstream/README.md."
+  "PC-D3D-NOTES": "OpenPopTB Direct3D notes, checked against the function inventory. See upstream/README.md.",
+  "PC-PS1-PACKET": "Cross-ISA packet-handler correspondence supported by argument layout, jump-table decoding and opcode 0x2c writing the same RNG seed. See research/ps1-crosscheck.md. Historical PC name awaits review."
 }
