@@ -13,3 +13,20 @@ The five address operands are inside the raw comparison interval. A candidate li
 ## Comparison status
 
 Running `tools.compare_image_ranges` in strict mode with the `BeginCellRing` row from the pilot manifest returned exit code **2**, status `not_compared`, and **244 unresolved reference bytes**. This checkout has no independently built candidate for the routine. Once a candidate PE and its linked function extent are available, follow the [function workflow](../docs/functions.md) to compare the complete intervals.
+
+## MSVC 4.2 reconstruction probe
+
+A local independent C probe was compiled with the pinned MSVC 4.2 `/O2 /MT` toolchain through wibo. The probe is not yet a verified implementation, but it resolves several source-level facts that are visible in the reference instructions:
+
+- The return type behaves as a byte result. With a byte return type and the expression `found ? handle : 0`, MSVC produces the reference's branchless tail exactly: compare the byte local with one, clear `AL`, interleave `ADC AL,-1` with the register pops, and mask with the handle in `CL`. An `int` return type instead produced branchy or widened forms.
+- The slot scan's exact shape is a loop that tests `slot->active` first, exits through a local byte `found` flag when inactive, otherwise increments a byte handle and the 12-byte slot pointer, and stops at handle 16. This reproduces instructions 0-16 exactly, apart from the unresolved external base displacement in the object file.
+- The first argument is copied before the scan in the best-matching probe. This copy does not create instructions, but it changes MSVC 4.2 allocation enough to keep the active/type stores before the radius clamping. Without it the compiler interleaves the first clamp load before the two stores.
+- Radius clamping uses byte comparisons in the order: lower bound capped at 31, upper bound raised to the lower bound, then upper bound capped at 31.
+- Type dispatch is a two-case `switch`. The type byte is reloaded and zero-extended for the comparisons with 1 and 2 rather than reused from the earlier byte store.
+- Type 1 stores current radius at slot bytes +4 and +2, maximum at +3, position word +6 as zero, and side byte +5 as three.
+- Type 2 stores radius byte +2, maximum byte +3, masked angle word +4, position word +6 as zero, then derives end word +8 and step word +10 from a pair of signed 16-bit table values at stride four. The best match reloads the radius and angle from the slot for those calculations and uses signed division by 2048. The multiply/divide/add instruction sequence matches the reference exactly.
+- Reordering the position store after formation of the table pointer improves the match and reproduces the reference reload/store ordering in the type-2 case.
+
+The best local probe object has the same normalized instruction count as the reference: **76 instructions**. The positional instruction comparison is currently **60/76**. Four of the remaining positional differences are object-file base-displacement artifacts at the external ring array/table operands rather than established instruction-selection differences. The substantive remaining mismatch is a register-allocation swap in the middle of the function: the probe uses `BL` for the clamped upper radius and `EDX` for the zero-extended type, while the reference uses `DL` for the upper radius and `EBX` for the type. This propagates to the two +3 stores but does not alter the operation order. Given the translation-unit sensitivity documented in [compiler-probe.md](compiler-probe.md), this allocation should be retried in the real translation-unit context before introducing artificial source constructs.
+
+The strict comparison remains `not_compared`: the probe has not been linked into a candidate PE with a mapped 244-byte function extent.
