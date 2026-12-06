@@ -71,6 +71,8 @@ A separate probe in this session showed that MSVC 4.2's register allocation for 
 
 Simple padding functions produced a repeating family of allocation modes. For several complex random preceding functions, adding the right number of trivial padding functions restored byte-identical output to the isolated first-function baseline. Thus those experiments did **not** show a context that preserves the matching prefix while independently flipping the remaining branch allocation ties. Translation-unit order remains important for future exact builds, but the remaining mismatch should first be treated as a source-structure problem.
 
+After the object-aware neighbor was reconstructed byte-exactly as a diagnostic, the leaf was also compiled immediately after that neighbor. The neighbor remained **70/70 normalized instructions exact**, but the existing best leaf probe collapsed to about **10–11 positional matches with prefix 1** and grew from 167/168 to about 180 normalized instructions. Inserting zero through nineteen trivial padding functions between the neighbor and leaf, and forty-eight random predecessor variations before the neighbor, did not recover the isolated 78-instruction matching prefix. This is important negative evidence: reproducing the neighbor's bytes is necessary but not sufficient to reproduce the original compiler's post-function allocation state. The synthetic predecessor that makes the neighbor exact is not evidence of the real earlier translation-unit contents.
+
 Scratch evidence is under `build/revtest/`, `build/ordmini/`, `build/copystate/`, and `build/padsmall/`. These are local-only artifacts.
 
 ## Recommended next claim

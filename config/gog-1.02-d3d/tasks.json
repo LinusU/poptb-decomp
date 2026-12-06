@@ -102,6 +102,23 @@
     "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage."
   },
   {
+    "id": "FUNC-0004E860",
+    "title": "Characterize object-aware terrain height and verify any supplied candidate",
+    "state": "blocked",
+    "owner": "",
+    "function_rva": "0x0004e860",
+    "depends_on": [
+      "PILOT-001"
+    ],
+    "scope": [
+      "PC RVA 0x0004e860",
+      "entry, range, ABI and raw comparison evidence"
+    ],
+    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+    "result": "The 220-byte diagnostic candidate compare is exact (220/220 raw bytes); see research/object-terrain-height-byteexact-report.json. Implementation coverage remains open because the probe uses synthetic translation-unit context, diagnostic data padding, and a SampleTerrainHeight call-target stub.",
+    "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage."
+  },
+  {
     "id": "FUNC-0004E940",
     "title": "Characterize SampleTerrainHeight and verify any supplied candidate",
     "state": "ready",
