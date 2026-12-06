@@ -15,6 +15,15 @@ On Windows, run the following in a command prompt. The probe builds a tiny indep
 tools\probe.cmd C:\tools\MSVC420
 ```
 
+On macOS or Linux with a compatible Wibo executable, use a fresh output directory for each build.
+
+```sh
+tools/probe-wibo.sh /path/to/wibo /path/to/MSVC420 build/probe-a
+tools/probe-wibo.sh /path/to/wibo /path/to/MSVC420 build/probe-b
+```
+
+The [probe report](../research/compiler-probe.md) records the verified Apple Silicon workflow, the `reccmp` result, and the expected timestamp and debug path differences.
+
 Inspect the PE headers, linker version and timestamps, record compiler and linker hashes, and see whether the symbols are readable. The probe's flags only test the tooling. Record production flags as hypotheses until measurements support them. The original game contains no debug directory. A comparison build can produce a PDB for its own symbols.
 
 ## Comparing the target
