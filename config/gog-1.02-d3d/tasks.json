@@ -129,6 +129,7 @@
       "PC RVA 0x0009a3f0",
       "entry, range, ABI and raw comparison evidence"
     ],
-    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result."
+    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+    "result": "Characterized the 462-byte reference range, ABI, jump-table dispatch, slot layout and type behavior in research/next-cell-in-ring.md. Strict comparison remains not_compared because no independently linked candidate exists."
   }
 ]
