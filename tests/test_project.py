@@ -1,4 +1,3 @@
-import copy
 from pathlib import Path
 import struct
 from tempfile import TemporaryDirectory
@@ -10,20 +9,25 @@ from tools.project import CONFIG, load_json, read_pe_identity, validate_tables, 
 class RegistryTests(unittest.TestCase):
     def setUp(self):
         self.target = load_json(CONFIG / "target.json")
-        self.tasks = load_json(CONFIG / "tasks.json")
         self.evidence = {"E": "Tests"}
+        self.first_task = {
+            "id": "TEST-001",
+            "state": "ready",
+            "owner": "",
+            "scope": ["First scope"],
+            "acceptance": "First result",
+            "depends_on": [],
+        }
 
     def test_incomplete_dependency_cannot_be_ready(self):
-        changed = copy.deepcopy(self.tasks)
-        changed[-1]["state"] = "ready"
+        downstream = dict(self.first_task, id="TEST-002", depends_on=["TEST-001"])
         with self.assertRaisesRegex(ValueError, "incomplete dependency"):
-            validate_tasks(changed)
+            validate_tasks([self.first_task, downstream])
 
     def test_claim_requires_owner(self):
-        changed = copy.deepcopy(self.tasks)
-        changed[0]["state"] = "claimed"
+        claimed = dict(self.first_task, state="claimed")
         with self.assertRaisesRegex(ValueError, "no owner"):
-            validate_tasks(changed)
+            validate_tasks([claimed])
 
     def test_overlap_is_rejected(self):
         split = {
