@@ -40,14 +40,15 @@
   {
     "id": "ORACLE-001",
     "title": "Record the original behavior baseline with Drydock",
-    "state": "ready",
+    "state": "done",
     "owner": "",
     "depends_on": [],
     "scope": [
       "Drydock oracle for map 84",
       "local baseline reports"
     ],
-    "acceptance": "Repeat the walk, build-hut and spawn-blast scenarios and report whether turn-level outputs are stable across runs."
+    "acceptance": "Repeat the walk, build-hut and spawn-blast scenarios and report whether turn-level outputs are stable across runs.",
+    "result": "All three map 84 trace pairs were byte-identical from two independent cold boot checkpoints. See research/oracle-baseline.md."
   },
   {
     "id": "PILOT-001",
