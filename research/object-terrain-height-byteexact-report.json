@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "9934f869a5ba0aa35843b690b9953b205bbea2558e78461629275621093665d5",
+  "matched_bytes": 220,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ObjectTerrainHeight",
+      "status": "exact",
+      "reference_rva": "0x4e860",
+      "reference_bytes": 220,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 220,
+      "matched_bytes": 220,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
