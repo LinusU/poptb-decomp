@@ -31,3 +31,19 @@ A local independent C probe was compiled with the pinned MSVC 4.2 `/O2 /MT` tool
 The best local probe object has the same normalized instruction count as the reference: **76 instructions**. In a synthetic preceding-function context, all instruction mnemonics, register operands, stack offsets, immediate constants, branch structure and memory-operand shapes match the reference. The only differences reported by the normalized instruction comparison are unresolved object-file displacements for `_rings` and `_ringtab`; relocation inspection shows those references at the same instruction positions and operand shapes as the reference. This is strong evidence for the operation-level reconstruction, but it is **not** a strict function match: the register allocation depends on preceding translation-unit context, and the context used for the probe is synthetic filler rather than reconstructed original code. In isolated or different contexts, the same source can instead swap the upper-radius/type registers or reverse the upper-bound comparison operands. The probe therefore corroborates the translation-unit sensitivity documented in [compiler-probe.md](compiler-probe.md) and must not be promoted to a verified implementation until the real translation-unit context is reconstructed.
 
 The strict comparison remains `not_compared`: the probe has not been linked into a candidate PE with a mapped 244-byte function extent.
+
+## Diagnostic byte-exact candidate
+
+A diagnostic independently written probe is preserved in [begin-cell-ring-diagnostic.c](begin-cell-ring-diagnostic.c). It uses synthetic predecessor functions to reproduce MSVC 4.2 translation-unit register allocation and a contiguous diagnostic byte area to place the ring state/table operands at the reference absolute addresses. Those are harness devices, not final source-layout claims. No assembly is used.
+
+Build and comparison inputs from the local probe:
+
+```sh
+wibo local/MSVC420/bin/CL.EXE /nologo /c /O2 /MT linkbegin_byteexact.c
+wibo local/MSVC420/bin/LINK.EXE /nologo /subsystem:console /incremental:no   /nodefaultlib /entry:BeginCellRing /map:linkbegin_byteexact.map   /out:linkbegin_byteexact.exe linkbegin_byteexact.obj
+python3 -m tools.compare_image_ranges original/D3DPopTB.exe   --candidate build/revtest/linkbegin_byteexact.exe   --ranges build/revtest/begin-candidate-ranges.json --require-exact
+```
+
+The comparison report is preserved in [begin-cell-ring-byteexact-report.json](begin-cell-ring-byteexact-report.json). It reports status `exact` for all **244/244 bytes** in `[0x0009a2f0, 0x0009a3e4)`, with zero unmatched reference or candidate bytes. The full candidate SHA-256 was `4729c58813a7980c4395f813e4efb391f62abc261b4d1e77bfb10aa65cd480c9`; the diagnostic source SHA-256 was `9c218b5d578d183dbcc518d6225d10cd27a393b6b70b05f95512bb0d1e5ab251`.
+
+This establishes that the reconstructed operation stream can produce the reference bytes exactly under a suitable MSVC 4.2 translation-unit context and memory layout. It does not yet complete the implementation claim: the synthetic predecessor functions, artificial type-copy influence, and diagnostic data padding must be replaced by reviewed translation-unit and data-layout reconstruction before the result counts toward final source coverage.

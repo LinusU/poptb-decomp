@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "4729c58813a7980c4395f813e4efb391f62abc261b4d1e77bfb10aa65cd480c9",
+  "matched_bytes": 244,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "BeginCellRing",
+      "status": "exact",
+      "reference_rva": "0x9a2f0",
+      "reference_bytes": 244,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 244,
+      "matched_bytes": 244,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

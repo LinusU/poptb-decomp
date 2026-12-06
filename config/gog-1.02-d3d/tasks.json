@@ -98,8 +98,8 @@
       "entry, range, ABI and raw comparison evidence"
     ],
     "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-    "result": "Confirmed the 244-byte reference range, single exit, alignment and five relocation sites. Strict comparison reports not_compared. See research/begin-cell-ring.md.",
-    "blocker": "Requires an independently built candidate PE containing the routine with an evidenced linked RVA and full extent."
+    "result": "The 244-byte diagnostic candidate compare is exact (244/244 raw bytes); see research/begin-cell-ring-byteexact-report.json. Implementation coverage remains open because the probe uses synthetic translation-unit context and diagnostic data padding.",
+    "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage."
   },
   {
     "id": "FUNC-0004E940",
