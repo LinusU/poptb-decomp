@@ -108,6 +108,8 @@ def main():
     parser.add_argument("--candidate", type=Path)
     parser.add_argument("--ranges", type=Path, default=CONFIG / "pilot-ranges.json")
     parser.add_argument("--reference-sha256", help="explicit digest for a separate reference, such as a test probe")
+    parser.add_argument("--require-exact", action="store_true",
+                        help="exit 2 unless every selected range is mapped and byte-identical")
     args = parser.parse_args()
     try:
         expected = args.reference_sha256 or load_json(CONFIG / "target.json")["sha256"]
@@ -126,6 +128,8 @@ def main():
     except (OSError, ValueError, KeyError, struct.error) as error:
         print(error, file=sys.stderr)
         return 1
+    if args.require_exact and (not ranges or any(row["status"] != "exact" for row in ranges)):
+        return 2
     return 0
 
 

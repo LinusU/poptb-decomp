@@ -1,11 +1,18 @@
+from contextlib import redirect_stdout
+import io
+import json
+from pathlib import Path
+import tempfile
 import unittest
+from unittest.mock import patch
 
-from tools.compare_image_ranges import comparison, compare_ranges
+from tools.compare_image_ranges import comparison, compare_ranges, main
 
 
 class SampleImage:
     def __init__(self, ranges):
         self.ranges = ranges
+        self.digest = "test-digest"
 
     def range_at(self, rva, size):
         data = self.ranges[rva]
@@ -49,6 +56,36 @@ class RangeComparisonTests(unittest.TestCase):
         self.assertEqual(result["status"], "not_compared")
         self.assertEqual(result["unmatched_reference_bytes"], 4)
         self.assertEqual(result["unmatched"][0]["reference_rva"], "0x1000")
+
+    def test_strict_cli_rejects_incomplete_comparisons(self):
+        reference = SampleImage({0x1000: b"abcd"})
+        mapping = {
+            "symbol": "probe", "reference_rva": "0x1000", "reference_size": 4,
+            "candidate_rva": "0x2000", "candidate_size": 4,
+        }
+        missing = {key: value for key, value in mapping.items() if not key.startswith("candidate_")}
+        with tempfile.TemporaryDirectory() as directory:
+            ranges = Path(directory) / "ranges.json"
+            argv = [
+                "compare_image_ranges", "reference.exe", "--candidate", "candidate.exe",
+                "--ranges", str(ranges), "--require-exact",
+            ]
+            for entries, candidate, status, code in (
+                ([mapping], b"abcd", "exact", 0),
+                ([mapping], b"abcX", "different", 2),
+                ([missing], b"abcd", "not_compared", 2),
+                ([], b"abcd", None, 2),
+            ):
+                with self.subTest(status=status):
+                    ranges.write_text(json.dumps(entries), encoding="utf-8")
+                    output = io.StringIO()
+                    images = [reference, SampleImage({0x2000: candidate})]
+                    with patch("sys.argv", argv), patch(
+                        "tools.compare_image_ranges.Image", side_effect=images
+                    ), redirect_stdout(output):
+                        self.assertEqual(main(), code)
+                    report = json.loads(output.getvalue())
+                    self.assertEqual([row["status"] for row in report["ranges"]], [status] if status else [])
 
     def test_rejects_partial_candidate_mapping(self):
         ref = SampleImage({0x1000: b"abcd"})
