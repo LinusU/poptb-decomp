@@ -1,0 +1,5 @@
+[
+  {"symbol": "SampleTerrainHeight", "reference_rva": "0x0004e940", "reference_size": 509},
+  {"symbol": "BeginCellRing", "reference_rva": "0x0009a2f0", "reference_size": 244},
+  {"symbol": "NextCellInRing", "reference_rva": "0x0009a3f0", "reference_size": 462}
+]

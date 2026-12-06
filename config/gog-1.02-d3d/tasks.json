@@ -55,8 +55,8 @@
   {
     "id": "PILOT-001",
     "title": "Establish the function comparison and review workflow",
-    "state": "ready",
-    "owner": "",
+    "state": "review",
+    "owner": "Codex",
     "depends_on": [
       "BUILD-001",
       "MAP-001"
@@ -65,7 +65,8 @@
       "PC RVA 0x0004e940",
       "PC RVA 0x0009a2f0\u20130x0009a3f0"
     ],
-    "acceptance": "Produce reviewed function boundaries, ABI notes, an offset-aware comparison baseline and an explicit unmatched-byte report."
+    "acceptance": "Produce reviewed function boundaries, ABI notes, an offset-aware comparison baseline and an explicit unmatched-byte report.",
+    "result": "Proposed bounds and ABI evidence for three routines, plus a raw comparison report covering 1,215 unmatched reference bytes. Both MSVC probe controls passed. Separate review of the bounds is pending. See research/pilot-001.md."
   },
   {
     "id": "D3D-001",
