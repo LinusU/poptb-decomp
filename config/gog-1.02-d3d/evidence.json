@@ -4,5 +4,7 @@
   "PC-PACKET": "PC call site and opcode dispatch examined manually. See research/ps1-crosscheck.md.",
   "PC-PS1-STRINGS": "PC data and instruction references verified against strings present in the supplied PS1 prototype. See research/ps1-crosscheck.md.",
   "PC-D3D-NOTES": "OpenPopTB Direct3D notes, checked against the function inventory. See upstream/README.md.",
-  "PC-PS1-PACKET": "Cross-ISA packet-handler correspondence supported by argument layout, jump-table decoding and opcode 0x2c writing the same RNG seed. See research/ps1-crosscheck.md. Historical PC name awaits review."
+  "PC-PS1-PACKET": "Cross-ISA packet-handler correspondence supported by argument layout, jump-table decoding and opcode 0x2c writing the same RNG seed. See research/ps1-crosscheck.md. Historical PC name awaits review.",
+  "PC-MAP-CRT": "Two relocatable CRT object contributions checked against the original. See research/function-inventory.md.",
+  "PC-MAP-BLIT": "Jump table data anchors from the local Theseus notes, checked with PE relocation sites. See research/function-inventory.md."
 }

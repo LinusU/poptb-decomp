@@ -28,6 +28,7 @@ The GitHub workflow validates the registry and runs the tooling tests without ga
 - [Roadmap](docs/roadmap.md) defines milestone gates and the initial work order.
 - [Evidence and layout](docs/evidence.md) defines names, instruction addresses, ranges, and how historical file names become credible.
 - [PS1 cross-check](research/ps1-crosscheck.md) records the first PC and PS1 correspondences.
+- [Function inventory audit](research/function-inventory.md) records the PE section check and the initial map corrections.
 - [Prior work](upstream/README.md) lists references and provenance boundaries.
 
 Current baseline: the pinned toolchain built a [standalone comparison probe](research/compiler-probe.md), and all three [original-game oracle scenarios](research/oracle-baseline.md) repeated byte for byte. The source tree has no game implementation or certified function matches. The expansion, software renderer, and PS1 port are outside the build target. PS1 material is evidence for the PC analysis.

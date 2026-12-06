@@ -17,6 +17,10 @@ rva,kind,label,identity,evidence
 0x000d32b0,function,UpdatePerson,descriptive,PC-ENGINE
 0x000ed700,function,UpdateThingByType,descriptive,PC-ENGINE
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE
+0x0015da40,function,CrtStrchr,descriptive,PC-MAP-CRT
+0x0015dafc,function,CrtSetjmp3,descriptive,PC-MAP-CRT
+0x0018d378,global,SpriteBlitterJumpTable1,descriptive,PC-MAP-BLIT
+0x0018dd78,global,SpriteBlitterJumpTable2,descriptive,PC-MAP-BLIT
 0x0049d178,global,RandomSeed,descriptive,PC-ENGINE
 0x0049d184,global,GameTurn,descriptive,PC-ENGINE
 0x0049d18c,global,TurnPackets,descriptive,PC-ENGINE

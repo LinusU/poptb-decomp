@@ -16,14 +16,15 @@
   {
     "id": "MAP-001",
     "title": "Reconcile the Direct3D analysis seeds against the original PE",
-    "state": "ready",
+    "state": "done",
     "owner": "",
     "depends_on": [],
     "scope": [
       "config/gog-1.02-d3d/symbols.csv",
       "PC .text and executable CSEG inventory"
     ],
-    "acceptance": "Report confirmed entry points, uncertain code/data boundaries and indirect target candidates with evidence."
+    "acceptance": "Report confirmed entry points, uncertain code/data boundaries and indirect target candidates with evidence.",
+    "result": "All 4,215 export entries land in executable mapped bytes. Documented six apparent overlaps, two matched CRT contributions and the first indirect table leads in research/function-inventory.md."
   },
   {
     "id": "PS1-001",
@@ -54,7 +55,7 @@
   {
     "id": "PILOT-001",
     "title": "Establish the function comparison and review workflow",
-    "state": "queued",
+    "state": "ready",
     "owner": "",
     "depends_on": [
       "BUILD-001",
