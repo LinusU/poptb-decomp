@@ -1,0 +1,6 @@
+targets:
+  GOG102D3D:
+    filename: D3DPopTB.exe
+    hash:
+      sha256: 815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd
+    source-root: src

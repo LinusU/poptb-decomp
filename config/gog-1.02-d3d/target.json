@@ -1,0 +1,21 @@
+{
+  "id": "GOG102D3D",
+  "filename": "D3DPopTB.exe",
+  "sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "file_size": 2275840,
+  "machine": "0x014c",
+  "optional_magic": "0x010b",
+  "image_base": "0x00400000",
+  "entry_rva": "0x0015d6c0",
+  "timestamp": "0x365c12fc",
+  "linker_version": [
+    4,
+    20
+  ],
+  "toolchain_reference": "https://github.com/itsmattkc/MSVC420/tree/df2c13aad74c094988c6c7e784234c2e778a0e91",
+  "compiler_candidate": "10.20.6166",
+  "linker_candidate": "4.20.6164",
+  "win32_libraries": "Stock Visual C++ 4.2, pre-4.2b",
+  "directx_sdk": "6.0",
+  "image_size": "0x0094c000"
+}

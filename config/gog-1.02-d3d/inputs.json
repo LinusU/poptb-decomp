@@ -1,0 +1,18 @@
+{
+  "msvc": {
+    "bin/CL.EXE": "c5bf7ad84482e8a54d5753fcbd3e648d8a1192f5ca8b8cf1f5d23b651750585f",
+    "bin/C1.EXE": "c5a62937d806fbd8663b05f15bd02670a43bdf983a50ee4080bcfd90a7643b90",
+    "bin/C1XX.EXE": "9e0782ec157b30a387ca855374bc4c1b8a605dfb12364425497ba431541a5bf9",
+    "bin/C2.EXE": "674fb9e410481378c6980c3f21914e513128c85001e8337aca73b587b6273ae9",
+    "bin/LINK.EXE": "6ca5a19155e4170e8df08247769b4586fa951743f09f1d8fcec838fc4eb9750e",
+    "lib/LIBCMT.LIB": "1b42eb48c0824798e2585573069f85c9c0b08df45db62ff2cc7a7aa5dd1b5ba2",
+    "lib/KERNEL32.LIB": "f7cf5e6d9df7e63a463012a10877e4da43cb6f8638b1d31e143d06d029e24008",
+    "lib/USER32.LIB": "d0366de9d861f7ec42aa6e4b1d8b0fa5a5fd1e052b0ea168ec0e31dc2ec22e86"
+  },
+  "dxsdk": {
+    "lib/ddraw.lib": "09632af2299d3d7ea44c86cea9ca267671488d87abeaecd7c8d99ac0ac71c7d1",
+    "lib/dinput.lib": "4164d8a8f4f866d0826f24a2a1a80819836c08e5a5b1fa07614c286f2285d211",
+    "lib/dsound.lib": "a1480afd1857da878317bde91b306bc3f6d494ab12a84aecd869e2d6a6e3ae97",
+    "lib/dxguid.lib": "9527ecd17d5dc703c8c9aec374b8c2c9ce21d0e2e4a5c05361f0205a1f55c34a"
+  }
+}

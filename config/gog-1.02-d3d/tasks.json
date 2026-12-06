@@ -1,0 +1,56 @@
+[
+  {
+    "id": "BUILD-001",
+    "title": "Run the pinned MSVC 4.2 probe twice from clean build directories",
+    "state": "ready",
+    "owner": "",
+    "depends_on": [],
+    "scope": ["tools/probe.cmd", "docs/build.md"],
+    "acceptance": "Record compiler and linker hashes, PE32 metadata, PDB presence and raw differences between independent rebuilds."
+  },
+  {
+    "id": "MAP-001",
+    "title": "Reconcile the Direct3D analysis seeds against the original PE",
+    "state": "ready",
+    "owner": "",
+    "depends_on": [],
+    "scope": ["config/gog-1.02-d3d/symbols.csv", "PC .text and executable CSEG inventory"],
+    "acceptance": "Report confirmed entry points, uncertain code/data boundaries and indirect target candidates with evidence."
+  },
+  {
+    "id": "PS1-001",
+    "title": "Trace the PS1 diagnostic to the single-packet handler",
+    "state": "ready",
+    "owner": "",
+    "depends_on": [],
+    "scope": ["PC RVA 0x0003e890–0x0003e8e0", "research/ps1-crosscheck.md"],
+    "acceptance": "Establish a PS1 code cross-reference and compare packet-field usage, opcode dispatch, and caller role before upgrading the association."
+  },
+  {
+    "id": "ORACLE-001",
+    "title": "Record the original behavior baseline with Drydock",
+    "state": "ready",
+    "owner": "",
+    "depends_on": [],
+    "scope": ["Drydock oracle for map 84", "local baseline reports"],
+    "acceptance": "Repeat the walk, build-hut and spawn-blast scenarios and report whether turn-level outputs are stable across runs."
+  },
+  {
+    "id": "PILOT-001",
+    "title": "Establish the function comparison and review workflow",
+    "state": "queued",
+    "owner": "",
+    "depends_on": ["BUILD-001", "MAP-001"],
+    "scope": ["PC RVA 0x0004e940", "PC RVA 0x0009a2f0–0x0009a3f0"],
+    "acceptance": "Produce reviewed function boundaries, ABI notes, an offset-aware comparison baseline and an explicit unmatched-byte report."
+  },
+  {
+    "id": "D3D-001",
+    "title": "Record the Direct3D startup and first terrain draw trace",
+    "state": "queued",
+    "owner": "",
+    "depends_on": ["MAP-001", "ORACLE-001"],
+    "scope": ["PC RVA 0x000b0290", "DirectDraw and Direct3D interface traces"],
+    "acceptance": "Record call ordering, device/surface state, primitive counts and reproducible input for the first terrain frame."
+  }
+]
