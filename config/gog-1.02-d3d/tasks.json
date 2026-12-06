@@ -87,7 +87,7 @@
   {
     "id": "FUNC-0009A2F0",
     "title": "Characterize BeginCellRing and verify any supplied candidate",
-    "state": "ready",
+    "state": "blocked",
     "owner": "",
     "function_rva": "0x0009a2f0",
     "depends_on": [
@@ -97,7 +97,9 @@
       "PC RVA 0x0009a2f0",
       "entry, range, ABI and raw comparison evidence"
     ],
-    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result."
+    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+    "result": "Confirmed the 244-byte reference range, single exit, alignment and five relocation sites. Strict comparison reports not_compared. See research/begin-cell-ring.md.",
+    "blocker": "Requires an independently built candidate PE containing the routine with an evidenced linked RVA and full extent."
   },
   {
     "id": "FUNC-0004E940",
