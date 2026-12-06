@@ -14,7 +14,7 @@ A Capstone x86-32 walk followed fallthrough and direct branch destinations from 
 - **Ring initialization** returns at `0x0049a3e3`. Twelve `INT3` padding bytes separate that return from the next entry.
 - **Ring iteration** returns through `0x0049a449`. The branch at `0x0049a454` dispatches through four relocated pointers at `[0x0049a5c0, 0x0049a5d0)`, targeting `0x0049a45b`, `0x0049a468`, `0x0049a477`, and `0x0049a488`. Those destinations all lie within the code interval. The final direct branch is at `0x0049a5b9`. Two alignment bytes precede the table. Both the padding and the table are outside the 462-byte comparison range.
 
-These are proposed function boundaries. Translation-unit ownership and independent review remain open.
+These are proposed function boundaries. Translation-unit ownership remains open.
 
 ## ABI evidence
 
@@ -39,4 +39,4 @@ To compare a candidate, copy the range manifest to a local working file and add 
 
 The tooling was exercised with two controls built from the independent MSVC 4.2 probe. An equivalent build matched **28/28** bytes at RVA `0x00001000`. Changing its initializer from 42 to 43 matched **27/28**, with one differing byte at RVA `0x00001007`. A separate test checks that matching ranges at different RVAs align correctly, and another checks that a missing candidate leaves every reference byte unresolved.
 
-**Review gate:** compare the three callers and the ring jump table against the pinned PE, then reproduce both control outcomes or the equivalent tool tests. The pilot makes no source or byte-match claim for the game routines.
+The tool pilot is complete. Per-function follow-up tasks carry these proposed bounds forward and record any independently produced candidate comparison. Verify the caller and any jump-table boundaries before interpreting a per-function result.

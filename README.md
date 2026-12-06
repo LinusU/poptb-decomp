@@ -25,6 +25,7 @@ python3 -m unittest discover -s tests
 The GitHub workflow validates the registry and runs the tooling tests without game files. Local tools can use a personally supplied copy at `original/D3DPopTB.exe`. Keep toolchain and SDK installations, Ghidra databases, generated listings, game files, and reports under ignored paths or outside the checkout. The project includes a standalone Win32 compiler probe. Its procedure and the intended comparison workflow are in [Build and verification](docs/build.md).
 
 - [AGENTS.md](AGENTS.md) defines how agents claim, investigate, verify, review, and hand off work.
+- [Function workflow](docs/functions.md) covers picking one RVA, recording its evidence, and running the strict byte check.
 - [Roadmap](docs/roadmap.md) defines milestone gates and the initial work order.
 - [Evidence and layout](docs/evidence.md) defines names, instruction addresses, ranges, and how historical file names become credible.
 - [PS1 cross-check](research/ps1-crosscheck.md) records the first PC and PS1 correspondences.

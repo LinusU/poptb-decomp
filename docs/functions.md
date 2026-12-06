@@ -1,0 +1,42 @@
+# Function-by-function workflow
+
+Run these commands from the repository root with Python 3.9 or newer. Keep the reference executable, TSV and reports local.
+
+```sh
+python3 tools/project.py verify-reference original/D3DPopTB.exe
+python3 tools/project.py validate
+python3 -m unittest discover -s tests
+python3 tools/project.py queue
+```
+
+## Pick one entry
+
+Start with `FUNC-0009A2F0` (`BeginCellRing`, 244 proposed code bytes). The next two ready functions are `FUNC-0004E940` (`SampleTerrainHeight`, 509) and `FUNC-0009A3F0` (`NextCellInRing`, 462). The [pilot notes](../research/pilot-001.md) include exit paths, caller evidence and the ring jump table. `D3D-001` is separate renderer work.
+
+For later claims, save the [pinned OpenPopTB Direct3D export](https://raw.githubusercontent.com/iagodemacedo/OpenPopTB-MacOS/1b1c58ef33e0e45b502ec8f09301617e1098d51f/re/export_d3d/functions.tsv) at `local/functions.tsv`. The command checks both input hashes and joins the export to the local symbol registry, pilot ranges and function tasks.
+
+```sh
+mkdir -p reports
+python3 -m tools.function_queue original/D3DPopTB.exe local/functions.tsv > reports/function-queue.tsv
+python3 -m tools.function_queue original/D3DPopTB.exe local/functions.tsv --rva 0x0009a2f0
+```
+
+The current export provides 4,215 leads, ordered by RVA. A blank task column means no function task has been filed. Export body counts are for triage only. Code can be discontiguous, and some entries belong to CRT or exception handling. Check a lead's control flow before recording a contiguous interval. The [inventory audit](../research/function-inventory.md) records known exceptions and examples of indirect branch targets.
+
+Claim an existing function task or add one to `tasks.json` using `FUNC-<eight-digit uppercase hex RVA>` and the lowercase canonical `function_rva` used by the inventory. Coordinate claims before editing shared ranges. In each pass record the entry evidence, exit and tail paths, calling convention and observed argument widths, dependencies and any adjacent table or padding. If a candidate will come later, record its comparison as pending. Reopen the same task for that comparison.
+
+## Compare one function
+
+A candidate may be linked at a different RVA. Use its build map or PDB to locate its entry and determine its full extent. Record both sizes from evidence, including any candidate-only tail. Document discontiguous code as separate intervals. Keep tables, data and padding out of the function's code ranges and account for them separately where relevant.
+
+Save a local JSON manifest with one entry per contiguous interval. The pilot ranges show the reference fields. Add `candidate_rva` as a hexadecimal string and `candidate_size` as a positive integer in bytes for each full linked candidate interval. Then run:
+
+```sh
+python3 -m tools.compare_image_ranges original/D3DPopTB.exe \
+  --candidate local/candidate.exe --ranges local/function-ranges.json \
+  --require-exact > reports/function-result.json
+```
+
+Exit status **0** means all selected intervals are byte-identical. **2** means at least one interval differs or lacks a candidate mapping, or the manifest is empty. **1** means an input or report error. The report retains the two image hashes, resolved byte totals and differing spans with RVAs. For a strict pass, keep the command, both full range mappings, result and independently produced build inputs. If bytes differ, record the first differing RVA and the likely cause so the next pass can resume there.
+
+Exact bytes establish equality for the compared ranges. Record behavioral traces and historical name or file attribution on their own evidence. Ask for focused review when bounds or ownership are disputed or a normalized comparison introduces an exception. Track one task per active function and keep unresolved bytes visible. The final executable check is equality with the complete pinned SHA-256.

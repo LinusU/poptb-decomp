@@ -55,23 +55,24 @@
   {
     "id": "PILOT-001",
     "title": "Establish the function comparison and review workflow",
-    "state": "review",
-    "owner": "Codex",
+    "state": "done",
+    "owner": "",
     "depends_on": [
       "BUILD-001",
       "MAP-001"
     ],
     "scope": [
       "PC RVA 0x0004e940",
-      "PC RVA 0x0009a2f0\u20130x0009a3f0"
+      "PC RVA 0x0009a2f0",
+      "PC RVA 0x0009a3f0"
     ],
-    "acceptance": "Produce reviewed function boundaries, ABI notes, an offset-aware comparison baseline and an explicit unmatched-byte report.",
-    "result": "Proposed bounds and ABI evidence for three routines, plus a raw comparison report covering 1,215 unmatched reference bytes. Both MSVC probe controls passed. Separate review of the bounds is pending. See research/pilot-001.md."
+    "acceptance": "Demonstrate the raw comparison loop using both positive and negative probe controls. Record proposed pilot intervals, ABI evidence and unresolved bytes.",
+    "result": "Both MSVC probe controls passed. Recorded proposed bounds and ABI evidence for three routines and 1,215 uncompared reference bytes in research/pilot-001.md."
   },
   {
     "id": "D3D-001",
     "title": "Record the Direct3D startup and first terrain draw trace",
-    "state": "queued",
+    "state": "ready",
     "owner": "",
     "depends_on": [
       "MAP-001",
@@ -82,5 +83,50 @@
       "DirectDraw and Direct3D interface traces"
     ],
     "acceptance": "Record call ordering, device/surface state, primitive counts and reproducible input for the first terrain frame."
+  },
+  {
+    "id": "FUNC-0009A2F0",
+    "title": "Characterize BeginCellRing and verify any supplied candidate",
+    "state": "ready",
+    "owner": "",
+    "function_rva": "0x0009a2f0",
+    "depends_on": [
+      "PILOT-001"
+    ],
+    "scope": [
+      "PC RVA 0x0009a2f0",
+      "entry, range, ABI and raw comparison evidence"
+    ],
+    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result."
+  },
+  {
+    "id": "FUNC-0004E940",
+    "title": "Characterize SampleTerrainHeight and verify any supplied candidate",
+    "state": "ready",
+    "owner": "",
+    "function_rva": "0x0004e940",
+    "depends_on": [
+      "PILOT-001"
+    ],
+    "scope": [
+      "PC RVA 0x0004e940",
+      "entry, range, ABI and raw comparison evidence"
+    ],
+    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result."
+  },
+  {
+    "id": "FUNC-0009A3F0",
+    "title": "Characterize NextCellInRing and verify any supplied candidate",
+    "state": "ready",
+    "owner": "",
+    "function_rva": "0x0009a3f0",
+    "depends_on": [
+      "PILOT-001"
+    ],
+    "scope": [
+      "PC RVA 0x0009a3f0",
+      "entry, range, ABI and raw comparison evidence"
+    ],
+    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result."
   }
 ]

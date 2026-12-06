@@ -132,8 +132,16 @@ def validate_tasks(tasks):
     by_id = {task["id"]: task for task in tasks}
     if len(by_id) != len(tasks):
         raise ValueError("duplicate task ID")
+    function_rvas = set()
     for task in tasks:
         ident = task["id"]
+        if "function_rva" in task:
+            rva = task["function_rva"]
+            if not isinstance(rva, str) or not re.fullmatch(r"0x[0-9a-f]{8}", rva):
+                raise ValueError(f"{ident}: invalid function RVA {rva}")
+            if rva in function_rvas:
+                raise ValueError(f"{ident}: duplicate function task at {rva}")
+            function_rvas.add(rva)
         state = task["state"]
         if state not in states:
             raise ValueError(f"{ident}: unknown task state {state}")

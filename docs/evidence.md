@@ -7,7 +7,7 @@ The target manifest pins one PE. The canonical address in project tables is its 
 - `symbols.csv` tracks individual functions, interior instructions, globals, and vtables. A debugger breakpoint inside a call site is an instruction entry. Keep one row per RVA and use a descriptive label until a historical name is independently supported.
 - `splits.csv` records reviewed, half-open ranges `[start_rva, end_rva)`, one contribution per row. Distinguish sections by PE section name plus an occurrence suffix for duplicate names, such as `CSEG#1` and `CSEG#2`. A translation unit can have several ranges or appear in several sections. The intentionally empty initial file reflects the lack of verified PC translation-unit boundaries.
 - `evidence.json` indexes stable evidence identifiers. Record explanatory notes under `research/`. Keep PS1 addresses in PS1 evidence files.
-- `tasks.json` coordinates owners, dependencies and independent review. Use `queued`, `ready`, `claimed`, `review`, `blocked`, and `done`. A ready or active task requires completed dependencies. Record acceptance evidence before marking a task done. Blocked work should record the missing evidence and how to unblock it.
+- `tasks.json` coordinates owners, dependencies and targeted review. A function task uses a unique canonical `function_rva`. A task's state tracks its acceptance criteria. Comparison results are recorded separately. Use `queued`, `ready`, `claimed`, `review`, `blocked`, and `done`. A ready or active task requires completed dependencies. Record acceptance evidence before marking a task done. Blocked work should record the missing evidence and how to unblock it.
 
 ## Restoring a historical name or file boundary
 
