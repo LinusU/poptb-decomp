@@ -1,3 +1,13 @@
+# ScanSeed (0x0004ddf0-0x0004df36, 326 bytes) — RESOLVED DUPLICATE
+
+**This function is `TerrainCellScan`, already reconstructed byte-exact** — see
+[terrain-cell-scan.md](terrain-cell-scan.md) and
+[terrain-cell-scan-byteexact-report.json](terrain-cell-scan-byteexact-report.json).
+The two notes were written from opposite ends of the scan pipeline before the identity
+was recognized. The union-copy idiom hypothesis in the probe notes below is confirmed
+by the byte-exact diagnostic. This note is preserved for the independent semantics
+write-up; the probe state is obsolete.
+
 # ScanSeed (0x0004ddf0-0x0004df36, 326 bytes)
 
 The scan-conversion seed routine for the terrain ring-scan pipeline — the caller-side counterpart of the
