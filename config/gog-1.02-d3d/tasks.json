@@ -310,5 +310,14 @@
   "scope": "131-byte shade-table regeneration pass, 256x256 nested loop with fixed-point 425/1024 scaling.",
   "acceptance": "compare_image_ranges exact over the function interval",
   "result": "Characterized; first probe matches exact instruction count (39/39) and operation stream; residual mismatch is a pure ecx/esi register permutation (17/39 positional). Declaration-order permutations ineffective."
+ },
+ {
+  "id": "FUNC-000BDB50",
+  "function_rva": "0x000bdb50",
+  "owner": "Devin",
+  "status": "in-progress",
+  "scope": "16-step palette fade-ramp generator with 256-entry RGB interpolation and nearest-index lookup.",
+  "acceptance": "compare_image_ranges exact over the function interval",
+  "result": "Characterized: 0x10c frame, rep stosd table zeroing, two nested palette-index marking loops, 16-step outer loop with per-channel (target-source)*step/15+source signed interpolation calling 0x526660 into output table 0x88e000. Its caller copies 0x10000 bytes into the shade index table and conditionally invokes UpdateShadeTable, establishing the lighting init path. No probe yet."
  }
 ]

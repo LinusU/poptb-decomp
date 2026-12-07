@@ -1,0 +1,32 @@
+# Palette lighting initialization (`0x000bdb50` and caller)
+
+Status: characterized; no probe yet.
+
+## The fade-table generator at `0x000bdb50`
+
+The pinned GOG Direct3D executable contains a contiguous routine at RVA `0x000bdb50` through `0x000bdcac` inclusive (VA `0x004bdb50`–`0x004bdcac`), ending in `pop ebp/edi/esi/ebx; add esp, 0x10c; ret` immediately before [UpdateShadeTable](shade-table-update.md). It reserves a **0x10c-byte frame** dominated by a 256-byte local byte table at `esp+0x1c`.
+
+Guarded by bit `0x8` of the terrain flag byte at `0x5d45ac` (returns if clear). Behavior:
+
+1. Zeroes the 256-byte local table with `rep stosd` (64 dwords).
+2. Marks palette indices in use: two nested marking loops scan 10 rows × 0x80 bytes at palette base `+0x1b00` and 16 rows × 0x80 bytes at palette base `+0x800` through the pointer at `0x5d45cc`, setting `local[byte]` nonzero for every index byte found. The first loop stores counter `dl` starting at one; the second stores zero-valued `dl` — so the local table distinguishes index classes, not just used/unused.
+3. Runs an outer loop of **16 steps** (`esp+0x10` counter 0–15). Each step invokes `0x4a32d0` twice with the palette source pointer at `0x87eff8` (bracketing the per-entry loop; likely select/lock and release of a palette), then loops over 256 palette entries, striding the source by four bytes per entry.
+4. For entries whose local-table byte is zero, the output byte is zero. Otherwise each of the three RGB channels is interpolated: `(target - source) * step / 15 + source` with signed `idiv` by 15, where target and source are successive bytes of the strided entries. The three results are pushed with the palette pointer to `0x526660` — a color-cube nearest-index lookup — and the result byte is stored into the output table at `0x88e000` (linear, one byte per entry, per step row presumably through the running pointer `edi` starting at `0x88e000`).
+
+This is a 16-step lighting/fade palette-ramp generator feeding the shading pipeline documented in [terrain-quad-renderers.md](terrain-quad-renderers.md) and [shade-table-update.md](shade-table-update.md).
+
+## The orchestrating caller ending at `0x000bdb4e`
+
+Immediately before the generator, a smaller routine (start before `0x4bdb00`, exact start not yet isolated):
+
+1. copies **0x10000 bytes** from `0x89cd23` into the shade-index table pointer at `0x5d45d0` through the memcpy-like helper `0x525f80`, passing a pointer-sized local — this populates the exact index table consumed by `UpdateShadeTable`;
+2. calls the fade-table generator `0x4bdb50`;
+3. if bit `0x10` of the flags at `0x5d45ac` is set, writes `1` to the dword at `0x5d45d8` and calls [UpdateShadeTable](shade-table-update.md) at `0x4bdcb0`.
+
+This is the terrain lighting initialization path: copy the base index table, regenerate fade ramps, then conditionally regenerate the 256×256 shade table. It corroborates the shared-module hypothesis for the terrain routines and makes this caller plus the generator the real translation-unit neighbors of `UpdateShadeTable`.
+
+## Next steps
+
+- Isolate the exact start of the orchestrating caller (before `0x4bdb00`) and its ABI.
+- Reconstruct the fade-table generator as a probe; its `idiv`-by-15 interpolation, `rep stosd` and table-marking loops are distinctive and should compare cleanly.
+- Identify callees `0x4a32d0` (palette lock/release pair) and `0x526660` (RGB nearest-index lookup) at characterization level.
