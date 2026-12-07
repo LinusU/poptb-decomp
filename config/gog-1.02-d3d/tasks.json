@@ -687,5 +687,23 @@
   "acceptance": "Record the 21-byte reference range, cdecl object argument, unsigned-byte load, inclusive bounds 2 through 0x11, int result and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The byte range predicate is reconstructed in src/reconstructed/byte_in_range.c. The linked MSVC 4.2 candidate matches all 21 reference bytes at [0x000f5050,0x000f5065) with zero unmatched bytes; see research/byte-range-byteexact-report.json and research/byte-range.md. The unsigned-byte load, inclusive bounds, int result and shared zero return are recorded, with three direct callers found. Historical name and translation-unit boundary remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F2840",
+  "title": "Reconstruct the ten-item object scan",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f2840",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2840 through 0x000f288a",
+   "src/reconstructed/object_item_scan.c",
+   "entry, ABI, packed item layout, loop and raw comparison evidence"
+  ],
+  "acceptance": "Record the 74-byte reference range, cdecl object argument, pointer at +0x89d, target byte at +0xaf, ten 0x52-byte items at +0x74, item fields +0x00/+0x0f/+0x11, failure blocks and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The ten-item object scan is reconstructed in src/reconstructed/object_item_scan.c. The linked MSVC 4.2 candidate matches all 74 reference bytes at [0x000f2840,0x000f288a) with zero unmatched bytes; see research/object-item-scan-byteexact-report.json and research/object-item-scan.md. The packed 0x52-byte items, +0x89d pointer, +0xaf target byte, register assignment and two failure blocks are recorded, with one direct caller found. Historical names and the complete object layout remain unclaimed.",
+  "status": "byteexact"
  }
 ]

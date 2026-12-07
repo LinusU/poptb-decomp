@@ -1,0 +1,9 @@
+[
+  {
+   "symbol": "ScanObjectItems",
+   "reference_rva": "0x000f2840",
+   "reference_size": 74,
+   "candidate_rva": "0x00001000",
+   "candidate_size": 74
+  }
+ ]
