@@ -1071,3 +1071,60 @@ long zztrail00000000(void)
 {
     return 0xdead;
 }
+
+void StridedOr20000000049a130(void)
+{
+    long idx = (long)(char)BV(0x89c6f0 - 0x58f150);
+    *(LONG *)(dta_58f150 + (0x89db05 - 0x58f150) + idx * 3173) |= 0x200000;
+}
+
+void StridedAnd20000000049a160(void)
+{
+    long idx = (long)(char)BV(0x89c6f0 - 0x58f150);
+    *(LONG *)(dta_58f150 + (0x89db05 - 0x58f150) + idx * 3173) &= ~0x200000;
+}
+
+long StridedTest20000000049a190(void)
+{
+    long idx = (long)(char)BV(0x89c6f0 - 0x58f150);
+    return *(LONG *)(dta_58f150 + (0x89db05 - 0x58f150) + idx * 3173) & 0x200000;
+}
+
+void StridedOr4000000049a1c0(void)
+{
+    long idx = (long)(char)BV(0x89c6f0 - 0x58f150);
+    *(LONG *)(dta_58f150 + (0x89db05 - 0x58f150) + idx * 3173) |= 0x40000;
+}
+
+void StridedOr2000000049a1f0(void)
+{
+    long idx = (long)(char)BV(0x89c6f0 - 0x58f150);
+    *(LONG *)(dta_58f150 + (0x89db05 - 0x58f150) + idx * 3173) |= 0x20000;
+}
+
+void StridedMaskByte0004a16f0(long p)
+{
+    long idx = (long)(char)BV(0x89c6f0 - 0x58f150);
+    *(BYTE *)((BYTE *)p + 0x2a) = *(LONG *)(dta_58f150 + (0x89db05 - 0x58f150) + idx * 3173) & 0x80;
+}
+
+void InitPtrs00049b640(void)
+{
+    BV(0x89243a - 0x58f150) = 0;
+    LV(0x89243f - 0x58f150) = (long)(dta_58f150 + (0x8926c7 - 0x58f150));
+    LV(0x89243b - 0x58f150) = (long)(dta_58f150 + (0x892447 - 0x58f150));
+    LV(0x892443 - 0x58f150) = (long)(dta_58f150 + (0x892447 - 0x58f150));
+}
+
+void MemsetTriple00048c620(void)
+{
+    memset(dta_58f150 + (0x9669c2 - 0x58f150), 0, 0x100);
+    memset(dta_58f150 + (0x969aca - 0x58f150), 0, 0x100);
+    memset(dta_58f150 + (0x96cbd2 - 0x58f150), 0, 0x100);
+}
+
+void Stride30Add000450e30(long idx, long add)
+{
+    long v = (long)*(WORD *)(dta_58f150 + (0x5a2192 - 0x58f150) + idx * 30) + add;
+    *(WORD *)(dta_58f150 + (0x5a2357 - 0x58f150) + v * 17) &= ~2;
+}

@@ -1132,5 +1132,61 @@
   "reference_size": 36,
   "candidate_rva": "0x2050",
   "candidate_size": 36
+ },
+ {
+  "symbol": "StridedOr20000000049a130",
+  "reference_rva": "0x9a130",
+  "reference_size": 33,
+  "candidate_rva": "0x20e0",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "StridedAnd20000000049a160",
+  "reference_rva": "0x9a160",
+  "reference_size": 33,
+  "candidate_rva": "0x2110",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "StridedTest20000000049a190",
+  "reference_rva": "0x9a190",
+  "reference_size": 34,
+  "candidate_rva": "0x2140",
+  "candidate_size": 34
+ },
+ {
+  "symbol": "StridedOr4000000049a1c0",
+  "reference_rva": "0x9a1c0",
+  "reference_size": 33,
+  "candidate_rva": "0x2170",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "StridedOr2000000049a1f0",
+  "reference_rva": "0x9a1f0",
+  "reference_size": 33,
+  "candidate_rva": "0x21a0",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "StridedMaskByte0004a16f0",
+  "reference_rva": "0xa16f0",
+  "reference_size": 39,
+  "candidate_rva": "0x21d0",
+  "candidate_size": 39
+ },
+ {
+  "symbol": "InitPtrs00049b640",
+  "reference_rva": "0x9b640",
+  "reference_size": 33,
+  "candidate_rva": "0x2200",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "MemsetTriple00048c620",
+  "reference_rva": "0x8c620",
+  "reference_size": 41,
+  "candidate_rva": "0x2230",
+  "candidate_size": 41
  }
 ]
