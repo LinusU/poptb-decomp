@@ -1,0 +1,34 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "2bf7a7d3d4d3c849e3983b3fb8accbfdd35f015880074db2287b6fc022a019cf",
+  "matched_bytes": 35,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "MemAlloc",
+      "status": "exact",
+      "reference_rva": "0x126630",
+      "reference_bytes": 21,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 21,
+      "matched_bytes": 21,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "MemFree",
+      "status": "exact",
+      "reference_rva": "0x126650",
+      "reference_bytes": 14,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
