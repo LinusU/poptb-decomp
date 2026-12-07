@@ -2196,5 +2196,61 @@
   "reference_size": 40,
   "candidate_rva": "0x5130",
   "candidate_size": 40
+ },
+ {
+  "symbol": "PackBytes0000404c50",
+  "reference_rva": "0x4c50",
+  "reference_size": 44,
+  "candidate_rva": "0x51a0",
+  "candidate_size": 44
+ },
+ {
+  "symbol": "RectInit000040cde0",
+  "reference_rva": "0xcde0",
+  "reference_size": 70,
+  "candidate_rva": "0x5270",
+  "candidate_size": 70
+ },
+ {
+  "symbol": "StrideCompare000041b4c0",
+  "reference_rva": "0x1b4c0",
+  "reference_size": 45,
+  "candidate_rva": "0x52c0",
+  "candidate_size": 45
+ },
+ {
+  "symbol": "IndexChain0000432210",
+  "reference_rva": "0x32210",
+  "reference_size": 32,
+  "candidate_rva": "0x5330",
+  "candidate_size": 32
+ },
+ {
+  "symbol": "WordFlagCopy00004f44b0",
+  "reference_rva": "0xf44b0",
+  "reference_size": 31,
+  "candidate_rva": "0x5350",
+  "candidate_size": 31
+ },
+ {
+  "symbol": "ZeroGlobals00004fdb80",
+  "reference_rva": "0xfdb80",
+  "reference_size": 35,
+  "candidate_rva": "0x5370",
+  "candidate_size": 35
+ },
+ {
+  "symbol": "StringCopy0000500040",
+  "reference_rva": "0x100040",
+  "reference_size": 42,
+  "candidate_rva": "0x53a0",
+  "candidate_size": 42
+ },
+ {
+  "symbol": "FnTable000055b6d0",
+  "reference_rva": "0x15b6d0",
+  "reference_size": 56,
+  "candidate_rva": "0x5470",
+  "candidate_size": 56
  }
 ]

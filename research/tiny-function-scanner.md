@@ -559,3 +559,57 @@ Negative results preserved in the probe file but not claimed:
   the exact two-instruction carry form and its `edi`/`esi` allocation remain
   unreproduced. It needs the original translation-unit context rather than a
   standalone probe.
+
+### Medium tier batch eight (322 exact ranges)
+
+Eight further medium picks from the `0x4c50`-`0x15b6d0` band reproduced raw
+exactly. The setters harness now covers **322 ranges / 7010 bytes** with zero
+unmatched bytes (`research/global-setters-ranges.json`,
+`research/global-setters-byteexact-report.json`):
+
+- `PackBytes0000404c50` (44 bytes): builds a `short` from the high bytes of
+  two word loads (`word[p] >> 8` and `word[p+2] >> 8`), each masked with
+  `0xfe`, through a two-byte stack temporary. The word-load-then-`ch`/`ah`
+  access is what the reference emits; byte-typed source produces byte loads
+  instead.
+- `RectInit000040cde0` (70 bytes): eight dword field stores from two
+  sign-extended global bytes shifted left 16 and decremented. Store order is
+  `0, x, x, y, y, 0, 0, 0`; keep that literal order.
+- `StrideCompare000041b4c0` (45 bytes): signed-byte index times 3173 through
+  the five-`lea` chain, two dword member sums and a `setl` byte result.
+- `IndexChain0000432210` (32 bytes): `char` index into a 45-byte record,
+  then a signed-byte value times seven indexing a signed-word table. The
+  medium scanner reported 54 bytes because it overran the `ret` into the
+  following function; the walked size is 32. The table fetch is
+  `movsx eax, word[...]`, so the return type must be `long`, not `short`.
+- `WordFlagCopy00004f44b0` (31 bytes): word table fetch by dword index, an
+  `or` of a member dword and a word store.
+- `ZeroGlobals00004fdb80` (35 bytes): four dword clears plus one global copy;
+  the source value is loaded before the clears.
+- `StringCopy0000500040` (42 bytes): `strcpy(dst, src)` expands to the
+  `repne scasb` length scan followed by `rep movsd`/`movsb`.
+- `FnTable000055b6d0` (56 bytes): five function-address stores, with the
+  duplicate constant kept in `eax`.
+
+Negative results preserved in the probe file but not claimed:
+
+- `TableLookup0000405050`: needs the reference's word-load + `ch`/`ah`
+  high-byte extraction before building a packed 16-bit index. Byte-typed
+  source emits byte loads and a different stack temporary.
+- `MemberWordOps000040cb90`: the reference orders `load word`, `store byte`,
+  `or bit`, while the probe schedules the `or` one slot earlier. Pure
+  scheduling; the operation stream is otherwise identical.
+- `MemberInit000040cc30`: only the first two argument loads are swapped
+  (`p` before `a2` in the reference). Every formulation tried loads `a2`
+  first. Four bytes differ.
+- `InitDivide000041d410`: the zero constant lands in `ecx` and `0x100` in
+  `eax` in the reference; the probe swaps them. The arithmetic tail is exact.
+- `ReadLE0000551670`: the byte-swapped twin of `ReadBE000151640`; the
+  accumulator lands in `ecx` instead of `edx`. The volatile load-order fix
+  from the big-endian reader is not sufficient here.
+- `CopyQuad00004afac0`: MSVC folds the constant destination pointer into
+  absolute stores where the reference keeps `0x89bbaf` in `edx`. This is the
+  same constant-base folding wall recorded for `0x47ac10`.
+- `BlockCopy00004a2920`: the `memcpy` intrinsic loads the destination
+  register before the `+0x1c0` source adjustment; the reference adjusts the
+  source first. Operation stream is otherwise identical.
