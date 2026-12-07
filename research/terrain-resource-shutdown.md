@@ -55,3 +55,20 @@ Key source-structure discoveries:
   register-form stores into one shared `mov [flags], eax` at the merge point.
 - `rescopy` values are the resource header size fields (`res[1]`) copied to `0x9bcfc4`/`0x9bcfcc`;
   the formatted size is `res_9bcfb0[2] >> 10` (unsigned shift — resource sizes are unsigned).
+
+## ResourceInit byte-exact verification
+
+`ResourceInit` (`0x000bd4c0`–`0x000bd646`, 391 bytes) verifies **byte-exact, 391/391 bytes**, linked jointly with
+`EntityResources`, `TerrainResources` and `TerrainSetup` in the extended harness — **1153/1153 bytes exact across
+four functions** in one comparison (`research/resource-init-byteexact-report.json`).
+
+Harness techniques added:
+
+- Packed string regions are reachable with the **single-array element idiom**: one `BYTE strings_5d45f0[0x70]`
+  array covers the whole tightly-packed string region, and each string literal reference is
+  `strings_5d45f0 + <offset>` — MSVC folds the constant into the displacement/immediate. The same idiom places
+  the odd-aligned path table (`path_table_89cd20 + 3`). This eliminates inter-array footprint rounding problems entirely.
+- When the probe compiles to the exact reference byte length, linker 16-alignment reproduces the int3 inter-function
+  padding naturally — no filler needed (ResourceInit is exactly 0x187 bytes; EntityResources follows at +0x190).
+- The resource handles at `0x9bcd98`/`0x9bcfb0` are exactly three dwords each, confirmed by the adjacent
+  `mem_9bcda4` and `object_tail` placements.
