@@ -304,3 +304,25 @@ plus a conditional fifth. Key points: write the base reload literally per
 statement (no caching local — the reference reloads because memory may
 alias), and declare the cursor before the counter when the reference loads
 the base into eax first.
+
+## Session inventory and noise-class status
+
+After the loop-idiom batches: 270 raw byte-exact plus 60 normalized callers.
+The dominant remaining blocker for small functions is the edx/ecx scratch
+permutation lottery — a large fraction of otherwise-correct formulations land
+at exactly 1+1 unmatched bytes with no formulation-level fix; declaration
+order sometimes controls it (CountedMatch000462d40, MaskObjects00040eb00)
+and sometimes does not (CountFlag000462750, ZeroMembers0004d1420,
+GlobalTriple000419a60). The allocation is whole-TU context sensitive, so
+previously-exact functions can regress when probes are added; treat 1+1
+permutation diffs as correct-formulation noise and move on rather than
+iterating.
+
+Negative results: ScanWord00055c560 (word scan with branchless epilogue —
+the ternary produced branches instead of sbb/and), CrtTableInit00055ac30,
+WordCopy00055b420 (the redundant mov edi,edx per iteration is an MSVC quirk
+the natural encoding does not reproduce), IndirectThunk0004998a0 (calls
+through memory operands `call [imm]` do not fall out of function-pointer
+casts — needs a memory-resident pointer formulation), 0x425200 family
+(thiscall ecx-implicit), stosd/stosb memset sequences (0x454ea0, 0x4b26c0 —
+need intrinsic memset experiments).
