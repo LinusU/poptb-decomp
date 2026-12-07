@@ -320,5 +320,15 @@
   "acceptance": "compare_image_ranges exact over the function interval",
   "result": "The 349-byte diagnostic candidate compare is exact (349/349 raw bytes); see research/palette-fade-byteexact-report.json. Three semantic corrections were decisive: callee argument order (pointer first), inverted branch with identity store for unused palette entries, interpolation operand order (base-walk)*step/15+walk. The marking loops use post-increment-dereference and share the pointer variable with the step loop walk. The diagnostic required separate-object compilation to preserve isolated register allocation.",
   "blocker": "Exact bytes depend on filler padding, callee stubs and diagnostic data placement; final coverage needs the real translation unit reconstructed."
+ },
+ {
+  "id": "FUNC-000BDA70",
+  "function_rva": "0x000bda70",
+  "owner": "Devin",
+  "status": "diagnostic-exact",
+  "scope": "223-byte terrain lighting resource loader: three resource-load blocks into the palette/shade tables plus fade and shade generation triggers.",
+  "acceptance": "compare_image_ranges exact over [0x000bda70,0x000bdb4f)",
+  "result": "The 223-byte diagnostic candidate compare is exact (223/223 raw bytes); see research/terrain-lighting-load-byteexact-report.json. Probe matched 54/54 instruction shapes essentially on first writing; the only correction was typing the flags global as dword.",
+  "blocker": "Exact bytes depend on filler padding, callee stubs and diagnostic data placement; final coverage needs the real translation unit."
  }
 ]
