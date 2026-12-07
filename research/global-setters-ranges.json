@@ -1615,5 +1615,19 @@
   "reference_size": 26,
   "candidate_rva": "0x2b90",
   "candidate_size": 26
+ },
+ {
+  "symbol": "MemberByteNe0004de700",
+  "reference_rva": "0xde700",
+  "reference_size": 18,
+  "candidate_rva": "0x2be0",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "IndexedWords0005279d0",
+  "reference_rva": "0x1279d0",
+  "reference_size": 39,
+  "candidate_rva": "0x2c60",
+  "candidate_size": 39
  }
 ]

@@ -1562,6 +1562,58 @@ void MemberTriple0005513b0(long p, long x, long y, long z)
     *(LONG *)((BYTE *)p + 0x44) = z;
 }
 
+
+long MemberTest400000004f20d0(long p)
+{
+    return *(LONG *)((BYTE *)p + 0x596) & 0x40000;
+}
+
+long MemberTest200000004f2260(long p)
+{
+    return *(LONG *)((BYTE *)p + 0x596) & 0x20000;
+}
+
+long GlobalTest10004ff3d0(void)
+{
+    return LV(0x98e908 - 0x58f150) & 1;
+}
+
+long MemberByteNe0004de700(long p)
+{
+    return (unsigned char)(*(BYTE *)((BYTE *)p + 0xb2) & 0x3f) != 0;
+}
+
+void MemberCopyFlags0004e9e50(long p, long src)
+{
+    long v = *(LONG *)src;
+    long f = *(LONG *)((BYTE *)p + 0xc) | 0x1000;
+    *(LONG *)((BYTE *)p + 0x57) = v;
+    *(LONG *)((BYTE *)p + 0xc) = f;
+    f &= ~0x80;
+    *(LONG *)((BYTE *)p + 0xc) = f;
+}
+
+void IndexedWords000516b80(long base, long out, long idx)
+{
+    BYTE *p = (BYTE *)base + idx * 8;
+    *(LONG *)out = (long)(unsigned short)*(WORD *)(p - 0xfc);
+    *(LONG *)((BYTE *)out + 4) = (long)(unsigned short)*(WORD *)(p - 0xfa);
+}
+
+void IndexedWords0005279d0(long base, long out, long idx)
+{
+    BYTE *p = (BYTE *)base + idx * 8;
+    *(LONG *)out = (long)(unsigned short)*(WORD *)(p - 0xfc);
+    *(LONG *)((BYTE *)out + 4) = (long)(unsigned short)*(WORD *)(p - 0xfa);
+}
+
+void IndexedWords000527a30(long base, long out, long idx)
+{
+    BYTE *p = (BYTE *)base + idx * 8;
+    *(LONG *)out = (long)(unsigned short)*(WORD *)(p - 0xfc);
+    *(LONG *)((BYTE *)out + 4) = (long)(unsigned short)*(WORD *)(p - 0xfa);
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;
