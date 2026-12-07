@@ -2595,5 +2595,47 @@
   "reference_size": 8,
   "candidate_rva": "0x56b0",
   "candidate_size": 8
+ },
+ {
+  "symbol": "TC_Tag2_171130",
+  "reference_rva": "0x171130",
+  "reference_size": 16,
+  "candidate_rva": "0x5830",
+  "candidate_size": 16
+ },
+ {
+  "symbol": "TC_Tag1_184fd0",
+  "reference_rva": "0x184fd0",
+  "reference_size": 16,
+  "candidate_rva": "0x5840",
+  "candidate_size": 16
+ },
+ {
+  "symbol": "TC_InitStr16e730",
+  "reference_rva": "0x16e730",
+  "reference_size": 40,
+  "candidate_rva": "0x5890",
+  "candidate_size": 40
+ },
+ {
+  "symbol": "OrGlobal206d0",
+  "reference_rva": "0x206d0",
+  "reference_size": 8,
+  "candidate_rva": "0x58d0",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "PostInc_15fce0",
+  "reference_rva": "0x15fce0",
+  "reference_size": 15,
+  "candidate_rva": "0x5900",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "PostInc_161780",
+  "reference_rva": "0x161780",
+  "reference_size": 15,
+  "candidate_rva": "0x5910",
+  "candidate_size": 15
  }
 ]

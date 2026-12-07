@@ -645,6 +645,25 @@ alone. A thiscall function with stack arguments cannot match because
 `__fastcall` would move the next argument into `edx` instead of leaving it
 on the stack. Those remain in the unclaimed backlog.
 
-The setters harness now covers **371 ranges / 7419 bytes** with zero
+A follow-up pass added six more from the same vein: two tag constructors
+(`0x171130`, `0x184fd0`), a string-initializing constructor at `0x16e730`
+(two dword clears, then `strcpy` from the constant at `0x59c1d8`, returning
+the object), a global flag `or` at `0x206d0`, and the twin post-increment
+fetch routines `0x15fce0`/`0x161780` (`(*pp)++; return (*pp)[-1];` reproduces
+`mov ecx,[eax]; add ecx,4; mov [eax],ecx; mov eax,[ecx-4]`).
+
+Near misses left unclaimed:
+
+- `TC_Init25200` (56 bytes): only the `mov eax, ecx` self return is
+  scheduled one slot earlier than the reference, between different member
+  stores. The store stream itself is identical.
+- `Bump32_286e0` (23 bytes): a 32-byte bump allocator over the counter at
+  `0x59c288`. MSVC algebraizes every formulation to `shl eax,5` plus a
+  memory `inc`, while the reference copies the counter to `ecx`, increments
+  `eax`, shifts `ecx` and stores `eax`.
+- `ZeroConst7ac10` (17 bytes): constant-base pointer folding again; the
+  reference keeps `0x89798d` in `ecx`, the probe uses `mov [abs],eax`.
+
+The setters harness now covers **377 ranges / 7529 bytes** with zero
 unmatched bytes (`research/global-setters-ranges.json`,
 `research/global-setters-byteexact-report.json`).
