@@ -1417,6 +1417,97 @@ void StorePair000472c10(long a, long b)
     LV(0x75d504 - 0x58f150) = a + b - 0x46;
 }
 
+
+long Zero000476560(void){ return 0; }
+long Zero000480510(void){ return 0; }
+long Zero000499900(void){ return 0; }
+long Zero0004b25c0(void){ return 0; }
+long Zero0004b2690(void){ return 0; }
+long Zero0005209f0(void){ return 0; }
+long Zero0005648d0(void){ return 0; }
+long Zero0005690b0(void){ return 0; }
+
+void ZeroStore00047e270(void)
+{
+    LV(0x985978 - 0x58f150) = 0;
+}
+
+long FlagShift0004998b0(void)
+{
+    return (LV(0x895da8 - 0x58f150) & 0x4000000) >> 0x1a;
+}
+
+void OrByte00049a060(void)
+{
+    BV(0x68c6c0 - 0x58f150) |= 1;
+}
+
+long One0004a9c30(void){ return 1; }
+long Two0004f5d20(void){ return 2; }
+
+void Store0004e35b0(long v)
+{
+    LV(0x5d4884 - 0x58f150) = v;
+}
+
+void Store000529730(long v)
+{
+    LV(0x5e0940 - 0x58f150) = v;
+}
+
+long ByteMember0004f2490(long p)
+{
+    return (long)(unsigned char)*(BYTE *)((BYTE *)p + 0xa2);
+}
+
+long MemberTest2000004f2a40(void)
+{
+    return LV(0x89db05 - 0x58f150) & 0x200;
+}
+
+void MemberAnd0004f20f0(long p){ *(LONG *)((BYTE *)p + 0x596) &= ~0x40000; }
+void MemberAnd0004f2280(long p){ *(LONG *)((BYTE *)p + 0x596) &= ~0x20000; }
+void MemberAnd0004f2a70(long p){ *(LONG *)((BYTE *)p + 0x596) &= ~0x2000; }
+void MemberOr0004f2a80(long p){ *(LONG *)((BYTE *)p + 0x596) |= 0x4000; }
+void MemberAnd0004f2a90(long p){ *(LONG *)((BYTE *)p + 0x596) &= ~0x4000; }
+void MemberOr0004f2aa0(long p){ *(LONG *)((BYTE *)p + 0x596) |= 0x8000; }
+void MemberAnd0004f2ab0(long p){ *(LONG *)((BYTE *)p + 0x596) &= ~0x8000; }
+void MemberOr0004f2e30(long p){ *(LONG *)((BYTE *)p + 0x596) |= 0x400; }
+void MemberAnd0004f52c0(long p){ *(LONG *)((BYTE *)p + 0x596) &= ~0x10; }
+
+void MemberOrByte0004f3b10(long p){ *(BYTE *)((BYTE *)p + 0x7f) |= 1; }
+
+void MemberByteStore0004f3db0(long p, long v)
+{
+    *(BYTE *)((BYTE *)p + 0x5b2) = (char)v;
+}
+
+long MemberTest200004f5270(long p)
+{
+    return *(LONG *)((BYTE *)p + 0x596) & 0x20;
+}
+
+long MemberTest100004f52b0(long p)
+{
+    return *(LONG *)((BYTE *)p + 0x596) & 0x10;
+}
+
+long TestNonzero0004f65d0(void)
+{
+    return LV(0x89bc76 - 0x58f150) != 0;
+}
+
+long Addr000556080(void){ return (long)(dta_58f150 + (0x592d30 - 0x58f150)); }
+long Addr000556a10(void){ return (long)(dta_58f150 + (0x592db8 - 0x58f150)); }
+long Addr000559990(void){ return (long)(dta_58f150 + (0x5930c0 - 0x58f150)); }
+
+void ZeroTriple000566f90(long p)
+{
+    *(LONG *)p = 0;
+    *(LONG *)((BYTE *)p + 4) = 0;
+    *(LONG *)((BYTE *)p + 8) = 0;
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;
