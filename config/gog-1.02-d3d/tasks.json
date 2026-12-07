@@ -579,5 +579,23 @@
   "acceptance": "Record the 60-byte reference range, cdecl object/output arguments, dword fields at +0x0c and +0x14, word fields at +0x1c and output, and exact two-phase clear order. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The ordered object flag clear is reconstructed in src/reconstructed/object_flag_clear.c. The linked MSVC 4.2 candidate matches all 60 reference bytes at [0x000f1590,0x000f15cc) with zero unmatched bytes; see research/object-flag-clear-byteexact-report.json and research/object-flag-clear.md. The +0x0c/+0x14 dwords, +0x1c word, output word, register assignment, and two-phase store order are recorded, with four direct callers found. Historical names and the complete object layout remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000E96D0",
+  "title": "Reconstruct the signed-word nonnegative clamp",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000e96d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000e96d0 through 0x000e96e2",
+   "src/reconstructed/word_clamp.c",
+   "entry, ABI, signed-word field and raw comparison evidence"
+  ],
+  "acceptance": "Record the 18-byte reference range, cdecl pointer argument, signed-word field at +0x2, branch condition and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The signed-word nonnegative clamp is reconstructed in src/reconstructed/word_clamp.c. The linked MSVC 4.2 candidate matches all 18 reference bytes at [0x000e96d0,0x000e96e2) with zero unmatched bytes; see research/word-clamp-byteexact-report.json and research/word-clamp.md. The signed +0x2 word and jge/store control flow are recorded, with three direct callers found. Historical names and the complete object layout remain unclaimed.",
+  "status": "byteexact"
  }
 ]

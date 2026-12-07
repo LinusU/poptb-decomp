@@ -19,6 +19,7 @@ rva,kind,label,identity,evidence
 0x000a594b,instruction,AfterPacketExchange,descriptive,PC-ENGINE
 0x000b0290,function,InitializeDirectDraw,descriptive,PC-D3D-NOTES
 0x000d32b0,function,UpdatePerson,descriptive,PC-ENGINE
+0x000e96d0,function,ClampWordNonnegative,descriptive,PC-WORD-CLAMP
 0x000ed700,function,UpdateThingByType,descriptive,PC-ENGINE
 0x000f1500,function,UpdateObjectFlags,descriptive,PC-OBJECT-FLAG-UPDATE
 0x000f1590,function,ClearObjectFlags,descriptive,PC-OBJECT-FLAG-CLEAR

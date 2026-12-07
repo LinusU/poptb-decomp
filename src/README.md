@@ -16,6 +16,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/object_flag_clear.c` reconstructs the 60-byte ordered clear at PC RVA `0x000f1590`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f1590,0x000f15cc)`; evidence is in `research/object-flag-clear.md`. The observed fields and two-phase store order are modeled without claiming the complete object layout or historical split.
 
+`reconstructed/word_clamp.c` reconstructs the 18-byte signed-word clamp at PC RVA `0x000e96d0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000e96d0,0x000e96e2)`; evidence is in `research/word-clamp.md`. The signed field at `+0x2` and branch behavior are recorded without claiming the complete object layout or historical split.
+
 `reconstructed/terrain_height.c` contains the semantic reconstruction of `SampleTerrainHeight` at PC RVA `0x0004e940`. It is deliberately not presented as a matching implementation: the pinned compiler probe is still 145/168 normalized instruction positions. Its evidence and reproducible compiler invocation are in `research/sample-terrain-height.md`.
 
 `reconstructed/terrain_object_area.c` contains the two-scan-loop reconstruction of `UpdateTerrainObjectArea` at PC RVA `0x000bdd40`, including the final terrain-flush call. Its isolated probe is 184 instructions versus 186 reference instructions; the linked raw comparison and unresolved spans are in `research/update-terrain-object-area.md`. Neither file counts as final implementation coverage.
