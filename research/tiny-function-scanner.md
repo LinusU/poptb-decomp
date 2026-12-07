@@ -426,3 +426,20 @@ not matter: most small functions allocate simply enough to match regardless.
 Iteration economics have changed completely: formulation experiments cost
 seconds and never regress neighbors, so iterating on near-misses is now
 cheap and safe.
+
+### Forward-branch conditional batch (268 exact)
+
+Four more forward-branch no-call functions byte-exact in the per-probe-TU harness:
+
+- `CondClearPtr00040d7d0` (43 bytes): guarded double-zero clear (`cmp mem,eax; je skip` where eax was just zeroed), then `index*0x80 + table_base` stored through a parameter -- the scaled-add falls out of `idx * 0x80 + (long)(dta_58f150 + off)` naturally.
+- `ModeStore00040fd10` (68 bytes): a three-way mode store. Key idiom: when the reference compares a value against several constants with `je` jumping *forward* to store-blocks laid out at the end (each `mov [mem],imm; ret`), the original source is a **switch statement**, not an if/else chain -- the if/else form compiles to inverted `jne`-skip-over-inline-stores.
+- `ClampSpeed000417470` (59 bytes): signed `x*3/4` division (lea 3x, cdq, and edx,3, add, sar 2 -- the classic signed-divide-by-4-with-truncation sequence MSVC emits for `/ 4`), low-bit-and byte store, then signed-byte clamps `[8,0x20]`, returning `movsx` of the clamped byte. Note the function-size scan truncated it mid-function: the `movsx eax, byte[mem]; ret` tail was initially misread as padding garbage, and the identical twin function immediately follows.
+- `FlagPair00040cc10` (27 bytes): nested positive bit tests. Two encoding facts: (1) `if (w & 0x400) { if (!(w & 0x800)) return 1; } return 0;` produces the shared-zero-return-at-end layout, while the logically equivalent negative-guard form (`if (!(w & 0x400)) return 0; ...`) produces inline return-0 blocks -- tail merging only happens when the zero return is a single shared statement. (2) The reference partially reloads `ax` over the pointer held in `eax` **without zero-extending** (`mov ax, [eax+0x35]` after `mov eax, [esp+4]`), which a plain `short` type reproduces; an `(unsigned short)` cast instead forces the xor-zero-then-16-bit-load sequence in a different register.
+
+### Conditional batch two (272 exact)
+
+- `ModeReset000417c00`: another partial-register witness -- the reference loads the word argument with `mov ax, [esp+4]` (upper eax never zeroed), stores it with a 16-bit `mov [mem], ax`, and tests with `test ax, ax`. Both the `short` parameter type and the `WV` word-width store were required; `unsigned short` or a dword store each changed the instruction selection structurally. Combined with FlagPair00040cc10 this confirms: MSVC 4.2 emits partial-width loads/stores whenever the type system proves the upper bits dead, so width precision in the C source is non-negotiable.
+- `TableProbe0004194b0`: five-`lea` multiplication chain for `x * 3173` falls out of plain `x * 3173` in C -- MSVC's strength reduction picks the exact same lea factorization (5x, 11x, 99x, 793x, 3173x). Multiple `return 0` statements merge to a single tail when written as nested positive conditions; the function returns `char` (al-width moves, not eax).
+- `ModeFlag00041fad0`: early-return guard on a word mode global, then a read-modify-write byte whose set/clear branch is selected by a second byte global -- written as a single if/else updating a local then storing once.
+- `Accum00041b550`: `table[12*a + b] += c` with a signed char index (`movsx`), the `0xff` sentinel encoded as `a == -1`. The scaled-index-add `[ecx*4 + base]` reproduces directly.
+- splitbuild.py now recognizes `char`/`unsigned` return types when splitting probes (TableProbe was silently dropped, breaking the link with an unresolved external -- the empty-map failure mode is now documented here: when lk.map is zero bytes, run the LINK step manually to see the error).
