@@ -159,3 +159,12 @@ The comparison report is preserved in [update-terrain-object-byteexact-report.js
 This establishes that the reconstructed operation stream — including the corrected occupancy semantics `(x >> 2) + (y & ~3) * 8`, the union pass-by-value convention, and the `x`-high/`y`-high/`x`-low/`y`-low offset term order — produces the reference bytes exactly under a suitable MSVC 4.2 translation-unit context and memory layout. It does not yet count as final implementation coverage because the exact bytes depend on synthetic predecessor functions, empty renderer stubs, filler padding and diagnostic data placement.
 
 A key negative result refined by this outcome: the offset-term evaluation order is **translation-unit-context-sensitive**, not source-form-sensitive. Over a dozen written orderings, groupings and algebraic forms all canonicalize identically in isolation; the reference order appears only with suitable preceding-function context. This parallels the register-allocation sensitivity documented in [compiler-probe.md](compiler-probe.md) but applies to expression reassociation, not just register choice.
+
+## Real translation-unit neighbor tests
+
+After the byte-exact diagnostic, two real-neighbor hypotheses were tested for what supplies the allocation context in place of the synthetic predecessors:
+
+- brightness leaf and brightness area preceding the object function in source order: 37/56 positional match, worse than the 45/56 isolated union-by-value form;
+- binary order — the object function first, then the brightness area and leaf in the same translation unit: 41/56 positional match, still short of the 56/56 synthetic-context stream.
+
+Neither ordering reproduces the reference allocation. This strengthens the conclusion that the governing context is the still-unreconstructed area-scan routine at `0x000bdd40` — the immediate binary predecessor of `UpdateTerrainObject` — whose nested scan loops and triple union-copy structure shape the compiler allocation state. Reconstructing that routine is the documented next claim.
