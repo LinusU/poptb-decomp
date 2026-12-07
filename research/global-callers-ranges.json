@@ -89,5 +89,26 @@
   "reference_size": 28,
   "candidate_rva": "0x3060",
   "candidate_size": 28
+ },
+ {
+  "symbol": "WrapPair00040e970",
+  "reference_rva": "0xe970",
+  "reference_size": 33,
+  "candidate_rva": "0x3030",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "ZeroBytesWrap000480e70",
+  "reference_rva": "0x80e70",
+  "reference_size": 43,
+  "candidate_rva": "0x3080",
+  "candidate_size": 43
+ },
+ {
+  "symbol": "WrapTriple0004a41b0",
+  "reference_rva": "0xa41b0",
+  "reference_size": 34,
+  "candidate_rva": "0x30d0",
+  "candidate_size": 34
  }
 ]
