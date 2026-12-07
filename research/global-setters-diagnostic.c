@@ -1284,6 +1284,61 @@ long WordEq20004ff4d0(void)
     return !(unsigned short)(*(WORD *)(dta_58f150 + (0x89c6c1 - 0x58f150)) - 2);
 }
 
+
+void MemberFlagOp00040cb90(long p, long b)
+{
+    long w;
+    *(BYTE *)((BYTE *)p + 0x70) = (char)b;
+    w = (long)(short)*(WORD *)((BYTE *)p + 0x35) | 0x400;
+    *(WORD *)((BYTE *)p + 0x35) = (short)w;
+    w &= ~0x800;
+    *(WORD *)((BYTE *)p + 0x35) = (short)w;
+}
+
+void MemberXfer00040cc30(long p, long v1, long v2, long v3)
+{
+    *(WORD *)((BYTE *)p + 0x74) = (short)v1;
+    *(WORD *)((BYTE *)p + 0x72) = 0;
+    *(BYTE *)((BYTE *)p + 0x36) |= 0x10;
+    *(WORD *)((BYTE *)p + 0x76) = (short)v2;
+    *(BYTE *)((BYTE *)p + 0x71) = (char)v3;
+}
+
+void GlobalTriple000419a60(long b, long w1, long w2)
+{
+    *(WORD *)(dta_58f150 + (0x969e8c - 0x58f150)) = (short)w1;
+    *(WORD *)(dta_58f150 + (0x969e8e - 0x58f150)) = (short)w2;
+    BV(0x969e96 - 0x58f150) = (char)b;
+    BV(0x969e99 - 0x58f150) = 0;
+    BV(0x969e98 - 0x58f150) = 0;
+}
+
+void CopyToGlobal0004afac0(long p)
+{
+    BYTE *d = dta_58f150 + (0x89bbaf - 0x58f150);
+    BV(0x89bb87 - 0x58f150) = 1;
+    BV(0x89bb81 - 0x58f150) = 3;
+    *(LONG *)d = *(LONG *)p;
+    *(LONG *)(d + 4) = *(LONG *)((BYTE *)p + 4);
+    *(LONG *)(d + 8) = *(LONG *)((BYTE *)p + 8);
+    BV(0x89bb88 - 0x58f150) = 0;
+    *(LONG *)(d + 0xc) = *(LONG *)((BYTE *)p + 0xc);
+}
+
+void StridedSnap0004b47b0(void)
+{
+    long idx = (long)(char)BV(0x89c6f0 - 0x58f150);
+    BYTE *arr = dta_58f150 + (0x89d1c8 - 0x58f150) + idx * 3173;
+    LV(0x98f72e - 0x58f150) = 0;
+    LV(0x98f732 - 0x58f150) = 0;
+    LV(0x98f73a - 0x58f150) = 0;
+    LV(0x98f736 - 0x58f150) = 0;
+    *(WORD *)(dta_58f150 + (0x98f700 - 0x58f150)) = *(WORD *)(arr + 0x24);
+    *(WORD *)(dta_58f150 + (0x98f702 - 0x58f150)) = *(WORD *)(arr + 0x26);
+    *(WORD *)(dta_58f150 + (0x98f704 - 0x58f150)) = *(WORD *)(arr + 0x32);
+    LV(0x98f6fc - 0x58f150) = (long)(short)*(WORD *)(arr + 0x34) << 3;
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;

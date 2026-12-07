@@ -1258,5 +1258,12 @@
   "reference_size": 19,
   "candidate_rva": "0x25d0",
   "candidate_size": 19
+ },
+ {
+  "symbol": "StridedSnap0004b47b0",
+  "reference_rva": "0xb47b0",
+  "reference_size": 95,
+  "candidate_rva": "0x26c0",
+  "candidate_size": 95
  }
 ]

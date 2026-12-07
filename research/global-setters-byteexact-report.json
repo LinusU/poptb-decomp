@@ -1,8 +1,8 @@
 {
   "comparison": "raw",
   "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
-  "candidate_sha256": "17f16cb24ed8d998cdcc28f7d320b666d6816279a8027b26d448135addec260a",
-  "matched_bytes": 2914,
+  "candidate_sha256": "9c5ce4ee57572b320ea41b4b4da669f0895bfc78232d299ddbcec8911b6f2850",
+  "matched_bytes": 3009,
   "unmatched_reference_bytes": 0,
   "unmatched_candidate_bytes": 0,
   "ranges": [
@@ -2162,6 +2162,18 @@
       "candidate_rva": "0x25d0",
       "candidate_bytes": 19,
       "matched_bytes": 19,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "StridedSnap0004b47b0",
+      "status": "exact",
+      "reference_rva": "0xb47b0",
+      "reference_bytes": 95,
+      "candidate_rva": "0x26c0",
+      "candidate_bytes": 95,
+      "matched_bytes": 95,
       "unmatched_reference_bytes": 0,
       "unmatched_candidate_bytes": 0,
       "unmatched": []
