@@ -116,3 +116,12 @@ file, and additions anywhere in the TU can shift existing functions.
 the last probe. When appending new probes after it, add a fresh trailing
 dummy (`zztrail2`) rather than moving the original — moving it changes the
 preceding context of intervening probes and can perturb their codegen.
+
+## Byte-subtraction equality idiom
+
+`sub al,k; cmp al,1; sbb eax,eax; neg eax` — previously a documented wall —
+is exactly `!(unsigned char)(x - k)` in C. MSVC emits the byte-wide
+subtraction for the `unsigned char` cast, then the `< 1` unsigned carry test
+becomes the zero test. The `sbb/inc` variant is `!=` in the same width.
+Three display-state mode predicates (0x4ff080/0x4ff0e0/0x4ff3c0) match with
+this formulation.

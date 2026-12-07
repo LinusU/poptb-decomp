@@ -1202,5 +1202,40 @@
   "reference_size": 47,
   "candidate_rva": "0x2380",
   "candidate_size": 47
+ },
+ {
+  "symbol": "MemberZeroOr0004a3920",
+  "reference_rva": "0xa3920",
+  "reference_size": 25,
+  "candidate_rva": "0x24e0",
+  "candidate_size": 25
+ },
+ {
+  "symbol": "WordStoreArg0004f5d10",
+  "reference_rva": "0xf5d10",
+  "reference_size": 13,
+  "candidate_rva": "0x2520",
+  "candidate_size": 13
+ },
+ {
+  "symbol": "ByteEq0xd0004ff080",
+  "reference_rva": "0xff080",
+  "reference_size": 14,
+  "candidate_rva": "0x2530",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "ByteEq0x110004ff0e0",
+  "reference_rva": "0xff0e0",
+  "reference_size": 14,
+  "candidate_rva": "0x2540",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "ByteEq70004ff3c0",
+  "reference_rva": "0xff3c0",
+  "reference_size": 14,
+  "candidate_rva": "0x2550",
+  "candidate_size": 14
  }
 ]

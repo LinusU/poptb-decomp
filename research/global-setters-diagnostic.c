@@ -1215,6 +1215,59 @@ void ScaledDivide00049bb20(long v, long div, long num, long out1, long out2)
     *(LONG *)out2 = (t * v) - (((t * v) >> 16) << 16);
 }
 
+
+void MemberAndSeq000462770(long p)
+{
+    long v = *(LONG *)((BYTE *)p + 0x3e) & ~1;
+    *(LONG *)((BYTE *)p + 0x3e) = v;
+    v &= ~2;
+    *(LONG *)((BYTE *)p + 0x3e) = v;
+}
+
+void MemberZeroOr0004a3920(long p)
+{
+    *(WORD *)((BYTE *)p + 0x9d) = 0;
+    *(LONG *)((BYTE *)p + 0xc) |= 0x10;
+    *(WORD *)((BYTE *)p + 0x89) = 0;
+}
+
+void PairStore0004c2fc0(long v)
+{
+    LV(0x5d4678 - 0x58f150) = 1;
+    LV(0x5d467c - 0x58f150) = v;
+}
+
+void WordStoreArg0004f5d10(long a, long b, long c)
+{
+    *(WORD *)((BYTE *)b + 0x42) = (short)c;
+}
+
+long ByteEq0xd0004ff080(void)
+{
+    return !(unsigned char)(BV(0x89c6e7 - 0x58f150) - 0xd);
+}
+
+long ByteEq0x110004ff0e0(void)
+{
+    return !(unsigned char)(BV(0x89c6e7 - 0x58f150) - 0x11);
+}
+
+long ByteEq70004ff3c0(void)
+{
+    return !(unsigned char)(BV(0x89c6e7 - 0x58f150) - 7);
+}
+
+void StructCopy00054de40(long a, long b, long c)
+{
+    *(LONG *)c = *(LONG *)b;
+    *(LONG *)((BYTE *)c + 4) = *(LONG *)((BYTE *)b + 4);
+}
+
+long BytePairRead0005516a0(long p)
+{
+    return ((long)(unsigned char)*(BYTE *)p << 8) + (long)(unsigned char)*((BYTE *)p + 1);
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;

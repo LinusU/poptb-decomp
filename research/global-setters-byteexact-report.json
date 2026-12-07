@@ -1,8 +1,8 @@
 {
   "comparison": "raw",
   "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
-  "candidate_sha256": "8dac80a01a799141ca67b772b020d73c5c93ebc66493a7e9d6116b180c3ba096",
-  "matched_bytes": 2782,
+  "candidate_sha256": "54f6dbb1f757cb8639d30fdf84f343c8af9fcc3c74a7d41261eac2ae2ac46c72",
+  "matched_bytes": 2862,
   "unmatched_reference_bytes": 0,
   "unmatched_candidate_bytes": 0,
   "ranges": [
@@ -2066,6 +2066,66 @@
       "candidate_rva": "0x2380",
       "candidate_bytes": 47,
       "matched_bytes": 47,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "MemberZeroOr0004a3920",
+      "status": "exact",
+      "reference_rva": "0xa3920",
+      "reference_bytes": 25,
+      "candidate_rva": "0x24e0",
+      "candidate_bytes": 25,
+      "matched_bytes": 25,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "WordStoreArg0004f5d10",
+      "status": "exact",
+      "reference_rva": "0xf5d10",
+      "reference_bytes": 13,
+      "candidate_rva": "0x2520",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ByteEq0xd0004ff080",
+      "status": "exact",
+      "reference_rva": "0xff080",
+      "reference_bytes": 14,
+      "candidate_rva": "0x2530",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ByteEq0x110004ff0e0",
+      "status": "exact",
+      "reference_rva": "0xff0e0",
+      "reference_bytes": 14,
+      "candidate_rva": "0x2540",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ByteEq70004ff3c0",
+      "status": "exact",
+      "reference_rva": "0xff3c0",
+      "reference_bytes": 14,
+      "candidate_rva": "0x2550",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
       "unmatched_reference_bytes": 0,
       "unmatched_candidate_bytes": 0,
       "unmatched": []
