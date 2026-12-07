@@ -119,6 +119,23 @@
     "blocker": "Exact diagnostic bytes must be reproduced from reviewed data-layout source and the real queue-drain routine at PC RVA 0x0004df40 before counting final implementation coverage."
   },
   {
+    "id": "FUNC-0004DF40",
+    "title": "Characterize the terrain queue-drain routine and verify any supplied candidate",
+    "state": "blocked",
+    "owner": "",
+    "function_rva": "0x0004df40",
+    "depends_on": [
+      "PILOT-001"
+    ],
+    "scope": [
+      "PC RVA 0x0004df40",
+      "entry, range, ABI and raw comparison evidence"
+    ],
+    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+    "result": "The routine is characterized in research/terrain-queue-drain.md: 2306 bytes, 622 instructions, four queue-processing passes, direct calls to PC RVA 0x000be230 and PC RVA 0x000bdff0, and exit queue/data cleanup. No candidate comparison is available yet.",
+    "blocker": "The routine is large and depends on precise terrain type/flag semantics and map-layout evidence. Reconstructing the object/occupancy callback at PC RVA 0x000bdff0 and resolving the brightness-area allocation context are recommended before a full candidate."
+  },
+  {
     "id": "FUNC-0004E850",
     "title": "Characterize terrain cell-scan invocation and verify any supplied candidate",
     "state": "blocked",

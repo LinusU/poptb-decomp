@@ -65,4 +65,4 @@ This establishes that the reconstructed operation stream can produce the referen
 
 ## Recommended next claim
 
-Reconstruct the queue-drain routine at RVA `0x0004df40`. It is the real adjacent call target for this scan, is already referenced by the exact diagnostic, and should provide the translation-unit/context evidence needed to replace the empty stub. The scan's data layout also gives direct offsets and sizes for the occupancy grid, queue, counters and guard used by that drain routine.
+Reconstruct the queue-drain routine at RVA `0x0004df40`. Its detailed characterization is now recorded in [terrain-queue-drain.md](terrain-queue-drain.md). It is the real adjacent call target for this scan, is already referenced by the exact diagnostic, and should provide the translation-unit/context evidence needed to replace the empty stub. The scan's data layout also gives direct offsets and sizes for the occupancy grid, queue, counters and guard used by that drain routine.
