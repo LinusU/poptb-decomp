@@ -1265,5 +1265,68 @@
   "reference_size": 95,
   "candidate_rva": "0x26c0",
   "candidate_size": 95
+ },
+ {
+  "symbol": "Store000412920",
+  "reference_rva": "0x12920",
+  "reference_size": 10,
+  "candidate_rva": "0x27c0",
+  "candidate_size": 10
+ },
+ {
+  "symbol": "StoreRetAddr000428770",
+  "reference_rva": "0x28770",
+  "reference_size": 15,
+  "candidate_rva": "0x27d0",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "Get000442f420",
+  "reference_rva": "0x2f420",
+  "reference_size": 6,
+  "candidate_rva": "0x27e0",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "Get000444bb70",
+  "reference_rva": "0x4bb70",
+  "reference_size": 6,
+  "candidate_rva": "0x27f0",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "SetOne00044cf70",
+  "reference_rva": "0x4cf70",
+  "reference_size": 11,
+  "candidate_rva": "0x2800",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "GetByte0004527f0",
+  "reference_rva": "0x527f0",
+  "reference_size": 8,
+  "candidate_rva": "0x2810",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "Const000455160",
+  "reference_rva": "0x55160",
+  "reference_size": 6,
+  "candidate_rva": "0x2820",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "MemberTest00040bac0",
+  "reference_rva": "0xbac0",
+  "reference_size": 17,
+  "candidate_rva": "0x2830",
+  "candidate_size": 17
+ },
+ {
+  "symbol": "StorePair000472c10",
+  "reference_rva": "0x72c10",
+  "reference_size": 22,
+  "candidate_rva": "0x2850",
+  "candidate_size": 22
  }
 ]

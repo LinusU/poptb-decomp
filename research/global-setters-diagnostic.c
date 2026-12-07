@@ -1339,6 +1339,84 @@ void StridedSnap0004b47b0(void)
     LV(0x98f6fc - 0x58f150) = (long)(short)*(WORD *)(arr + 0x34) << 3;
 }
 
+
+void StridedBitOr000408e30(long bit, long idx)
+{
+    *(LONG *)(dta_58f150 + (0x96070e - 0x58f150) + idx * 56) |= 1 << (char)bit;
+}
+
+long StridedByteMask0004c2b40(long idx, long sub)
+{
+    return *(BYTE *)(dta_58f150 + (0x96071e - 0x58f150) + idx * 56 + sub) & 0xf;
+}
+
+void IndexedPairRead0004296b0(long base, long out, long idx)
+{
+    long t = *(LONG *)(*(LONG *)((BYTE *)base + 4) + idx * 4 - 0x80);
+    *(LONG *)out = (long)(short)*(WORD *)(t + 4);
+    t = *(LONG *)(*(LONG *)((BYTE *)base + 4) + (idx - 0x20) * 4);
+    *(LONG *)((BYTE *)out + 4) = (long)(short)*(WORD *)(t + 6);
+}
+
+void BytePairInc0004badd0(long v, long out)
+{
+    unsigned short tmp = (unsigned short)v;
+    unsigned short r1, r2;
+    tmp &= 0xfefe;
+    r1 = (unsigned short)(((tmp & 0xff) + 1) << 8);
+    *(WORD *)out = (short)r1;
+    r2 = (unsigned short)(((tmp >> 8) + 1) << 8);
+    *(WORD *)((BYTE *)out + 2) = (short)r2;
+}
+
+
+void Store000412920(long v)
+{
+    LV(0x5f13ac - 0x58f150) = v;
+}
+
+long StoreRetAddr000428770(long v)
+{
+    LV(0x59c290 - 0x58f150) = v;
+    return (long)(dta_58f150 + (0x65adc8 - 0x58f150));
+}
+
+long Get000442f420(void)
+{
+    return LV(0x59c9b8 - 0x58f150);
+}
+
+long Get000444bb70(void)
+{
+    return LV(0x59cd7c - 0x58f150);
+}
+
+void SetOne00044cf70(void)
+{
+    LV(0x684218 - 0x58f150) = 1;
+}
+
+long GetByte0004527f0(void)
+{
+    return (long)(unsigned char)BV(0x6a9900 - 0x58f150);
+}
+
+long Const000455160(void)
+{
+    return 0x1a;
+}
+
+long MemberTest00040bac0(long p)
+{
+    return (long)(unsigned short)*(WORD *)((BYTE *)p + 0x9c) & 0x10;
+}
+
+void StorePair000472c10(long a, long b)
+{
+    LV(0x75d500 - 0x58f150) = a;
+    LV(0x75d504 - 0x58f150) = a + b - 0x46;
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;
