@@ -341,5 +341,19 @@
   "reference_size": 24,
   "candidate_rva": "0x3510",
   "candidate_size": 24
+ },
+ {
+  "symbol": "AtexitThunk000526980",
+  "reference_rva": "0x126980",
+  "reference_size": 14,
+  "candidate_rva": "0x3590",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "AtexitThunk00052be70",
+  "reference_rva": "0x12be70",
+  "reference_size": 14,
+  "candidate_rva": "0x35a0",
+  "candidate_size": 14
  }
 ]

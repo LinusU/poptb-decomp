@@ -186,3 +186,11 @@ Dropped/unencoded negatives: fastcall-ish ecx-implicit-parameter float thunks
 (0x509b90 family), push-code-address functions (0x526980/0x52be70 — need
 function-address constants in the harness), and various scheduling-noise cases
 listed in sprobe.c.
+
+## Push-code-address masking
+
+`--mask-calls` now also masks the imm32 of coincident `push imm32` instructions
+when both immediates lie inside their respective image's `.text` section. This
+normalizes function-pointer arguments (atexit-style registration thunks such as
+0x526980/0x52be70); the target identity is verified separately through the
+reconstruction call graph. First two atexit thunks matched immediately.

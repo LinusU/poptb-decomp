@@ -37,13 +37,19 @@ class Image:
         return data
 
 
-def comparison(reference, candidate, mask_calls=False):
+def comparison(reference, candidate, mask_calls=False, ref_text=None, cand_text=None):
     common_size = min(len(reference), len(candidate))
     masked = set()
     if mask_calls:
         for offset in range(common_size - 4):
             if reference[offset] == candidate[offset] and reference[offset] in (0xE8, 0xE9):
                 masked.update((offset + 1, offset + 2, offset + 3, offset + 4))
+            if (ref_text is not None and cand_text is not None
+                    and reference[offset] == candidate[offset] == 0x68):
+                rv, = struct.unpack_from("<I", reference, offset + 1)
+                cv, = struct.unpack_from("<I", candidate, offset + 1)
+                if ref_text[0] <= rv < ref_text[1] and cand_text[0] <= cv < cand_text[1]:
+                    masked.update((offset + 1, offset + 2, offset + 3, offset + 4))
     spans = []
     matched = 0
     start = None
@@ -82,7 +88,14 @@ def compare_ranges(entries, reference, candidate=None, mask_calls=False):
         else:
             cand = b""
 
-        matched, spans = comparison(ref, cand, mask_calls)
+        ref_text = cand_text = None
+        if mask_calls:
+            rt = next((sc for sc in reference.sections if sc.name.startswith(".text")), None)
+            ct = next((sc for sc in candidate.sections if sc.name.startswith(".text")), None) if candidate else None
+            if rt is not None and ct is not None:
+                ref_text = (rt.va, rt.va + (rt.virtual_size or rt.raw_size))
+                cand_text = (ct.va, ct.va + (ct.virtual_size or ct.raw_size))
+        matched, spans = comparison(ref, cand, mask_calls, ref_text, cand_text)
         unresolved = []
         for kind, start, end in spans:
             unresolved.append({
