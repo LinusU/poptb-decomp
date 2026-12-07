@@ -2637,5 +2637,103 @@
   "reference_size": 15,
   "candidate_rva": "0x5910",
   "candidate_size": 15
+ },
+ {
+  "symbol": "TC_Zero4c_2d380",
+  "reference_rva": "0x2d380",
+  "reference_size": 8,
+  "candidate_rva": "0x5940",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "TC_Tag0b0280",
+  "reference_rva": "0xb0280",
+  "reference_size": 7,
+  "candidate_rva": "0x5950",
+  "candidate_size": 7
+ },
+ {
+  "symbol": "TC_Zero8_109440",
+  "reference_rva": "0x109440",
+  "reference_size": 27,
+  "candidate_rva": "0x5960",
+  "candidate_size": 27
+ },
+ {
+  "symbol": "TC_SelfTag158e10",
+  "reference_rva": "0x158e10",
+  "reference_size": 9,
+  "candidate_rva": "0x5980",
+  "candidate_size": 9
+ },
+ {
+  "symbol": "TC_Tag158e40",
+  "reference_rva": "0x158e40",
+  "reference_size": 7,
+  "candidate_rva": "0x5990",
+  "candidate_size": 7
+ },
+ {
+  "symbol": "TC_Get10_159cf0",
+  "reference_rva": "0x159cf0",
+  "reference_size": 4,
+  "candidate_rva": "0x59a0",
+  "candidate_size": 4
+ },
+ {
+  "symbol": "TC_Get14_15a360",
+  "reference_rva": "0x15a360",
+  "reference_size": 4,
+  "candidate_rva": "0x59b0",
+  "candidate_size": 4
+ },
+ {
+  "symbol": "TC_Zero3_173fd0",
+  "reference_rva": "0x173fd0",
+  "reference_size": 13,
+  "candidate_rva": "0x59c0",
+  "candidate_size": 13
+ },
+ {
+  "symbol": "TC_Memset1772",
+  "reference_rva": "0x1726f0",
+  "reference_size": 18,
+  "candidate_rva": "0x59d0",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "TC_Check270f",
+  "reference_rva": "0x177310",
+  "reference_size": 18,
+  "candidate_rva": "0x59f0",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "TC_ZeroTag1784d0",
+  "reference_rva": "0x1784d0",
+  "reference_size": 26,
+  "candidate_rva": "0x5a10",
+  "candidate_size": 26
+ },
+ {
+  "symbol": "TC_Ne1_12d450",
+  "reference_rva": "0x12d450",
+  "reference_size": 8,
+  "candidate_rva": "0x5a30",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "TC_CondGet12e060",
+  "reference_rva": "0x12e060",
+  "reference_size": 19,
+  "candidate_rva": "0x5a40",
+  "candidate_size": 19
+ },
+ {
+  "symbol": "TC_CondGet174dc0",
+  "reference_rva": "0x174dc0",
+  "reference_size": 14,
+  "candidate_rva": "0x5a60",
+  "candidate_size": 14
  }
 ]

@@ -664,6 +664,23 @@ Near misses left unclaimed:
 - `ZeroConst7ac10` (17 bytes): constant-base pointer folding again; the
   reference keeps `0x89798d` in `ecx`, the probe uses `mov [abs],eax`.
 
-The setters harness now covers **377 ranges / 7529 bytes** with zero
+A scan of the full 3,132-function inventory for small ecx-only bodies
+(no stack references, 36 bytes or less) found 111 more candidates.
+Fourteen of the simple ones are raw exact and now claimed: two tag/holder
+constructors, an eight-member zeroer, three getters, a 0x1100-byte inline
+`memset` at `self+0xbc`, the `0x270f` sentinel decrement, a zero-tag
+initializer, the `x != 0` zero-test idiom (`cmp [mem],1; sbb eax,eax; inc
+eax` — the `cmp ...,1` is the borrow-based zero test, *not* a comparison
+against one), two conditional getters, and a null-checked member fetch.
+
+Near misses from the same scan:
+
+- `TC_Cmp177bf0` / `TC_Cmp177c10`: the reference materializes `mov eax,1`
+  after the `cmp` and branches with `jae`, while every C comparison form
+  tried (`>=`, inverted `<`, both ternaries, early-return chains) compiles
+  branchlessly to `sbb eax,eax; inc eax` or hoists the `mov eax,1` above the
+  loads. The operand order and comparison itself are correct.
+
+The setters harness now covers **391 ranges / 7711 bytes** with zero
 unmatched bytes (`research/global-setters-ranges.json`,
 `research/global-setters-byteexact-report.json`).
