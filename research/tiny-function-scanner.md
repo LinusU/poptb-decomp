@@ -253,3 +253,12 @@ each iteration, write the bound expression directly in the condition.
 `return (found - key) == 0 ? ptr : 0;` — the sbb produces -1 only when the
 difference is zero, and the and selects the pointer. Seen in the CRT
 stride-table lookup pair 0x563cc0/0x564fd0.
+
+## The while-countdown call loop idiom
+
+`mov eax,edi; dec edi; test eax,eax; jle out` at a loop head is exactly
+`while (n-- > 0)`. CrtCounted00055fc60 matched first-try with the body
+`callee(a1, a3, a4); if (*a4 == -1) break;` — a CRT counted loop with an
+early-exit sentinel test after each call. The word-width twin 0x561700 and
+the string-copy variant 0x561740 resist: narrow-width arguments perturb the
+callee-saved allocation badly enough to land in the noise class.
