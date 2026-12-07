@@ -62,6 +62,8 @@ These avenues were probed without solving the allocation mismatch:
 - `/Ow` and `/Oa`: broad optimization losses and worse streams;
 - `/G5`, `/G3`, `/G4`, `/Ox`, `/O1`, `/Os`, `/Ot`, `/Ob0`, and `/Ob1`: none solved the allocation; `/O2` remains the best supported flag set;
 - 160 simple synthetic preceding-function contexts and 1–20 repeated copies of the area routine: no allocation change;
+- the synthetic predecessor context that unlocks the byte-exact `UpdateTerrainObject` instruction stream (`extra794/795/796` from the [object diagnostic](update-terrain-object.md)): no allocation change, still 64/103 with prefix 26;
+- the actual reconstructed `UpdateTerrainObject` as a real preceding translation-unit neighbor in the same file: no allocation change, still 64/103 with prefix 26;
 - 260 dependency-preserving statement-order permutations: best result remained the same 67/103 relocation-insensitive positional score, with 42 unique output streams;
 - treating the brightness calculation as an `__inline` helper called with `pos.w` compiles to the same stream as the manual probe. A union-by-value helper argument is worse. The inline-origin hypothesis remains plausible semantically, but the tested form does not solve allocation.
 
