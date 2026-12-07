@@ -1,0 +1,43 @@
+# Terrain resource shutdown and the bit-0/2 loader (0x000bd440 / 0x000bd4c0)
+
+## ShutdownTerrainResources (0x000bd440-0x000bd4b2, 114 bytes)
+
+Master teardown, linear sequence:
+
+1. `mov byte [0x5d45a8], 1` — sets a shutdown-in-progress flag byte.
+2. `ResourceInit_4bd4c0(0)` — tears down the bit-0/2 loader resources.
+3. If flags bit 0x4: `MemFree(entity_table_9bcd90)`, `MemFree(entity_recs_9bcfd4)`, `flags &= ~4`.
+4. `LightingResources_4bd700(0)`, `TerrainResources(0)` — confirms the mode-dispatched family protocol.
+5. If flags bit 0x100 (tested as `test byte [0x5d45ad], 1` — byte-narrowed): `MemFree(mem_5d45bc)`, `flags &= ~0x100`.
+
+First probe (`build/revtest/bd820/shutdownprobe.c`) reproduces structure but not byte form:
+the two flag clears use memory-form `and dword [flags], imm` in the reference, while the standalone
+probe emits load/and/store register form (29 vs 33 instructions).
+
+## MSVC 4.2 RMW form selection is context-sensitive
+
+Empirical findings (`tand.c`/`tand5.c` experiments):
+
+- `x &= ~4` in a trivial function CAN emit memory-form `and dword [x], -5` (observed in tand3.c h3/h4),
+  but the identical expression in other TUs or richer control flow emits load/and/store.
+- `x |= 4` in a trivial function emits register form, yet in the real `EntityResources` context the same
+  expression emits memory-form `or dword [x], 4` — matching the reference byte-exactly.
+- Driver hypothesis: whether the flag value is otherwise live in a register. Byte-narrowed memory tests
+  (`test byte [x], imm`) leave no register copy, enabling memory-form RMW; value reuse forces register form.
+- Bitfield assignment (`struct { int b:1; }` `f.b = 0`) and volatile access also produce memory-form,
+  but the plain-LONG byte-exact matches in the resource family rule those out for `terrain_flags_5d45ac`.
+- Implication: RMW form is another TU-context-sensitive allocation artifact. The shutdown probe likely
+  needs its real translation-unit neighbors before memory form appears.
+
+## ResourceInit (0x000bd4c0-0x000bd646, frame 0x80) — bit-0/2 resource loader, characterized
+
+- `sub esp, 0x80`; mode==0 branches to teardown at 0xbd610: if flags bit 1, close resource handles at
+  `0x9bcfb0` and `0x9bcd98` via `0x5274f0`, clear bit 1.
+- Init: if bit1 set and bit2 set and display byte bit7 set, exit early. Otherwise self-calls with mode 0
+  (`push 0; call 0x4bd4c0`) — recursive teardown-then-reload idiom — then Close/Free and reopen:
+  Open (`0x5001b0`) + read (`0x527380`) resource pairs from path table `0x89cd23` with name strings in the
+  `0x5d4634`-`0x5d465c` range. Two variants selected by display byte bit 7: the hi-res pair sets flags bit 2
+  (`or eax, 2`), the other clears it (`and eax, -3`) — bit2 records which variant loaded.
+- Tail: `eax = [0x9bcfb8]; shr eax, 0xa` (a resource size / 1024), pushed with `0x5d45f0` format string and
+  the 0x80-byte stack buffer into `0x55b450` — a sprintf-like size format. Then `flags |= 1`.
+- Shared epilogue `add esp, 0x80; ret` at 0xbd640 used by both mode branches.
