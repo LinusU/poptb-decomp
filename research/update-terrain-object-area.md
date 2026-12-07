@@ -87,6 +87,18 @@ The rebuilt linked diagnostic is [update-terrain-object-area-ybyte-report.json](
 
 Further negative results: 120 brightness declaration permutations with the byte-wide `y`, eight equivalent `y` extraction forms, eight table-index expression forms, `register` qualifiers, pointer qualifiers, integer/pointer/double-pointer/array-pointer table declarations, and 24 offset-term permutations did not exceed 101 positions. A double-pointer table declaration reached 108 positions but added an invalid second dereference, so it was rejected. The 100-position 16-bit brightness near-miss remains rejected.
 
+## Expression-structure follow-up
+
+The 101-position plateau survived another set of structurally different probes:
+
+- 19 coordinate-order/index-temporary forms with byte-wide `y` all remained at 101 positions or worse.
+- 12 sequential/factored offset-accumulation forms canonicalized to the same instruction stream.
+- 32 height/difference type combinations with byte-wide `y` did not change the result.
+- Real predecessor contexts built from the terrain-lighting loader, palette-fade generator and shade-table update, in all seven non-conflicting combinations, also remained at 101 positions.
+- Signedness changes that preserved the observed loads (`short center`) were identical; unsigned radius was worse.
+
+One safe alternate formulation is preserved as a negative result: deferring the east-difference subtraction until after the south-height load reaches a longer **43-instruction prefix** and allocates the east difference/divisor to `ebx` like the reference, but scores only 64/185 overall because it changes the neighbor-index schedule and light-expression allocation. It was not promoted.
+
 ## Next steps
 
 - Iterate on loop-structure details: the reference inner loops are `do/while`-shaped with the `cols` test inside, the row counter memory-resident in the brightness scan but register-resident (`edi`) in the object scan.
