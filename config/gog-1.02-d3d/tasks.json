@@ -507,5 +507,23 @@
   "acceptance": "Record the 24-byte reference range, unsigned-byte field at +0xaf, long comparison argument, cdecl ABI and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The unsigned-byte field equality predicate is reconstructed in src/reconstructed/byte_field_equals.c. The linked MSVC 4.2 candidate matches all 24 reference bytes at [0x000f2460,0x000f2478) with zero unmatched bytes; see research/byte-field-equals-byteexact-report.json and research/byte-field-equals.md. Adjacent getter/setter routines establish the +0xaf byte width, and 30 direct callers were found. Historical names and translation-unit boundary remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F24A0",
+  "title": "Reconstruct the +0xa2 byte-field equality predicate",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f24a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f24a0 through 0x000f24b8",
+   "src/reconstructed/byte_field_equals_a2.c",
+   "entry, ABI, adjacent-accessor and raw comparison evidence"
+  ],
+  "acceptance": "Record the 24-byte reference range, unsigned-byte field at +0xa2, long comparison argument, cdecl ABI and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The +0xa2 unsigned-byte field equality predicate is reconstructed in src/reconstructed/byte_field_equals_a2.c. The linked MSVC 4.2 candidate matches all 24 reference bytes at [0x000f24a0,0x000f24b8) with zero unmatched bytes; see research/byte-field-equals-a2-byteexact-report.json and research/byte-field-equals-a2.md. Adjacent getter/setter routines establish the byte width, and eight direct callers were found. Historical names and translation-unit boundary remain unclaimed.",
+  "status": "byteexact"
  }
 ]

@@ -8,7 +8,7 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/advance_cell_pair.c` reconstructs the 35-byte two-word coordinate update at PC RVA `0x00005090`. The linked MSVC 4.2 probe is raw byte-exact over `[0x00005090,0x000050b3)`; evidence is in `research/advance-cell-pair.md`. The `CellPair` layout is supported by the instruction widths and caller pattern, while the historical names and split remain unclaimed.
 
-`reconstructed/byte_field_equals.c` reconstructs the 24-byte predicate at PC RVA `0x000f2460`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f2460,0x000f2478)`; evidence is in `research/byte-field-equals.md`. Adjacent getter/setter routines support the unsigned-byte field at `+0xaf`; historical names and the split remain unclaimed.
+`reconstructed/byte_field_equals.c` and `reconstructed/byte_field_equals_a2.c` reconstruct the 24-byte predicates at PC RVAs `0x000f2460` and `0x000f24a0`. Both linked MSVC 4.2 probes are raw byte-exact over their full ranges; evidence is in `research/byte-field-equals.md` and `research/byte-field-equals-a2.md`. Adjacent getter/setter routines support the unsigned-byte fields at `+0xaf` and `+0xa2`; historical names and the split remain unclaimed.
 
 `reconstructed/terrain_height.c` contains the semantic reconstruction of `SampleTerrainHeight` at PC RVA `0x0004e940`. It is deliberately not presented as a matching implementation: the pinned compiler probe is still 145/168 normalized instruction positions. Its evidence and reproducible compiler invocation are in `research/sample-terrain-height.md`.
 
