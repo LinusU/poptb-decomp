@@ -392,3 +392,124 @@ void ZeroWordsOr0004a3920(long p)
     *(LONG *)((BYTE *)p + 0xc) |= 0x10;
     *(WORD *)((BYTE *)p + 0x89) = 0;
 }
+
+void ZeroByte0004a9c40(void)
+{
+    BV(0x98e91c - 0x58f150) = 0;
+}
+
+void StoreByte0004af630(char v)
+{
+    BV(0x89bb86 - 0x58f150) = v;
+}
+
+void ZeroByte0004b00c0(void)
+{
+    BV(0x89c6e7 - 0x58f150) = 0;
+}
+
+long Get0004b1d50(void)
+{
+    return LV(0x5cdc50 - 0x58f150);
+}
+
+long Get0004b2140(void)
+{
+    return LV(0x5cdc4c - 0x58f150);
+}
+
+long GetPlusC0004b2650(void)
+{
+    return LV(0xafc2f4 - 0x58f150) + 0xc;
+}
+
+long GetPlus5c0004b2660(void)
+{
+    return LV(0xafc2f4 - 0x58f150) + 0x5c;
+}
+
+void SetOne0004c2fb0(void)
+{
+    LV(0x5d4678 - 0x58f150) = 1;
+}
+
+void SetOneArg0004c2fc0(long v)
+{
+    LV(0x5d4678 - 0x58f150) = 1;
+    LV(0x5d467c - 0x58f150) = v;
+}
+
+void StoreByte0004c30d0(char v)
+{
+    BV(0x89ce81 - 0x58f150) = v;
+}
+
+void ShiftMember0004c4d20(long p)
+{
+    *(LONG *)((BYTE *)p + 0x34) = (long)BV(0x895db5 - 0x58f150) << 9;
+}
+
+void CopyMember0004c5a00(long p)
+{
+    *(LONG *)((BYTE *)p + 0x30) = LV(0x5d54c8 - 0x58f150);
+}
+
+long ExtractBits0004de740(long p)
+{
+    return (BYTE)(*(BYTE *)((BYTE *)p + 0xb2) >> 6);
+}
+
+void ShiftCopy0004de7f0(long p)
+{
+    *(BYTE *)((BYTE *)p + 0xb2) = *(BYTE *)((BYTE *)p + 0x2f) << 6;
+}
+
+void StoreArgs0004e3590(long a, long b, long c)
+{
+    LV(0xa0f298 - 0x58f150) = a;
+    LV(0xa0f29c - 0x58f150) = b;
+    LV(0xa14668 - 0x58f150) = c;
+}
+
+void CopyGlobal0004e4580(void)
+{
+    LV(0xa64bc0 - 0x58f150) = LV(0x5d52fc - 0x58f150);
+}
+
+void InitState0004f0de0(void)
+{
+    LV(0x89c6a1 - 0x58f150) = -1;
+    LV(0x8922dc - 0x58f150) = 0;
+    LV(0x8922e0 - 0x58f150) = 0;
+    LV(0x89c6a5 - 0x58f150) = 0;
+}
+
+long IndexedShift0004f20b0(long p, long i)
+{
+    return (long)*(BYTE *)((BYTE *)p + i * 4 + 0x53f) << 6;
+}
+
+void StoreMemberByte0004f24c0(long p, char v)
+{
+    *(BYTE *)((BYTE *)p + 0xa2) = v;
+}
+
+long GetMember0004f25a0(long p)
+{
+    return *(LONG *)((BYTE *)p + 0x89d);
+}
+
+void OrFlag0004f2a50(void)
+{
+    LV(0x89db05 - 0x58f150) |= 0x200;
+}
+
+void OrMember0004f2a60(long p)
+{
+    *(LONG *)((BYTE *)p + 0x596) |= 0x2000;
+}
+
+void AndMember0004f2e20(long p)
+{
+    *(LONG *)((BYTE *)p + 0x596) &= ~0x400;
+}

@@ -446,5 +446,159 @@
   "reference_size": 18,
   "candidate_rva": "0x1540",
   "candidate_size": 18
+ },
+ {
+  "symbol": "ZeroByte0004a9c40",
+  "reference_rva": "0xa9c40",
+  "reference_size": 8,
+  "candidate_rva": "0x15c0",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "StoreByte0004af630",
+  "reference_rva": "0xaf630",
+  "reference_size": 10,
+  "candidate_rva": "0x15d0",
+  "candidate_size": 10
+ },
+ {
+  "symbol": "ZeroByte0004b00c0",
+  "reference_rva": "0xb00c0",
+  "reference_size": 8,
+  "candidate_rva": "0x15e0",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "Get0004b1d50",
+  "reference_rva": "0xb1d50",
+  "reference_size": 6,
+  "candidate_rva": "0x15f0",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "Get0004b2140",
+  "reference_rva": "0xb2140",
+  "reference_size": 6,
+  "candidate_rva": "0x1600",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "GetPlusC0004b2650",
+  "reference_rva": "0xb2650",
+  "reference_size": 9,
+  "candidate_rva": "0x1610",
+  "candidate_size": 9
+ },
+ {
+  "symbol": "GetPlus5c0004b2660",
+  "reference_rva": "0xb2660",
+  "reference_size": 9,
+  "candidate_rva": "0x1620",
+  "candidate_size": 9
+ },
+ {
+  "symbol": "SetOne0004c2fb0",
+  "reference_rva": "0xc2fb0",
+  "reference_size": 11,
+  "candidate_rva": "0x1630",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "StoreByte0004c30d0",
+  "reference_rva": "0xc30d0",
+  "reference_size": 10,
+  "candidate_rva": "0x1660",
+  "candidate_size": 10
+ },
+ {
+  "symbol": "ShiftMember0004c4d20",
+  "reference_rva": "0xc4d20",
+  "reference_size": 19,
+  "candidate_rva": "0x1670",
+  "candidate_size": 19
+ },
+ {
+  "symbol": "CopyMember0004c5a00",
+  "reference_rva": "0xc5a00",
+  "reference_size": 14,
+  "candidate_rva": "0x1690",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "ExtractBits0004de740",
+  "reference_rva": "0xde740",
+  "reference_size": 18,
+  "candidate_rva": "0x16a0",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "ShiftCopy0004de7f0",
+  "reference_rva": "0xde7f0",
+  "reference_size": 17,
+  "candidate_rva": "0x16c0",
+  "candidate_size": 17
+ },
+ {
+  "symbol": "StoreArgs0004e3590",
+  "reference_rva": "0xe3590",
+  "reference_size": 30,
+  "candidate_rva": "0x16e0",
+  "candidate_size": 30
+ },
+ {
+  "symbol": "CopyGlobal0004e4580",
+  "reference_rva": "0xe4580",
+  "reference_size": 11,
+  "candidate_rva": "0x1700",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "InitState0004f0de0",
+  "reference_rva": "0xf0de0",
+  "reference_size": 28,
+  "candidate_rva": "0x1710",
+  "candidate_size": 28
+ },
+ {
+  "symbol": "IndexedShift0004f20b0",
+  "reference_rva": "0xf20b0",
+  "reference_size": 21,
+  "candidate_rva": "0x1730",
+  "candidate_size": 21
+ },
+ {
+  "symbol": "StoreMemberByte0004f24c0",
+  "reference_rva": "0xf24c0",
+  "reference_size": 15,
+  "candidate_rva": "0x1750",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "GetMember0004f25a0",
+  "reference_rva": "0xf25a0",
+  "reference_size": 11,
+  "candidate_rva": "0x1760",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "OrFlag0004f2a50",
+  "reference_rva": "0xf2a50",
+  "reference_size": 11,
+  "candidate_rva": "0x1770",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "OrMember0004f2a60",
+  "reference_rva": "0xf2a60",
+  "reference_size": 15,
+  "candidate_rva": "0x1780",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "AndMember0004f2e20",
+  "reference_rva": "0xf2e20",
+  "reference_size": 15,
+  "candidate_rva": "0x1790",
+  "candidate_size": 15
  }
 ]
