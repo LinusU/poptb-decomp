@@ -237,3 +237,19 @@ the reverse order swapped the roles. When a loop probe fails with a pure
 register role swap, reorder the local declarations to match the reference's
 initialization order. This makes most permutation-noise failures fixable in
 one iteration.
+
+## Loop-condition globals are not hoisted
+
+MSVC 4.2 re-evaluates a global memory load inside a loop condition every
+iteration. ScanStrideC000563cc0/000564fd0 only matched when the table-end
+expression `a2 + 12 * LV(count)` was written inline in the do-while condition
+rather than in a loop-invariant local; the hoisted form emits the load once
+before the loop and fails structurally. When a reference loop reloads a global
+each iteration, write the bound expression directly in the condition.
+
+## The cmp-1-sbb-and found-or-null idiom
+
+`sub eax,key; cmp eax,1; sbb eax,eax; and eax,ptr` is exactly
+`return (found - key) == 0 ? ptr : 0;` — the sbb produces -1 only when the
+difference is zero, and the and selects the pointer. Seen in the CRT
+stride-table lookup pair 0x563cc0/0x564fd0.
