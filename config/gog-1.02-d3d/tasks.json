@@ -597,5 +597,23 @@
   "acceptance": "Record the 18-byte reference range, cdecl pointer argument, signed-word field at +0x2, branch condition and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The signed-word nonnegative clamp is reconstructed in src/reconstructed/word_clamp.c. The linked MSVC 4.2 candidate matches all 18 reference bytes at [0x000e96d0,0x000e96e2) with zero unmatched bytes; see research/word-clamp-byteexact-report.json and research/word-clamp.md. The signed +0x2 word and jge/store control flow are recorded, with three direct callers found. Historical names and the complete object layout remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000BAAF0",
+  "title": "Reconstruct the nested byte-field predicate",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000baaf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000baaf0 through 0x000bab0b",
+   "src/reconstructed/detached_byte_predicate.c",
+   "entry, ABI, byte fields, branch layout and raw comparison evidence"
+  ],
+  "acceptance": "Record the 27-byte reference range, cdecl object/byte arguments, fields at +0x9e and +0x2f, unsigned-char result, shared return layout and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The nested byte-field predicate is reconstructed in src/reconstructed/detached_byte_predicate.c. The linked MSVC 4.2 candidate matches all 27 reference bytes at [0x000baaf0,0x000bab0b) with zero unmatched bytes; see research/detached-byte-predicate-byteexact-report.json and research/detached-byte-predicate.md. The +0x9e/+0x2f byte tests, unsigned-char result, shared return and declaration-order scheduling are recorded, with two direct callers found. Historical names and the complete object layout remain unclaimed.",
+  "status": "byteexact"
  }
 ]
