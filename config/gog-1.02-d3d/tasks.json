@@ -525,5 +525,23 @@
   "acceptance": "Record the 24-byte reference range, unsigned-byte field at +0xa2, long comparison argument, cdecl ABI and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The +0xa2 unsigned-byte field equality predicate is reconstructed in src/reconstructed/byte_field_equals_a2.c. The linked MSVC 4.2 candidate matches all 24 reference bytes at [0x000f24a0,0x000f24b8) with zero unmatched bytes; see research/byte-field-equals-a2-byteexact-report.json and research/byte-field-equals-a2.md. Adjacent getter/setter routines establish the byte width, and eight direct callers were found. Historical names and translation-unit boundary remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0000CBD0",
+  "title": "Reconstruct the packed-word flag update",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000cbd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0000cbd0 through 0x0000cbe9",
+   "src/reconstructed/word_flag_update.c",
+   "entry, packed layout, caller and raw comparison evidence"
+  ],
+  "acceptance": "Record the 25-byte reference range, packed unsigned-word field at +0x35, two-store update order, cdecl pointer argument and caller evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The packed-word set/clear update is reconstructed in src/reconstructed/word_flag_update.c. The linked MSVC 4.2 candidate matches all 25 reference bytes at [0x0000cbd0,0x0000cbe9) with zero unmatched bytes; see research/word-flag-update-byteexact-report.json and research/word-flag-update.md. The packed +0x35 word and two-store order are recorded; the direct caller is RVA 0x000ee95d. Historical names and the complete object layout remain unclaimed.",
+  "status": "byteexact"
  }
 ]

@@ -2,6 +2,7 @@ rva,kind,label,identity,evidence
 0x00003280,function,UpdateBuilding,descriptive,PC-ENGINE
 0x00005090,function,AdvanceCellPair,descriptive,PC-CELL-PAIR-ADVANCE
 0x0000c707,instruction,PushObjectBankPath,descriptive,PC-PS1-STRINGS
+0x0000cbd0,function,SetClearWordFlags,descriptive,PC-WORD-FLAG-UPDATE
 0x0003e480,function,ExchangeTurnPackets,descriptive,PC-ENGINE
 0x0003e890,function,DispatchTurnPackets,descriptive,PC-PACKET
 0x0003e8e0,function,DispatchSinglePacket,descriptive,PC-PS1-PACKET
