@@ -38,3 +38,22 @@ resource-management module. Discovered while scanning backwards from `ShutdownTe
   sharing structure with `UpdateTerrainBrightness` and the area-scan inline.
 - The mode-3 full scan explains the recursion-guarded second pass in `ScanSeed` (`radius == 0x40`):
   0x81 = 129 = 2*0x40+1 — the full-map scan dimensions match exactly.
+
+## Probe state
+
+`research/init-terrain-probe.c` — first probe reproduces the linear sections (mode set, resource teardown,
+entity-table allocation and inline fill loops, lighting/terrain init, shade-table load) at roughly 65/136
+positional matches. The two full-map scan double-loops are the residual hard part: the reference uses a
+packed scan-frame layout with adjacent cell/pos byte pairs (`esp+0xe/f` cell pair pushed as a full dword,
+`esp+0x10/0x11` pos pair), pre-decremented loop counters before the call, and byte increments after the
+call cleanup — the same family idiom as the area-scan routines. Notable reference details decoded:
+
+- scan start advances `+= 0x80` per axis once per row (al held in a register), rows in esi, cols in edi;
+- inner loop: `mov eax, [esp+0xe]; dec edi; push eax; call; add byte [esp+0x12], bl; add esp, 4` —
+  the increment lands after the call and targets the byte two past the cell pair, meaning the scan state
+  is a single dword-sized union with byte fields shared across cell/pos roles;
+- row end: `dec esi; add byte [esp+0xf], bl; mov al, [esp+0x10]; mov [esp+0xe], al` — x resets from the
+  row-start byte each row while y accumulates.
+
+The scan-frame packing needs the same union-structure iteration as the documented area-scan wall;
+the linear sections should link byte-exact once the scan loops match.
