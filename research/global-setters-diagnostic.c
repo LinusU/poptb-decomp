@@ -1067,10 +1067,6 @@ long ReadNested000432210(char idx)
     return (long)(short)*(WORD *)(dta_58f150 + (0x59cb0d - 0x58f150) + v * 28);
 }
 
-long zztrail00000000(void)
-{
-    return 0xdead;
-}
 
 void StridedOr20000000049a130(void)
 {
@@ -1172,4 +1168,54 @@ void IndexedStore00048c650(long p, long i, long v)
 {
     long x = (long)(char)*(BYTE *)((BYTE *)p + 0xc22);
     *(LONG *)(dta_58f150 + (0x9607b2 - 0x58f150) + (i + x * 3138) * 4) = v;
+}
+
+long zztrail00000000(void)
+{
+    return 0xdead;
+}
+
+void AddMembers000401ac0(long s, long d)
+{
+    long t = *(WORD *)s;
+    *(WORD *)d += t;
+    t = *(WORD *)((BYTE *)s + 2);
+    *(WORD *)((BYTE *)d + 4) += t;
+    t = *(WORD *)((BYTE *)s + 4);
+    *(WORD *)((BYTE *)d + 2) += t;
+}
+
+long StridedCmp00041b4c0(long idx0)
+{
+    long idx = (long)(char)idx0;
+    BYTE *arr = dta_58f150 + (0x89d1c8 - 0x58f150) + idx * 3173;
+    return *(LONG *)(arr + 0x925) + *(LONG *)(arr + 0x929) < 0x50;
+}
+
+void ScaleInit00041d410(void)
+{
+    LV(0x5fe424 - 0x58f150) = 0;
+    LV(0x5fe410 - 0x58f150) = 0x100;
+    LV(0x5fe400 - 0x58f150) = 0x100;
+    LV(0x5fe404 - 0x58f150) = 0;
+    LV(0x5fe420 - 0x58f150) = 1;
+    LV(0x5fe414 - 0x58f150) = 0xffff0000 / LV(0x5fe428 - 0x58f150);
+}
+
+float Cross2d00046dbb0(long a, long b, long c)
+{
+    return (*(float *)((BYTE *)b + 0xc) - *(float *)((BYTE *)a + 0xc)) * (*(float *)((BYTE *)c + 0x10) - *(float *)((BYTE *)b + 0x10))
+         - (*(float *)((BYTE *)b + 0x10) - *(float *)((BYTE *)a + 0x10)) * (*(float *)((BYTE *)c + 0xc) - *(float *)((BYTE *)b + 0xc));
+}
+
+void ScaledDivide00049bb20(long v, long div, long num, long out1, long out2)
+{
+    long t = *(LONG *)(dta_58f150 + (0x5de5e8 - 0x58f150) + ((num << 11) / div) * 4);
+    *(LONG *)out1 = (t * v) >> 16;
+    *(LONG *)out2 = (t * v) - (((t * v) >> 16) << 16);
+}
+
+long zztrail200000000(void)
+{
+    return 0xbeef;
 }

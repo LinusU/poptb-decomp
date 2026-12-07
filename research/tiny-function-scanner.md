@@ -96,3 +96,23 @@ scheduling noise more often — but pure store sequences (`ZeroSix000410bd0`,
   edited — always regenerate candidate_rva from the final lk.map before
   comparing (a stale-address diff can look like a total mismatch even when
   bytes are identical)
+
+## `_fltused` perturbs whole-TU codegen
+
+Defining the CRT floating-point marker `int _fltused = 1;` inside the probe
+translation unit changes register allocation in unrelated integer functions
+(functions that were byte-exact regressed to a mirrored load order when the
+symbol was added, and recovered when it was moved out). The symbol is required
+for linking whenever any probe uses `float`/`double`, because the harness
+links `/nodefaultlib`. Solution: define `_fltused` in `harness.c` (a separate
+object) instead — float probes link fine and integer codegen is unaffected.
+Corollary evidence that MSVC 4.2 codegen is sensitive to whole-TU state, not
+just per-function input: probes must be iterated as a fixpoint of the final
+file, and additions anywhere in the TU can shift existing functions.
+
+## Trailing-measurement dummy
+
+`zztrail` must remain the final function in `.text` for size measurement of
+the last probe. When appending new probes after it, add a fresh trailing
+dummy (`zztrail2`) rather than moving the original — moving it changes the
+preceding context of intervening probes and can perturb their codegen.
