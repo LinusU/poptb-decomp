@@ -2049,6 +2049,105 @@ void TwoCallCopy00042cea0(void)
     LV(0x5fc9e4 - 0x58f150) = LV(0x749df8 - 0x58f150);
 }
 
+
+void WrapMemWords000445c20(long p)
+{
+    long a = (long)(short)*(WORD *)((BYTE *)p + 0x3f);
+    long b = (long)(short)*(WORD *)((BYTE *)p + 0x3d);
+    ((void (*)(long, long))callee_any)(b, a);
+}
+
+void WrapAndMem0004f1b90(long p)
+{
+    *(LONG *)((BYTE *)p + 0x93d) &= ~0x10000;
+    ((void (*)(long))callee_any)(p);
+}
+
+void WrapOrByte000508fe0(void)
+{
+    LV(0x98e908 - 0x58f150) = LV(0x98e908 - 0x58f150) | 0x40;
+    ((void (*)(long, long))callee_any)(1, 0);
+}
+
+void WrapAddrAnd000525c75(void)
+{
+    ((void (*)(void *))callee_any)(dta_58f150 + (0x974560 - 0x58f150));
+    LV(0x5da074 - 0x58f150) &= ~8;
+}
+
+void WrapMemByte0004c2e00(long a, long b)
+{
+    long c = (long)(char)*(BYTE *)((BYTE *)a + 0x2f);
+    ((void (*)(long, long))callee_any)(c, b);
+}
+
+
+void AtexitThunk000526980(void)
+{
+    ((void (*)(void *))callee_any)((void *)callee_any);
+}
+
+void AtexitThunk00052be70(void)
+{
+    ((void (*)(void *))callee_any)((void *)callee_any);
+}
+
+
+void StoreQuad000419a60(char a, short b, short c)
+{
+    WV(0x969e8c - 0x58f150) = (short)b;
+    WV(0x969e8e - 0x58f150) = (short)c;
+    BV(0x969e96 - 0x58f150) = (char)a;
+    BV(0x969e99 - 0x58f150) = 0;
+    BV(0x969e98 - 0x58f150) = 0;
+}
+
+void FlagBytes000419a20(char a)
+{
+    long z = 0;
+    BV(0x969e99 - 0x58f150) = (char)z;
+    BV(0x969e98 - 0x58f150) = (char)z;
+    BV(0x969e97 - 0x58f150) |= 1;
+    WV(0x89c6e3 - 0x58f150) = (short)z;
+    BV(0x969e97 - 0x58f150) |= (char)a;
+    BV(0x969e94 - 0x58f150) = 1;
+    BV(0x969e9c - 0x58f150) = (char)z;
+}
+
+void MemOrWord0004f44b0(long p, long q)
+{
+    *(LONG *)((BYTE *)p + 0x596) |= 0x40;
+    *(WORD *)((BYTE *)p + 0x5a6) = WV(0x89b7a5 - 0x58f150);
+}
+
+void MemTransfer0004e9e50(long c, long a)
+{
+    long d = *(LONG *)a;
+    long f = *(LONG *)((BYTE *)c + 0xc);
+    *(LONG *)((BYTE *)c + 0x57) = d;
+    f |= 0x1000;
+    *(LONG *)((BYTE *)c + 0xc) = f;
+    f &= ~0x80;
+    *(LONG *)((BYTE *)c + 0xc) = f;
+}
+
+void WordAddCopy000401ac0(short *src, short *dst)
+{
+    dst[0] += src[0];
+    dst[2] += src[1];
+    dst[1] += src[2];
+}
+
+BYTE *MemberZeroRet0004d1420(char *p)
+{
+    long z = 0;
+    *(WORD *)(p + 0x52e) = (short)z;
+    *(p + 0x53a) = (char)z;
+    *(LONG *)(p + 0x532) = z;
+    *(LONG *)(p + 0x536) = z;
+    return (BYTE *)p + 0x532;
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;
