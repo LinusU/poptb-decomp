@@ -1128,3 +1128,48 @@ void Stride30Add000450e30(long idx, long add)
     long v = (long)*(WORD *)(dta_58f150 + (0x5a2192 - 0x58f150) + idx * 30) + add;
     *(WORD *)(dta_58f150 + (0x5a2357 - 0x58f150) + v * 17) &= ~2;
 }
+
+void InitRect00040cde0(long p)
+{
+    long x1 = ((long)(char)BV(0x895dd1 - 0x58f150) << 16) - 2;
+    long y1 = ((long)(char)BV(0x895dd2 - 0x58f150) << 16) - 2;
+    *(LONG *)p = 0;
+    *(LONG *)((BYTE *)p + 8) = x1;
+    *(LONG *)((BYTE *)p + 0x10) = x1;
+    *(LONG *)((BYTE *)p + 0x14) = y1;
+    *(LONG *)((BYTE *)p + 0x1c) = y1;
+    *(LONG *)((BYTE *)p + 4) = 0;
+    *(LONG *)((BYTE *)p + 0xc) = 0;
+    *(LONG *)((BYTE *)p + 0x18) = 0;
+}
+
+void CopyBlock0004a2920(void)
+{
+    BYTE *src = (BYTE *)LV(0x87eff8 - 0x58f150) + 0x1c0;
+    BYTE *dst = dta_58f150 + (0x899f8d - 0x58f150);
+    BV(0x899f8b - 0x58f150) = 0x10;
+    memcpy(dst, src, 0x40);
+}
+
+long FixedMulAdd00044a210(long v)
+{
+    long w = (long)(short)*(WORD *)(dta_58f150 + (0x89c6d1 - 0x58f150));
+    return ((long)(short)(w / 2) + w * v) / 0x10000;
+}
+
+void StridedByteOp0004386d0(void)
+{
+    long idx = (long)(char)BV(0x89c6f0 - 0x58f150);
+    BYTE *arr = dta_58f150 + (0x89d1c8 - 0x58f150) + idx * 3173;
+    long v;
+    BV(0x895e9d - 0x58f150) = 0;
+    BV(0x895e9c - 0x58f150) = 1;
+    v = (long)(char)*(arr + 0x8c0);
+    BV(0x895ea0 - 0x58f150) = *(arr + v * 10 + 0x8c1);
+}
+
+void IndexedStore00048c650(long p, long i, long v)
+{
+    long x = (long)(char)*(BYTE *)((BYTE *)p + 0xc22);
+    *(LONG *)(dta_58f150 + (0x9607b2 - 0x58f150) + (i + x * 3138) * 4) = v;
+}

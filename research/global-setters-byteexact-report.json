@@ -1,8 +1,8 @@
 {
   "comparison": "raw",
   "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
-  "candidate_sha256": "32d6ee13ce2e073a703ee81918e2479dd9ebb6849bbd71861b5807b900e05047",
-  "matched_bytes": 2665,
+  "candidate_sha256": "b9f005b484802a2d2ea1a4f2e41510873b2a041f3893830fb9975773acb3b3f0",
+  "matched_bytes": 2782,
   "unmatched_reference_bytes": 0,
   "unmatched_candidate_bytes": 0,
   "ranges": [
@@ -2042,6 +2042,30 @@
       "candidate_rva": "0x2230",
       "candidate_bytes": 41,
       "matched_bytes": 41,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InitRect00040cde0",
+      "status": "exact",
+      "reference_rva": "0xcde0",
+      "reference_bytes": 70,
+      "candidate_rva": "0x2290",
+      "candidate_bytes": 70,
+      "matched_bytes": 70,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "IndexedStore00048c650",
+      "status": "exact",
+      "reference_rva": "0x8c650",
+      "reference_bytes": 47,
+      "candidate_rva": "0x2390",
+      "candidate_bytes": 47,
+      "matched_bytes": 47,
       "unmatched_reference_bytes": 0,
       "unmatched_candidate_bytes": 0,
       "unmatched": []

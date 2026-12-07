@@ -1188,5 +1188,19 @@
   "reference_size": 41,
   "candidate_rva": "0x2230",
   "candidate_size": 41
+ },
+ {
+  "symbol": "InitRect00040cde0",
+  "reference_rva": "0xcde0",
+  "reference_size": 70,
+  "candidate_rva": "0x2290",
+  "candidate_size": 70
+ },
+ {
+  "symbol": "IndexedStore00048c650",
+  "reference_rva": "0x8c650",
+  "reference_size": 47,
+  "candidate_rva": "0x2390",
+  "candidate_size": 47
  }
 ]
