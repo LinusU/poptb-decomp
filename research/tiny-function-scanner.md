@@ -227,3 +227,13 @@ made it byte-exact. This cracks the systematic part of the register-permutation
 noise class for functions with multiple callee-saved locals. Nested do-while
 loops with stride cursors encode directly (0x416db0: outer dec/jne countdown
 around inner cmp/jl counted loop, both with the call inside).
+
+## Declaration order controls scratch register allocation too
+
+The declaration-order rule extends beyond callee-saved registers: in
+CountedMatch000462d40 the countdown counter wanted edx and the cursor esi;
+declaring `long n` before `BYTE *sp` reproduced the exact allocation, while
+the reverse order swapped the roles. When a loop probe fails with a pure
+register role swap, reorder the local declarations to match the reference's
+initialization order. This makes most permutation-noise failures fixable in
+one iteration.
