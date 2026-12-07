@@ -907,3 +907,73 @@ long TestByte70004ff3c0(void)
 {
     return (BYTE)(BV(0x89c6e7 - 0x58f150) - 7) < 1;
 }
+
+void ZeroSix000410bd0(void)
+{
+    LV(0x5f08f4 - 0x58f150) = 0;
+    LV(0x5f08f8 - 0x58f150) = 0;
+    LV(0x5f08f0 - 0x58f150) = 0;
+    LV(0x5f0900 - 0x58f150) = 0;
+    LV(0x5f0904 - 0x58f150) = 0;
+    LV(0x5f08fc - 0x58f150) = 0;
+}
+
+void OrSix000418de0(void)
+{
+    *(BYTE *)((BYTE *)LV(0x895ec1 - 0x58f150) + 0x654) |= 1;
+    *(BYTE *)((BYTE *)LV(0x895ec1 - 0x58f150) + 0x1e2a) |= 1;
+    *(BYTE *)((BYTE *)LV(0x895ec1 - 0x58f150) + 0x1e60) |= 1;
+    *(BYTE *)((BYTE *)LV(0x895ec1 - 0x58f150) + 0x1e60) |= 1;
+    *(BYTE *)((BYTE *)LV(0x895ec1 - 0x58f150) + 0xd14) |= 1;
+    *(BYTE *)((BYTE *)LV(0x895ec1 - 0x58f150) + 0xe8e) |= 1;
+}
+
+void StoreWords000419a60(char a, short b, short c)
+{
+    *(WORD *)(dta_58f150 + (0x969e8c - 0x58f150)) = b;
+    *(WORD *)(dta_58f150 + (0x969e8e - 0x58f150)) = c;
+    BV(0x969e96 - 0x58f150) = a;
+    BV(0x969e99 - 0x58f150) = 0;
+    BV(0x969e98 - 0x58f150) = 0;
+}
+
+void InitDiv00041d410(void)
+{
+    LV(0x5fe424 - 0x58f150) = 0;
+    LV(0x5fe410 - 0x58f150) = 0x100;
+    LV(0x5fe400 - 0x58f150) = 0x100;
+    LV(0x5fe404 - 0x58f150) = 0;
+    LV(0x5fe420 - 0x58f150) = 1;
+    LV(0x5fe414 - 0x58f150) = (long)0xffff0000 / LV(0x5fe428 - 0x58f150);
+}
+
+void InitMembers00042a070(long p)
+{
+    *(LONG *)p = 0x4000;
+    *(LONG *)((BYTE *)p + 0xc) = 0;
+    *(LONG *)((BYTE *)p + 0x18) = 0;
+    *(LONG *)((BYTE *)p + 4) = 0;
+    *(LONG *)((BYTE *)p + 0x10) = 0x4000;
+    *(LONG *)((BYTE *)p + 0x1c) = 0;
+    *(LONG *)((BYTE *)p + 8) = 0;
+    *(LONG *)((BYTE *)p + 0x14) = 0;
+    *(LONG *)((BYTE *)p + 0x20) = 0x4000;
+}
+
+void AddWordTriple000401ac0(long s, long d)
+{
+    *(WORD *)d += *(WORD *)s;
+    *(WORD *)((BYTE *)d + 4) += *(WORD *)((BYTE *)s + 2);
+    *(WORD *)((BYTE *)d + 2) += *(WORD *)((BYTE *)s + 4);
+}
+
+void OrAndMember00040cb90(long p, char v)
+{
+    WORD w;
+    *(BYTE *)((BYTE *)p + 0x70) = v;
+    w = *(WORD *)((BYTE *)p + 0x35);
+    w |= 0x400;
+    *(WORD *)((BYTE *)p + 0x35) = w;
+    w &= 0xf7ff;
+    *(WORD *)((BYTE *)p + 0x35) = w;
+}

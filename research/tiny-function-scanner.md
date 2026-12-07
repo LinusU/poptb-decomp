@@ -66,3 +66,21 @@ Ranges in `research/global-setters-ranges.json`, report in
 including stride-indexed array operations (`0x430e40`, `0x431b90`,
 `0x451330`-`0x451370` — stride-45/stride-12 struct array flag operations) and
 many in the CRT region `0x10xxxx`+.
+
+
+## Medium-tier scan (update)
+
+Extending the scanner to 31-100 byte functions found 609 candidates, of which
+81 have no calls and no jumps (`build/medium-picks.pkl`). Hit rate is lower
+than the tiny tier — multi-operation sequences hit register-allocation and
+scheduling noise more often — but pure store sequences (`ZeroSix000410bd0`,
+`OrSix000418de0`, `InitMembers00042a070`) match first-try. Notable idioms:
+
+- the `cmp x,1; sbb eax,eax; neg eax` boolean-invert pattern is exactly
+  `!(x & mask)` in C (and `sbb/inc` is `!= 0`) — cracked a whole family
+- byte-wise `sub al,k; cmp al,1` comparisons resist — MSVC promotes byte
+  comparisons to int form in simple probes
+- `rep stosd` memset intrinsics and thiscall (ecx=this) methods are the next
+  untested idioms in the medium tier
+- the linker does not int3-pad the final function in .text — section-end
+  probes need a trailing dummy function for size measurement

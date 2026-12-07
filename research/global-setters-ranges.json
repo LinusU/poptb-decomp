@@ -1069,5 +1069,26 @@
   "reference_size": 10,
   "candidate_rva": "0x1d00",
   "candidate_size": 10
+ },
+ {
+  "symbol": "ZeroSix000410bd0",
+  "reference_rva": "0x10bd0",
+  "reference_size": 33,
+  "candidate_rva": "0x1d50",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "OrSix000418de0",
+  "reference_rva": "0x18de0",
+  "reference_size": 73,
+  "candidate_rva": "0x1d80",
+  "candidate_size": 73
+ },
+ {
+  "symbol": "InitMembers00042a070",
+  "reference_rva": "0x2a070",
+  "reference_size": 38,
+  "candidate_rva": "0x1e40",
+  "candidate_size": 38
  }
 ]
