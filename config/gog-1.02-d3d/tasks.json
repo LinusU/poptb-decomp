@@ -292,7 +292,7 @@
   "id": "FUNC-000BDD40",
   "title": "Characterize UpdateTerrainObjectArea and verify any supplied candidate",
   "state": "ready",
-  "owner": "Devin",
+  "owner": "",
   "function_rva": "0x000bdd40",
   "depends_on": [
    "PILOT-001"
@@ -306,77 +306,150 @@
  },
  {
   "id": "FUNC-000BDCB0",
-  "function_rva": "0x000bdcb0",
+  "title": "ShadeTableRegeneration shade-table regeneration",
+  "state": "claimed",
   "owner": "Devin",
-  "status": "in-progress",
+  "function_rva": "0x000bdcb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
   "scope": "131-byte shade-table regeneration pass, 256x256 nested loop with fixed-point 425/1024 scaling.",
   "acceptance": "compare_image_ranges exact over the function interval",
-  "result": "Characterized; first probe matches exact instruction count (39/39) and operation stream; residual mismatch is a pure ecx/esi register permutation (17/39 positional). Declaration-order permutations ineffective."
+  "result": "Characterized; first probe matches exact instruction count (39/39) and operation stream; residual mismatch is a pure ecx/esi register permutation (17/39 positional). Declaration-order permutations ineffective.",
+  "status": "in-progress"
  },
  {
   "id": "FUNC-000BDB50",
-  "function_rva": "0x000bdb50",
+  "title": "PaletteFade palette fade-ramp generator",
+  "state": "blocked",
   "owner": "Devin",
-  "status": "diagnostic-exact",
+  "function_rva": "0x000bdb50",
+  "depends_on": [
+   "PILOT-001"
+  ],
   "scope": "16-step palette fade-ramp generator with 256-entry RGB interpolation and nearest-index lookup.",
   "acceptance": "compare_image_ranges exact over the function interval",
   "result": "The 349-byte diagnostic candidate compare is exact (349/349 raw bytes); see research/palette-fade-byteexact-report.json. Three semantic corrections were decisive: callee argument order (pointer first), inverted branch with identity store for unused palette entries, interpolation operand order (base-walk)*step/15+walk. The marking loops use post-increment-dereference and share the pointer variable with the step loop walk. The diagnostic required separate-object compilation to preserve isolated register allocation.",
-  "blocker": "Exact bytes depend on filler padding, callee stubs and diagnostic data placement; final coverage needs the real translation unit reconstructed."
+  "blocker": "Exact bytes depend on filler padding, callee stubs and diagnostic data placement; final coverage needs the real translation unit reconstructed.",
+  "status": "diagnostic-exact"
  },
  {
   "id": "FUNC-000BDA70",
-  "function_rva": "0x000bda70",
+  "title": "TerrainLightingLoad terrain lighting resource loader",
+  "state": "blocked",
   "owner": "Devin",
-  "status": "diagnostic-exact",
+  "function_rva": "0x000bda70",
+  "depends_on": [
+   "PILOT-001"
+  ],
   "scope": "223-byte terrain lighting resource loader: three resource-load blocks into the palette/shade tables plus fade and shade generation triggers.",
   "acceptance": "compare_image_ranges exact over [0x000bda70,0x000bdb4f)",
   "result": "The 223-byte diagnostic candidate compare is exact (223/223 raw bytes); see research/terrain-lighting-load-byteexact-report.json. Probe matched 54/54 instruction shapes essentially on first writing; the only correction was typing the flags global as dword.",
-  "blocker": "Exact bytes depend on filler padding, callee stubs and diagnostic data placement; final coverage needs the real translation unit."
+  "blocker": "Exact bytes depend on filler padding, callee stubs and diagnostic data placement; final coverage needs the real translation unit.",
+  "status": "diagnostic-exact"
  },
  {
   "id": "FUNC-000BD820",
   "title": "TerrainResources resource orchestrator",
-  "status": "diagnostic-exact",
+  "state": "blocked",
   "owner": "Devin",
   "function_rva": "0x000bd820",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bd820; resource orchestrator range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage.",
   "evidence": "research/terrain-resources-byteexact-report.json",
+  "status": "diagnostic-exact",
   "notes": "302/302 bytes exact in joint diagnostic with TerrainSetup"
  },
  {
   "id": "FUNC-000BD950",
   "title": "TerrainSetup object-system initializer",
-  "status": "diagnostic-exact",
+  "state": "blocked",
   "owner": "Devin",
   "function_rva": "0x000bd950",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bd950; object-system initializer range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage.",
   "evidence": "research/terrain-resources-byteexact-report.json",
+  "status": "diagnostic-exact",
   "notes": "284/284 bytes exact in joint diagnostic with TerrainResources"
  },
  {
   "id": "FUNC-000BD4C0",
-  "function_rva": "0x000bd4c0",
-  "status": "diagnostic-exact",
+  "title": "ResourceInit resource teardown and init",
+  "state": "blocked",
   "owner": "Devin",
+  "function_rva": "0x000bd4c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bd4c0; ResourceInit range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage.",
+  "status": "diagnostic-exact",
   "notes": "ResourceInit byte-exact 391/391 in joint bd820 harness; research/resource-init-byteexact-report.json"
  },
  {
   "id": "FUNC-000BD650",
-  "function_rva": "0x000bd650",
-  "status": "diagnostic-exact",
+  "title": "EntityResources entity table allocator",
+  "state": "blocked",
   "owner": "Devin",
+  "function_rva": "0x000bd650",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bd650; EntityResources range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage.",
+  "status": "diagnostic-exact",
   "notes": "EntityResources byte-exact 176/176 in joint bd820 harness; research/entity-resources-byteexact-report.json"
  },
  {
   "id": "FUNC-000BD440",
-  "function_rva": "0x000bd440",
-  "status": "diagnostic-exact",
+  "title": "ShutdownTerrainResources terrain resource shutdown",
+  "state": "blocked",
   "owner": "Devin",
+  "function_rva": "0x000bd440",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bd440; ShutdownTerrainResources range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage.",
+  "status": "diagnostic-exact",
   "notes": "ShutdownTerrainResources byte-exact 115/115 in joint bd820 harness; research/shutdown-resources-byteexact-report.json"
  },
  {
   "id": "FUNC-000BD230",
-  "function_rva": "0x000bd230",
-  "status": "in-progress",
+  "title": "InitTerrain master initializer",
+  "state": "claimed",
   "owner": "Devin",
+  "function_rva": "0x000bd230",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bd230; InitTerrain range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "Characterized in research/init-terrain.md; integration probe not written, comparison pending.",
+  "status": "in-progress",
   "notes": "InitTerrain master initializer; characterized in research/init-terrain.md"
  }
 ]
