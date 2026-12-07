@@ -832,3 +832,78 @@ short BigEndianRead0005516a0(long p)
 {
     return (short)((*(BYTE *)p << 8) + *(BYTE *)((BYTE *)p + 1));
 }
+
+void CopySlot00040d6e0(long p)
+{
+    LV(0x8957a9 - 0x58f150) = (*(LONG **)((BYTE *)p + 0x2c))[*(LONG *)((BYTE *)p + 0x30)];
+}
+
+void CopySlot00040d740(long p)
+{
+    LV(0x8957ad - 0x58f150) = (*(LONG **)((BYTE *)p + 0x2c))[*(LONG *)((BYTE *)p + 0x30)];
+}
+
+void CopySlot00040d7a0(long p)
+{
+    LV(0x8957b1 - 0x58f150) = (*(LONG **)((BYTE *)p + 0x2c))[*(LONG *)((BYTE *)p + 0x30)];
+}
+
+long TestMember4000004f2e00(long p)
+{
+    return !(*(LONG *)((BYTE *)p + 0x596) & 0x400);
+}
+
+long TestHighBit0004fee70(void)
+{
+    return !(LV(0x89c661 - 0x58f150) & 0x80000000);
+}
+
+long TestHighBit0004ff400(void)
+{
+    return !(LV(0x89c669 - 0x58f150) & 0x80000000);
+}
+
+long TestBits0004ff4f0(void)
+{
+    return (LV(0x89c661 - 0x58f150) & 0x6000000) != 0;
+}
+
+long GetWordMember0004f21e0(long p)
+{
+    return *(WORD *)((BYTE *)p + 0xa1d);
+}
+
+long GetByteMember0004f2430(long p)
+{
+    return *(BYTE *)((BYTE *)p + 0xaf);
+}
+
+long GetByteMember0004f2480(long p)
+{
+    return *(BYTE *)((BYTE *)p + 0xaf);
+}
+
+long ConstNeg100056f290(void)
+{
+    return -1;
+}
+
+long ConstNeg1000571280(void)
+{
+    return -1;
+}
+
+void StoreArg0005739e0(long v)
+{
+    LV(0x5e6590 - 0x58f150) = v;
+}
+
+long TestByte110004ff0e0(void)
+{
+    return (BYTE)(BV(0x89c6e7 - 0x58f150) - 0x11) < 1;
+}
+
+long TestByte70004ff3c0(void)
+{
+    return (BYTE)(BV(0x89c6e7 - 0x58f150) - 7) < 1;
+}

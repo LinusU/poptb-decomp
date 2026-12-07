@@ -978,5 +978,96 @@
   "reference_size": 6,
   "candidate_rva": "0x1ba0",
   "candidate_size": 6
+ },
+ {
+  "symbol": "CopySlot00040d6e0",
+  "reference_rva": "0xd6e0",
+  "reference_size": 19,
+  "candidate_rva": "0x1bd0",
+  "candidate_size": 19
+ },
+ {
+  "symbol": "CopySlot00040d740",
+  "reference_rva": "0xd740",
+  "reference_size": 19,
+  "candidate_rva": "0x1bf0",
+  "candidate_size": 19
+ },
+ {
+  "symbol": "CopySlot00040d7a0",
+  "reference_rva": "0xd7a0",
+  "reference_size": 19,
+  "candidate_rva": "0x1c10",
+  "candidate_size": 19
+ },
+ {
+  "symbol": "TestMember4000004f2e00",
+  "reference_rva": "0xf2e00",
+  "reference_size": 23,
+  "candidate_rva": "0x1c30",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "TestHighBit0004fee70",
+  "reference_rva": "0xfee70",
+  "reference_size": 18,
+  "candidate_rva": "0x1c50",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "TestHighBit0004ff400",
+  "reference_rva": "0xff400",
+  "reference_size": 18,
+  "candidate_rva": "0x1c70",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "TestBits0004ff4f0",
+  "reference_rva": "0xff4f0",
+  "reference_size": 17,
+  "candidate_rva": "0x1c90",
+  "candidate_size": 17
+ },
+ {
+  "symbol": "GetWordMember0004f21e0",
+  "reference_rva": "0xf21e0",
+  "reference_size": 14,
+  "candidate_rva": "0x1cb0",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "GetByteMember0004f2430",
+  "reference_rva": "0xf2430",
+  "reference_size": 13,
+  "candidate_rva": "0x1cc0",
+  "candidate_size": 13
+ },
+ {
+  "symbol": "GetByteMember0004f2480",
+  "reference_rva": "0xf2480",
+  "reference_size": 13,
+  "candidate_rva": "0x1cd0",
+  "candidate_size": 13
+ },
+ {
+  "symbol": "ConstNeg100056f290",
+  "reference_rva": "0x16f290",
+  "reference_size": 6,
+  "candidate_rva": "0x1ce0",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ConstNeg1000571280",
+  "reference_rva": "0x171280",
+  "reference_size": 6,
+  "candidate_rva": "0x1cf0",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "StoreArg0005739e0",
+  "reference_rva": "0x1739e0",
+  "reference_size": 10,
+  "candidate_rva": "0x1d00",
+  "candidate_size": 10
  }
 ]
