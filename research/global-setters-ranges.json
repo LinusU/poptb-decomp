@@ -425,5 +425,26 @@
   "reference_size": 21,
   "candidate_rva": "0x14e0",
   "candidate_size": 21
+ },
+ {
+  "symbol": "OrStride45000431b90",
+  "reference_rva": "0x31b90",
+  "reference_size": 17,
+  "candidate_rva": "0x1500",
+  "candidate_size": 17
+ },
+ {
+  "symbol": "SetStride45000430e40",
+  "reference_rva": "0x30e40",
+  "reference_size": 29,
+  "candidate_rva": "0x1520",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "OrStride12000451330",
+  "reference_rva": "0x51330",
+  "reference_size": 18,
+  "candidate_rva": "0x1540",
+  "candidate_size": 18
  }
 ]

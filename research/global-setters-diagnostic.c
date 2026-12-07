@@ -355,3 +355,40 @@ void ZeroWords0004a3940(long p)
     *(WORD *)((BYTE *)p + 0x9d) = 0;
     *(WORD *)((BYTE *)p + 0x89) = 0;
 }
+
+void OrStride45000431b90(char idx)
+{
+    *(LONG *)(dta_58f150 + (0x683bb3 - 0x58f150) + (long)idx * 45) |= 2;
+}
+
+void SetStride45000430e40(char idx, short w)
+{
+    BYTE *p = dta_58f150 + (0x683b92 - 0x58f150) + (long)idx * 45;
+    *(LONG *)(p + 0x21) |= 0x10;
+    *(WORD *)(p + 0x12) = w;
+}
+
+void OrStride12000451330(long idx)
+{
+    BYTE *p = dta_58f150 + (0x5a219d - 0x58f150) + idx * 30;
+    *p |= 1;
+}
+
+void AndStride12000451350(long idx)
+{
+    BYTE *p = dta_58f150 + (0x5a219c - 0x58f150) + idx * 30;
+    *(WORD *)p &= 0xfeff;
+}
+
+long TestStride12000451370(long idx)
+{
+    BYTE *p = dta_58f150 + (0x5a219c - 0x58f150) + idx * 30;
+    return *(WORD *)p & 0x100;
+}
+
+void ZeroWordsOr0004a3920(long p)
+{
+    *(WORD *)((BYTE *)p + 0x9d) = 0;
+    *(LONG *)((BYTE *)p + 0xc) |= 0x10;
+    *(WORD *)((BYTE *)p + 0x89) = 0;
+}
