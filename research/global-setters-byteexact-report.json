@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "e70f33ce97fcba81841ac1998f5d72c05b7c083ec25a689d4a416710fc66b9ef",
+  "matched_bytes": 31,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "SetA000428110",
+      "status": "exact",
+      "reference_rva": "0x28110",
+      "reference_bytes": 10,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 10,
+      "matched_bytes": 10,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CopyB000429090",
+      "status": "exact",
+      "reference_rva": "0x29090",
+      "reference_bytes": 11,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetB0004290a0",
+      "status": "exact",
+      "reference_rva": "0x290a0",
+      "reference_bytes": 10,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 10,
+      "matched_bytes": 10,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
