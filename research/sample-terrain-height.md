@@ -1,6 +1,6 @@
 # SampleTerrainHeight (`FUNC-0004E940`)
 
-Status: characterization advanced; no byte-exact candidate yet. Do not count this function as matched.
+Status: characterization advanced; no byte-exact candidate yet. Do not count this function as matched. The semantic reconstruction is now tracked in [`src/reconstructed/terrain_height.c`](../src/reconstructed/terrain_height.c).
 
 ## Reference evidence
 
@@ -74,6 +74,22 @@ Simple padding functions produced a repeating family of allocation modes. For se
 After the object-aware neighbor was reconstructed byte-exactly as a diagnostic, the leaf was also compiled immediately after that neighbor. The neighbor remained **70/70 normalized instructions exact**, but the existing best leaf probe collapsed to about **10–11 positional matches with prefix 1** and grew from 167/168 to about 180 normalized instructions. Inserting zero through nineteen trivial padding functions between the neighbor and leaf, and forty-eight random predecessor variations before the neighbor, did not recover the isolated 78-instruction matching prefix. This is important negative evidence: reproducing the neighbor's bytes is necessary but not sufficient to reproduce the original compiler's post-function allocation state. The synthetic predecessor that makes the neighbor exact is not evidence of the real earlier translation-unit contents.
 
 Scratch evidence is under `build/revtest/`, `build/ordmini/`, `build/copystate/`, and `build/padsmall/`. These are local-only artifacts.
+
+## 2026-12-07 follow-up
+
+The checked-in semantic source was compiled independently with the pinned toolchain:
+
+```sh
+cp src/reconstructed/terrain_height.c build/newcalc/terrain_height.c
+# Run from build/newcalc so Wibo receives a relative source path.
+wibo /path/to/MSVC420/bin/CL.EXE /nologo /c /O2 /MT terrain_height.c
+# scorecalc.py is a local diagnostic normalizer, not a raw-equality verifier.
+python3 build/revtest/scorecalc.py build/newcalc/terrain_height.obj
+```
+
+It reproduces the earlier `(145, 78, 167, 168, 167)` normalized result. A separate survey of every existing local `calc*` object found `build/revtest/calc_a43.obj` at `(151, 78, 168, 168, 168)`; its narrowed `h10` addition is not behaviorally equivalent in general and was not promoted to source. A fresh 71-case survey of third-branch sum order, compound assignment, parenthesization and narrowed temporaries did not beat 145/167 for the stable-prefix formulation. Additional pointer-alias and union-based word-addition experiments also regressed the prefix. The remaining comparison-order differences and the third-branch accumulator choice therefore stay unresolved.
+
+The adjacent object-aware diagnostic was rebuilt-checked in this pass: `compare_image_ranges --require-exact` reports **220/220 raw bytes exact**, candidate SHA-256 `9934f869a5ba0aa35843b690b9953b205bbea2558e78461629275621093665d5`. This remains diagnostic coverage only, as documented in [object-terrain-height.md](object-terrain-height.md).
 
 ## Recommended next claim
 

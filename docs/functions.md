@@ -11,7 +11,7 @@ python3 tools/project.py queue
 
 ## Pick one entry
 
-Start with `FUNC-0009A2F0` (`BeginCellRing`, 244 proposed code bytes). The next two ready functions are `FUNC-0004E940` (`SampleTerrainHeight`, 509) and `FUNC-0009A3F0` (`NextCellInRing`, 462). The [pilot notes](../research/pilot-001.md) include exit paths, caller evidence and the ring jump table. `D3D-001` is separate renderer work.
+Use `python3 tools/project.py queue` for current ownership. The [pilot notes](../research/pilot-001.md) include exit paths, caller evidence and the ring jump table. `FUNC-0004E940` (`SampleTerrainHeight`, 509 proposed code bytes) is blocked on a non-exact interpolation probe; its semantic source is [`src/reconstructed/terrain_height.c`](../src/reconstructed/terrain_height.c), with current evidence in [sample-terrain-height.md](../research/sample-terrain-height.md). `D3D-001` is separate renderer work. Diagnostic exactness does not close final implementation coverage when synthetic data, stubs or predecessor context remain.
 
 For later claims, save the [pinned OpenPopTB Direct3D export](https://raw.githubusercontent.com/iagodemacedo/OpenPopTB-MacOS/1b1c58ef33e0e45b502ec8f09301617e1098d51f/re/export_d3d/functions.tsv) at `local/functions.tsv`. The command checks both input hashes and joins the export to the local symbol registry, pilot ranges and function tasks.
 

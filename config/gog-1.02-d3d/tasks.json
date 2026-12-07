@@ -208,8 +208,8 @@
  {
   "id": "FUNC-0004E940",
   "title": "Characterize SampleTerrainHeight and verify any supplied candidate",
-  "state": "ready",
-  "owner": "",
+  "state": "blocked",
+  "owner": "ChatGPT",
   "function_rva": "0x0004e940",
   "depends_on": [
    "PILOT-001"
@@ -219,7 +219,8 @@
    "entry, range, ABI and raw comparison evidence"
   ],
   "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-  "result": "SampleTerrainHeight itself remains unverified. Its preceding object-aware neighbor at RVA 0x0004e860 was characterized and reproduced exactly as a 220-byte diagnostic candidate (research/object-terrain-height-byteexact-report.json), establishing important translation-unit context for the next leaf comparison."
+  "result": "SampleTerrainHeight itself remains unverified. The semantic reconstruction is tracked in src/reconstructed/terrain_height.c and independently compiles to the stable 145/168 normalized position, 78-instruction prefix result. A 71-case interpolation-tail survey did not improve it; comparison operand order and third-branch register allocation remain unresolved. The preceding object-aware neighbor was rechecked at 220/220 raw bytes exact (research/object-terrain-height-byteexact-report.json), but that diagnostic depends on synthetic context and is not final implementation coverage.",
+  "blocker": "No independently linked candidate is byte exact over [0x0004e940,0x0004eb3d). Further work needs a source form or real translation-unit context that preserves the matching prefix while controlling the remaining comparison operands and third-branch accumulator. See research/sample-terrain-height.md."
  },
  {
   "id": "FUNC-0009A3F0",
