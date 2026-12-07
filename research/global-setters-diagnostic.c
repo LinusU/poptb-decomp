@@ -762,3 +762,73 @@ long ConstAddr00052e0e0(void)
 {
     return (long)(dta_58f150 + (0x591b78 - 0x58f150));
 }
+
+long ConstAddr00054e190(void)
+{
+    return (long)(dta_58f150 + (0x591d88 - 0x58f150));
+}
+
+void StorePair00054e170(long p, long a, long b)
+{
+    *(LONG *)p = a;
+    *(LONG *)((BYTE *)p + 4) = b;
+}
+
+long ConstAddr000555cd0(void)
+{
+    return (long)(dta_58f150 + (0x592d00 - 0x58f150));
+}
+
+long ConstAddr000556310(void)
+{
+    return (long)(dta_58f150 + (0x592d70 - 0x58f150));
+}
+
+long ConstAddr0005597a0(void)
+{
+    return (long)(dta_58f150 + (0x593090 - 0x58f150));
+}
+
+long ConstAddr000559d40(void)
+{
+    return (long)(dta_58f150 + (0x5930f0 - 0x58f150));
+}
+
+long ConstAddr000559eb0(void)
+{
+    return (long)(dta_58f150 + (0x593120 - 0x58f150));
+}
+
+long ConstAddr00055a170(void)
+{
+    return (long)(dta_58f150 + (0x593150 - 0x58f150));
+}
+
+long BumpRead00055fce0(long p)
+{
+    LONG *q = *(LONG **)p;
+    *(LONG **)p = q + 1;
+    return *q;
+}
+
+long BumpRead000561780(long p)
+{
+    LONG *q = *(LONG **)p;
+    *(LONG **)p = q + 1;
+    return *q;
+}
+
+long ConstNeg100056f200(void)
+{
+    return -1;
+}
+
+long ConstNeg100056f210(void)
+{
+    return -1;
+}
+
+short BigEndianRead0005516a0(long p)
+{
+    return (short)((*(BYTE *)p << 8) + *(BYTE *)((BYTE *)p + 1));
+}

@@ -908,5 +908,75 @@
   "reference_size": 6,
   "candidate_rva": "0x1ad0",
   "candidate_size": 6
+ },
+ {
+  "symbol": "ConstAddr00054e190",
+  "reference_rva": "0x14e190",
+  "reference_size": 6,
+  "candidate_rva": "0x1ae0",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "StorePair00054e170",
+  "reference_rva": "0x14e170",
+  "reference_size": 18,
+  "candidate_rva": "0x1af0",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "ConstAddr000555cd0",
+  "reference_rva": "0x155cd0",
+  "reference_size": 6,
+  "candidate_rva": "0x1b10",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ConstAddr000556310",
+  "reference_rva": "0x156310",
+  "reference_size": 6,
+  "candidate_rva": "0x1b20",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ConstAddr0005597a0",
+  "reference_rva": "0x1597a0",
+  "reference_size": 6,
+  "candidate_rva": "0x1b30",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ConstAddr000559d40",
+  "reference_rva": "0x159d40",
+  "reference_size": 6,
+  "candidate_rva": "0x1b40",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ConstAddr000559eb0",
+  "reference_rva": "0x159eb0",
+  "reference_size": 6,
+  "candidate_rva": "0x1b50",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ConstAddr00055a170",
+  "reference_rva": "0x15a170",
+  "reference_size": 6,
+  "candidate_rva": "0x1b60",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ConstNeg100056f200",
+  "reference_rva": "0x16f200",
+  "reference_size": 6,
+  "candidate_rva": "0x1b90",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ConstNeg100056f210",
+  "reference_rva": "0x16f210",
+  "reference_size": 6,
+  "candidate_rva": "0x1ba0",
+  "candidate_size": 6
  }
 ]
