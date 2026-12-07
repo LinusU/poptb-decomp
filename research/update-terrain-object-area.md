@@ -18,7 +18,9 @@ Entry guard: `cmp byte [0x5d45a8], 3` / `jne epilogue` at `0x4bdd43`–`0x4bdd4e
 
 ## Current probe
 
-The independently written C probe is [update-terrain-object-area-probe.c](update-terrain-object-area-probe.c). It uses no assembly. Its MSVC 4.2 `/O2 /MT` object has **180 instructions versus the reference 185** — the operation inventory is close. The normalized positional score is only **25/180** with divergence almost immediately, as expected: register allocation throughout both scan loops differs, consistent with the allocation plateaus documented for the standalone [brightness area](update-terrain-brightness-area.md) routine. This is **not** a byte-equality claim.
+The independently written C probe is [update-terrain-object-area-probe.c](update-terrain-object-area-probe.c). It uses no assembly. Its MSVC 4.2 `/O2 /MT` object has **183 instructions versus the reference 185** — the operation inventory is close. With object relocation operands treated as equivalent, **73/183 positions** match directly and the first **30 instructions match exactly**, covering the entry guard, radius/side arithmetic, the doubled-radius start-coordinate subtraction, and the scan-frame initialization including the correct union-copy frame layout (`esp+0x10` intermediate, `esp+0x12` start, `esp+0x14` position, `esp+0x16` neighbor). This is **not** a byte-equality claim.
+
+A key structural result: the brightness scan requires the same intermediate working-copy idiom as the leaf and the standalone area routine — `cell = pos` first, then `mark = cell` — reproducing the reference's double copy through the `esp+0x10` slot. Introducing it raised the positional score from 27 to 73 and extended the exact prefix from 21 to 30 instructions. The residual mismatches from instruction 30 onward are dominated by MSVC 4.2 scheduling noise (independent zeroing, copy, mask and mutation instructions in different orders) plus register-allocation differences consistent with the documented plateaus of the neighboring routines.
 
 ## Significance for the module
 

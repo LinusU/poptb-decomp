@@ -45,6 +45,7 @@ void UpdateTerrainObjectArea(unsigned short center, short radius)
 {
     union CellBytes start;
     union CellBytes pos;
+    union CellBytes cell;
     union CellBytes mark;
     LandPos *tile;
     short center_height;
@@ -77,9 +78,10 @@ void UpdateTerrainObjectArea(unsigned short center, short radius)
             cols = side;
             if (cols != 0) {
                 do {
-                    tile = cell_ptr(pos.w);
+                    cell.w = pos.w;
+                    tile = cell_ptr(cell.w);
                     center_height = tile->height;
-                    mark = pos;
+                    mark = cell;
                     mark.b.x += 2;
                     east_height = (short)((short *)cell_ptr(mark.w))[2];
                     eastdiff = center_height - east_height;
