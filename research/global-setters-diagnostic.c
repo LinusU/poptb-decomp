@@ -128,3 +128,106 @@ long FixedDivY00044a260(long v)
 {
     return (v << 16) / (long)(short)WV(0x89c6d1 - 0x58f150);
 }
+
+void ClearFlag25000499920(void)
+{
+    LV(0x895da8 - 0x58f150) &= ~0x2000000;
+}
+
+long TestZero000499960(void)
+{
+    return LV(0x8922e8 - 0x58f150) != 0;
+}
+
+long TestBit210004999a0(void)
+{
+    return LV(0x895da8 - 0x58f150) & 0x200000;
+}
+
+void SetBit210004999b0(void)
+{
+    LV(0x895da8 - 0x58f150) |= 0x200000;
+}
+
+void ClearBit210004999c0(void)
+{
+    LV(0x895da8 - 0x58f150) &= ~0x200000;
+}
+
+void ClearBit200004999f0(void)
+{
+    LV(0x895da8 - 0x58f150) &= ~0x100000;
+}
+
+void SetBit20000499a00(void)
+{
+    LV(0x895da8 - 0x58f150) |= 0x100000;
+}
+
+long TestBit19000499a10(void)
+{
+    return LV(0x895da8 - 0x58f150) & 0x80000;
+}
+
+void SetBit19000499a20(void)
+{
+    LV(0x895da8 - 0x58f150) |= 0x80000;
+}
+
+void ClearBit19000499a30(void)
+{
+    LV(0x895da8 - 0x58f150) &= ~0x80000;
+}
+
+long TestBit18000499a40(void)
+{
+    return LV(0x895da8 - 0x58f150) & 0x40000;
+}
+
+void SetBit18000499a50(void)
+{
+    LV(0x895da8 - 0x58f150) |= 0x40000;
+}
+
+void ClearBit18000499a60(void)
+{
+    LV(0x895da8 - 0x58f150) &= ~0x40000;
+}
+
+long TestBit17000499a70(void)
+{
+    return LV(0x895da8 - 0x58f150) & 0x20000;
+}
+
+void SetBit17000499a80(void)
+{
+    LV(0x895da8 - 0x58f150) |= 0x20000;
+}
+
+void ClearBit17000499a90(void)
+{
+    LV(0x895da8 - 0x58f150) &= ~0x20000;
+}
+
+void OrMember000499aa0(long p)
+{
+    *(BYTE *)((BYTE *)p + 0x7f) |= 2;
+}
+
+void ZeroTriple00047ac10(void)
+{
+    BYTE *p = dta_58f150 + (0x89798d - 0x58f150);
+    *(LONG *)p = 0;
+    *(LONG *)(p + 4) = 0;
+    *(WORD *)(p + 8) = 0;
+}
+
+void ZeroOne00047e280(void)
+{
+    LV(0x985968 - 0x58f150) = 0;
+}
+
+void ZeroOne00047e290(void)
+{
+    LV(0x985900 - 0x58f150) = 0;
+}
