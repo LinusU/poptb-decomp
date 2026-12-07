@@ -398,3 +398,31 @@ MemberTransfer0004e9e50, GlobalTriple000419a60, CountdownCall trio
 family, WrapStore000445c20, CopyTriple0004b2200 — all of which were byte- or
 near-exact in some TU state and should become stably exact once allocation
 is decoupled.
+
+## Per-probe-TU harness is live — the lottery is over
+
+`splitbuild.py` now splits `sprobe.c` into one translation unit per probe
+function under `ptu/` (shared `prelude.h` with all file-wide macros and
+prototypes — watch for single-line function bodies and BYTE/float return
+types, both initially missed), compiles incrementally by content hash, and
+`tune.py` links all objects through a linker response file `@lk.rsp`. The
+first full compile takes minutes; after that only changed probes recompile
+and an iteration cycle takes seconds. Cross-function allocation regressions
+are impossible: exactness is now a stable per-function property.
+
+Transition results: 59/59 callers survived exactly; 8 of 268 raw ranges
+regressed, meaning their single-TU exactness had been partly lottery luck.
+Two backlog functions immediately became exact (ScanLen00055b680,
+CrtCounted000561700). Net stable baseline: 261 raw + 60 callers.
+
+IMPORTANT reframe: register-permutation noise in per-TU mode is NOT random
+lottery anymore. A persistent 1+1 diff now means the original function's
+allocation was influenced by its ORIGINAL translation-unit neighbors, which
+islands compilation cannot reproduce. Declaration-order flips are too blunt
+to fix these (they restructure wholesale). The long-term fix is reconstructing
+original compilation-unit groupings. For harvesting new functions this does
+not matter: most small functions allocate simply enough to match regardless.
+
+Iteration economics have changed completely: formulation experiments cost
+seconds and never regress neighbors, so iterating on near-misses is now
+cheap and safe.
