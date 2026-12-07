@@ -92,6 +92,8 @@ Further negative results: 120 brightness declaration permutations with the byte-
 The 101-position plateau survived another set of structurally different probes:
 
 - 19 coordinate-order/index-temporary forms with byte-wide `y` all remained at 101 positions or worse.
+- 10 further constant-suffix and widened-coordinate index forms also remained at 101 positions or worse.
+- Three local-array formulations for the brightness heights/differences did not improve on 101 positions.
 - 12 sequential/factored offset-accumulation forms canonicalized to the same instruction stream.
 - 32 height/difference type combinations with byte-wide `y` did not change the result.
 - Real predecessor contexts built from the terrain-lighting loader, palette-fade generator and shade-table update, in all seven non-conflicting combinations, also remained at 101 positions.
