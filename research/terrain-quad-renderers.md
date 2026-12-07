@@ -42,3 +42,79 @@ These are the two terrain-quad drawing routines behind the `UpdateTerrainObject`
 - The four neighbor evaluations are copy-paste-like repeated basic blocks with only the coordinate mutation (`+2`, `+2`, `-2`) differing — in source this is almost certainly the same union byte-mutation idiom (`mark.b.x += 2` etc.) as `UpdateTerrainBrightness`, which required the aggregate union copy `mark = cell` for byte exactness.
 - The fixed-point interpolation with `<< 0xd` edges, `sar 3` diagonal terms and `<< 0x10` bases, the 8×8 loop nest, and the clamp idiom are strong structural constraints for probe construction.
 - These functions are the natural translation-unit neighbors of `UpdateTerrainObject`; reconstructing them first should supply the real context needed for its `ecx`-allocation mismatch, since they use `ecx`/`edx` in exactly the byte-extraction positions that `UpdateTerrainObject` does not.
+
+## Detailed fixed-point semantics of 0x000bee20
+
+Instruction-level decode of the full interval (annotated disassembly in local file `build/revtest/bee20-full.txt`):
+
+### Corner evaluation, repeated four times
+
+Each corner block copies the running position word into `esp+0x10`, recomputes the cell index, and reads three attributes:
+
+- `brightness` — byte at cell `+0xd`, zero-extended into a frame dword (`esp+0x30/38/3c/34` for corners 1/2/3/4).
+- `height` — signed halfword at cell `+4`, plus `0x4b`; if the cliff byte at `+0xa` is nonzero another `0x4b` is added; clamped to `0x3fe` maximum with signed comparison (`esp+0x14/1c/20/18`).
+- `cliff` — the byte at `+0xa` itself, zero-extended (`esp+0x40/48/4c/44`).
+
+The position mutations between blocks are byte operations on the copied union: corner 2 adds `+2` to the low byte (east), corner 3 adds `+2` to the high byte (south), corner 4 subtracts `2` from the low byte (south-west). This is the same union byte-mutation idiom as `UpdateTerrainBrightness`.
+
+### Interpolation setup
+
+For each of the three attributes `A` (brightness, height, cliff), with corners c1 (origin), c2 (east), c3 (south-east), c4 (south-west):
+
+```
+edge_vertical   = (c4 - c1) << 13        # y-edge step per row, 13 fraction bits
+edge_horizontal = (c2 - c1) << 13        # x-edge step per pixel
+diagonal        = (((c3 - c4) << 13) - edge_horizontal) >> 3   # signed /8 edge correction per row
+base            = c1 << 16               # 16.16 fixed accumulator seed
+```
+
+Brightness uses frame slots `esp+0x10/0x24/0x64/0x54`, height `esp+0x60/0x28/0x68/0x58`, cliff `esp+0x14/0x2c/0x6c/0x5c`. The `<< 13` steps with 16.16 accumulators mean each accumulator receives `step << 3` per pixel — consistent with 8-pixel edges covering the full `<<16` difference.
+
+### Texture coordinate
+
+From the packed argument bytes: `ty = (high & 0xe) >> 1`, `tx = (low & 0xe) >> 1`; the texel pointer seed is `(ty << 8 | tx) << 5` plus the dword global `0x005d45d0` — i.e. `ty * 8192 + tx * 32`, a 1024-byte-row texture indexed in 4-byte units (the inner loop advances the pointer by 4 per pixel and by `0x3e0` per row, 0x400-row stride net).
+
+### Inner loop, per pixel (8 per row, 8 rows)
+
+```
+hi     = height_acc >> 16                       (arithmetic)
+texel  = (signed char)*texptr
+light  = ((short *)0x005d45b8)[hi]              sign-extended
+prod   = light * texel
+prod   = (prod & 0xfffffc03) >> 2               arithmetic; equivalent to (prod >> 10) << 8
+frac   = (height_acc & 0xffff00ff) >> 8         arithmetic; equivalent to hi << 8
+prod  += frac
+shade  = (texel >> 2) + (brightness_acc >> 16)  arithmetic shifts
+clamp shade to [0, 0xff] via the test-bh fast path:
+    if ((shade & 0xff00) != 0) shade = shade < 0 ? 0 : (shade > 0xff ? 0xff : shade)
+shade += prod
+pix    = ((byte *)0x005d45c8)[shade]
+block  = ((cliff_acc >> 0x12) << 7)             cliff fixed-point bits 18+ select 128-entry blocks
+pix    = ((byte *)0x005d45cc)[pix + block]
+*outptr++ = pix                                 edx pre-incremented, stored at -1
+texptr += 4
+height_acc     += edge_horizontal_height        (esp+0x28)
+brightness_acc += edge_horizontal_brightness    (esp+0x24)
+cliff_acc      += edge_horizontal_cliff         (esp+0x2c)
+```
+
+### Row epilogue
+
+```
+outptr += 0xf8          # net row stride 256 after the 8 pixel stores
+texptr += 0x3e0         # net row stride 1024 after the 8x4 pixel steps
+vertical accumulators (esp+0x54/58/5c) += vertical edge steps (esp+0x10/0x60/0x14)
+horizontal edge steps  (esp+0x24/28/2c) += diagonal corrections (esp+0x64/68/6c)
+```
+
+The diagonal correction applied to the horizontal edges each row is what shears the quad correctly for non-planar corner heights — a classic affine-plus-bilinear-correction software rasterizer for one terrain mesh cell.
+
+### Globals
+
+| Address | Use |
+|---|---|
+| `0x005d45b8` | signed-short light table indexed by height integer part |
+| `0x005d45c8` | first palette/shade byte table indexed by clamped shade+prod |
+| `0x005d45cc` | second palette byte table indexed by pix + cliff 128-blocks |
+| `0x005d45d0` | texture base offset added to the coordinate seed |
+| `0x008a03e4` | LandPos array base (cells indexed by cell_index*4 bytes) |
