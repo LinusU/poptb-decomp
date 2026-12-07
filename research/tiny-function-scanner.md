@@ -502,3 +502,60 @@ return 0; return 1;`, which is the logical inverse of the reference and
 produces the opposite branch polarity. Compare the probe's return values
 against the reference before diagnosing register allocation -- a wrong
 predicate can look like layout noise at the instruction level.
+
+### Medium tier batch seven (314 exact ranges)
+
+Ten more functions from the `0x8e30`-`0x16a800` medium picks were harvested
+through the per-probe-TU harness. The setters harness now compares **314
+ranges / 6655 bytes** with zero unmatched bytes
+(`research/global-setters-ranges.json`,
+`research/global-setters-byteexact-report.json`):
+
+- `BitSetStride70000408e30` (32 bytes): `table[idx].flags |= 1 << bit` over a
+  56-byte stride. The `lea edx,[8*eax]; sub edx,eax` pair is MSVC's
+  strength reduction for `idx * 7`; the address scale of 8 then completes
+  `idx * 56`. The bit argument is a byte (`mov cl,[esp+4]`).
+- `BitMask70000c2b40` (32 bytes): same stride reduction, then a byte load at
+  `p + 0x96071e + idx*56` masked with `0xf`. The large displacement is kept
+  index-relative because the second argument is the base.
+- `BitClear70000c2be0` / `BitOr70000c2c10` (36/34 bytes): the first probes
+  declared the shift count as `char`, which emitted `mov cl,[esp+8]`; the
+  reference loads the full dword (`mov ecx,[esp+8]`) and only narrows with
+  `dec cl`. Declaring the argument `long` fixed both. Difference between the
+  twins is only the `not eax` before the `and`.
+- `BitSet70000c2c40` (32 bytes): the no-`dec` sibling of the pair above,
+  base `0x96070a`.
+- `DivMod80000f5e50` (35 bytes): signed divide by eight. The first probe used
+  a four-argument signature with a dummy leading parameter; the reference's
+  `push esi` shifts the frame so the value is the *first* argument. With
+  `(long n, long *rem, long *quot)` and a reused quotient the exact
+  `cdq/and 7/add/sar 3` sequence and `n - q*8` remainder fall out.
+- `CopyPair00012c2b0` (16 bytes): two dword copies `p[2]=p[0]; p[3]=p[1]`.
+- `MemCopy0001514a0` (33 bytes): the `rep movsd/movsb` intrinsic. The
+  reference loads the destination into `eax` and keeps it there, which is
+  the intrinsic's *return value*; declaring `return memcpy(dst,src,len)`
+  reproduced the `mov eax,dst; mov edi,eax` and the `edx` length register
+  that a plain discard form did not. The first parameter is unused.
+- `MemSet0001514d0` (49 bytes): `return memset(dst,value,len)` with the value
+  as the fourth-position fill argument and a dummy first parameter; the
+  returned destination in `eax` matches the intrinsic.
+- `ReadBE000151640` (40 bytes): big-endian dword reader. The natural
+  `((p[0]<<8)+p[1])<<8+...` form is algebraically reassociated by MSVC 4.2,
+  which loads `p[1]` before `p[0]`. Routing the bytes through a
+  `volatile unsigned char *` view pins the load order and reproduces the
+  `xor edx,edx; mov dl,[p]; shl edx,8; ...` accumulator exactly. The
+  add-then-shift statement order (rather than shift-then-add) is also
+  required.
+
+Negative results preserved in the probe file but not claimed:
+
+- `PairFetch000116b80` (39 bytes): the reference keeps the table pointer in
+  `ecx` and the output pointer in `edx`; every formulation tried allocates
+  them the other way (`lea edx` before loading the output pointer). This is a
+  pure scratch-register permutation, not a semantic difference.
+- `Shift96_00016a800` (62 bytes): a 96-bit left shift that extracts the two
+  carry bits with `and 0x80000000; shr 0x1f`. MSVC 4.2 folds the `and` away
+  in every natural C form (`(lo & 0x80000000) >> 31`, `(lo >> 31) & 1`), so
+  the exact two-instruction carry form and its `edi`/`esi` allocation remain
+  unreproduced. It needs the original translation-unit context rather than a
+  standalone probe.

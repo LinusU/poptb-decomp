@@ -2126,5 +2126,75 @@
   "reference_size": 45,
   "candidate_rva": "0x4f60",
   "candidate_size": 45
+ },
+ {
+  "symbol": "BitSetStride70000408e30",
+  "reference_rva": "0x8e30",
+  "reference_size": 32,
+  "candidate_rva": "0x4f90",
+  "candidate_size": 32
+ },
+ {
+  "symbol": "BitMask70000c2b40",
+  "reference_rva": "0xc2b40",
+  "reference_size": 32,
+  "candidate_rva": "0x4fb0",
+  "candidate_size": 32
+ },
+ {
+  "symbol": "BitClear70000c2be0",
+  "reference_rva": "0xc2be0",
+  "reference_size": 36,
+  "candidate_rva": "0x4fd0",
+  "candidate_size": 36
+ },
+ {
+  "symbol": "BitOr70000c2c10",
+  "reference_rva": "0xc2c10",
+  "reference_size": 34,
+  "candidate_rva": "0x5000",
+  "candidate_size": 34
+ },
+ {
+  "symbol": "BitSet70000c2c40",
+  "reference_rva": "0xc2c40",
+  "reference_size": 32,
+  "candidate_rva": "0x5030",
+  "candidate_size": 32
+ },
+ {
+  "symbol": "DivMod80000f5e50",
+  "reference_rva": "0xf5e50",
+  "reference_size": 35,
+  "candidate_rva": "0x5050",
+  "candidate_size": 35
+ },
+ {
+  "symbol": "CopyPair00012c2b0",
+  "reference_rva": "0x12c2b0",
+  "reference_size": 16,
+  "candidate_rva": "0x50b0",
+  "candidate_size": 16
+ },
+ {
+  "symbol": "MemCopy0001514a0",
+  "reference_rva": "0x1514a0",
+  "reference_size": 33,
+  "candidate_rva": "0x50c0",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "MemSet0001514d0",
+  "reference_rva": "0x1514d0",
+  "reference_size": 49,
+  "candidate_rva": "0x50f0",
+  "candidate_size": 49
+ },
+ {
+  "symbol": "ReadBE000151640",
+  "reference_rva": "0x151640",
+  "reference_size": 40,
+  "candidate_rva": "0x5130",
+  "candidate_size": 40
  }
 ]
