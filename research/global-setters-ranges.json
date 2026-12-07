@@ -1125,5 +1125,12 @@
   "reference_size": 69,
   "candidate_rva": "0x1fd0",
   "candidate_size": 69
+ },
+ {
+  "symbol": "ReadStrided00041cdc0",
+  "reference_rva": "0x1cdc0",
+  "reference_size": 36,
+  "candidate_rva": "0x2050",
+  "candidate_size": 36
  }
 ]

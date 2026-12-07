@@ -87,6 +87,11 @@ scheduling noise more often — but pure store sequences (`ZeroSix000410bd0`,
 - the memset intrinsic works: `memset(dst, 0, constant)` with
   `/I local/MSVC420/include` generates exactly `push edi; xor eax,eax;
   mov edi,imm; mov ecx,count; rep stosd` — multiple memzero routines match
+- the stride-multiply idiom: MSVC strength-reduces `idx * CONSTANT` with a
+  deterministic lea chain per constant — `idx * 3173` reproduces exactly
+  `5x, 11x, 99x, 793x` chain form. Struct-array indexing decodes directly to
+  a constant multiply once the chain is measured (e.g. the `0x89d1c8` object
+  array has stride 3173, the `0x683b92` array stride 45, `0x5a219c` stride 30)
 - IMPORTANT: ranges.json candidate addresses go stale whenever probes are
   edited — always regenerate candidate_rva from the final lk.map before
   comparing (a stale-address diff can look like a total mismatch even when

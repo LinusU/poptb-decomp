@@ -1048,3 +1048,26 @@ void StoreMembers00040cc30(long p, short a, short b, char c)
     *(WORD *)((BYTE *)p + 0x76) = b;
     *(BYTE *)((BYTE *)p + 0x71) = c;
 }
+
+void ReadStrided00041cdc0(void)
+{
+    long idx = (long)(char)BV(0x89c6f0 - 0x58f150);
+    LV(0x5fe42c - 0x58f150) = (long)(short)*(WORD *)(dta_58f150 + (0x89d1fa - 0x58f150) + idx * 3173);
+}
+
+long TestStrided00041b4c0(char idx)
+{
+    BYTE *arr = dta_58f150 + (0x89d1c8 - 0x58f150) + (long)idx * 3173;
+    return *(LONG *)(arr + 0x925) + *(LONG *)(arr + 0x929) < 0x50;
+}
+
+long ReadNested000432210(char idx)
+{
+    long v = (long)(char)*(BYTE *)(dta_58f150 + (0x683bb2 - 0x58f150) + (long)idx * 45);
+    return (long)(short)*(WORD *)(dta_58f150 + (0x59cb0d - 0x58f150) + v * 28);
+}
+
+long zztrail00000000(void)
+{
+    return 0xdead;
+}
