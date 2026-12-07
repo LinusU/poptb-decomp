@@ -29,6 +29,8 @@ The residual mismatch is a pure register-permutation: the reference keeps the wr
 - `out++; out[-1] = ...` versus `*++out = ...`: identical output.
 - `while` loops in place of the `for` loops: identical output; MSVC canonicalizes the loop form.
 
+Additional negative results: compiling the byte-exact [fade-ramp generator](palette-lighting-init.md) — the function's true binary predecessor — immediately before the probe in one translation unit leaves the allocation unchanged (still 17/39, prefix 6). The register permutation is structural, not context-dependent. Notably the generator itself remains 110/110 in the same combined unit, so its exactness is robust to following functions.
+
 ## Interpretation and next step
 
 The function sits immediately before the terrain update module (`0x000bdd40` onward) in binary order and shares its shading math with the quad renderers, so it is a plausible member of the same original translation unit or a neighboring one. The register permutation is the same MSVC 4.2 allocation wall documented for the terrain routines; the most promising direction is reconstructing it together with the preceding palette-initialization routine ending at `0x000bdcac` as real translation-unit context.
