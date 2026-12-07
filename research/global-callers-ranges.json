@@ -110,5 +110,68 @@
   "reference_size": 34,
   "candidate_rva": "0x30d0",
   "candidate_size": 34
+ },
+ {
+  "symbol": "WrapAndFlags0004b26b0",
+  "reference_rva": "0xb26b0",
+  "reference_size": 13,
+  "candidate_rva": "0x3100",
+  "candidate_size": 13
+ },
+ {
+  "symbol": "WrapConst0004c3600",
+  "reference_rva": "0xc3600",
+  "reference_size": 11,
+  "candidate_rva": "0x3110",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "WrapConst0004ff550",
+  "reference_rva": "0xff550",
+  "reference_size": 11,
+  "candidate_rva": "0x3120",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "WrapBool0004ff430",
+  "reference_rva": "0xff430",
+  "reference_size": 18,
+  "candidate_rva": "0x3130",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "WrapFwd000502080",
+  "reference_rva": "0x102080",
+  "reference_size": 14,
+  "candidate_rva": "0x3150",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "WrapFwd30005168c0",
+  "reference_rva": "0x1168c0",
+  "reference_size": 24,
+  "candidate_rva": "0x31e0",
+  "candidate_size": 24
+ },
+ {
+  "symbol": "WrapFwd30005169e0",
+  "reference_rva": "0x1169e0",
+  "reference_size": 24,
+  "candidate_rva": "0x3200",
+  "candidate_size": 24
+ },
+ {
+  "symbol": "WrapFwd3000526280",
+  "reference_rva": "0x126280",
+  "reference_size": 24,
+  "candidate_rva": "0x3220",
+  "candidate_size": 24
+ },
+ {
+  "symbol": "WrapFwd000526650",
+  "reference_rva": "0x126650",
+  "reference_size": 14,
+  "candidate_rva": "0x3240",
+  "candidate_size": 14
  }
 ]
