@@ -651,5 +651,23 @@
   "acceptance": "Record the 59-byte reference range, cdecl object/value arguments, type byte at +0x2b, flag byte at +0xb2, signed byte at +0x2f, three outcomes, adjacent setter and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The type-five field predicate is reconstructed in src/reconstructed/type_five_field_matches.c. The linked MSVC 4.2 candidate matches all 59 reference bytes at [0x000de7b0,0x000de7eb) with zero unmatched bytes; see research/type-five-field-match-byteexact-report.json and research/type-five-field-match.md. The +0x2b/+0xb2/+0x2f fields, three outcomes, shared zero return and adjacent setter are recorded, with 37 direct callers found. Historical names and the complete object layout remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F2220",
+  "title": "Reconstruct the object byte setter",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f2220",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2220 through 0x000f225b",
+   "src/reconstructed/object_bytes.c",
+   "entry, ABI, field offsets, union temporary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 59-byte reference range, cdecl object/byte/byte/long/long arguments, word at +0x5ae, bytes at +0x5bb/+0x5bc, union temporary and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The object byte setter is reconstructed in src/reconstructed/object_bytes.c. The linked MSVC 4.2 candidate matches all 59 reference bytes at [0x000f2220,0x000f225b) with zero unmatched bytes; see research/object-byte-setter-byteexact-report.json and research/object-byte-setter.md. The +0x5ae word, +0x5bb/+0x5bc bytes, union temporary and reload are recorded, with one direct caller found. Historical names and the complete object layout remain unclaimed.",
+  "status": "byteexact"
  }
 ]

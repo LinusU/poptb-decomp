@@ -24,6 +24,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/type_five_field_matches.c` reconstructs the 59-byte predicate at PC RVA `0x000de7b0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000de7b0,0x000de7eb)`; evidence is in `research/type-five-field-match.md`. The `+0x2b`, `+0xb2`, and signed `+0x2f` fields and three outcomes are recorded without claiming the complete object layout or historical split.
 
+`reconstructed/object_bytes.c` reconstructs the 59-byte setter at PC RVA `0x000f2220`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f2220,0x000f225b)`; evidence is in `research/object-byte-setter.md`. The `+0x5ae` word, `+0x5bb`/`+0x5bc` bytes, and union temporary are recorded without claiming the complete object layout or historical split.
+
 `reconstructed/terrain_height.c` contains the semantic reconstruction of `SampleTerrainHeight` at PC RVA `0x0004e940`. It is deliberately not presented as a matching implementation: the pinned compiler probe is still 145/168 normalized instruction positions. Its evidence and reproducible compiler invocation are in `research/sample-terrain-height.md`.
 
 `reconstructed/terrain_object_area.c` contains the two-scan-loop reconstruction of `UpdateTerrainObjectArea` at PC RVA `0x000bdd40`, including the final terrain-flush call. Its isolated probe is 184 instructions versus 186 reference instructions; the linked raw comparison and unresolved spans are in `research/update-terrain-object-area.md`. Neither file counts as final implementation coverage.
