@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "938bcefe42c7c02a267d92259a6a0069bdf67030b63f730e2a115697d207af85",
+  "matched_bytes": 15,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ScanTerrainCells_4e850",
+      "status": "exact",
+      "reference_rva": "0x4e850",
+      "reference_bytes": 15,
+      "candidate_rva": "0x1a70",
+      "candidate_bytes": 15,
+      "matched_bytes": 15,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
