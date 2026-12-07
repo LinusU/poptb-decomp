@@ -57,3 +57,42 @@ call cleanup — the same family idiom as the area-scan routines. Notable refere
 
 The scan-frame packing needs the same union-structure iteration as the documented area-scan wall;
 the linear sections should link byte-exact once the scan loops match.
+
+## Scan-loop breakthrough (probe now 89/136, count exact)
+
+The scan loops match structurally with this source form:
+
+```
+union CellBytes v[2];     // adjacent words in one 4-byte frame unit — array, not two locals
+rows = 0x81;
+v[1].w = 0;               // v[1] = constant row start (0x80, 0x80)
+v[1].b.x += 0x80;
+v[1].b.y += 0x80;
+v[0].w = v[1].w;          // v[0] = iterated cell
+do {
+    cols = 0x81;
+    do {
+        UpdateTerrainBrightness(v[0].w);
+        cols--;              // AFTER the call in source order — this is decisive
+        v[0].b.x += 2;
+    } while (cols != 0);
+    rows--;
+    v[0].b.y += 2;
+    v[0].b.x = v[1].b.x;
+} while (rows != 0);
+```
+
+Key discoveries:
+
+- **`Update(...); cols--; v[0].b.x += 2` is the original inner-loop source order**. With the decrement
+  before the call, MSVC emits `dec; load; push`; with it after the call, the reference's
+  `load; dec; push; call` order appears. Verified in isolation across six formulation variants.
+- The scan state is a **two-element union array** (adjacent words), which is what makes MSVC's
+  push of the word argument read a full dword spanning both elements (`mov eax, [cell]; push eax`).
+- The scan union **shares frame bytes with `out`**: reference `lea` evidence places `out` at the same
+  frame dwords as `v[1]`. Experiments show MSVC 4.2 shares slots for *sibling* disjoint scopes but not
+  nested ones, and packs 4-aligned variables high / smaller-aligned variables low. The exact packing
+  (scan union at frame+2) is not yet reproduced — probe slots sit 2 bytes low.
+- Residual diffs are pure scheduling noise: the row-end `test esi, esi` insertion between the
+  `pos.x` load and the `cell.x` store, and the `eax`/`esi` initialization order swap. These are the
+  documented allocation-noise wall type that typically resolves in real translation-unit context.

@@ -42,11 +42,6 @@ void InitTerrain(void)
     BYTE *q;
     LONG neg;
     SHORT z;
-    union CellBytes scan;
-    union CellBytes rowstart;
-    LONG rows;
-    LONG cols;
-    int inc;
 
     terrain_mode_5d45a8 = 3;
     ResourceInit(0);
@@ -94,37 +89,41 @@ void InitTerrain(void)
     }
     LoadTerrainLighting_4bda70();
     if (terrain_mode_5d45a8 == 3) {
-        inc = 0x80;
+        union CellBytes v[2];
+        LONG rows;
+        LONG cols;
+
         rows = 0x81;
-        scan.w = 0;
-        inc = 0x2;
+        v[1].w = 0;
+        v[1].b.x += 0x80;
+        v[1].b.y += 0x80;
+        v[0].w = v[1].w;
         do {
-            scan.b.x += 0x80;
-            scan.b.y += 0x80;
-            rowstart.w = scan.w;
             cols = 0x81;
             do {
-                UpdateTerrainBrightness(rowstart.w);
-                rowstart.b.x += 2;
+                UpdateTerrainBrightness(v[0].w);
                 cols--;
+                v[0].b.x += 2;
             } while (cols != 0);
             rows--;
-            scan.b.y += 2;
+            v[0].b.x = v[1].b.x;
+            v[0].b.y += 2;
         } while (rows != 0);
         rows = 0x81;
-        scan.w = 0;
+        v[1].w = 0;
+        v[1].b.x += 0x80;
+        v[1].b.y += 0x80;
+        v[0].w = v[1].w;
         do {
-            scan.b.x += 0x80;
-            scan.b.y += 0x80;
-            rowstart.w = scan.w;
             cols = 0x81;
             do {
-                UpdateTerrainObject(rowstart.w);
-                rowstart.b.x += 2;
+                UpdateTerrainObject(v[0].w);
                 cols--;
+                v[0].b.x += 2;
             } while (cols != 0);
             rows--;
-            scan.b.y += 2;
+            v[0].b.x = v[1].b.x;
+            v[0].b.y += 2;
         } while (rows != 0);
         fn_4206d0();
     }
