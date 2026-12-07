@@ -149,3 +149,14 @@ measure the size at the first `ret` when the scan shows one mid-sequence,
 and record the size explicitly in ranges.json. The zero-extended word read
 idiom (`xor eax,eax; mov ax,[mem]; and eax,k`) is `(unsigned short)x & k`
 with int promotion — MSVC emits the manual zeroing rather than movzx here.
+
+## Width-mixed zero-init sequences
+
+Multi-store zero-init sequences reveal member widths through the operand-size
+prefix: `66 a3` (word store) vs `a3` (dword store). Getting widths wrong
+does not just change prefix bytes — MSVC reorders the stores because the
+scheduling is width-sensitive. The variable-zero idiom (`long z = 0;` then
+assignments) forces the xor-then-reuse pattern; `(short)z` for word members.
+The pixel-format descriptor initializers at 0x529650-0x52a8a0 are RGB
+mask/shift/bpp records (e.g. 0xff0000/0xff00/0xff shift 24bpp,
+0x7c00/0x3e0/0x1f shift 16bpp — 15/16/24/32-bit pixel format descriptions).

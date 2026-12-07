@@ -1614,6 +1614,74 @@ void IndexedWords000527a30(long base, long out, long idx)
     *(LONG *)((BYTE *)out + 4) = (long)(unsigned short)*(WORD *)(p - 0xfa);
 }
 
+
+void ZeroTwelve000527c00(void)
+{
+    long z = 0;
+    *(WORD *)(dtb_d05000 + (0xd05b2e - 0xd05000)) = (short)z;
+    LV2(0xd05b28 - 0xd05000) = z;
+    *(WORD *)(dtb_d05000 + (0xd05b2c - 0xd05000)) = (short)z;
+    LV2(0xd05b30 - 0xd05000) = z;
+    *(WORD *)(dtb_d05000 + (0xd05b36 - 0xd05000)) = (short)z;
+    LV2(0xd05b38 - 0xd05000) = z;
+    *(WORD *)(dtb_d05000 + (0xd05b34 - 0xd05000)) = (short)z;
+    LV2(0xd05b40 - 0xd05000) = z;
+    *(WORD *)(dtb_d05000 + (0xd05b3e - 0xd05000)) = (short)z;
+    *(WORD *)(dtb_d05000 + (0xd05b3c - 0xd05000)) = (short)z;
+    *(WORD *)(dtb_d05000 + (0xd05b46 - 0xd05000)) = (short)z;
+    *(WORD *)(dtb_d05000 + (0xd05b44 - 0xd05000)) = (short)z;
+}
+
+void PixelFmt000529650(void)
+{
+    LV2(0xd05b98 - 0xd05000) = 0x7c00;
+    LV2(0xd05b9c - 0xd05000) = 0x3e0;
+    LV2(0xd05ba0 - 0xd05000) = 0x1f;
+    LV2(0xd05ba8 - 0xd05000) = 0x10;
+    LV2(0xd05ba4 - 0xd05000) = 0;
+    LV2(0xd05bac - 0xd05000) = 0;
+}
+
+void PixelFmt0005296a0(void)
+{
+    LV2(0xd05b50 - 0xd05000) = 0xff0000;
+    LV2(0xd05b54 - 0xd05000) = 0xff00;
+    LV2(0xd05b58 - 0xd05000) = 0xff;
+    LV2(0xd05b60 - 0xd05000) = 0x18;
+    LV2(0xd05b5c - 0xd05000) = 0;
+    LV2(0xd05b64 - 0xd05000) = 0;
+}
+
+void PixelFmt0005296f0(void)
+{
+    LV2(0xd05b68 - 0xd05000) = 0xff0000;
+    LV2(0xd05b6c - 0xd05000) = 0xff00;
+    LV2(0xd05b70 - 0xd05000) = 0xff;
+    LV2(0xd05b74 - 0xd05000) = 0xff000000;
+    LV2(0xd05b78 - 0xd05000) = 0x20;
+    LV2(0xd05b7c - 0xd05000) = 0;
+}
+
+void PixelFmt00052a850(void)
+{
+    LV2(0xd05c18 - 0xd05000) = 0x1f;
+    LV2(0xd05c1c - 0xd05000) = 0x3e0;
+    LV2(0xd05c20 - 0xd05000) = 0x7c00;
+    LV2(0xd05c28 - 0xd05000) = 0x10;
+    LV2(0xd05c24 - 0xd05000) = 0;
+    LV2(0xd05c2c - 0xd05000) = 0;
+}
+
+void PixelFmt00052a8a0(void)
+{
+    LV2(0xd05c00 - 0xd05000) = 0xff;
+    LV2(0xd05c04 - 0xd05000) = 0xff00;
+    LV2(0xd05c08 - 0xd05000) = 0xff0000;
+    LV2(0xd05c10 - 0xd05000) = 0x18;
+    LV2(0xd05c0c - 0xd05000) = 0;
+    LV2(0xd05c14 - 0xd05000) = 0;
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;

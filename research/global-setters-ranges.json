@@ -1650,5 +1650,47 @@
   "reference_size": 12,
   "candidate_rva": "0x2bd0",
   "candidate_size": 12
+ },
+ {
+  "symbol": "ZeroTwelve000527c00",
+  "reference_rva": "0x127c00",
+  "reference_size": 71,
+  "candidate_rva": "0x2cc0",
+  "candidate_size": 71
+ },
+ {
+  "symbol": "PixelFmt000529650",
+  "reference_rva": "0x129650",
+  "reference_size": 53,
+  "candidate_rva": "0x2d10",
+  "candidate_size": 53
+ },
+ {
+  "symbol": "PixelFmt0005296a0",
+  "reference_rva": "0x1296a0",
+  "reference_size": 53,
+  "candidate_rva": "0x2d50",
+  "candidate_size": 53
+ },
+ {
+  "symbol": "PixelFmt0005296f0",
+  "reference_rva": "0x1296f0",
+  "reference_size": 61,
+  "candidate_rva": "0x2d90",
+  "candidate_size": 61
+ },
+ {
+  "symbol": "PixelFmt00052a850",
+  "reference_rva": "0x12a850",
+  "reference_size": 53,
+  "candidate_rva": "0x2dd0",
+  "candidate_size": 53
+ },
+ {
+  "symbol": "PixelFmt00052a8a0",
+  "reference_rva": "0x12a8a0",
+  "reference_size": 53,
+  "candidate_rva": "0x2e10",
+  "candidate_size": 53
  }
 ]
