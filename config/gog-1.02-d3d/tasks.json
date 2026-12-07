@@ -249,8 +249,8 @@
    "entry, range, ABI and raw comparison evidence"
   ],
   "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-  "result": "The 188-byte routine is characterized in research/update-terrain-object.md; the MSVC 4.2 probe reproduces the exact 56-instruction count, 8-byte frame layout, stack offsets and operation stream, but the reference allocates the y/object/offset chain in ecx (never touching edx) while every isolated and synthetic-context probe variant allocates it in edx. 420+ randomized predecessor contexts, 360 declaration permutations and extraction/type/form variants all plateau at the same systematic allocation divergence; comparison pending.",
-  "blocker": "Register allocation mismatch: the reference keeps the y/object-index/offset chain in ecx and never uses edx, but isolated and synthetic-context MSVC 4.2 probes all allocate edx; needs the real translation-unit context (likely the callees at RVA 0x000bee20/0x000bf1b0) or a source construct that changes scratch preference."
+  "result": "The 188-byte diagnostic candidate compare is exact (188/188 raw bytes); see research/update-terrain-object-byteexact-report.json. The reconstruction uses union pass-by-value callees and the corrected occupancy semantics (halved y live across the renderer calls); the offset-term order is translation-unit-context-sensitive, reproduced here with synthetic predecessors. Implementation coverage remains open because the diagnostic uses artificial filler, empty renderer stubs and diagnostic data placement.",
+  "blocker": "Exact bytes depend on synthetic predecessor functions, empty renderer stubs and diagnostic data placement; final coverage needs the real translation unit (area-scan routine 0x000bdd40 and quad renderers) reconstructed."
  },
  {
   "id": "FUNC-000BEE20",

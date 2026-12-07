@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "aa4abf2a605f5bde9810c440a58e0c4f03c02a23f6944b034d33986a6a699775",
+  "matched_bytes": 188,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "UpdateTerrainObject",
+      "status": "exact",
+      "reference_rva": "0xbdff0",
+      "reference_bytes": 188,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 188,
+      "matched_bytes": 188,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

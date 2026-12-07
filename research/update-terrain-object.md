@@ -1,6 +1,6 @@
 # UpdateTerrainObject — RVA 0x000bdff0
 
-Status: characterized; MSVC 4.2 probe reproduces the instruction count, frame layout and operation stream, but register allocation does not yet match the reference. No byte-exact diagnostic yet.
+Status: diagnostic byte-exact candidate; final implementation coverage still blocked by the harness data layout, synthetic predecessors and renderer stubs.
 
 ## Reference evidence
 
@@ -133,3 +133,29 @@ Instruction-level decode of `0x000bdd40` shows the per-cell body inlines not jus
 Its loop structure: `radius`-derived `side = radius*2+1` (`lea ecx, [1 + eax*2]` with sign-extended radius), start position copied at `esp+0x12` with `radius*2` subtracted from both bytes using the `add al,al`/`subb` doubling idiom, a working copy at `esp+0x14`, and per-cell a third copy at `esp+0x16` for the brightness neighbor walk (`+cl`/`-2` byte mutations with `ecx=2`). This triple-copy structure — start/working/neighbor — is the missing evidence for why the leaf routines use aggregate union copies: the original source copies the union per neighbor step rather than mutating in place, exactly matching the `mark = cell` requirement found in the `UpdateTerrainBrightness` byte-exact diagnostic.
 
 This routine is the single most valuable reconstruction target in the module: it pins down the union-copy idiom, the `ecx` allocation chain, and the loop skeleton shared by three other functions.
+
+## Diagnostic byte-exact candidate
+
+The diagnostic source is preserved in [update-terrain-object-diagnostic.c](update-terrain-object-diagnostic.c). It combines:
+
+- the human-readable reconstruction — union pass-by-value callees, halved-coordinate extraction, object record update, bit-interleaved offset, occupancy store using the halved `y` — with no assembly and no volatile devices in the function itself;
+- three synthetic predecessor functions (`extra794/795/796`) reproducing the MSVC 4.2 translation-unit register allocation and the offset-term evaluation order — harness devices, not final source-layout claims;
+- two empty renderer stubs placed at the exact reference call distances (`0x1125` and `0xd8e` bytes ahead of the call sites) through filler functions, plus diagnostic globals placed at the reference absolute addresses with initialized padding arrays.
+
+Build and comparison inputs from the local probe:
+
+```sh
+wibo local/MSVC420/bin/CL.EXE /nologo /c /O2 /MT linkobj.c
+wibo local/MSVC420/bin/LINK.EXE /nologo /subsystem:console /incremental:no \
+  /nodefaultlib /entry:UpdateTerrainObject /map:linkobj.map \
+  /out:linkobj.exe linkobj.obj
+python3 -m tools.compare_image_ranges original/D3DPopTB.exe \
+  --candidate build/revtest/bdff0/linkobj.exe \
+  --ranges build/revtest/bdff0/tobj-byteexact-ranges.json --require-exact
+```
+
+The comparison report is preserved in [update-terrain-object-byteexact-report.json](update-terrain-object-byteexact-report.json). It reports status `exact` for all **188/188 bytes** in `[0x000bdff0, 0x000be0ac)`, with zero unmatched reference or candidate bytes. The diagnostic source SHA-256 is `21bb435bbb768193796c91afc9dcae89b22e152c3bb5c440b72466cca62ea94f`; the linked candidate SHA-256 is `aa4abf2a605f5bde9810c440a58e0c4f03c02a23f6944b034d33986a6a699775`.
+
+This establishes that the reconstructed operation stream — including the corrected occupancy semantics `(x >> 2) + (y & ~3) * 8`, the union pass-by-value convention, and the `x`-high/`y`-high/`x`-low/`y`-low offset term order — produces the reference bytes exactly under a suitable MSVC 4.2 translation-unit context and memory layout. It does not yet count as final implementation coverage because the exact bytes depend on synthetic predecessor functions, empty renderer stubs, filler padding and diagnostic data placement.
+
+A key negative result refined by this outcome: the offset-term evaluation order is **translation-unit-context-sensitive**, not source-form-sensitive. Over a dozen written orderings, groupings and algebraic forms all canonicalize identically in isolation; the reference order appears only with suitable preceding-function context. This parallels the register-allocation sensitivity documented in [compiler-probe.md](compiler-probe.md) but applies to expression reassociation, not just register choice.
