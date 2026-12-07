@@ -206,3 +206,13 @@ an immediate end address with backward `jb` at the tail. Key formulation:
 `do { *p = (char)i; p += stride; i++; } while ((unsigned long)p < (unsigned long)END);`
 with both bounds as compile-time constant expressions. While-loop form produces
 a different structure (preloaded end register, upfront test) and does not match.
+
+## Loop idioms (first byte-exact loops)
+
+- Linked-list walk: `while (p) { member &= mask; p = *(LONG*)((BYTE*)p + off); }`
+  reproduces test/je-forward + jne-backward exactly (0x4f27a0).
+- Byte scan with early exit: `while (i < n) { if (byte == c) { byte = 0; break; } i++; }`
+  reproduces the compare/je-forward-to-store + count-check backward-jl structure
+  (0x4f4ff0). Post-loop `if (i < n)` formulation does NOT match — the original
+  sinks the store into the loop body with break.
+- Countdown do-while with `i--` / `while (i >= 0)` emits dec/jns (0x410b80).
