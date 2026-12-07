@@ -1,8 +1,8 @@
 /*
  * Semantic reconstruction of UpdateTerrainObjectArea (PC RVA 0x000bdd40).
  *
- * NOT a certified implementation match. The isolated MSVC 4.2 probe has 184
- * instructions versus 186 in the reference and matches 90 normalized positions
+ * NOT a certified implementation match. The isolated MSVC 4.2 probe has 186
+ * instructions versus 186 in the reference and matches 101 normalized positions
  * with a 30-instruction prefix. See research/update-terrain-object-area.md.
  *
  * ScanFrame records the observed two-byte stack slots. Keeping the four unions
@@ -74,7 +74,7 @@ void UpdateTerrainObjectArea(unsigned short center, short radius)
     int rows;
     int cols;
     int x;
-    int y;
+    unsigned char y;
     int object;
     long offset;
     unsigned char width;

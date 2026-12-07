@@ -79,6 +79,14 @@ Additional negative results from this pass:
 - An early-copy brightness variant reached 100 positions, but compiled the east difference as a 16-bit subtraction. That is not equivalent to the reference's 32-bit subtraction and was rejected.
 - `/Ox` reached 186 instructions but appended two non-reference padding instructions after `ret`; `/O1`, `/Ob0`, `/Ol-`, `/G5`, `/Oa`, and `/Ow` were worse.
 
+## Halved-y width follow-up
+
+A 36-case coordinate-type survey found that declaring the halved `y` coordinate as `unsigned char` is semantically valid (the packed byte is shifted right once, so its range is 0–127) and reaches **186/186 instructions with 101/186 normalized positions**. The checked-in source now uses that type and independently reproduces the result. The object-table pointer is loaded separately, as in the reference; the remaining chain difference is `edx` versus `eax` for the computed index.
+
+The rebuilt linked diagnostic is [update-terrain-object-area-ybyte-report.json](update-terrain-object-area-ybyte-report.json). It covers the same 424-byte reference interval and the complete 683-byte candidate function: **280 matched, 144 unmatched reference, and 403 unmatched candidate bytes**, exit 2. Candidate SHA-256: `4d55d3dbf67700b0886c774f9ece50ba8ca005aa391b575792efa24028fe9f81`. Source SHA-256: `c01e115dc40e1c299459ff1a0d62a12fabdac659cfb6ccb4324137f594195a86`.
+
+Further negative results: 120 brightness declaration permutations with the byte-wide `y`, eight equivalent `y` extraction forms, eight table-index expression forms, `register` qualifiers, pointer qualifiers, integer/pointer/double-pointer/array-pointer table declarations, and 24 offset-term permutations did not exceed 101 positions. A double-pointer table declaration reached 108 positions but added an invalid second dereference, so it was rejected. The 100-position 16-bit brightness near-miss remains rejected.
+
 ## Next steps
 
 - Iterate on loop-structure details: the reference inner loops are `do/while`-shaped with the `cols` test inside, the row counter memory-resident in the brightness scan but register-resident (`edi`) in the object scan.
