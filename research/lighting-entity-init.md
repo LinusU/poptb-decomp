@@ -13,7 +13,7 @@ offsets < 0x100 get 0x140, offsets > 0x2d4 get 0x400, the middle gets a ramp
 value starting at 0xd3d decreasing by 3 per step. Sets flags bit 0x8.
 Teardown frees the five tables and clears bit 0x8.
 
-Probe state (build/revtest/bd820/lv.c): 63/67 positional matches, exact count.
+Probe state (research/lighting-resources-probe.c): 63/67 positional matches, exact count.
 The loop must be written as a for with combined increment clause
 `for (v = 0xd3d; off >= 0; off -= 2, v -= 3)`; declaration order
 `int off; short v;` reproduces the reference dx=v/ecx=off allocation.
@@ -37,3 +37,18 @@ orders p,n,m,q / p,m,q,n / p,m,n,q / m,q,p,n / m,p,q,n all reproduce the
 reference exactly -- the pointer-or-counter-first declaration order controls
 MSVC's per-loop register assignment. This is the second confirmation after
 TerrainSetup that declaration order is the lever for permutation walls.
+
+## Negative results added this session
+
+- Compiling entity+lighting probes together in binary order in one TU does NOT
+  shift either allocation (entity 40/47 unchanged).
+- Lighting movsx tail: insensitive to dummy locals, comma order, and all
+  tested decrement formulations. Hypothesis: a promotion artifact of the
+  original surrounding TU context.
+
+## Linking plan (next)
+
+Both probes are shape-exact or near-exact and share the object-cluster data
+layout with the bd820 harness. The cluster harness should be extended with
+entity tables (9bcd90/9bcfd0/9bcfd4 interleaved before 9bcda4) and the
+lighting tables (5d45b0/b8 in the flags cluster gap, c8/cc/d0 after c4).
