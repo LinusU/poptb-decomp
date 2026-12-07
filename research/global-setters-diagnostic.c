@@ -635,3 +635,130 @@ long TestByteD0004ff080(void)
 {
     return (BYTE)(BV(0x89c6e7 - 0x58f150) - 0xd) < 1;
 }
+
+extern BYTE dtb_d05000[];
+
+#define LV2(ofs) (*(LONG *)(dtb_d05000 + (ofs)))
+#define BV2(ofs) (dtb_d05000[ofs])
+
+long ConstGetter0005276f0(void)
+{
+    return 0x62a39;
+}
+
+void ZeroQuad000527ba0(void)
+{
+    LV2(0xd05b04 - 0xd05000) = 0;
+    LV2(0xd05b00 - 0xd05000) = 0;
+    LV2(0xd05afc - 0xd05000) = 0;
+    LV2(0xd05af8 - 0xd05000) = 0;
+}
+
+void ZeroQuad000527bd0(void)
+{
+    LV2(0xd05aec - 0xd05000) = 0;
+    LV2(0xd05ae8 - 0xd05000) = 0;
+    LV2(0xd05ae4 - 0xd05000) = 0;
+    LV2(0xd05ae0 - 0xd05000) = 0;
+}
+
+void StoreAddr000527c60(void)
+{
+    LV2(0xd05b10 - 0xd05000) = (long)(dta_58f150 + (0x5919b0 - 0x58f150));
+}
+
+void StoreAddr000527c80(void)
+{
+    LV2(0xd05b18 - 0xd05000) = (long)(dta_58f150 + (0x5919f0 - 0x58f150));
+}
+
+void StoreAddr000527ca0(void)
+{
+    LV2(0xd05b1c - 0xd05000) = (long)(dta_58f150 + (0x591a30 - 0x58f150));
+}
+
+void StoreAddr000527cc0(void)
+{
+    LV2(0xd05b20 - 0xd05000) = (long)(dta_58f150 + (0x591a70 - 0x58f150));
+}
+
+long Get00052a6e0(void)
+{
+    return LV(0x5e0a64 - 0x58f150);
+}
+
+void Set00052a6f0(long v)
+{
+    LV(0x5e0a64 - 0x58f150) = v;
+}
+
+long Get00052a700(void)
+{
+    return LV(0x5e0a68 - 0x58f150);
+}
+
+long Get00052a780(void)
+{
+    return LV(0x5e0a60 - 0x58f150);
+}
+
+void Set00052a790(long v)
+{
+    LV(0x5e0a60 - 0x58f150) = v;
+}
+
+long StoreWordRet00052a7a0(short w)
+{
+    *(WORD *)(dta_58f150 + (0x5e0a70 - 0x58f150)) = w;
+    return 0;
+}
+
+long MemberDiff00052c230(long p)
+{
+    return *(LONG *)((BYTE *)p + 8) - *(LONG *)p;
+}
+
+long MemberDiff00052c240(long p)
+{
+    return *(LONG *)((BYTE *)p + 0xc) - *(LONG *)((BYTE *)p + 4);
+}
+
+long GetMember0005470f0(long p)
+{
+    return *(LONG *)((BYTE *)p + 0x5c);
+}
+
+void OrMember680005485d0(long p)
+{
+    *(LONG *)((BYTE *)p + 0x68) |= 0x400;
+}
+
+void OrMember680005485e0(long p)
+{
+    *(LONG *)((BYTE *)p + 0x68) |= 0x1000;
+}
+
+void OrMember680005485f0(long p)
+{
+    *(LONG *)((BYTE *)p + 0x68) |= 0x4000;
+}
+
+void OrMember6800054be90(long p)
+{
+    *(LONG *)((BYTE *)p + 0x68) |= 1;
+}
+
+long GetByteIndexed000526a10(long p)
+{
+    return *(BYTE *)((BYTE *)p + 0xd059d0);
+}
+
+long Get000526d10(void)
+{
+    return LV2(0xd05954 - 0xd05000);
+}
+
+long ConstAddr00052e0e0(void)
+{
+    return (long)(dta_58f150 + (0x591b78 - 0x58f150));
+}
