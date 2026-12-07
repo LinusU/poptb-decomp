@@ -1566,5 +1566,54 @@
   "reference_size": 6,
   "candidate_rva": "0x2a80",
   "candidate_size": 6
+ },
+ {
+  "symbol": "MemberOrByte000515690",
+  "reference_rva": "0x115690",
+  "reference_size": 24,
+  "candidate_rva": "0x2aa0",
+  "candidate_size": 24
+ },
+ {
+  "symbol": "MemberOrByte0005156f0",
+  "reference_rva": "0x1156f0",
+  "reference_size": 24,
+  "candidate_rva": "0x2ac0",
+  "candidate_size": 24
+ },
+ {
+  "symbol": "InitQuad0004ffa60",
+  "reference_rva": "0xffa60",
+  "reference_size": 41,
+  "candidate_rva": "0x2ae0",
+  "candidate_size": 41
+ },
+ {
+  "symbol": "InitQuad0004ffab0",
+  "reference_rva": "0xffab0",
+  "reference_size": 33,
+  "candidate_rva": "0x2b10",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "InitSix000529610",
+  "reference_rva": "0x129610",
+  "reference_size": 43,
+  "candidate_rva": "0x2b40",
+  "candidate_size": 43
+ },
+ {
+  "symbol": "ListInsert00054de40",
+  "reference_rva": "0x14de40",
+  "reference_size": 23,
+  "candidate_rva": "0x2b70",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "MemberTriple0005513b0",
+  "reference_rva": "0x1513b0",
+  "reference_size": 26,
+  "candidate_rva": "0x2b90",
+  "candidate_size": 26
  }
 ]

@@ -1508,6 +1508,60 @@ void ZeroTriple000566f90(long p)
     *(LONG *)((BYTE *)p + 8) = 0;
 }
 
+
+void MemberOrByte000515690(long a, long p)
+{
+    *(LONG *)((BYTE *)p + 0x14) |= 0x80000;
+    *(BYTE *)((BYTE *)p + 0xb1) = BV(0x5aa508 - 0x58f150);
+}
+
+void MemberOrByte0005156f0(long a, long p)
+{
+    *(LONG *)((BYTE *)p + 0x14) |= 0x8000;
+    *(BYTE *)((BYTE *)p + 0xa5) = BV(0x5aa4f8 - 0x58f150);
+}
+
+void InitQuad0004ffa60(void)
+{
+    LV(0xa69090 - 0x58f150) = 0x40;
+    LV(0xa69098 - 0x58f150) = 0x240;
+    LV(0xa69094 - 0x58f150) = 0x30;
+    LV(0xa6909c - 0x58f150) = 0x1b0;
+}
+
+void InitQuad0004ffab0(void)
+{
+    LV(0xa69088 - 0x58f150) = 0x200;
+    LV(0xa6908c - 0x58f150) = 0x180;
+    LV(0xa69080 - 0x58f150) = 0;
+    LV(0xa69084 - 0x58f150) = 0;
+}
+
+void InitSix000529610(void)
+{
+    LV2(0xd05b90 - 0xd05000) = 8;
+    LV2(0xd05b94 - 0xd05000) = 1;
+    LV2(0xd05b80 - 0xd05000) = 0;
+    LV2(0xd05b84 - 0xd05000) = 0;
+    LV2(0xd05b88 - 0xd05000) = 0;
+    LV2(0xd05b8c - 0xd05000) = 0;
+}
+
+void ListInsert00054de40(long a, long b, long c)
+{
+    *(LONG *)c = *(LONG *)b;
+    *(LONG *)((BYTE *)c + 4) = b;
+    *(LONG *)(*(LONG *)b + 4) = c;
+    *(LONG *)b = c;
+}
+
+void MemberTriple0005513b0(long p, long x, long y, long z)
+{
+    *(LONG *)((BYTE *)p + 0x48) = x;
+    *(LONG *)((BYTE *)p + 0x40) = y;
+    *(LONG *)((BYTE *)p + 0x44) = z;
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;
