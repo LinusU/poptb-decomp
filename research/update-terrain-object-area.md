@@ -95,6 +95,7 @@ The 101-position plateau survived another set of structurally different probes:
 - 12 sequential/factored offset-accumulation forms canonicalized to the same instruction stream.
 - 32 height/difference type combinations with byte-wide `y` did not change the result.
 - Real predecessor contexts built from the terrain-lighting loader, palette-fade generator and shade-table update, in all seven non-conflicting combinations, also remained at 101 positions.
+- 108 completed randomized-predecessor objects with byte-wide `y` were rescored after the longer survey stalled; none exceeded 101 positions.
 - Signedness changes that preserved the observed loads (`short center`) were identical; unsigned radius was worse.
 
 One safe alternate formulation is preserved as a negative result: deferring the east-difference subtraction until after the south-height load reaches a longer **43-instruction prefix** and allocates the east difference/divisor to `ebx` like the reference, but scores only 64/185 overall because it changes the neighbor-index schedule and light-expression allocation. It was not promoted.
