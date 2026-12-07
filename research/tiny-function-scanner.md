@@ -340,3 +340,41 @@ TUs, which should decouple the lottery entirely.
 New exact: WrapStore000445c20 (call with two word members, store word
 result, then flag mask — natural encoding) and CopyTriple0004b2200 (zero a
 global, call for a pointer, copy the result triple through the out arg).
+
+## The single-TU harness has hit its scaling wall — next infrastructure task
+
+The probe translation unit now contains ~330 functions, and whole-TU register
+allocation noise has become systemic: adding two new exact probes
+(WrapStore000445c20, CopyTriple0004b2200) regressed three previously-exact
+functions (ByteScan0004f4ff0, ListFind00054de60, MultiCall000416db0), and
+removing the newcomers did NOT restore them — the lottery state does not
+revert. All three regressed functions were proven byte-exact in earlier TU
+states, so their formulations are correct; they are dropped to the noise
+backlog purely because the current TU allocates differently.
+
+The fix for the next session: split probes into per-function translation
+units with incremental object caching. Design:
+
+1. Generate one .c file per probe function, each containing the shared
+   prelude (typedefs, dta_58f150 extern, LV/WV/BV macros, callee externs)
+   plus exactly one probe function.
+2. Compile each probe TU separately; cache the .obj by content hash so
+   proven functions never recompile. Only new or changed probes pay the
+   wine/cl cost (~2-3 s each).
+3. Link all objects into lk.exe as today; placement tuning is unaffected
+   because the linker layout is already symbol-driven.
+4. Each function's codegen becomes independent of every other function —
+   the lottery is eliminated entirely and exactness becomes a stable
+   property of the formulation alone.
+
+Until then, expect batches to be zero-sum or worse once the TU grows; prefer
+small batches and verify net byte gains when regressions appear.
+
+## Session state
+
+268 raw byte-exact (5,194 bytes) + 59 normalized-exact callers (1,360
+bytes), both --require-exact exit 0. Remaining inventory <=100 bytes:
+183 nocall linear, 196 nocall forward-branch, 115 onecall linear, 133
+onecall forward-branch, 87 nocall loop, 34 onecall loop, 165 multi
+forward-branch, 63 multi linear, 33 multi loop. The biggest untapped veins
+are the forward-branch conditional classes and the onecall linear wrappers.
