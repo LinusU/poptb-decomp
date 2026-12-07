@@ -1,0 +1,9 @@
+[
+  {
+   "symbol": "UpdateObjectFlags",
+   "reference_rva": "0x000f1500",
+   "reference_size": 47,
+   "candidate_rva": "0x00001000",
+   "candidate_size": 47
+  }
+ ]

@@ -543,5 +543,23 @@
   "acceptance": "Record the 25-byte reference range, packed unsigned-word field at +0x35, two-store update order, cdecl pointer argument and caller evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The packed-word set/clear update is reconstructed in src/reconstructed/word_flag_update.c. The linked MSVC 4.2 candidate matches all 25 reference bytes at [0x0000cbd0,0x0000cbe9) with zero unmatched bytes; see research/word-flag-update-byteexact-report.json and research/word-flag-update.md. The packed +0x35 word and two-store order are recorded; the direct caller is RVA 0x000ee95d. Historical names and the complete object layout remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F1500",
+  "title": "Reconstruct the ordered object flag update",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f1500",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f1500 through 0x000f152f",
+   "src/reconstructed/object_flag_update.c",
+   "entry, ABI, field offsets, update order and raw comparison evidence"
+  ],
+  "acceptance": "Record the 47-byte reference range, cdecl object/output arguments, dword fields at +0x0c and +0x14, word output, and exact update order. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The ordered object flag update is reconstructed in src/reconstructed/object_flag_update.c. The linked MSVC 4.2 candidate matches all 47 reference bytes at [0x000f1500,0x000f152f) with zero unmatched bytes; see research/object-flag-update-byteexact-report.json and research/object-flag-update.md. The +0x0c/+0x14 dword fields, word output, and five-step update order are recorded, with three direct callers found. Historical names and the complete object layout remain unclaimed.",
+  "status": "byteexact"
  }
 ]
