@@ -301,5 +301,14 @@
   ],
   "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
   "result": "Characterized as two sequential square scan loops (brightness scan inlining UpdateTerrainBrightness, object scan inlining UpdateTerrainObject with per-cell terrain_mode re-test) plus a final call to 0x4206d0. First full probe written: 180 versus 185 reference instructions, positional score 25/180; allocation differs as expected. The object-scan inline copy confirms the corrected object semantics (memory-resident halved y, union pass-by-value) and shows offset term order x-high/x-low/y-high/y-low, differing from the standalone function \u2014 more evidence term order is context-sensitive."
+ },
+ {
+  "id": "FUNC-000BDCB0",
+  "function_rva": "0x000bdcb0",
+  "owner": "Devin",
+  "status": "in-progress",
+  "scope": "131-byte shade-table regeneration pass, 256x256 nested loop with fixed-point 425/1024 scaling.",
+  "acceptance": "compare_image_ranges exact over the function interval",
+  "result": "Characterized; first probe matches exact instruction count (39/39) and operation stream; residual mismatch is a pure ecx/esi register permutation (17/39 positional). Declaration-order permutations ineffective."
  }
 ]
