@@ -222,5 +222,103 @@
   "reference_size": 20,
   "candidate_rva": "0x3330",
   "candidate_size": 20
+ },
+ {
+  "symbol": "WrapAndMask00055c7b0",
+  "reference_rva": "0x15c7b0",
+  "reference_size": 24,
+  "candidate_rva": "0x3350",
+  "candidate_size": 24
+ },
+ {
+  "symbol": "WrapAddr00055d2b0",
+  "reference_rva": "0x15d2b0",
+  "reference_size": 14,
+  "candidate_rva": "0x3370",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "WrapFwd100055d4d0",
+  "reference_rva": "0x15d4d0",
+  "reference_size": 14,
+  "candidate_rva": "0x3380",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "WrapMix00055d5a0",
+  "reference_rva": "0x15d5a0",
+  "reference_size": 18,
+  "candidate_rva": "0x3390",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "WrapConst00055d680",
+  "reference_rva": "0x15d680",
+  "reference_size": 11,
+  "candidate_rva": "0x33b0",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "WrapConst00055d690",
+  "reference_rva": "0x15d690",
+  "reference_size": 11,
+  "candidate_rva": "0x33c0",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "WrapConst00055e370",
+  "reference_rva": "0x15e370",
+  "reference_size": 11,
+  "candidate_rva": "0x33d0",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "WrapAdd800055e880",
+  "reference_rva": "0x15e880",
+  "reference_size": 9,
+  "candidate_rva": "0x33e0",
+  "candidate_size": 9
+ },
+ {
+  "symbol": "WrapAddC00055e890",
+  "reference_rva": "0x15e890",
+  "reference_size": 9,
+  "candidate_rva": "0x33f0",
+  "candidate_size": 9
+ },
+ {
+  "symbol": "WrapPairConst0005617b0",
+  "reference_rva": "0x1617b0",
+  "reference_size": 19,
+  "candidate_rva": "0x3400",
+  "candidate_size": 19
+ },
+ {
+  "symbol": "WrapMix000565000",
+  "reference_rva": "0x165000",
+  "reference_size": 18,
+  "candidate_rva": "0x3420",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "WrapConst000566dd0",
+  "reference_rva": "0x166dd0",
+  "reference_size": 11,
+  "candidate_rva": "0x3450",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "WrapAddrMix000567240",
+  "reference_rva": "0x167240",
+  "reference_size": 24,
+  "candidate_rva": "0x3460",
+  "candidate_size": 24
+ },
+ {
+  "symbol": "WrapAddrMix000567260",
+  "reference_rva": "0x167260",
+  "reference_size": 24,
+  "candidate_rva": "0x3480",
+  "candidate_size": 24
  }
 ]
