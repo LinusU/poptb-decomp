@@ -1268,6 +1268,22 @@ long BytePairRead0005516a0(long p)
     return ((long)(unsigned char)*(BYTE *)p << 8) + (long)(unsigned char)*((BYTE *)p + 1);
 }
 
+
+long MemberByteNe0004f25e0(long p)
+{
+    return (unsigned char)(*(BYTE *)((BYTE *)p + 0x2c) - 0x17) != 0;
+}
+
+long WordNe20004ff4b0(void)
+{
+    return (unsigned short)(*(WORD *)(dta_58f150 + (0x89c6c1 - 0x58f150)) - 2) != 0;
+}
+
+long WordEq20004ff4d0(void)
+{
+    return !(unsigned short)(*(WORD *)(dta_58f150 + (0x89c6c1 - 0x58f150)) - 2);
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;
