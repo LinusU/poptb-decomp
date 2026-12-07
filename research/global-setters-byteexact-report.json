@@ -1,8 +1,8 @@
 {
   "comparison": "raw",
   "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
-  "candidate_sha256": "1fa68dd9c167de3f0cc55ef42a53992459ca32b6012c71bd09e9ddfdd18785e0",
-  "matched_bytes": 2281,
+  "candidate_sha256": "59c8ce69118da6309187a5cc63e9ebfc21b66f96fe9a92ca7b97f16738a3ec6d",
+  "matched_bytes": 2350,
   "unmatched_reference_bytes": 0,
   "unmatched_candidate_bytes": 0,
   "ranges": [
@@ -1922,6 +1922,18 @@
       "candidate_rva": "0x1fa0",
       "candidate_bytes": 35,
       "matched_bytes": 35,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "MemsetTriple00042c1c0",
+      "status": "exact",
+      "reference_rva": "0x2c1c0",
+      "reference_bytes": 69,
+      "candidate_rva": "0x1fd0",
+      "candidate_bytes": 69,
+      "matched_bytes": 69,
       "unmatched_reference_bytes": 0,
       "unmatched_candidate_bytes": 0,
       "unmatched": []

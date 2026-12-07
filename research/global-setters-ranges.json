@@ -1118,5 +1118,12 @@
   "reference_size": 35,
   "candidate_rva": "0x1fa0",
   "candidate_size": 35
+ },
+ {
+  "symbol": "MemsetTriple00042c1c0",
+  "reference_rva": "0x2c1c0",
+  "reference_size": 69,
+  "candidate_rva": "0x1fd0",
+  "candidate_size": 69
  }
 ]

@@ -1028,3 +1028,23 @@ long TestIndexedBit000425110(char bit)
 {
     return *(LONG *)(dta_58f150 + (0x96070e - 0x58f150) + (long)(char)BV(0x89c6f0 - 0x58f150) * 56) & (1 << bit);
 }
+
+void MemsetTriple00042c1c0(void)
+{
+    memset(dta_58f150 + (0x64f4a0 - 0x58f150), 0, 0x1f3d);
+    memset(dta_58f150 + (0x96aaba - 0x58f150), 0, 0x2000);
+    memset(dta_58f150 + (0x96caba - 0x58f150), 0, 0x2000);
+    BV(0x89ce5c - 0x58f150) = 0xc8;
+    BV(0x89ce5e - 0x58f150) = 0xc8;
+    BV(0x89ce5d - 0x58f150) = 0;
+    BV(0x89ce5f - 0x58f150) = 0;
+}
+
+void StoreMembers00040cc30(long p, short a, short b, char c)
+{
+    *(WORD *)((BYTE *)p + 0x74) = a;
+    *(WORD *)((BYTE *)p + 0x72) = 0;
+    *(BYTE *)((BYTE *)p + 0x36) |= 0x10;
+    *(WORD *)((BYTE *)p + 0x76) = b;
+    *(BYTE *)((BYTE *)p + 0x71) = c;
+}
