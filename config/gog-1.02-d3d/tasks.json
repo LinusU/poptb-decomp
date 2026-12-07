@@ -285,5 +285,21 @@
   "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
   "result": "Characterized at instruction level in research/terrain-quad-renderers.md: fixed-point 8x8 terrain-quad software rasterizer using the cell_index idiom, four corner height evaluations (+0x4b, cliff-conditioned +0x4b, clamp 0x3fe), 16.16 fixed-point interpolation, texel/height-table shading with palette lookup. No probe reconstruction yet; comparison pending.",
   "blocker": "No MSVC 4.2 probe reconstruction attempted yet; needed as translation-unit context evidence for the FUNC-000BDFF0 ecx-allocation mismatch."
+ },
+ {
+  "id": "FUNC-000BDD40",
+  "title": "Characterize UpdateTerrainObjectArea and verify any supplied candidate",
+  "state": "ready",
+  "owner": "",
+  "function_rva": "0x000bdd40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bdd40",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "Identified as the area-scan variant of UpdateTerrainObject in research/update-terrain-object.md: nested row/col scan inlining the same bit-interleaved offset, renderer dispatch and occupancy store with the ecx-chain allocation. Highest-value context evidence for the FUNC-000BDFF0 allocation mismatch. No probe yet; comparison pending."
  }
 ]
