@@ -59,3 +59,31 @@ Notable ABI details:
 
 Probe: build/revtest/bd820/resprobe.c (75/75 shape).
 Link diagnostic: build/revtest/bd820/tune.py.
+
+## TerrainSetup (0x000bd950-0x000bda6b) -- probe 70/70 instruction shape match
+
+The object-system initializer is now shape-matched completely: exact count 70/70,
+exact prefix 70/70 after three structural discoveries:
+
+1. The depth-check logic is TWO SEPARATE GUARD IFS, not nested if/else:
+   `if (depth && hi) return; if (!depth && lo) return;` -- this form makes MSVC
+   reuse the `eax = flags & 0x40` value across the control-flow join, reproducing
+   the reference `test eax, eax` artifact exactly. Nested if/else compiles to
+   `test byte mem` folding instead; boolean-equality formulation compiles to
+   sbb/shr bit trickery. This is a significant MSVC 4.2 idiom data point.
+2. The free-list loop register permutation (ecx=pointer/esi=index in reference)
+   is controlled by DECLARATION ORDER: `int i; BYTE *rec;` in that order.
+3. The store/increment scheduling requires the pointer advance in the FOR
+   INCREMENT CLAUSE: `for (i = 0; i < 0x200; i++, rec += 8)` -- writing
+   `rec += 8` at the end of the body produces a different schedule.
+
+Probe: build/revtest/bd820/setupprobe.c.
+
+### Linking state (in progress)
+The bd820 harness was extended to link both TerrainResources and TerrainSetup
+with correct data layout for the additional symbols (mem_5d45b4 in the flags
+cluster gap, display byte 0x895da7 between clusters, object free-list dwords
+9bcfbc/9bcfc0). Code spans converge except a quantization deadlock at the
+trim floor (Open/Read/malloc/free +0x30); data placement converges slowly with
++-1/+-4 alignment-quantization oscillation on the odd-aligned display byte.
+Next step: manual chain-count nudge for the 0x30 span and mod-4 pad scanning.
