@@ -378,3 +378,23 @@ bytes), both --require-exact exit 0. Remaining inventory <=100 bytes:
 onecall forward-branch, 87 nocall loop, 34 onecall loop, 165 multi
 forward-branch, 63 multi linear, 33 multi loop. The biggest untapped veins
 are the forward-branch conditional classes and the onecall linear wrappers.
+
+## Per-probe-TU build implementation started
+
+`build/revtest/setters/splitbuild.py` now splits `sprobe.c` into a shared
+`prelude.h` (typedefs, externs, and all macros collected file-wide — note LV2
+and friends are defined mid-file, not at the top) plus one `.c` file per
+probe function under `ptu/`, compiling incrementally with content-hash
+object caching. First full compile takes minutes; subsequent iterations only
+recompile changed probes. Remaining wiring for next session: link all
+`ptu/*.obj` files instead of `sprobe.obj` in `tune.py` (watch linker
+command-line length — may need a response file), then re-tune placement and
+verify the existing exact set survives the transition. Once verified, retry
+the lottery noise backlog — ByteScan0004f4ff0, ListFind00054de60,
+MultiCall000416db0, CountFlag000462750, WordCount000502060,
+ListWalkCountByte0004f21f0, ScanLen00055b680, ZeroMembers0004d1420,
+MemberTransfer0004e9e50, GlobalTriple000419a60, CountdownCall trio
+(0x4283b0/0x47e2a0/0x47e2d0), SearchGlobal000412930, SearchIdx00040d5e0
+family, WrapStore000445c20, CopyTriple0004b2200 — all of which were byte- or
+near-exact in some TU state and should become stably exact once allocation
+is decoupled.
