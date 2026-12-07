@@ -1,6 +1,10 @@
 # Palette lighting initialization (`0x000bdb50` and caller)
 
-Status: characterized; no probe yet.
+Status: characterized; first probe written, not allocation-matched.
+
+## First probe
+
+The independently written C probe is [palette-fade-probe.c](palette-fade-probe.c). It uses no assembly. Its MSVC 4.2 `/O2 /MT` object has **117 instructions versus the reference 110**. With object relocation operands treated as equivalent, 16 positions match directly with a twelve-instruction prefix covering the guard, the `rep stosd` zeroing setup and the marking-loop entry. This is **not** a byte-equality claim. The count proximity confirms the operation inventory is nearly right; residuals are loop-form and allocation differences to be iterated.
 
 ## The fade-table generator at `0x000bdb50`
 
