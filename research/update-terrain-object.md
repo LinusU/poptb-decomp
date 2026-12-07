@@ -99,6 +99,16 @@ with `y` the halved high byte — exactly matching the same load pattern in the 
 
 So the remaining reconstruction requirement is narrow: make the compiler pass the callee argument by reloading the union memory rather than keeping the value in a scratch register. The probe already passes `cell.w`, but MSVC coalesces the copy into a register in isolation; in the reference compilation the register pressure of the surrounding expressions evidently forced the memory reload instead.
 
+## Probe breakthrough: union pass-by-value
+
+Passing the cell union **by value** to the callees — `TerrainObjectUpdateA(cell, offset)` — reproduces the reference allocation exactly in isolation, with no volatile or synthetic context:
+
+- The packed load lands in `ax`, `x`/`y` extract in the exact reference order (`xor` zeroing up front, `bl`/`cl`), the whole chain allocates to `ecx` with `edx` unused, and `y` spills to the frame dword at `esp+8` because it is live across the calls.
+- The frame is exactly 8 bytes; the callee argument is re-read from union memory as a dirty dword, matching the reference push.
+- Positional instruction comparison: **45/56 exact** (38/56 raw before normalization), 56/56 instruction count. All remaining positional differences are either expected object-file relocation operands or the term ordering inside the single bit-interleaved offset expression: MSVC canonically evaluates the four masked/shifted terms in one fixed order (`y`-low, `x`-high, `y`-high, `x`-low) regardless of written order, grouping or algebraic form, while the reference evaluates them strictly `x`-high, `y`-high, `x`-low, `y`-low. Over a dozen expression forms — term reversal, multiplication forms, separate accumulation, factored `x`/`y` offsets, shift-then-mask forms — all canonicalize identically, so the reference order must come from a structural difference not yet identified (possibly the inlined-loop compilation context shared with the area-scan routine, whose own inline copy uses yet a third order with the `lea`-fused `x` terms first).
+
+The probe source in [update-terrain-object-probe.c](update-terrain-object-probe.c) is now human-readable natural C with no diagnostic devices; the strict byte comparison remains pending on the expression-order residue.
+
 ## Interpretation and next claim
 
 The operation stream is essentially established; what remains is a compiler-allocation context problem of the kind documented in [compiler-probe.md](compiler-probe.md): the reference compilation never uses `edx` at all, while isolated compiles prefer `edx` for the main chain. The neighboring `TerrainCellScan` matched exactly without context, so the key missing evidence may be either the real preceding translation-unit functions (the most promising being the terrain-scan/brightness module shared with `UpdateTerrainBrightnessArea` at `0x000be0b0` and `UpdateTerrainBrightness` at `0x000be230`) or a source construct that makes `ecx` — not `edx` — the natural first scratch register for the byte extraction chain.

@@ -10,13 +10,13 @@ extern LONG object_base_offset_5d45b0;
 extern BYTE terrain_flag_895da8;
 extern BYTE occupancy_9bc318[];
 
-void TerrainObjectUpdateA(unsigned short packed, long offset);
-void TerrainObjectUpdateB(unsigned short packed, long offset);
-
 union CellBytes {
     unsigned short w;
     struct { unsigned char x; unsigned char y; } b;
 };
+
+void TerrainObjectUpdateA(union CellBytes packed, long offset);
+void TerrainObjectUpdateB(union CellBytes packed, long offset);
 
 void UpdateTerrainObject(unsigned short packed)
 {
@@ -38,8 +38,8 @@ void UpdateTerrainObject(unsigned short packed)
     }
     offset = ((x & ~31) << 11) + ((y & ~31) << 13) + ((x & 31) * 8) + ((y & 31) << 11) + object_base_offset_5d45b0;
     if (terrain_flag_895da8 & 4)
-        TerrainObjectUpdateA(cell.w, offset);
+        TerrainObjectUpdateA(cell, offset);
     else
-        TerrainObjectUpdateB(cell.w, offset);
+        TerrainObjectUpdateB(cell, offset);
     occupancy_9bc318[(x >> 2) + (y & ~3) * 8] = 1;
 }
