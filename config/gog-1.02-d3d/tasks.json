@@ -292,8 +292,8 @@
  {
   "id": "FUNC-000BDD40",
   "title": "Characterize UpdateTerrainObjectArea and verify any supplied candidate",
-  "state": "ready",
-  "owner": "",
+  "state": "blocked",
+  "owner": "ChatGPT",
   "function_rva": "0x000bdd40",
   "depends_on": [
    "PILOT-001"
@@ -303,7 +303,8 @@
    "entry, range, ABI and raw comparison evidence"
   ],
   "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-  "result": "Characterized as two sequential square scan loops (brightness scan inlining UpdateTerrainBrightness, object scan inlining UpdateTerrainObject with per-cell terrain_mode re-test) plus a final call to 0x4206d0. First full probe written: 180 versus 185 reference instructions, positional score 25/180; allocation differs as expected. The object-scan inline copy confirms the corrected object semantics (memory-resident halved y, union pass-by-value) and shows offset term order x-high/x-low/y-high/y-low, differing from the standalone function \u2014 more evidence term order is context-sensitive."
+  "result": "Reconstructed both square scan loops and the final 0x4206d0 call in src/reconstructed/terrain_object_area.c. Corrected the terrain flag to a dword, reproducing mov ebp,4/test [global],ebp. The isolated semantic probe has 184 versus 186 instructions, 82/186 normalized positions and a 30-instruction prefix. A full linked diagnostic comparison over [0x000bdd40,0x000bdfe8) and the complete 675-byte candidate function reports 280 matched, 144 unmatched reference and 395 unmatched candidate bytes (exit 2); see research/update-terrain-object-area-linked-report.json. Declaration, type, inline-helper and 120-predecessor searches did not produce raw equality.",
+  "blocker": "The linked candidate is not byte exact. Brightness scheduling/allocation, the inline object-index chain and call-target layout remain unresolved. Synthetic predecessor/data/stub devices also prevent final implementation coverage. See research/update-terrain-object-area.md."
  },
  {
   "id": "FUNC-000BDCB0",

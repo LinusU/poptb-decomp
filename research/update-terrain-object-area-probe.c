@@ -26,7 +26,7 @@ extern BYTE terrain_mode_5d45a8;
 extern SHORT *object_index_9bcfc8;
 extern BYTE *object_base_9bcfd8;
 extern LONG object_base_offset_5d45b0;
-extern BYTE terrain_flag_895da8;
+extern LONG terrain_flag_895da8;
 extern BYTE occupancy_9bc318[];
 extern void TerrainFlush_4206d0(void);
 

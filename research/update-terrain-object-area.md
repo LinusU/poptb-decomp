@@ -1,6 +1,6 @@
 # UpdateTerrainObjectArea (`0x000bdd40`)
 
-Status: characterized; first full reconstruction probe written, not yet allocation-matched.
+Status: characterized; full linked raw comparison recorded, not byte-exact. The semantic reconstruction is tracked in [`src/reconstructed/terrain_object_area.c`](../src/reconstructed/terrain_object_area.c).
 
 ## Reference evidence
 
@@ -25,6 +25,43 @@ A key structural result: the brightness scan requires the same intermediate work
 ## Significance for the module
 
 This routine is the immediate binary predecessor of `UpdateTerrainObject` and the strongest candidate for the translation-unit context that governs the object function's exact register allocation and offset-term evaluation order. The synthetic predecessors used in the byte-exact object diagnostic are substitutes for this missing context. Reconstructing this routine byte-exact — most likely together with the brightness leaf/area routines and the object function in one translation unit — is the keystone for final implementation coverage of the whole terrain update module at `0x000bdd40`–`0x000bf8xx`.
+
+## 2026-12-07 linked follow-up
+
+The semantic reconstruction is now checked into [`src/reconstructed/terrain_object_area.c`](../src/reconstructed/terrain_object_area.c). Two corrections were established in this pass:
+
+- `terrain_flag_895da8` must be read as a **dword**. The reference hoists `mov ebp,4` and emits `test dword ptr [0x895da8],ebp`; a byte declaration produces a different immediate test and perturbs allocation.
+- The object-record mask is `~2` (`and ...,-3`). The original probe's mask was correct; an intermediate `~3` variant was rejected.
+
+The checked-in source independently reproduces **184 candidate instructions versus 186 reference instructions**, **82/186 normalized positions**, and the **30-instruction exact prefix**. The linked diagnostic uses reference-address data, a contiguous initialized data area, empty renderer/flush stubs and filler functions. It is therefore evidence about the instruction stream, not final implementation coverage.
+
+Searches preserved as negative results:
+
+- 120 brightness-local declaration permutations: best 73/183, no improvement over the original probe.
+- 24 object-local declaration orders crossed with `int`/`short`/`long` index types: `short` reaches 186/186 instructions and 96 positions, but changes the required immediate sign extension into a later `movsx` and worsens the operation stream; it was not promoted.
+- 120 declaration permutations after switching the inline object copy to the first cell union: best 64/184.
+- 120 randomized/simple translation-unit predecessors: best 88/184 with the same 30-instruction prefix. Sixteen trivial predecessors reproduce that mode.
+- `__inline` brightness/object helpers, early-copy difference formulations, all-`int` height locals, row-update reordering, and comma-form loop tails did not produce an exact or semantically preferable result.
+
+The full linked raw report is preserved in [update-terrain-object-area-linked-report.json](update-terrain-object-area-linked-report.json). The final diagnostic candidate used the 16-trivial-predecessor allocation mode (88/184 normalized positions); the linker omitted those unreferenced predecessors but retained their codegen influence. The comparison covered the complete reference interval `[0x000bdd40,0x000bdfe8)` (424 bytes) and the complete candidate function through its `ret` at candidate RVA `0x000011a2` (675 bytes):
+
+```text
+status: different
+matched_bytes: 280
+unmatched_reference_bytes: 144
+unmatched_candidate_bytes: 395
+candidate_sha256: d22d75222fd4a7f951fc69570da0fb2cfcb570aa1b5f79e35793d0a436159395
+```
+
+The 395 unmatched candidate bytes comprise 144 differing in-range bytes and a 251-byte candidate-only tail. The first difference is the entry guard's branch displacement at reference RVA `0x000bdd50`; later differences include brightness scheduling/allocation, the inline object index chain, and call targets. Command:
+
+```sh
+python3 -m tools.compare_image_ranges original/D3DPopTB.exe \
+  --candidate build/objarea/linked.exe --ranges build/objarea/ranges.json \
+  --require-exact
+```
+
+Exit status was **2**, as required for a non-exact result. The checked-in semantic source SHA-256 is `55268570d9e2976fba399d7a5543f5d2a3f8e59644bc84d4835f17818a214345`. Its unmatched spans remain visible; no normalized or call-masked result is presented as raw equality.
 
 ## Next steps
 
