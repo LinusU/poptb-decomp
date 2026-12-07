@@ -137,3 +137,15 @@ with the inline script pattern from the git history). Inventory: 827 small
 no-call. The remaining undecoded opcodes are almost entirely x87 and rare
 CRT instructions inside large functions; the small-function space is fully
 covered.
+
+## Unpadded adjacent functions corrupt size measurement
+
+Not all functions in the original `.text` are int3-padded: some run
+back-to-back (e.g. the member-test family at 0x4f20d0/0x4f2260, where the
+`ret` is immediately followed by the next function's prologue). The
+scan-to-int3 size measurement then overruns into the neighbor and the byte
+comparison fails past the real end even when the encoding is correct. Fix:
+measure the size at the first `ret` when the scan shows one mid-sequence,
+and record the size explicitly in ranges.json. The zero-extended word read
+idiom (`xor eax,eax; mov ax,[mem]; and eax,k`) is `(unsigned short)x & k`
+with int promotion — MSVC emits the manual zeroing rather than movzx here.

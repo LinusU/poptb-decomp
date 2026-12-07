@@ -1629,5 +1629,26 @@
   "reference_size": 39,
   "candidate_rva": "0x2c60",
   "candidate_size": 39
+ },
+ {
+  "symbol": "MemberTest400000004f20d0",
+  "reference_rva": "0xf20d0",
+  "reference_size": 14,
+  "candidate_rva": "0x2bb0",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "MemberTest200000004f2260",
+  "reference_rva": "0xf2260",
+  "reference_size": 14,
+  "candidate_rva": "0x2bc0",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "GlobalTest10004ff3d0",
+  "reference_rva": "0xff3d0",
+  "reference_size": 12,
+  "candidate_rva": "0x2bd0",
+  "candidate_size": 12
  }
 ]

@@ -1575,7 +1575,7 @@ long MemberTest200000004f2260(long p)
 
 long GlobalTest10004ff3d0(void)
 {
-    return LV(0x98e908 - 0x58f150) & 1;
+    return (long)(unsigned short)*(WORD *)(dta_58f150 + (0x98e908 - 0x58f150)) & 1;
 }
 
 long MemberByteNe0004de700(long p)
