@@ -1,0 +1,61 @@
+# Function survey — 2026-12-07
+
+This pass targeted previously unclaimed small and medium functions in the pinned GOG 1.02 Direct3D image. All exact results below are **raw byte comparisons** over the stated function intervals, not normalized matches and not whole-executable identity.
+
+Reference SHA-256: `815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd`.
+
+Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT`, Wibo 1.2.0. Candidates were linked without the CRT; a tiny harness retained each function. Every candidate function was placed at RVA `0x00001000` and mapped explicitly.
+
+## Raw byte-exact reconstructions
+
+Twelve functions totaling **429 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+
+| Reference RVA | Function | Bytes | Source | Raw report |
+|---|---|---:|---|---|
+| `0x00002e20` | `ConstantTruePredicate` | 3 | [source](../src/reconstructed/constant_true_predicate.c) | [report](constant-true-predicate-byteexact-report.json) |
+| `0x00005090` | `AdvanceCellPair` | 35 | [source](../src/reconstructed/advance_cell_pair.c) | [report](advance-cell-pair-byteexact-report.json) |
+| `0x0000cbd0` | `SetClearWordFlags` | 25 | [source](../src/reconstructed/word_flag_update.c) | [report](word-flag-update-byteexact-report.json) |
+| `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
+| `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
+| `0x000de7b0` | `TypeFiveFieldMatches` | 59 | [source](../src/reconstructed/type_five_field_matches.c) | [report](type-five-field-match-byteexact-report.json) |
+| `0x000e96d0` | `ClampWordNonnegative` | 18 | [source](../src/reconstructed/word_clamp.c) | [report](word-clamp-byteexact-report.json) |
+| `0x000f1500` | `UpdateObjectFlags` | 47 | [source](../src/reconstructed/object_flag_update.c) | [report](object-flag-update-byteexact-report.json) |
+| `0x000f1590` | `ClearObjectFlags` | 60 | [source](../src/reconstructed/object_flag_clear.c) | [report](object-flag-clear-byteexact-report.json) |
+| `0x000f2220` | `SetObjectBytes` | 59 | [source](../src/reconstructed/object_bytes.c) | [report](object-byte-setter-byteexact-report.json) |
+| `0x000f2460` | `ByteFieldEquals` | 24 | [source](../src/reconstructed/byte_field_equals.c) | [report](byte-field-equals-byteexact-report.json) |
+| `0x000f24a0` | `ByteFieldEqualsA2` | 24 | [source](../src/reconstructed/byte_field_equals_a2.c) | [report](byte-field-equals-a2-byteexact-report.json) |
+
+Each row has zero unmatched reference and candidate bytes in its report. The individual notes record ABI evidence, field widths, caller counts, formulation details and limitations.
+
+## Preserved near misses
+
+These candidates are **not** implementation matches and are not counted in the 429-byte total.
+
+### `0x000e7a10` — ring-distance limit predicate
+
+- Reference: 99 bytes.
+- Candidate: 99 bytes, 93 matched, 6 unmatched reference and 6 unmatched candidate bytes; strict comparison exited 2.
+- Source: [ring-distance-limits-nearmiss.c](ring-distance-limits-nearmiss.c).
+- Report: [ring-distance-limits-nearmiss-report.json](ring-distance-limits-nearmiss-report.json).
+- Candidate SHA-256: `5287b39a1f0794fa7d836c9cd402248a2709512f1a8316c346f012bc7fb2ba4e`.
+
+The semantic reconstruction matches the circular x/y distance tests and branch layout, but MSVC canonicalizes both limit comparisons to `cmp ebx,eax; jle`. The reference uses `cmp eax,ebx; jge`. Positive guards, negative guards, `goto` tails and shared-return forms all produced the same canonical operand order. Original translation-unit context or another source-level liveness distinction is needed.
+
+### `0x00050450` — ring-distance squared
+
+- Reference: 87 bytes.
+- Candidate: 84 bytes, 34 matched, 53 unmatched reference and 50 unmatched candidate bytes; strict comparison exited 2.
+- Source: [ring-distance-squared-nearmiss.c](ring-distance-squared-nearmiss.c).
+- Report: [ring-distance-squared-nearmiss-report.json](ring-distance-squared-nearmiss-report.json).
+- Candidate SHA-256: `48b123a99d566ba9582a6c4a7cf33ec52212595eef413127208da6fde6d84ec1`.
+
+The arithmetic semantics match, but isolated codegen differs in pointer load order, absolute-value temporary handling, square order and final `lea` operand order. Separate absolute-value locals improved the match but did not make it exact. This is retained as evidence that the formulation is close, not as a certified reconstruction.
+
+## Next evidence targets
+
+The easiest unclaimed leaves are now largely exhausted. The next useful claims are either:
+
+1. a medium routine whose natural C form fixes register allocation without synthetic predecessors; or
+2. a real adjacent translation-unit cluster, where predecessor context can be reconstructed from verified functions rather than added as filler.
+
+The two near misses above are good probes for the second category because their remaining differences are allocation/canonicalization issues rather than missing semantics.

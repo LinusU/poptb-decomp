@@ -1,0 +1,9 @@
+[
+  {
+   "symbol": "RingDistanceSquaredNearMiss",
+   "reference_rva": "0x00050450",
+   "reference_size": 87,
+   "candidate_rva": "0x00001000",
+   "candidate_size": 84
+  }
+ ]
