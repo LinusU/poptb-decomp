@@ -348,5 +348,19 @@
   "function_rva": "0x000bd950",
   "evidence": "research/terrain-resources-byteexact-report.json",
   "notes": "284/284 bytes exact in joint diagnostic with TerrainResources"
+ },
+ {
+  "id": "FUNC-000BD4C0",
+  "function_rva": "0x000bd4c0",
+  "status": "diagnostic-exact",
+  "owner": "Devin",
+  "notes": "ResourceInit byte-exact 391/391 in joint bd820 harness; research/resource-init-byteexact-report.json"
+ },
+ {
+  "id": "FUNC-000BD650",
+  "function_rva": "0x000bd650",
+  "status": "diagnostic-exact",
+  "owner": "Devin",
+  "notes": "EntityResources byte-exact 176/176 in joint bd820 harness; research/entity-resources-byteexact-report.json"
  }
 ]
