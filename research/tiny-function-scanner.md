@@ -84,3 +84,10 @@ scheduling noise more often — but pure store sequences (`ZeroSix000410bd0`,
   untested idioms in the medium tier
 - the linker does not int3-pad the final function in .text — section-end
   probes need a trailing dummy function for size measurement
+- the memset intrinsic works: `memset(dst, 0, constant)` with
+  `/I local/MSVC420/include` generates exactly `push edi; xor eax,eax;
+  mov edi,imm; mov ecx,count; rep stosd` — multiple memzero routines match
+- IMPORTANT: ranges.json candidate addresses go stale whenever probes are
+  edited — always regenerate candidate_rva from the final lk.map before
+  comparing (a stale-address diff can look like a total mismatch even when
+  bytes are identical)

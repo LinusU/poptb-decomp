@@ -977,3 +977,54 @@ void OrAndMember00040cb90(long p, char v)
     w &= 0xf7ff;
     *(WORD *)((BYTE *)p + 0x35) = w;
 }
+#include <memory.h>
+
+void OrIndexedBit000408e30(char bit, long idx)
+{
+    *(LONG *)(dta_58f150 + (0x96070e - 0x58f150) + idx * 7 * 8) |= 1 << bit;
+}
+
+void ZeroMulti00044b100(void)
+{
+    *(WORD *)(dta_58f150 + (0x68c6a5 - 0x58f150)) = 0;
+    LV(0x68c6af - 0x58f150) = 0;
+    *(WORD *)(dta_58f150 + (0x68b6a1 - 0x58f150)) = 0;
+    BV(0x68c6c0 - 0x58f150) = 0;
+    *(WORD *)(dta_58f150 + (0x68c6bb - 0x58f150)) = 0;
+    LV(0x68c6a1 - 0x58f150) = 0;
+    *(WORD *)(dta_58f150 + (0x68c6bd - 0x58f150)) = 0;
+    BV(0x68c6bf - 0x58f150) = 0;
+}
+
+void MemsetPair00044ddc0(void)
+{
+    memset(dta_58f150 + (0x690ae8 - 0x58f150), 0, 0x800);
+    memset(dta_58f150 + (0x6906e0 - 0x58f150), 0, 0x400);
+    memset(dta_58f150 + (0x68c6d8 - 0x58f150), 0, 0x4000);
+    LV(0x6906d8 - 0x58f150) = 0;
+}
+
+void MemsetInit000454ea0(void)
+{
+    LV(0x59ce10 - 0x58f150) = 2;
+    LV(0x59cdb4 - 0x58f150) = 0x993080;
+    memset(dta_58f150 + (0x6912f0 - 0x58f150), 0, 0x18600);
+    LV(0x6a9b08 - 0x58f150) = 0;
+    LV(0x6a9b0c - 0x58f150) = 0;
+    LV(0x6a9b10 - 0x58f150) = 0;
+    LV(0x6a9b14 - 0x58f150) = 0;
+    LV(0x6a9b18 - 0x58f150) = 0;
+}
+
+void StoreWords0004492f0(short a, short b, short c)
+{
+    BV(0x969bd7 - 0x58f150) |= 4;
+    *(WORD *)(dta_58f150 + (0x969bda - 0x58f150)) = a;
+    *(WORD *)(dta_58f150 + (0x969bdc - 0x58f150)) = b;
+    *(WORD *)(dta_58f150 + (0x969bde - 0x58f150)) = c;
+}
+
+long TestIndexedBit000425110(char bit)
+{
+    return *(LONG *)(dta_58f150 + (0x96070e - 0x58f150) + (long)(char)BV(0x89c6f0 - 0x58f150) * 56) & (1 << bit);
+}

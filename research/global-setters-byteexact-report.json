@@ -1,8 +1,8 @@
 {
   "comparison": "raw",
   "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
-  "candidate_sha256": "c4e49e63e5beefac215b0937cccb09b321acdba9eb70454fecb170373ed533e6",
-  "matched_bytes": 2110,
+  "candidate_sha256": "1fa68dd9c167de3f0cc55ef42a53992459ca32b6012c71bd09e9ddfdd18785e0",
+  "matched_bytes": 2281,
   "unmatched_reference_bytes": 0,
   "unmatched_candidate_bytes": 0,
   "ranges": [
@@ -1874,6 +1874,54 @@
       "candidate_rva": "0x1e40",
       "candidate_bytes": 38,
       "matched_bytes": 38,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ZeroMulti00044b100",
+      "status": "exact",
+      "reference_rva": "0x4b100",
+      "reference_bytes": 47,
+      "candidate_rva": "0x1ed0",
+      "candidate_bytes": 47,
+      "matched_bytes": 47,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "MemsetPair00044ddc0",
+      "status": "exact",
+      "reference_rva": "0x4ddc0",
+      "reference_bytes": 46,
+      "candidate_rva": "0x1f00",
+      "candidate_bytes": 46,
+      "matched_bytes": 46,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "StoreWords0004492f0",
+      "status": "exact",
+      "reference_rva": "0x492f0",
+      "reference_bytes": 43,
+      "candidate_rva": "0x1f70",
+      "candidate_bytes": 43,
+      "matched_bytes": 43,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TestIndexedBit000425110",
+      "status": "exact",
+      "reference_rva": "0x25110",
+      "reference_bytes": 35,
+      "candidate_rva": "0x1fa0",
+      "candidate_bytes": 35,
+      "matched_bytes": 35,
       "unmatched_reference_bytes": 0,
       "unmatched_candidate_bytes": 0,
       "unmatched": []

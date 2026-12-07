@@ -1090,5 +1090,33 @@
   "reference_size": 38,
   "candidate_rva": "0x1e40",
   "candidate_size": 38
+ },
+ {
+  "symbol": "ZeroMulti00044b100",
+  "reference_rva": "0x4b100",
+  "reference_size": 47,
+  "candidate_rva": "0x1ed0",
+  "candidate_size": 47
+ },
+ {
+  "symbol": "MemsetPair00044ddc0",
+  "reference_rva": "0x4ddc0",
+  "reference_size": 46,
+  "candidate_rva": "0x1f00",
+  "candidate_size": 46
+ },
+ {
+  "symbol": "StoreWords0004492f0",
+  "reference_rva": "0x492f0",
+  "reference_size": 43,
+  "candidate_rva": "0x1f70",
+  "candidate_size": 43
+ },
+ {
+  "symbol": "TestIndexedBit000425110",
+  "reference_rva": "0x25110",
+  "reference_size": 35,
+  "candidate_rva": "0x1fa0",
+  "candidate_size": 35
  }
 ]
