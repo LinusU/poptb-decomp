@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "6cb2092ae5bf632bdaba91b6736e8f0a0a79cabf2cf034f5d1fd06833729ef38",
+  "matched_bytes": 349,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "GenerateFadeRamps",
+      "status": "exact",
+      "reference_rva": "0xbdb50",
+      "reference_bytes": 349,
+      "candidate_rva": "0x1b890",
+      "candidate_bytes": 349,
+      "matched_bytes": 349,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

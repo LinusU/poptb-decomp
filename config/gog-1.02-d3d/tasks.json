@@ -315,9 +315,10 @@
   "id": "FUNC-000BDB50",
   "function_rva": "0x000bdb50",
   "owner": "Devin",
-  "status": "in-progress",
+  "status": "diagnostic-exact",
   "scope": "16-step palette fade-ramp generator with 256-entry RGB interpolation and nearest-index lookup.",
   "acceptance": "compare_image_ranges exact over the function interval",
-  "result": "Characterized: 0x10c frame, rep stosd table zeroing, two nested palette-index marking loops, 16-step outer loop with per-channel (target-source)*step/15+source signed interpolation calling 0x526660 into output table 0x88e000. Its caller copies 0x10000 bytes into the shade index table and conditionally invokes UpdateShadeTable, establishing the lighting init path. No probe yet."
+  "result": "The 349-byte diagnostic candidate compare is exact (349/349 raw bytes); see research/palette-fade-byteexact-report.json. Three semantic corrections were decisive: callee argument order (pointer first), inverted branch with identity store for unused palette entries, interpolation operand order (base-walk)*step/15+walk. The marking loops use post-increment-dereference and share the pointer variable with the step loop walk. The diagnostic required separate-object compilation to preserve isolated register allocation.",
+  "blocker": "Exact bytes depend on filler padding, callee stubs and diagnostic data placement; final coverage needs the real translation unit reconstructed."
  }
 ]

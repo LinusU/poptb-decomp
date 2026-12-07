@@ -4,7 +4,21 @@ Status: characterized; first probe written, not allocation-matched.
 
 ## Probe — full instruction shape match
 
-The independently written C probe is [palette-fade-probe.c](palette-fade-probe.c). It uses no assembly. Its MSVC 4.2 `/O2 /MT` object reproduces the complete reference instruction stream — **110/110 positions match** with object relocation operands treated as equivalent, exact count included. This is not yet a byte-equality claim; linked byte comparison is the next step.
+The independently written C probe is [palette-fade-probe.c](palette-fade-probe.c). It uses no assembly. Its MSVC 4.2 `/O2 /MT` object reproduces the complete reference instruction stream — **110/110 positions match** with object relocation operands treated as equivalent, exact count included. The linked diagnostic comparison is **byte-exact**: see [palette-fade-byteexact-report.json](palette-fade-byteexact-report.json), reporting status `exact` for all **349/349 bytes** in `[0x000bdb50, 0x000bdcad)` with zero unmatched bytes. The diagnostic source is preserved in [palette-fade-diagnostic.c](palette-fade-diagnostic.c).
+
+Build and comparison inputs from the local probe:
+
+```sh
+wibo local/MSVC420/bin/CL.EXE /nologo /c /O2 /MT o1.c o2.c o3.c
+wibo local/MSVC420/bin/LINK.EXE /nologo /subsystem:console /incremental:no \
+  /nodefaultlib /entry:GenerateFadeRamps /map:linkobj.map \
+  /out:linkobj.exe o1.obj o2.obj o3.obj
+python3 -m tools.compare_image_ranges original/D3DPopTB.exe \
+  --candidate build/revtest/bdb50/linkobj.exe \
+  --ranges build/revtest/bdb50/ranges.json --require-exact
+```
+
+The harness uses **three separate objects**: chained filler objects before and after, with the probe compiled alone in the middle object. This is a significant diagnostic technique result: compiling the probe in its own translation unit preserves the isolated-compilation register allocation that matches the reference, while harness functions in the same translation unit disturb it. The fillers reproduce the exact call displacements to the `PaletteOp` stub (`0x1a880` bytes before) and the `NearestColor` stub (`0x68b10` bytes after the function start); the data globals sit at the reference absolute addresses `0x5d45ac`, `0x5d45cc` and `0x87eff8` through initialized padding arrays. Those are harness devices, not final source-layout claims. No final implementation coverage is claimed.
 
 Three semantic corrections were decisive beyond the continuous-walk loop structure:
 
