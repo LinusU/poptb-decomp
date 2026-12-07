@@ -41,3 +41,17 @@ Empirical findings (`tand.c`/`tand5.c` experiments):
 - Tail: `eax = [0x9bcfb8]; shr eax, 0xa` (a resource size / 1024), pushed with `0x5d45f0` format string and
   the 0x80-byte stack buffer into `0x55b450` — a sprintf-like size format. Then `flags |= 1`.
 - Shared epilogue `add esp, 0x80; ret` at 0xbd640 used by both mode branches.
+
+## ResourceInit probe: complete instruction shape match
+
+`research/resource-init-probe.c` reproduces the complete 90-instruction reference stream
+(positional diffs are all relocation normalization artifacts that resolve at link time).
+Key source-structure discoveries:
+
+- The mode dispatch is `if (mode != 0) { init; return; } teardown` — teardown code falls after the init return.
+- The reload-needed logic is two compound guards: `if (f != 0 && disp_hires) return; if (f == 0 && !disp_hires) return;`
+  where `f = terrain_flags; f &= 2` — the narrowed value stays live in `eax` across both display-byte tests.
+- The hi/lo variant branches end with direct `terrain_flags |= 2` / `&= ~2` — MSVC tail-merges the two
+  register-form stores into one shared `mov [flags], eax` at the merge point.
+- `rescopy` values are the resource header size fields (`res[1]`) copied to `0x9bcfc4`/`0x9bcfcc`;
+  the formatted size is `res_9bcfb0[2] >> 10` (unsigned shift — resource sizes are unsigned).
