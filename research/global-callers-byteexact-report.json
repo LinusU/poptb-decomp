@@ -1,8 +1,8 @@
 {
   "comparison": "call-masked",
   "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
-  "candidate_sha256": "7cbcc902de4fd8284ae373d8c9c5b044d53d0259657b54bee049e0721e25574b",
-  "matched_bytes": 1033,
+  "candidate_sha256": "1f2beab2ffe006b8d4459e6d3aa4f76513addc4e0c78a47144a38a68128f7ee1",
+  "matched_bytes": 1150,
   "unmatched_reference_bytes": 0,
   "unmatched_candidate_bytes": 0,
   "ranges": [
@@ -638,6 +638,30 @@
       "candidate_rva": "0x3c80",
       "candidate_bytes": 53,
       "matched_bytes": 53,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CondWalkCall000431110",
+      "status": "exact",
+      "reference_rva": "0x31110",
+      "reference_bytes": 47,
+      "candidate_rva": "0x3cc0",
+      "candidate_bytes": 47,
+      "matched_bytes": 47,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DualScan00043e890",
+      "status": "exact",
+      "reference_rva": "0x3e890",
+      "reference_bytes": 70,
+      "candidate_rva": "0x3cf0",
+      "candidate_bytes": 70,
+      "matched_bytes": 70,
       "unmatched_reference_bytes": 0,
       "unmatched_candidate_bytes": 0,
       "unmatched": []
