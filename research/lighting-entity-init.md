@@ -1,0 +1,35 @@
+# Lighting and entity resource initializers (0x000bd650-0x000bd813)
+
+Two more mode-dispatched resource functions in the cluster preceding
+TerrainResources, same unified-branch idiom (mode!=0 init / mode==0 teardown
+sharing one epilogue).
+
+## LightingResources (0x000bd700-0x000bd813) -- probe 63/67
+
+Allocates five lighting tables (0x100000->5d45b0, 0x48000->5d45c8,
+0x2000->5d45cc, 0x10000->5d45d0, 0x900->5d45b8), then fills the 0x900-byte
+halfword table at 5d45b8 BACKWARDS from byte offset 0x8fe with a lighting ramp:
+offsets < 0x100 get 0x140, offsets > 0x2d4 get 0x400, the middle gets a ramp
+value starting at 0xd3d decreasing by 3 per step. Sets flags bit 0x8.
+Teardown frees the five tables and clears bit 0x8.
+
+Probe state (build/revtest/bd820/lv.c): 63/67 positional matches, exact count.
+The loop must be written as a for with combined increment clause
+`for (v = 0xd3d; off >= 0; off -= 2, v -= 3)`; declaration order
+`int off; short v;` reproduces the reference dx=v/ecx=off allocation.
+Residual 4-instruction tail: reference emits a dead `movsx edx, dx` before
+`sub dx, 3` (a promotion artifact MSVC normally optimizes away) and uses the
+sub flags directly with jns while the probe emits test+jge. Variants tried
+without effect: v=v-3, (short) casts, int temp, unsigned short, v as int,
+comma order swap, do-while forms. The movsx may be TU-context-sensitive.
+
+## EntityResources (0x000bd650-0x000bd6fe) -- probe 42/47
+
+Allocates entity tables (0x80000->9bcd90: 0x10000 stride-8 records,
+0x28000->9bcfd4: 0x4000 stride-0xa records), sets flags bit 0x4. The fill loops
+run UNCONDITIONALLY (outside the bit-4 guard): table 9bcd90 gets -1 at offset
++4 of each 8-byte record; table 9bcfd4 gets -1 at +0/+4 and a zero halfword at
++8 of each 0xa-byte record; count 9bcfd0 zeroed. Teardown frees both.
+Probe (build/revtest/bd820/entityprobe.c): exact count 47/47, residual is the
+loop-2 register permutation (reference ecx=pointer/eax=counter, inverted from
+loop 1) insensitive to variable freshness and most declaration orders.
