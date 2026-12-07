@@ -2148,6 +2148,318 @@ BYTE *MemberZeroRet0004d1420(char *p)
     return (BYTE *)p + 0x532;
 }
 
+
+void CondStore00040fc60(long p)
+{
+    if (BV(0x89bc61 - 0x58f150) & 1)
+        *(LONG *)((BYTE *)p + 0x28) = 1;
+    else
+        *(LONG *)((BYTE *)p + 0x28) = 0;
+}
+
+void CondStore00040fcb0(long p)
+{
+    if (BV(0x89bc61 - 0x58f150) & 0x40)
+        *(LONG *)((BYTE *)p + 0x28) = 1;
+    else
+        *(LONG *)((BYTE *)p + 0x28) = 0;
+}
+
+void CondStore00040fdf0(long p)
+{
+    if (BV(0x89bc61 - 0x58f150) & 0x80)
+        *(LONG *)((BYTE *)p + 0x28) = 1;
+    else
+        *(LONG *)((BYTE *)p + 0x28) = 0;
+}
+
+void CondCopyByte000442ab0(void)
+{
+    if (BV(0x88f001 - 0x58f150) != 0) {
+        char t = BV(0x88f001 - 0x58f150);
+        BV(0x88f002 - 0x58f150) = 1;
+        BV(0x88f003 - 0x58f150) = 0;
+        BV(0x88f000 - 0x58f150) = t;
+    }
+}
+
+void CounterFill00042c150(void)
+{
+    long i = 0;
+    BYTE *p = dta_58f150 + (0x89ddea - 0x58f150);
+    do {
+        *p = (char)i;
+        p += 0xc65;
+        i++;
+    } while ((unsigned long)p < (unsigned long)(dta_58f150 + (0x8a0f7e - 0x58f150)));
+}
+
+void CondZeroStore000417c00(unsigned short w)
+{
+    long z = 0;
+    LV(0x89c6e3 - 0x58f150) = w;
+    if (w != 0) {
+        WV(0x969e8c - 0x58f150) = (short)z;
+        BV(0x969e96 - 0x58f150) = (char)z;
+        WV(0x969e8e - 0x58f150) = (short)z;
+        BV(0x969e99 - 0x58f150) = (char)z;
+        BV(0x969e98 - 0x58f150) = (char)z;
+    }
+}
+
+long BitTestRet00040abc0(long c)
+{
+    long r = 0;
+    if (LV(0x96aa86 - 0x58f150) & (1 << (c & 0xff)))
+        r = 4;
+    return r;
+}
+
+
+void CondByteStore000408d00(long p, char c)
+{
+    if (c != -1)
+        *(BYTE *)((BYTE *)p + 0xaf) = c;
+}
+
+void CountdownInit000410b80(void)
+{
+    long i = 0xf;
+    long z;
+    do {
+        BV(i + 0x5f1254 - 0x58f150) = (char)(i + 0x70);
+        BV(i + 0x5f1264 - 0x58f150) = (char)i;
+        i--;
+    } while (i >= 0);
+    z = 0;
+    LV(0x5f123c - 0x58f150) = z;
+    LV(0x5f1240 - 0x58f150) = z;
+    LV(0x5f1374 - 0x58f150) = z;
+    LV(0x5f08f4 - 0x58f150) = z;
+    LV(0x5f08f8 - 0x58f150) = z;
+    LV(0x5f08f0 - 0x58f150) = z;
+    LV(0x5f0900 - 0x58f150) = z;
+    LV(0x5f0904 - 0x58f150) = z;
+    LV(0x5f08fc - 0x58f150) = z;
+}
+
+
+void CondBytePair000442ae0(char a)
+{
+    if (a == 3)
+        BV(0x59dee0 - 0x58f150) = 0;
+    BV(0x88f002 - 0x58f150) = a;
+}
+
+void CondOrAnd000449060(char a)
+{
+    if (a != 0)
+        BV(0x969bd7 - 0x58f150) |= 0x10;
+    else
+        BV(0x969bd7 - 0x58f150) &= ~0x10;
+}
+
+void CondModeStore000442480(long p)
+{
+    long z = 0;
+    long w = (long)(unsigned short)*(WORD *)((BYTE *)p + 0x24);
+    long cur = LV(0x969e8a - 0x58f150);
+    if (cur != w) {
+        BV(0x969e97 - 0x58f150) &= ~2;
+        WV(0x969e8a - 0x58f150) = (short)w;
+        BV(0x969e94 - 0x58f150) = (char)z;
+    }
+}
+
+
+void ListWalkClear0004f27a0(void)
+{
+    long p = LV(0x89da49 - 0x58f150);
+    while (p != 0) {
+        *(BYTE *)((BYTE *)p + 0x7a) &= 0x7f;
+        p = *(LONG *)((BYTE *)p + 8);
+    }
+}
+
+void CountedFlagOr0004c47f0(void)
+{
+    long i;
+    long base;
+    long z = 0;
+    for (i = 0, base = LV(0x5d9e40 - 0x58f150); i < LV(0x5d9e3c - 0x58f150); i++, base += 8)
+        *(LONG *)*(LONG *)((BYTE *)base + 4) |= 3;
+    base = LV(0x5d9e40 - 0x58f150);
+    *(LONG *)*(LONG *)((BYTE *)base + 4) &= ~3;
+    base = LV(0x5d9e40 - 0x58f150);
+    *(LONG *)*(LONG *)((BYTE *)base + 0x10c) &= ~3;
+    base = LV(0x5d9e40 - 0x58f150);
+    *(LONG *)((BYTE *)*(LONG *)((BYTE *)base + 4) + 0xc) = z;
+}
+
+void ByteScan0004f4ff0(long p, long c)
+{
+    long i = 0;
+    while (i < 3) {
+        if ((long)(unsigned char)*(BYTE *)((BYTE *)p + i) == c) {
+            *(BYTE *)((BYTE *)p + i) = 0;
+            break;
+        }
+        i++;
+    }
+}
+
+
+long ScanLen00055b680(short *str)
+{
+    short *p = str;
+    while (*p++)
+        ;
+    return p - str - 1;
+}
+
+
+void SearchIdx00040d5e0(long p)
+{
+    long i;
+    long n;
+    *(LONG *)((BYTE *)p + 0x30) = 0;
+    n = *(LONG *)((BYTE *)p + 0x28);
+    for (i = 0; i < n; i++) {
+        if (*(LONG *)(*(LONG *)((BYTE *)p + 0x2c) + i * 4) == LV(0x8957a1 - 0x58f150)) {
+            *(LONG *)((BYTE *)p + 0x30) = i;
+            break;
+        }
+    }
+}
+
+void SearchIdx00040d6a0(long p)
+{
+    long i;
+    long n;
+    *(LONG *)((BYTE *)p + 0x30) = 0;
+    n = *(LONG *)((BYTE *)p + 0x28);
+    for (i = 0; i < n; i++) {
+        if (*(LONG *)(*(LONG *)((BYTE *)p + 0x2c) + i * 4) == LV(0x8957a9 - 0x58f150)) {
+            *(LONG *)((BYTE *)p + 0x30) = i;
+            break;
+        }
+    }
+}
+
+void SearchIdx00040d700(long p)
+{
+    long i;
+    long n;
+    *(LONG *)((BYTE *)p + 0x30) = 0;
+    n = *(LONG *)((BYTE *)p + 0x28);
+    for (i = 0; i < n; i++) {
+        if (*(LONG *)(*(LONG *)((BYTE *)p + 0x2c) + i * 4) == LV(0x8957ad - 0x58f150)) {
+            *(LONG *)((BYTE *)p + 0x30) = i;
+            break;
+        }
+    }
+}
+
+long SearchGlobal000412930(long v)
+{
+    long i = 0;
+    long arr;
+    arr = LV(0x5f13bc - 0x58f150) + 0x28;
+    for (; i < LV(0x5f13b8 - 0x58f150); i++) {
+        if (*(LONG *)arr == v)
+            break;
+        arr += 0x34;
+    }
+    return 0;
+}
+
+
+long ListWalkCount000418d70(long p)
+{
+    long count = 0;
+    long head = *(LONG *)((BYTE *)p + 0x881);
+    while (head != 0) {
+        if (*(BYTE *)((BYTE *)head + 0x7a) & 0x80)
+            count++;
+        head = *(LONG *)((BYTE *)head + 8);
+    }
+    return count;
+}
+
+long ScanStride600044c620(long v)
+{
+    long i = 1;
+    long p = 0x684222 - 0x58f150 + (long)dta_58f150;
+    while (i <= LV(0x684508 - 0x58f150)) {
+        if (*(LONG *)p == v)
+            return i;
+        p += 6;
+        i++;
+    }
+    return 0;
+}
+
+
+void ListWalkMask0004f2520(long p, long v)
+{
+    long node = *(LONG *)((BYTE *)p + 0x881);
+    while (node != 0) {
+        if ((long)(unsigned char)*(BYTE *)((BYTE *)node + 0xaf) == v) {
+            *(BYTE *)((BYTE *)node + 0xaf) = 0;
+            *(BYTE *)((BYTE *)node + 0x7f) &= ~1;
+            *(LONG *)((BYTE *)node + 0x14) &= ~0x2000;
+        }
+        node = *(LONG *)((BYTE *)node + 8);
+    }
+}
+
+long ScanPair0004f5020(unsigned char *p)
+{
+    long i;
+    for (i = 0; i < 3; i++) {
+        if (p[i] == 6 || p[i] == 0x13)
+            return p[i];
+    }
+    return 0;
+}
+
+long ListFind00054de60(long pp, long v)
+{
+    long node = *(LONG *)pp;
+    while (*(LONG *)node != 0) {
+        if (node == v)
+            return 1;
+        node = *(LONG *)node;
+    }
+    return 0;
+}
+
+
+long ListWalkCount0004f21f0(long p)
+{
+    long count = 0;
+    long head = *(LONG *)((BYTE *)p + 0x881);
+    while (head != 0) {
+        if (*(BYTE *)((BYTE *)head + 0x2c) == 0x17)
+            count++;
+        head = *(LONG *)((BYTE *)head + 8);
+    }
+    return count;
+}
+
+long ScanTable0005645c0(long v)
+{
+    long i = 0;
+    long p = (long)(dta_58f150 + (0x5e3590 - 0x58f150));
+    do {
+        if (*(LONG *)p == v)
+            return LV(0x5e3594 - 0x58f150);
+        p += 8;
+        i++;
+    } while ((unsigned long)p < (unsigned long)(dta_58f150 + (0x5e3668 - 0x58f150)));
+    return 0;
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;
