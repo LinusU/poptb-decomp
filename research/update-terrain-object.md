@@ -168,3 +168,7 @@ After the byte-exact diagnostic, two real-neighbor hypotheses were tested for wh
 - binary order — the object function first, then the brightness area and leaf in the same translation unit: 41/56 positional match, still short of the 56/56 synthetic-context stream.
 
 Neither ordering reproduces the reference allocation. This strengthens the conclusion that the governing context is the still-unreconstructed area-scan routine at `0x000bdd40` — the immediate binary predecessor of `UpdateTerrainObject` — whose nested scan loops and triple union-copy structure shape the compiler allocation state. Reconstructing that routine is the documented next claim.
+
+## Real area-scan predecessor test
+
+Compiling the object function immediately after the current best reconstruction of its true binary predecessor — the [area-scan routine](update-terrain-object-area.md) — in one translation unit raises the natural-context positional score to **42/56 with a 25-instruction exact prefix**, the best real-context result so far (versus 41/56, prefix 1, in the inverted order, and 56/56 only with synthetic predecessors). Since the area-scan probe itself is imperfect (73/183 positional), its trailing compiler state does not yet match the original; the two functions must be iterated together. This confirms the module-level coupling: exact coverage of the object function in final source depends on prior exact coverage of the area-scan routine in the same translation unit.
