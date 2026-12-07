@@ -615,5 +615,23 @@
   "acceptance": "Record the 27-byte reference range, cdecl object/byte arguments, fields at +0x9e and +0x2f, unsigned-char result, shared return layout and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The nested byte-field predicate is reconstructed in src/reconstructed/detached_byte_predicate.c. The linked MSVC 4.2 candidate matches all 27 reference bytes at [0x000baaf0,0x000bab0b) with zero unmatched bytes; see research/detached-byte-predicate-byteexact-report.json and research/detached-byte-predicate.md. The +0x9e/+0x2f byte tests, unsigned-char result, shared return and declaration-order scheduling are recorded, with two direct callers found. Historical names and the complete object layout remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0009AFB0",
+  "title": "Reconstruct the range checksum loop",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009afb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0009afb0 through 0x0009afe0",
+   "src/reconstructed/range_checksum.c",
+   "entry, ABI, loop/tail behavior and raw comparison evidence"
+  ],
+  "acceptance": "Record the 48-byte reference range, cdecl start/end arguments, dword loop, overlap-correction tail, caller evidence and exact branch/register behavior. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The range checksum is reconstructed in src/reconstructed/range_checksum.c. The linked MSVC 4.2 candidate matches all 48 reference bytes at [0x0009afb0,0x0009afe0) with zero unmatched bytes; see research/range-checksum-byteexact-report.json and research/range-checksum.md. The dword loop, over-read/overlap tail, unsigned pointer comparisons and register/branch order are recorded, with four direct callers found. Historical name and translation-unit boundary remain unclaimed.",
+  "status": "byteexact"
  }
 ]

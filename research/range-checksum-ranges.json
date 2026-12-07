@@ -1,0 +1,9 @@
+[
+  {
+   "symbol": "ChecksumRange",
+   "reference_rva": "0x0009afb0",
+   "reference_size": 48,
+   "candidate_rva": "0x00001000",
+   "candidate_size": 48
+  }
+ ]
