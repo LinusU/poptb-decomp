@@ -87,3 +87,44 @@ void ZeroOne00044cf80(void)
 {
     LV(0x684218 - 0x58f150) = 0;
 }
+
+long ConstGetter0004527c0(void)
+{
+    return 0x18;
+}
+
+long Invert000459e60(long v)
+{
+    return 0x3f - v;
+}
+
+void InitTimer00045db50(void)
+{
+    LV(0x749e08 - 0x58f150) = 0x3d8;
+}
+
+void ZeroPair000454f40(void)
+{
+    LV(0x59ce10 - 0x58f150) = 0;
+    LV(0x59cdb4 - 0x58f150) = 0;
+}
+
+long TableBase00046c2e0(void)
+{
+    return (long)(dta_58f150 + (0x591698 - 0x58f150));
+}
+
+long FixedMul00044a1f0(long v)
+{
+    return ((long)(short)WV(0x89c6cf - 0x58f150) * v) / 0x10000;
+}
+
+long FixedDivX00044a240(long v)
+{
+    return (v << 16) / (long)(short)WV(0x89c6cf - 0x58f150);
+}
+
+long FixedDivY00044a260(long v)
+{
+    return (v << 16) / (long)(short)WV(0x89c6d1 - 0x58f150);
+}
