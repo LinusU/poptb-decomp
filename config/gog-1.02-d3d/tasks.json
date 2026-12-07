@@ -251,5 +251,39 @@
   "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
   "result": "The 188-byte routine is characterized in research/update-terrain-object.md; the MSVC 4.2 probe reproduces the exact 56-instruction count, 8-byte frame layout, stack offsets and operation stream, but the reference allocates the y/object/offset chain in ecx (never touching edx) while every isolated and synthetic-context probe variant allocates it in edx. 420+ randomized predecessor contexts, 360 declaration permutations and extraction/type/form variants all plateau at the same systematic allocation divergence; comparison pending.",
   "blocker": "Register allocation mismatch: the reference keeps the y/object-index/offset chain in ecx and never uses edx, but isolated and synthetic-context MSVC 4.2 probes all allocate edx; needs the real translation-unit context (likely the callees at RVA 0x000bee20/0x000bf1b0) or a source construct that changes scratch preference."
+ },
+ {
+  "id": "FUNC-000BEE20",
+  "title": "Characterize the plain terrain quad renderer and verify any supplied candidate",
+  "state": "blocked",
+  "owner": "",
+  "function_rva": "0x000bee20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bee20",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "Characterized at instruction level in research/terrain-quad-renderers.md: fixed-point 8x8 terrain-quad software rasterizer using the cell_index idiom, four corner height evaluations (+0x4b, cliff-conditioned +0x4b, clamp 0x3fe), 16.16 fixed-point interpolation, texel/height-table shading with palette lookup. No probe reconstruction yet; comparison pending.",
+  "blocker": "No MSVC 4.2 probe reconstruction attempted yet; needed as translation-unit context evidence for the FUNC-000BDFF0 ecx-allocation mismatch."
+ },
+ {
+  "id": "FUNC-000BF1B0",
+  "title": "Characterize the brightness-aware terrain quad renderer and verify any supplied candidate",
+  "state": "blocked",
+  "owner": "",
+  "function_rva": "0x000bf1b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bf1b0",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "Characterized at instruction level in research/terrain-quad-renderers.md: fixed-point 8x8 terrain-quad software rasterizer using the cell_index idiom, four corner height evaluations (+0x4b, cliff-conditioned +0x4b, clamp 0x3fe), 16.16 fixed-point interpolation, texel/height-table shading with palette lookup. No probe reconstruction yet; comparison pending.",
+  "blocker": "No MSVC 4.2 probe reconstruction attempted yet; needed as translation-unit context evidence for the FUNC-000BDFF0 ecx-allocation mismatch."
  }
 ]
