@@ -1,0 +1,94 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "b9752b200bafdf4941230b4e3084f059ad9d1ff4a1d3e84382b27e4be66882e1",
+  "matched_bytes": 1634,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "EntitySetup",
+      "status": "exact",
+      "reference_rva": "0xbce30",
+      "reference_bytes": 178,
+      "candidate_rva": "0x92f30",
+      "candidate_bytes": 178,
+      "matched_bytes": 178,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ReloadTerrain",
+      "status": "exact",
+      "reference_rva": "0xbd170",
+      "reference_bytes": 188,
+      "candidate_rva": "0x93270",
+      "candidate_bytes": 188,
+      "matched_bytes": 188,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ShutdownTerrainResources",
+      "status": "exact",
+      "reference_rva": "0xbd440",
+      "reference_bytes": 115,
+      "candidate_rva": "0x93540",
+      "candidate_bytes": 115,
+      "matched_bytes": 115,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ResourceInit",
+      "status": "exact",
+      "reference_rva": "0xbd4c0",
+      "reference_bytes": 391,
+      "candidate_rva": "0x935c0",
+      "candidate_bytes": 391,
+      "matched_bytes": 391,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "EntityResources",
+      "status": "exact",
+      "reference_rva": "0xbd650",
+      "reference_bytes": 176,
+      "candidate_rva": "0x93750",
+      "candidate_bytes": 176,
+      "matched_bytes": 176,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TerrainResources",
+      "status": "exact",
+      "reference_rva": "0xbd820",
+      "reference_bytes": 302,
+      "candidate_rva": "0x93920",
+      "candidate_bytes": 302,
+      "matched_bytes": 302,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TerrainSetup",
+      "status": "exact",
+      "reference_rva": "0xbd950",
+      "reference_bytes": 284,
+      "candidate_rva": "0x93a50",
+      "candidate_bytes": 284,
+      "matched_bytes": 284,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
