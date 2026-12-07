@@ -125,3 +125,15 @@ subtraction for the `unsigned char` cast, then the `< 1` unsigned carry test
 becomes the zero test. The `sbb/inc` variant is `!=` in the same width.
 Three display-state mode predicates (0x4ff080/0x4ff0e0/0x4ff3c0) match with
 this formulation.
+
+## Full-function disassembly cache
+
+`tools/x86len.py` (instruction-length decoder) and `tools/x86dis.py` (minimal
+Intel-syntax disassembler for the MSVC 4.2 /O2 integer subset) decode every
+int3-delimited function in `.text`: 3,132 functions ending in `ret`, cached
+with sizes and mnemonic sequences in `build/disasm-cache.pkl` (regenerate
+with the inline script pattern from the git history). Inventory: 827 small
+(<100 byte) functions with no calls, 329 small one-call functions, 345 large
+no-call. The remaining undecoded opcodes are almost entirely x87 and rare
+CRT instructions inside large functions; the small-function space is fully
+covered.

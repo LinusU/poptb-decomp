@@ -1,0 +1,101 @@
+# Minimal x86 instruction length decoder covering the MSVC 4.2 /O2 instruction
+# inventory (integer, x87, no SSE). Not a full disassembler: lengths + a few
+# opcode classes only, which is all the function scanner needs.
+def insn_length(b, i):
+    n = len(b)
+    start = i
+    # prefixes
+    while i < n and b[i] in (0x66, 0x67, 0xf0, 0xf2, 0xf3, 0x2e, 0x36, 0x3e, 0x26, 0x64, 0x65):
+        i += 1
+    if i >= n: return n - start
+    op = b[i]; i += 1
+    if op == 0x0f:
+        if i >= n: return n - start
+        op2 = b[i]; i += 1
+        # 0f 80-8f jcc rel32; 0f 90-9f setcc /r; others mostly /r or none
+        if 0x80 <= op2 <= 0x8f:
+            return i - start + 4
+        if op2 in (0x31, 0xa2, 0xc9):  # rdtsc/cpuid-ish, none expected
+            return i - start
+        # assume modrm
+        i = skip_modrm(b, i)
+        if op2 in (0xba,):  # bt/btr imm8 group
+            i += 1
+        elif op2 in (0xa4, 0xa5, 0xac, 0xad):  # shld/shrd
+            if op2 in (0xa4, 0xac): i += 1
+        return i - start
+    # single-byte opcodes with no operand
+    if op in (0x90,0xc3,0xc2,0xcb,0xca,0xc9,0xcc,0xcd,0xce,0xcf,0xf4,0xf5,0xf8,0xf9,0xfa,0xfb,0xfc,0xfd,
+              0x50,0x51,0x52,0x53,0x54,0x55,0x56,0x57,0x58,0x59,0x5a,0x5b,0x5c,0x5d,0x5e,0x5f,
+              0x60,0x61,0x9c,0x9d,0x98,0x99,0xd7,0x27,0x2f,0x37,0x3f,0xa4,0xa5,0xaa,0xab,0xac,0xad,0xae,0xaf,
+              0x6c,0x6d,0x6e,0x6f,0xec,0xed,0xee,0xef,0x9e,0x9f,0xfb,0x9b):
+        if op in (0xc2, 0xca): return i - start + 2
+        return i - start
+    if 0xd8 <= op <= 0xdf:  # x87 /r
+        return skip_modrm(b, i) - start
+    if op in (0xe8, 0xe9): return i - start + 4
+    if op in (0xeb,): return i - start + 1
+    if 0x70 <= op <= 0x7f: return i - start + 1
+    if op in (0xe0,0xe1,0xe2,0xe3): return i - start + 1
+    if op in (0x6a,): return i - start + 1
+    if op in (0x68,): return i - start + 4
+    if op in (0xa8, 0xa9):
+        return i - start + (4 if op == 0xa9 else 1)
+    if 0xb8 <= op <= 0xbf:  # mov reg, imm
+        return i - start + (1 if op < 0xb8 else 4) if op >= 0xb8 else i - start
+    if op in (0x04,0x0c,0x14,0x1c,0x24,0x2c,0x34,0x3c): return i - start + 1
+    if op in (0x05,0x0d,0x15,0x1d,0x25,0x2d,0x35,0x3d): return i - start + 4
+    if op in (0xa0,0xa1,0xa2,0xa3): return i - start + 4
+    if op in (0xc8,): return i - start + 3
+    if op in (0x6b,):  # imul /r imm8
+        return skip_modrm(b, i) - start + 1
+    if op in (0x69,):
+        return skip_modrm(b, i) - start + 4
+    if op in (0x80, 0x82):  # grp1 imm8
+        return skip_modrm(b, i) - start + 1
+    if op in (0x81,):
+        return skip_modrm(b, i) - start + 4
+    if op in (0x83,):
+        return skip_modrm(b, i) - start + 1
+    if op in (0xc0,0xc1,0xd0,0xd1,0xd2,0xd3):
+        extra = 1 if op in (0xc0, 0xc1) else 0
+        return skip_modrm(b, i) - start + extra
+    if op in (0xc6,): return skip_modrm(b, i) - start + 1
+    if op in (0xc7,): return skip_modrm(b, i) - start + 4
+    if op in (0xf6, 0xf7):  # test/... group; test has imm
+        j = skip_modrm(b, i)
+        reg = (b[i] >> 3) & 7 if i < n else 0
+        if reg in (0, 1):
+            j += 1 if op == 0xf6 else 4
+        return j - start
+    if op in (0xfe, 0xff, 0x8f):
+        return skip_modrm(b, i) - start
+    if op in (0x8d, 0x8f) or (0x00 <= op <= 0x3e) or op in (0x40,0x41,0x42,0x43,0x44,0x45,0x46,0x47,0x48,0x49,0x4a,0x4b,0x4c,0x4d,0x4e,0x4f,
+        0x62,0x63,0x84,0x85,0x86,0x87,0x88,0x89,0x8a,0x8b,0x8c,0x8e,0x91,0x92,0x93,0x94,0x95,0x96,0x97,
+        0xc4,0xc5,0xd4,0xd5,0xea):
+        if op in (0x06,0x07,0x0e,0x16,0x17,0x1e,0x1f) or (0x40 <= op <= 0x4f) or op in (0x91,0x92,0x93,0x94,0x95,0x96,0x97,0xd4,0xd5):
+            return i - start
+        return skip_modrm(b, i) - start
+    return i - start
+
+def skip_modrm(b, i):
+    n = len(b)
+    if i >= n: return i
+    modrm = b[i]; i += 1
+    mod = modrm >> 6
+    rm = modrm & 7
+    if mod == 3: return i
+    if rm == 4:  # sib
+        if i >= n: return i
+        sib = b[i]; i += 1
+        base = sib & 7
+        if mod == 0:
+            if base == 5: return i + 4
+            return i
+        if mod == 1: return i + 1
+        return i + 4
+    if mod == 0:
+        if rm == 5: return i + 4
+        return i
+    if mod == 1: return i + 1
+    return i + 4
