@@ -13,5 +13,6 @@
   "PC-BYTE-FIELD-EQUALS": "Pinned PE bytes, adjacent accessor evidence and direct callers for the byte-field equality predicate at RVA 0x000f2460. See research/byte-field-equals.md.",
   "PC-BYTE-FIELD-EQUALS-A2": "Pinned PE bytes, adjacent accessor evidence and direct callers for the +0xa2 byte-field equality predicate at RVA 0x000f24a0. See research/byte-field-equals-a2.md.",
   "PC-WORD-FLAG-UPDATE": "Pinned PE bytes and caller evidence for the packed-word flag update at RVA 0x0000cbd0. See research/word-flag-update.md.",
-  "PC-OBJECT-FLAG-UPDATE": "Pinned PE bytes and direct-call evidence for the ordered object flag update at RVA 0x000f1500. See research/object-flag-update.md."
+  "PC-OBJECT-FLAG-UPDATE": "Pinned PE bytes and direct-call evidence for the ordered object flag update at RVA 0x000f1500. See research/object-flag-update.md.",
+  "PC-OBJECT-FLAG-CLEAR": "Pinned PE bytes and direct-call evidence for the ordered object flag clear at RVA 0x000f1590. See research/object-flag-clear.md."
 }

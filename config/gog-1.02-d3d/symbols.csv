@@ -21,6 +21,7 @@ rva,kind,label,identity,evidence
 0x000d32b0,function,UpdatePerson,descriptive,PC-ENGINE
 0x000ed700,function,UpdateThingByType,descriptive,PC-ENGINE
 0x000f1500,function,UpdateObjectFlags,descriptive,PC-OBJECT-FLAG-UPDATE
+0x000f1590,function,ClearObjectFlags,descriptive,PC-OBJECT-FLAG-CLEAR
 0x000f2460,function,ByteFieldEquals,descriptive,PC-BYTE-FIELD-EQUALS
 0x000f24a0,function,ByteFieldEqualsA2,descriptive,PC-BYTE-FIELD-EQUALS-A2
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE
