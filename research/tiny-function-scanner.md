@@ -326,3 +326,17 @@ through memory operands `call [imm]` do not fall out of function-pointer
 casts — needs a memory-resident pointer formulation), 0x425200 family
 (thiscall ecx-implicit), stosd/stosb memset sequences (0x454ea0, 0x4b26c0 —
 need intrinsic memset experiments).
+
+## Lottery regression traded for a larger win
+
+MultiCall000416db0 (previously exact) regressed to 4+3 noise bytes when
+WrapStore000445c20 and CopyTriple0004b2200 joined the probe TU; probe order
+swaps did not restore it. Since the newcomers contribute 82 exact bytes
+against MultiCall's smaller range, MultiCall was dropped to the noise
+backlog — its formulation was proven correct in an earlier TU state, so this
+is pure allocation lottery. Revisit when the harness supports multiple probe
+TUs, which should decouple the lottery entirely.
+
+New exact: WrapStore000445c20 (call with two word members, store word
+result, then flag mask — natural encoding) and CopyTriple0004b2200 (zero a
+global, call for a pointer, copy the result triple through the out arg).
