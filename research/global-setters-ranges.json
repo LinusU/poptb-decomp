@@ -600,5 +600,152 @@
   "reference_size": 15,
   "candidate_rva": "0x1790",
   "candidate_size": 15
+ },
+ {
+  "symbol": "GetByteMember0004f3af0",
+  "reference_rva": "0xf3af0",
+  "reference_size": 10,
+  "candidate_rva": "0x17a0",
+  "candidate_size": 10
+ },
+ {
+  "symbol": "TestByteMember0004f3b00",
+  "reference_rva": "0xf3b00",
+  "reference_size": 15,
+  "candidate_rva": "0x17b0",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "OrMemberStore0004f52d0",
+  "reference_rva": "0xf52d0",
+  "reference_size": 22,
+  "candidate_rva": "0x17c0",
+  "candidate_size": 22
+ },
+ {
+  "symbol": "StoreMemberByte0004f52f0",
+  "reference_rva": "0xf52f0",
+  "reference_size": 15,
+  "candidate_rva": "0x17e0",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "TestMemberBit0004f6720",
+  "reference_rva": "0xf6720",
+  "reference_size": 11,
+  "candidate_rva": "0x1800",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "ConstGetter0004f9460",
+  "reference_rva": "0xf9460",
+  "reference_size": 6,
+  "candidate_rva": "0x1810",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ZeroQuad0004fc980",
+  "reference_rva": "0xfc980",
+  "reference_size": 23,
+  "candidate_rva": "0x1820",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "ZeroPair0004fd7b0",
+  "reference_rva": "0xfd7b0",
+  "reference_size": 13,
+  "candidate_rva": "0x1840",
+  "candidate_size": 13
+ },
+ {
+  "symbol": "ZeroOne0004fdbb0",
+  "reference_rva": "0xfdbb0",
+  "reference_size": 11,
+  "candidate_rva": "0x1850",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "CopyGlobal0004fe260",
+  "reference_rva": "0xfe260",
+  "reference_size": 11,
+  "candidate_rva": "0x1860",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "TestWord280004ff3e0",
+  "reference_rva": "0xff3e0",
+  "reference_size": 12,
+  "candidate_rva": "0x1870",
+  "candidate_size": 12
+ },
+ {
+  "symbol": "TestWord400004ff3f0",
+  "reference_rva": "0xff3f0",
+  "reference_size": 12,
+  "candidate_rva": "0x1880",
+  "candidate_size": 12
+ },
+ {
+  "symbol": "TestWord20004ff420",
+  "reference_rva": "0xff420",
+  "reference_size": 12,
+  "candidate_rva": "0x1890",
+  "candidate_size": 12
+ },
+ {
+  "symbol": "TestHighBit0004ff450",
+  "reference_rva": "0xff450",
+  "reference_size": 11,
+  "candidate_rva": "0x18a0",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "CopyPair0004ffa90",
+  "reference_rva": "0xffa90",
+  "reference_size": 23,
+  "candidate_rva": "0x18b0",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "OrByte000500a20",
+  "reference_rva": "0x100a20",
+  "reference_size": 8,
+  "candidate_rva": "0x18d0",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "StoreMemberImm0005016f0",
+  "reference_rva": "0x1016f0",
+  "reference_size": 12,
+  "candidate_rva": "0x18e0",
+  "candidate_size": 12
+ },
+ {
+  "symbol": "StoreArgRet000509460",
+  "reference_rva": "0x109460",
+  "reference_size": 12,
+  "candidate_rva": "0x18f0",
+  "candidate_size": 12
+ },
+ {
+  "symbol": "OrMember7600050c820",
+  "reference_rva": "0x10c820",
+  "reference_size": 9,
+  "candidate_rva": "0x1900",
+  "candidate_size": 9
+ },
+ {
+  "symbol": "OrMember7600050c830",
+  "reference_rva": "0x10c830",
+  "reference_size": 9,
+  "candidate_rva": "0x1910",
+  "candidate_size": 9
+ },
+ {
+  "symbol": "StoreMemberImm000518620",
+  "reference_rva": "0x118620",
+  "reference_size": 9,
+  "candidate_rva": "0x1920",
+  "candidate_size": 9
  }
 ]

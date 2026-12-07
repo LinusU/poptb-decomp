@@ -513,3 +513,125 @@ void AndMember0004f2e20(long p)
 {
     *(LONG *)((BYTE *)p + 0x596) &= ~0x400;
 }
+
+long GetByteMember0004f3af0(long a, long p)
+{
+    return *(BYTE *)((BYTE *)p + 0x27);
+}
+
+long TestByteMember0004f3b00(long p)
+{
+    return *(BYTE *)((BYTE *)p + 0x7f) & 1;
+}
+
+void OrMemberStore0004f52d0(long p, char v)
+{
+    *(LONG *)((BYTE *)p + 0x596) |= 0x10;
+    *(BYTE *)((BYTE *)p + 0x5b7) = v;
+}
+
+void StoreMemberByte0004f52f0(long p, char v)
+{
+    *(BYTE *)((BYTE *)p + 0x5b8) = v;
+}
+
+void StoreMemberWord0004f5d10(long a, long p, short w)
+{
+    *(WORD *)((BYTE *)p + 0x42) = w;
+}
+
+long TestMemberBit0004f6720(long p)
+{
+    return *(LONG *)((BYTE *)p + 0x14) & 1;
+}
+
+long ConstGetter0004f9460(void)
+{
+    return 0xa0;
+}
+
+void ZeroQuad0004fc980(void)
+{
+    LV(0xa6903c - 0x58f150) = 0;
+    LV(0xa69038 - 0x58f150) = 0;
+    LV(0xa69034 - 0x58f150) = 0;
+    LV(0xa69030 - 0x58f150) = 0;
+}
+
+void ZeroPair0004fd7b0(void)
+{
+    LV(0xa69070 - 0x58f150) = 0;
+    LV(0xa69074 - 0x58f150) = 0;
+}
+
+void ZeroOne0004fdbb0(void)
+{
+    LV(0x5d5dd8 - 0x58f150) = 0;
+}
+
+void CopyGlobal0004fe260(void)
+{
+    LV(0xa69058 - 0x58f150) = LV(0x59df0c - 0x58f150);
+}
+
+long TestWord280004ff3e0(void)
+{
+    return (long)*(WORD *)(dta_58f150 + (0x98e908 - 0x58f150)) & 0x28;
+}
+
+long TestWord400004ff3f0(void)
+{
+    return (long)*(WORD *)(dta_58f150 + (0x98e908 - 0x58f150)) & 0x40;
+}
+
+long TestWord20004ff420(void)
+{
+    return (long)*(WORD *)(dta_58f150 + (0x98e908 - 0x58f150)) & 2;
+}
+
+long TestHighBit0004ff450(void)
+{
+    return LV(0x89c661 - 0x58f150) & 0x80000000;
+}
+
+void CopyPair0004ffa90(void)
+{
+    LV(0xa69078 - 0x58f150) = LV(0xa69090 - 0x58f150);
+    LV(0xa6907c - 0x58f150) = LV(0xa69094 - 0x58f150);
+}
+
+void OrByte000500a20(void)
+{
+    BV(0x89c6f2 - 0x58f150) |= 1;
+}
+
+void StoreMemberImm0005016f0(long p)
+{
+    *(BYTE *)((BYTE *)p + 0xab) = 8;
+}
+
+long StoreArgRet000509460(long v)
+{
+    LV(0x5d6c04 - 0x58f150) = v;
+    return 0;
+}
+
+void OrMember7600050c820(long p)
+{
+    *(LONG *)((BYTE *)p + 0x76) |= 1;
+}
+
+void OrMember7600050c830(long p)
+{
+    *(LONG *)((BYTE *)p + 0x76) |= 2;
+}
+
+void StoreMemberImm000518620(long p)
+{
+    *(BYTE *)((BYTE *)p + 0x31) = 1;
+}
+
+long TestByteD0004ff080(void)
+{
+    return (BYTE)(BV(0x89c6e7 - 0x58f150) - 0xd) < 1;
+}
