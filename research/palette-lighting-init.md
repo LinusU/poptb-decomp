@@ -2,11 +2,18 @@
 
 Status: characterized; first probe written, not allocation-matched.
 
-## First probe
+## Probe — full instruction shape match
 
-The independently written C probe is [palette-fade-probe.c](palette-fade-probe.c). It uses no assembly. Its MSVC 4.2 `/O2 /MT` object has **116 instructions versus the reference 110**. With object relocation operands treated as equivalent, **31 positions** match directly with a sixteen-instruction prefix covering the guard, the `rep stosd` zeroing and the first marking-loop body almost in full. This is **not** a byte-equality claim.
+The independently written C probe is [palette-fade-probe.c](palette-fade-probe.c). It uses no assembly. Its MSVC 4.2 `/O2 /MT` object reproduces the complete reference instruction stream — **110/110 positions match** with object relocation operands treated as equivalent, exact count included. This is not yet a byte-equality claim; linked byte comparison is the next step.
 
-A key structural result: the marking loops are nested countdown loops whose base pointer walks **continuously** across row iterations — the pointer is never reset per row, only the count is. This formulation reproduces the reference loop shape; the residual mismatch is again register allocation (reference rotates the second loop's pointer/rows/count across `esi`/`eax`/`ecx` differently) plus minor scheduling noise.
+Three semantic corrections were decisive beyond the continuous-walk loop structure:
+
+1. The `PaletteOp` callee argument order is pointer first, flag second — `PaletteOp(src, 0)` opening and `PaletteOp(ptr, 1)` closing each step iteration.
+2. The per-entry branch is inverted relative to the first guess: unused entries store the **identity** byte — `*out = (unsigned char)i` — visible in the reference as `mov [edi], bl` with `ebx` the entry counter, while used entries fall through to the interpolation. Palette entries outside the fade ramps stay fixed, which is the sensible ramp semantics.
+3. The interpolation operand order is `(base[j] - walk[j]) * step / 15 + walk[j]`.
+
+The marking loops use the post-increment-dereference idiom `used[(unsigned char)*base++] = 1`; writing the increment as a separate statement emits the widened-index zeroing after the first increment instead of before it, a scheduling difference that cost four positions. The second marking loop shares its pointer variable with the step loop's walking source pointer — reusing one local unifies the register allocation (`esi`) across both regions.
+
 
 ## The fade-table generator at `0x000bdb50`
 
