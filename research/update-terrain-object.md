@@ -83,6 +83,22 @@ Searches performed with the local probe harness, all without improvement beyond 
 - Two-step extraction (`y = cell.b.y; y >>= 1`), index-expression forms (`x + y * 128`), object-index `short` type, union-memory mutation (`cell.b.y >>= 1`): all identical or worse.
 - First synthetic-context scan (120 randomized predecessor-function variants, half volatile): best shape 19/56 with the volatile form; no variant changed the `edx` allocation of the chain.
 
+## Breakthrough: the occupancy store uses the halved y, not the packed word
+
+Careful stack arithmetic on the reference tail corrects the semantic reconstruction. The load `mov eax, dword ptr [esp + 0x10]` before the `add esp, 8` argument cleanup reads the **y backup dword** in the frame (pushed-state `esp+8`), not the packed argument. The occupancy store is therefore:
+
+```c
+occupancy_9bc318[(x >> 2) + (y & ~3) * 8] = 1;
+```
+
+with `y` the halved high byte — exactly matching the same load pattern in the inlined copy inside the area-scan routine at `0x000bdd40` (`esp+0x24` pre-cleanup = its y-backup slot). This single fact explains the entire allocation mystery:
+
+- **`y` is live across the renderer calls** because it is needed for the occupancy index afterwards. Scratch registers are call-clobbered, so the compiler must either spill `y` to memory or use a callee-saved register. The reference spills it — hence the dword store at frame `esp+8` and the two reloads in the offset computation. No volatile or exotic construct is involved.
+- **`x` needs no spill** because it already lives in callee-saved `ebx` for exactly the same reason.
+- The isolated probe's 4-byte frame is now explained too: MSVC 4.2 overlaps the dead cell-copy slot with the y-spill slot when their live ranges do not intersect. In the reference they **do** intersect, because the callee argument is re-read from the cell memory at `esp+6` (`mov eax, [esp+6]` — the dirty-dword push) *after* the y spill, forcing separate slots and the 8-byte frame.
+
+So the remaining reconstruction requirement is narrow: make the compiler pass the callee argument by reloading the union memory rather than keeping the value in a scratch register. The probe already passes `cell.w`, but MSVC coalesces the copy into a register in isolation; in the reference compilation the register pressure of the surrounding expressions evidently forced the memory reload instead.
+
 ## Interpretation and next claim
 
 The operation stream is essentially established; what remains is a compiler-allocation context problem of the kind documented in [compiler-probe.md](compiler-probe.md): the reference compilation never uses `edx` at all, while isolated compiles prefer `edx` for the main chain. The neighboring `TerrainCellScan` matched exactly without context, so the key missing evidence may be either the real preceding translation-unit functions (the most promising being the terrain-scan/brightness module shared with `UpdateTerrainBrightnessArea` at `0x000be0b0` and `UpdateTerrainBrightness` at `0x000be230`) or a source construct that makes `ecx` — not `edx` — the natural first scratch register for the byte extraction chain.
