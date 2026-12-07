@@ -4,7 +4,9 @@ Status: characterized; first probe written, not allocation-matched.
 
 ## First probe
 
-The independently written C probe is [palette-fade-probe.c](palette-fade-probe.c). It uses no assembly. Its MSVC 4.2 `/O2 /MT` object has **117 instructions versus the reference 110**. With object relocation operands treated as equivalent, 16 positions match directly with a twelve-instruction prefix covering the guard, the `rep stosd` zeroing setup and the marking-loop entry. This is **not** a byte-equality claim. The count proximity confirms the operation inventory is nearly right; residuals are loop-form and allocation differences to be iterated.
+The independently written C probe is [palette-fade-probe.c](palette-fade-probe.c). It uses no assembly. Its MSVC 4.2 `/O2 /MT` object has **116 instructions versus the reference 110**. With object relocation operands treated as equivalent, **31 positions** match directly with a sixteen-instruction prefix covering the guard, the `rep stosd` zeroing and the first marking-loop body almost in full. This is **not** a byte-equality claim.
+
+A key structural result: the marking loops are nested countdown loops whose base pointer walks **continuously** across row iterations — the pointer is never reset per row, only the count is. This formulation reproduces the reference loop shape; the residual mismatch is again register allocation (reference rotates the second loop's pointer/rows/count across `esi`/`eax`/`ecx` differently) plus minor scheduling noise.
 
 ## The fade-table generator at `0x000bdb50`
 

@@ -5,8 +5,7 @@ extern BYTE terrain_flags_5d45ac;
 extern BYTE *palette_5d45cc;
 extern BYTE *palette_src_87eff8;
 
-extern void PaletteLock_4a32d0(long, BYTE *);
-extern void PaletteUnlock_4a32d0b(long, BYTE *);
+extern void PaletteOp_4a32d0(long, BYTE *);
 extern BYTE NearestColor_526660(BYTE *, int, int, int);
 
 void GenerateFadeRamps(void)
@@ -14,7 +13,8 @@ void GenerateFadeRamps(void)
     BYTE used[256];
     int step;
     int i;
-    int row;
+    int rows;
+    int count;
     BYTE *src;
     BYTE *out;
     BYTE *base;
@@ -27,24 +27,34 @@ void GenerateFadeRamps(void)
     for (i = 0; i < 64; i++)
         ((long *)used)[i] = 0;
     base = palette_5d45cc + 0x1b00;
-    for (row = 0; row < 10; row++) {
-        for (i = 0x80; i != 0; i--) {
+    rows = 10;
+    do {
+        count = 0x80;
+        do {
             base++;
-            used[(unsigned char)base[-1]] = (unsigned char)row + 1;
-        }
-    }
+            used[(unsigned char)base[-1]] = 1;
+            count--;
+        } while (count != 0);
+        rows--;
+    } while (rows != 0);
     base = palette_5d45cc + 0x800;
-    for (row = 0x10; row != 0; row--) {
-        for (i = 0x80; i != 0; i--) {
+    rows = 0x10;
+    do {
+        count = 0x80;
+        do {
             base++;
             used[(unsigned char)base[-1]] = 0;
-        }
-    }
+            count--;
+        } while (count != 0);
+        rows--;
+    } while (rows != 0);
+    step = 0;
     out = (BYTE *)0x88e000;
-    for (step = 0; step < 0x10; step++) {
+    do {
         src = palette_src_87eff8;
-        PaletteLock_4a32d0(0, src);
-        for (i = 0; i < 0x100; i++) {
+        PaletteOp_4a32d0(0, src);
+        i = 0;
+        do {
             if (used[i] == 0) {
                 *out = 0;
             } else {
@@ -53,9 +63,11 @@ void GenerateFadeRamps(void)
                 b = (src[2] - palette_src_87eff8[2]) * step / 15 + src[2];
                 *out = NearestColor_526660(palette_src_87eff8, r, g, b);
             }
+            i++;
             src += 4;
             out++;
-        }
-        PaletteUnlock_4a32d0b(1, palette_src_87eff8);
-    }
+        } while (i < 0x100);
+        PaletteOp_4a32d0(1, palette_src_87eff8);
+        step++;
+    } while (step < 0x10);
 }
