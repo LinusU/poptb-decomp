@@ -160,3 +160,19 @@ assignments) forces the xor-then-reuse pattern; `(short)z` for word members.
 The pixel-format descriptor initializers at 0x529650-0x52a8a0 are RGB
 mask/shift/bpp records (e.g. 0xff0000/0xff00/0xff shift 24bpp,
 0x7c00/0x3e0/0x1f shift 16bpp — 15/16/24/32-bit pixel format descriptions).
+
+## Call-masked normalized comparison — the call-containing frontier
+
+`compare_image_ranges.py --mask-calls` treats the four rel32 bytes of
+coincident `e8`/`e9` instructions as matched, making call-containing
+functions verifiable without reproducing the callee layout: all non-call
+bytes (including push-immediate data addresses and store displacements)
+still compare raw. This is a NORMALIZED result class per the project rules
+and is recorded separately (`ranges-callers.json` /
+`global-callers-byteexact-report.json`); the call target identity is
+verified separately through the reconstruction call graph when the callee
+itself is recovered. First four thunk wrappers (0x40c910/0x40eae0/0x40ebb0/
+0x40d590 — push constant or data address, one callee call, add esp,4, ret)
+match first-try with plain C function-pointer calls to harness-local callee
+stubs. The raw comparison is always run alongside to confirm the only diffs
+are call-target bytes.

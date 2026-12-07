@@ -1,0 +1,30 @@
+[
+ {
+  "symbol": "Thunk00040c910",
+  "reference_rva": "0xc910",
+  "reference_size": 14,
+  "candidate_rva": "0x2ef0",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "Thunk00040eae0",
+  "reference_rva": "0xeae0",
+  "reference_size": 18,
+  "candidate_rva": "0x2f00",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "Thunk00040ebb0",
+  "reference_rva": "0xebb0",
+  "reference_size": 11,
+  "candidate_rva": "0x2f20",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "Thunk00040d590",
+  "reference_rva": "0xd590",
+  "reference_size": 21,
+  "candidate_rva": "0x2f30",
+  "candidate_size": 21
+ }
+]
