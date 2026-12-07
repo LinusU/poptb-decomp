@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "883f81ff4e593d39fe79fc7805a942d0635d7ddd9306f4c0a44ccddc52218b19",
+  "matched_bytes": 762,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "EntityResources",
+      "status": "exact",
+      "reference_rva": "0xbd650",
+      "reference_bytes": 176,
+      "candidate_rva": "0x1b460",
+      "candidate_bytes": 176,
+      "matched_bytes": 176,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TerrainResources",
+      "status": "exact",
+      "reference_rva": "0xbd820",
+      "reference_bytes": 302,
+      "candidate_rva": "0x1b630",
+      "candidate_bytes": 302,
+      "matched_bytes": 302,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TerrainSetup",
+      "status": "exact",
+      "reference_rva": "0xbd950",
+      "reference_bytes": 284,
+      "candidate_rva": "0x1b760",
+      "candidate_bytes": 284,
+      "matched_bytes": 284,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

@@ -52,3 +52,21 @@ Both probes are shape-exact or near-exact and share the object-cluster data
 layout with the bd820 harness. The cluster harness should be extended with
 entity tables (9bcd90/9bcfd0/9bcfd4 interleaved before 9bcda4) and the
 lighting tables (5d45b0/b8 in the flags cluster gap, c8/cc/d0 after c4).
+
+
+## EntityResources byte-exact verification (follow-up)
+
+`EntityResources` (`0x000bd650`–`0x000bd6ff`, 176 bytes) now verifies **byte-exact, 176/176 bytes**,
+linked jointly with `TerrainResources` and `TerrainSetup` in the extended `build/revtest/bd820` harness —
+**762/762 bytes exact across the three functions** in a single comparison
+(`research/entity-resources-byteexact-report.json`, diagnostic source `research/entity-resources-diagnostic.c`,
+tuner `research/entity-resources-diagnostic-tune.py`).
+
+Key linker discovery: the MSVC 4.2 linker **omits unreferenced functions from explicitly-listed object files**
+— `EntityResources` was silently absent from the map (while `trimE` from the same object was kept) until
+the harness referenced it in the `frefs` array. The reference must be compiled in: `void *frefs[] = { ..., (void*)EntityResources };`
+This affects every future multi-object diagnostic harness.
+
+The entity data cluster interleaves with the object cluster exactly as the reference layout requires:
+`entity_table` at `0x9bcd90`, `entity_count`/`entity_recs` at `0x9bcfd0`/`0x9bcfd4` immediately before
+`object_base` at `0x9bcfd8`, placed analytically with the dword-alignment padding rules.
