@@ -262,3 +262,24 @@ stride-table lookup pair 0x563cc0/0x564fd0.
 early-exit sentinel test after each call. The word-width twin 0x561700 and
 the string-copy variant 0x561740 resist: narrow-width arguments perturb the
 callee-saved allocation badly enough to land in the noise class.
+
+## Whole-TU allocation lottery can regress exact functions
+
+CountFlag000462750 was byte-exact in one harness state and regressed to a
+pure edx/ecx permutation (1+1 bytes) after unrelated probes were added to the
+probe translation unit, with no formulation change. Neither declaration order
+restored it. This confirms the allocation noise is a whole-TU lottery: a
+correctly-formulated function can flip in and out of exactness as neighbors
+change. When a previously-exact function regresses by 1-2 permutation bytes
+after a batch addition, prefer dropping the noisy newcomers or moving on
+rather than re-litigating the formulation.
+
+## New exact loop idioms
+
+- ZeroByteTable00042c130: counted byte-zero fill, stride 0x10 over 0x4000
+  entries (the same object table whose word fields 0x498370 initializes).
+- CountDual00041b5e0: dual-condition countdown counter (byte nonzero at
+  +0xc20 and dword zero at +0x949), 4 entries stride 0xc65.
+- ScanClear000462730: scan for first entry with a flag bit CLEAR, returning
+  the index or -1 — encode as `if (!(*sp & 1)) return i;` inside a do-while
+  with `return -1` after the loop.
