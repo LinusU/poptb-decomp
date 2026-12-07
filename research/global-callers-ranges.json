@@ -334,5 +334,12 @@
   "reference_size": 33,
   "candidate_rva": "0x34c0",
   "candidate_size": 33
+ },
+ {
+  "symbol": "WrapAndMem0004f1b90",
+  "reference_rva": "0xf1b90",
+  "reference_size": 24,
+  "candidate_rva": "0x3510",
+  "candidate_size": 24
  }
 ]

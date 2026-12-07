@@ -1,8 +1,8 @@
 {
   "comparison": "call-masked",
   "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
-  "candidate_sha256": "2c3a8836df95da0f4f97566b6f2460d20c5effdb499015fd2ed1fc64cd4e8977",
-  "matched_bytes": 887,
+  "candidate_sha256": "d02bcfbe1566cec007b69f67f6ce65a3c3c017404eb1e7c3152b5241652237a6",
+  "matched_bytes": 911,
   "unmatched_reference_bytes": 0,
   "unmatched_candidate_bytes": 0,
   "ranges": [
@@ -578,6 +578,18 @@
       "candidate_rva": "0x34c0",
       "candidate_bytes": 33,
       "matched_bytes": 33,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "WrapAndMem0004f1b90",
+      "status": "exact",
+      "reference_rva": "0xf1b90",
+      "reference_bytes": 24,
+      "candidate_rva": "0x3510",
+      "candidate_bytes": 24,
+      "matched_bytes": 24,
       "unmatched_reference_bytes": 0,
       "unmatched_candidate_bytes": 0,
       "unmatched": []
