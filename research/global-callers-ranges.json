@@ -397,5 +397,12 @@
   "reference_size": 55,
   "candidate_rva": "0x3d70",
   "candidate_size": 55
+ },
+ {
+  "symbol": "ListWalkCall00048b450",
+  "reference_rva": "0x8b450",
+  "reference_size": 35,
+  "candidate_rva": "0x3db0",
+  "candidate_size": 35
  }
 ]

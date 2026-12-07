@@ -1,8 +1,8 @@
 {
   "comparison": "call-masked",
   "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
-  "candidate_sha256": "c35bdf4f7a78527c001785463b120fdb33ab562b977a4ad7d8c36f0dca741eb9",
-  "matched_bytes": 1242,
+  "candidate_sha256": "8c0e6832ba5cafb8a8a5fb3472a002e0a091f67c1afa731e7b020b50307d7f8d",
+  "matched_bytes": 1277,
   "unmatched_reference_bytes": 0,
   "unmatched_candidate_bytes": 0,
   "ranges": [
@@ -686,6 +686,18 @@
       "candidate_rva": "0x3d70",
       "candidate_bytes": 55,
       "matched_bytes": 55,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ListWalkCall00048b450",
+      "status": "exact",
+      "reference_rva": "0x8b450",
+      "reference_bytes": 35,
+      "candidate_rva": "0x3db0",
+      "candidate_bytes": 35,
+      "matched_bytes": 35,
       "unmatched_reference_bytes": 0,
       "unmatched_candidate_bytes": 0,
       "unmatched": []
