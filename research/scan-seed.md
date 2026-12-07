@@ -26,8 +26,9 @@ characterized queue drain at `0x0004df40` (which it calls mid-loop and at the ta
 `build/revtest/scanseed/seedprobe.c` — first structural probe compiles to 89 vs 88 instructions, so the
 operation inventory is close, but positional match is near zero: the function uses the packed-union copy
 idiom of the renderer family (`union CellBytes` with byte members at frame slots `esp+0x12`-`esp+0x17`),
-not the independent byte variables the first probe uses. Expect the union-copy restructure plus the
-family register-allocation wall documented in `research/update-terrain-object-area.md`.
+not the independent byte variables the first probe uses. The union-copy restructure (`union CellBytes` start/cell/work copies) improved the probe to a
+7-instruction exact prefix (9/88 positional) — confirming the family idiom applies here too. Remaining work:
+loop-form and allocation iteration as documented for the area-scan in `research/update-terrain-object-area.md`.
 
 ## Notes
 

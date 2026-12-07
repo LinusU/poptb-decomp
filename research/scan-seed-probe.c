@@ -12,36 +12,41 @@ extern BYTE recursion_guard_690ae0;
 
 extern void QueueDrain_44df40(void);
 
-void ScanSeed(SHORT center, SHORT radius, SHORT tag)
+union CellBytes {
+    unsigned short w;
+    struct { unsigned char x; unsigned char y; } b;
+};
+
+void ScanSeed(unsigned short packed, short radius, short tag)
 {
-    BYTE u0, v0, u, v;
-    SHORT w;
-    LONG rows;
-    LONG cols;
-    LONG q;
-    BYTE cellu, cellv;
+    union CellBytes start;
+    union CellBytes cell;
+    union CellBytes work;
+    int w;
+    int rows;
+    int cols;
+    long q;
+    unsigned int idx;
 
     w = 2 * radius + 1;
-    u0 = (BYTE)(center & 0xff) - (BYTE)(radius + radius);
-    v0 = (BYTE)(center >> 8) - (BYTE)(radius + radius);
-    u = u0;
-    v = v0;
+    cell.w = packed;
+    start.b.x = cell.b.x - (BYTE)(radius + radius);
+    start.b.y = cell.b.y - (BYTE)(radius + radius);
+    cell.w = start.w;
     if (w == 0) goto tail;
     q = scan_count_6906d8;
     rows = w;
 rowloop:
     cols = w;
-    cellv = v & 0xfe;
-    cellv <<= 6;
 inner:
-    cellu = u >> 1;
+    idx = ((cell.b.y & 0xfe) << 6) + (BYTE)(cell.b.x >> 1);
     scan_metric_68c6d0++;
-    if (cell_grid_68c6d8[(BYTE)cellu + cellv] == 0) {
-        SHORT uv = (SHORT)((v << 8) | u);
-        scan_queue_690ae8[q] = uv;
+    if (cell_grid_68c6d8[idx] == 0) {
+        scan_queue_690ae8[q] = cell.w;
         queue_tags_6906e0[q] = (BYTE)tag;
         q++;
-        cell_grid_68c6d8[((v & 0xfe) << 6) + (BYTE)(u >> 1)] = 1;
+        work.w = cell.w;
+        cell_grid_68c6d8[((work.b.y & 0xfe) << 6) + (BYTE)(work.b.x >> 1)] = 1;
     } else {
         skip_count_6906dc++;
     }
@@ -50,20 +55,20 @@ inner:
         QueueDrain_44df40();
         q = scan_count_6906d8;
     }
-    u += 2;
+    cell.b.x += 2;
     cols--;
     if (cols != 0) goto inner;
     rows--;
-    u = u0;
+    cell.b.x = start.b.x;
     scan_count_6906d8 = q;
-    v += 2;
+    cell.b.y += 2;
     if (rows != 0) goto rowloop;
 tail:
     if (radius == 0x40) {
         QueueDrain_44df40();
         if (recursion_guard_690ae0 == 0) {
             recursion_guard_690ae0 = 1;
-            ScanSeed(center, radius, tag);
+            ScanSeed(packed, radius, tag);
             recursion_guard_690ae0 = 0;
         }
     }
