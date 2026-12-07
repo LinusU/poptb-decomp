@@ -216,3 +216,14 @@ a different structure (preloaded end register, upfront test) and does not match.
   (0x4f4ff0). Post-loop `if (i < n)` formulation does NOT match — the original
   sinks the store into the loop body with break.
 - Countdown do-while with `i--` / `while (i >= 0)` emits dec/jns (0x410b80).
+
+## Declaration order controls callee-saved register assignment
+
+MSVC 4.2 assigns callee-saved registers to local variables in DECLARATION
+order: the first-declared loop cursor variable gets esi, the next edi, then
+ebx. ScanObjects00041a550 failed with a pure role swap (cursor in edi, counter
+in esi) when `long n` was declared before `BYTE *p`; swapping the declarations
+made it byte-exact. This cracks the systematic part of the register-permutation
+noise class for functions with multiple callee-saved locals. Nested do-while
+loops with stride cursors encode directly (0x416db0: outer dec/jne countdown
+around inner cmp/jl counted loop, both with the call inside).

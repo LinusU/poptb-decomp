@@ -1,8 +1,8 @@
 {
   "comparison": "call-masked",
   "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
-  "candidate_sha256": "3aa84297807426b93ae017424a82fb64874677eb3d3f12a2760c378be499d84b",
-  "matched_bytes": 939,
+  "candidate_sha256": "7cbcc902de4fd8284ae373d8c9c5b044d53d0259657b54bee049e0721e25574b",
+  "matched_bytes": 1033,
   "unmatched_reference_bytes": 0,
   "unmatched_candidate_bytes": 0,
   "ranges": [
@@ -614,6 +614,30 @@
       "candidate_rva": "0x35a0",
       "candidate_bytes": 14,
       "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "MultiCall000416db0",
+      "status": "exact",
+      "reference_rva": "0x16db0",
+      "reference_bytes": 41,
+      "candidate_rva": "0x3bb0",
+      "candidate_bytes": 41,
+      "matched_bytes": 41,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ScanObjects00041a550",
+      "status": "exact",
+      "reference_rva": "0x1a550",
+      "reference_bytes": 53,
+      "candidate_rva": "0x3c80",
+      "candidate_bytes": 53,
+      "matched_bytes": 53,
       "unmatched_reference_bytes": 0,
       "unmatched_candidate_bytes": 0,
       "unmatched": []

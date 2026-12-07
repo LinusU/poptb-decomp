@@ -355,5 +355,19 @@
   "reference_size": 14,
   "candidate_rva": "0x35a0",
   "candidate_size": 14
+ },
+ {
+  "symbol": "MultiCall000416db0",
+  "reference_rva": "0x16db0",
+  "reference_size": 41,
+  "candidate_rva": "0x3bb0",
+  "candidate_size": 41
+ },
+ {
+  "symbol": "ScanObjects00041a550",
+  "reference_rva": "0x1a550",
+  "reference_size": 53,
+  "candidate_rva": "0x3c80",
+  "candidate_size": 53
  }
 ]
