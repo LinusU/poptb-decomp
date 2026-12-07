@@ -30,6 +30,10 @@ Allocates entity tables (0x80000->9bcd90: 0x10000 stride-8 records,
 run UNCONDITIONALLY (outside the bit-4 guard): table 9bcd90 gets -1 at offset
 +4 of each 8-byte record; table 9bcfd4 gets -1 at +0/+4 and a zero halfword at
 +8 of each 0xa-byte record; count 9bcfd0 zeroed. Teardown frees both.
-Probe (build/revtest/bd820/entityprobe.c): exact count 47/47, residual is the
-loop-2 register permutation (reference ecx=pointer/eax=counter, inverted from
-loop 1) insensitive to variable freshness and most declaration orders.
+Probe (research/entity-resources-probe.c): COMPLETE 47/47 instruction shape
+match. The loop-2 register permutation (reference ecx=pointer/eax=counter,
+inverted from loop 1) cracked under a 24-permutation declaration-order sweep:
+orders p,n,m,q / p,m,q,n / p,m,n,q / m,q,p,n / m,p,q,n all reproduce the
+reference exactly -- the pointer-or-counter-first declaration order controls
+MSVC's per-loop register assignment. This is the second confirmation after
+TerrainSetup that declaration order is the lever for permutation walls.
