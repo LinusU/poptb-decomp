@@ -1,0 +1,303 @@
+[
+ {
+  "symbol": "SetA000428110",
+  "reference_rva": "0x28110",
+  "reference_size": 10,
+  "candidate_rva": "0x1000",
+  "candidate_size": 10
+ },
+ {
+  "symbol": "CopyB000429090",
+  "reference_rva": "0x29090",
+  "reference_size": 11,
+  "candidate_rva": "0x1010",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "SetB0004290a0",
+  "reference_rva": "0x290a0",
+  "reference_size": 10,
+  "candidate_rva": "0x1020",
+  "candidate_size": 10
+ },
+ {
+  "symbol": "ZeroQuad000410e00",
+  "reference_rva": "0x10e00",
+  "reference_size": 23,
+  "candidate_rva": "0x1030",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "ClearFlags0004194f0",
+  "reference_rva": "0x194f0",
+  "reference_size": 21,
+  "candidate_rva": "0x1050",
+  "candidate_size": 21
+ },
+ {
+  "symbol": "Get00041cdf0",
+  "reference_rva": "0x1cdf0",
+  "reference_size": 6,
+  "candidate_rva": "0x1070",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "InitFlag00041ffd0",
+  "reference_rva": "0x1ffd0",
+  "reference_size": 23,
+  "candidate_rva": "0x1080",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "ConstGetter000429150",
+  "reference_rva": "0x29150",
+  "reference_size": 6,
+  "candidate_rva": "0x10a0",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "InitWords00042c1a0",
+  "reference_rva": "0x2c1a0",
+  "reference_size": 28,
+  "candidate_rva": "0x10b0",
+  "candidate_size": 28
+ },
+ {
+  "symbol": "Get00042f4d0",
+  "reference_rva": "0x2f4d0",
+  "reference_size": 6,
+  "candidate_rva": "0x10d0",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "Get00044b060",
+  "reference_rva": "0x4b060",
+  "reference_size": 6,
+  "candidate_rva": "0x10e0",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ZeroPair00044cf60",
+  "reference_rva": "0x4cf60",
+  "reference_size": 13,
+  "candidate_rva": "0x10f0",
+  "candidate_size": 13
+ },
+ {
+  "symbol": "ZeroOne00044cf80",
+  "reference_rva": "0x4cf80",
+  "reference_size": 11,
+  "candidate_rva": "0x1100",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "ConstGetter0004527c0",
+  "reference_rva": "0x527c0",
+  "reference_size": 6,
+  "candidate_rva": "0x1110",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "Invert000459e60",
+  "reference_rva": "0x59e60",
+  "reference_size": 10,
+  "candidate_rva": "0x1120",
+  "candidate_size": 10
+ },
+ {
+  "symbol": "InitTimer00045db50",
+  "reference_rva": "0x5db50",
+  "reference_size": 11,
+  "candidate_rva": "0x1130",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "ZeroPair000454f40",
+  "reference_rva": "0x54f40",
+  "reference_size": 13,
+  "candidate_rva": "0x1140",
+  "candidate_size": 13
+ },
+ {
+  "symbol": "TableBase00046c2e0",
+  "reference_rva": "0x6c2e0",
+  "reference_size": 6,
+  "candidate_rva": "0x1150",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "FixedMul00044a1f0",
+  "reference_rva": "0x4a1f0",
+  "reference_size": 25,
+  "candidate_rva": "0x1160",
+  "candidate_size": 25
+ },
+ {
+  "symbol": "FixedDivX00044a240",
+  "reference_rva": "0x4a240",
+  "reference_size": 18,
+  "candidate_rva": "0x1180",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "FixedDivY00044a260",
+  "reference_rva": "0x4a260",
+  "reference_size": 18,
+  "candidate_rva": "0x11a0",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "ClearFlag25000499920",
+  "reference_rva": "0x99920",
+  "reference_size": 11,
+  "candidate_rva": "0x11c0",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "TestZero000499960",
+  "reference_rva": "0x99960",
+  "reference_size": 11,
+  "candidate_rva": "0x11d0",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "TestBit210004999a0",
+  "reference_rva": "0x999a0",
+  "reference_size": 11,
+  "candidate_rva": "0x11e0",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "SetBit210004999b0",
+  "reference_rva": "0x999b0",
+  "reference_size": 11,
+  "candidate_rva": "0x11f0",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "ClearBit210004999c0",
+  "reference_rva": "0x999c0",
+  "reference_size": 11,
+  "candidate_rva": "0x1200",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "ClearBit200004999f0",
+  "reference_rva": "0x999f0",
+  "reference_size": 11,
+  "candidate_rva": "0x1210",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "SetBit20000499a00",
+  "reference_rva": "0x99a00",
+  "reference_size": 11,
+  "candidate_rva": "0x1220",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "TestBit19000499a10",
+  "reference_rva": "0x99a10",
+  "reference_size": 11,
+  "candidate_rva": "0x1230",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "SetBit19000499a20",
+  "reference_rva": "0x99a20",
+  "reference_size": 11,
+  "candidate_rva": "0x1240",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "ClearBit19000499a30",
+  "reference_rva": "0x99a30",
+  "reference_size": 11,
+  "candidate_rva": "0x1250",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "TestBit18000499a40",
+  "reference_rva": "0x99a40",
+  "reference_size": 11,
+  "candidate_rva": "0x1260",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "SetBit18000499a50",
+  "reference_rva": "0x99a50",
+  "reference_size": 11,
+  "candidate_rva": "0x1270",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "ClearBit18000499a60",
+  "reference_rva": "0x99a60",
+  "reference_size": 11,
+  "candidate_rva": "0x1280",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "TestBit17000499a70",
+  "reference_rva": "0x99a70",
+  "reference_size": 11,
+  "candidate_rva": "0x1290",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "SetBit17000499a80",
+  "reference_rva": "0x99a80",
+  "reference_size": 11,
+  "candidate_rva": "0x12a0",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "ClearBit17000499a90",
+  "reference_rva": "0x99a90",
+  "reference_size": 11,
+  "candidate_rva": "0x12b0",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "OrMember000499aa0",
+  "reference_rva": "0x99aa0",
+  "reference_size": 9,
+  "candidate_rva": "0x12c0",
+  "candidate_size": 9
+ },
+ {
+  "symbol": "ZeroOne00047e280",
+  "reference_rva": "0x7e280",
+  "reference_size": 11,
+  "candidate_rva": "0x12f0",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "ZeroOne00047e290",
+  "reference_rva": "0x7e290",
+  "reference_size": 11,
+  "candidate_rva": "0x1300",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "IndexedBase00042f4e0",
+  "reference_rva": "0x2f4e0",
+  "reference_size": 14,
+  "candidate_rva": "0x1310",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "TestMember000499ab0",
+  "reference_rva": "0x99ab0",
+  "reference_size": 15,
+  "candidate_rva": "0x1320",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "OrByte00049cf90",
+  "reference_rva": "0x9cf90",
+  "reference_size": 11,
+  "candidate_rva": "0x1330",
+  "candidate_size": 11
+ }
+]

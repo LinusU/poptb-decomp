@@ -1,0 +1,68 @@
+# Tiny-function scanner and the spanning-array data technique
+
+## Scanner
+
+`build/full-disasm.txt` is a cached full llvm-objdump disassembly of the
+reference. The scanner (see session history, script in `build/tinyfuncs.json`
++ `build/trivial-picks.pkl`) finds int3-padded function entries of 4-30 bytes
+ending in `ret` — 457 candidates — and filters to trivially-encodable bodies
+(no calls/jumps/pushes) — 230 functions. These are getters, setters, flag
+operations and small fixed-point helpers scattered across the game code.
+
+## Spanning-array data technique (major harness simplification)
+
+All data padding arithmetic can be eliminated: declare ONE byte array covering
+the entire target span (`BYTE dta_58f150[N]`, base 8-aligned, footprint rounds
+to mod 8) and reference every target through constant byte offsets
+(`*(LONG *)(dta_58f150 + (0xTARGET - 0x58f150))`). MSVC folds the constant
+offset into the displacement, producing byte-identical instructions regardless
+of target alignment — odd, mod-2 and mod-4 targets all work, including dword
+stores to unaligned addresses. Only ONE placement unknown remains (the array
+base), adjusted with a single leading LONG pad. Converges in 1-2 iterations
+with zero oscillation. This replaces the per-symbol padding feedback that
+oscillated in earlier sessions.
+
+Alignment rules measured: arrays of size <= 4 align/round to 4, larger arrays
+align/round to 8; LONG arrays have exact 4n footprints at small sizes but the
+spanning-array idiom makes footprint arithmetic irrelevant.
+
+## Harness facts
+
+- The MSVC 4.2 linker silently omits unreferenced functions even from
+  explicitly-listed object files — every probe function must be referenced
+  (the harness `frefs` array).
+- Map-regex symbol lookup must use whitespace delimiters: `_value` matches
+  inside `_pad_value` otherwise (caused a multi-hour feedback anomaly).
+- Memory-RMW forms (`or/and dword [mem], imm`) reproduce in TU context once a
+  predecessor function in the same TU uses memory-RMW — the probe file's
+  `predecc` covers the whole flag-accessor family.
+- 16.16 fixed-point idioms reproduce directly: `(short)w * v / 0x10000` gives
+  the cdq/and/add/sar sign-correction sequence; `(v << 16) / w` gives
+  shl/cdq/idiv.
+
+## Byte-exact in the setters harness (43 functions, 528 bytes)
+
+Ranges in `research/global-setters-ranges.json`, report in
+`research/global-setters-byteexact-report.json`. Notable families:
+
+- the `0x499920`-`0x499aa0` bitflag accessors on the display-state dword at
+  `0x895da8` (set/clear/test per bit, memory-RMW forms)
+- fixed-point helpers `0x44a1f0`/`0x44a240`/`0x44a260` (the `0x89c6cf`/
+  `0x89c6d1` words are a fixed-point screen-size pair)
+- misc scalar getters/setters/zero-init routines across the game code
+
+## Negative results
+
+- `0x47ac10` (zero-init through a constantecx-loaded pointer) resists:
+  MSVC folds constant base pointers into absolute addressing in simple probes;
+  the reference's register-indirect form likely comes from a non-constant
+  original source (e.g. a real struct pointer).
+- `thiscall` functions (ecx=this, e.g. `0x460880`, `0x487360`) are not
+  encodable in plain C probe bodies.
+
+## Remaining vein
+
+~180 more trivially-encodable functions in `build/trivial-picks.pkl`,
+including stride-indexed array operations (`0x430e40`, `0x431b90`,
+`0x451330`-`0x451370` — stride-45/stride-12 struct array flag operations) and
+many in the CRT region `0x10xxxx`+.

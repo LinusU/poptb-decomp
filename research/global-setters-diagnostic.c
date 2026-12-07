@@ -231,3 +231,18 @@ void ZeroOne00047e290(void)
 {
     LV(0x985900 - 0x58f150) = 0;
 }
+
+long IndexedBase00042f4e0(void)
+{
+    return (LV(0x59c9bc - 0x58f150) << 4) + (long)(dta_58f150 + (0x683a70 - 0x58f150));
+}
+
+long TestMember000499ab0(long p)
+{
+    return *(BYTE *)((BYTE *)p + 0x7f) & 2;
+}
+
+void OrByte00049cf90(char v)
+{
+    BV(0x96ead4 - 0x58f150) |= v;
+}
