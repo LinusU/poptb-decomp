@@ -1,0 +1,197 @@
+{
+  "symbol": "UpdateTerrainBrightnessArea",
+  "reference_rva": "0x000be0b0",
+  "reference_va": "0x004be0b0",
+  "reference_end_exclusive": "0x000be227",
+  "reference_bytes": 375,
+  "reference_instruction_count": 103,
+  "candidate_instruction_count": 103,
+  "positional_normalized_matches": 64,
+  "relocation_insensitive_normalized_matches": 67,
+  "first_relocation_insensitive_divergence": 26,
+  "source": "research/update-terrain-brightness-area-probe.c",
+  "source_sha256": "ef07745d8b70b1d3f142850f5e76b2e98b00ee07ccf3b7fec9cd8e0025aea1e3",
+  "comparison_note": "Object-file instruction comparison only. Large-address operands are normalized. This is not a byte-equality result; the candidate is a near-match probe.",
+  "mismatches": [
+    {
+      "index": 26,
+      "reference": "xor ebp, ebp",
+      "candidate": "mov word ptr [esp + 0x10], ax"
+    },
+    {
+      "index": 27,
+      "reference": "mov word ptr [esp + 0x10], ax",
+      "candidate": "and edx, <addr>"
+    },
+    {
+      "index": 28,
+      "reference": "and edx, <addr>",
+      "candidate": "xor eax, eax"
+    },
+    {
+      "index": 29,
+      "reference": "xor eax, eax",
+      "candidate": "mov ax, word ptr [esp + 0x14]"
+    },
+    {
+      "index": 30,
+      "reference": "mov ax, word ptr [esp + 0x14]",
+      "candidate": "and eax, 0xfe"
+    },
+    {
+      "index": 31,
+      "reference": "and eax, 0xfe",
+      "candidate": "add eax, eax"
+    },
+    {
+      "index": 32,
+      "reference": "add eax, eax",
+      "candidate": "or eax, edx"
+    },
+    {
+      "index": 33,
+      "reference": "or eax, edx",
+      "candidate": "mov dx, word ptr [esp + 0x10]"
+    },
+    {
+      "index": 34,
+      "reference": "mov dx, word ptr [esp + 0x10]",
+      "candidate": "lea edi, [4*eax + <addr>]"
+    },
+    {
+      "index": 35,
+      "reference": "lea edi, [4*eax + <addr>]",
+      "candidate": "mov word ptr [esp + 0x16], dx"
+    },
+    {
+      "index": 36,
+      "reference": "mov word ptr [esp + 0x16], dx",
+      "candidate": "mov al, dl"
+    },
+    {
+      "index": 37,
+      "reference": "mov al, dl",
+      "candidate": "add al, cl"
+    },
+    {
+      "index": 38,
+      "reference": "add al, cl",
+      "candidate": "xor edx, edx"
+    },
+    {
+      "index": 39,
+      "reference": "xor edx, edx",
+      "candidate": "movsx ebp, word ptr [edi + 0x4]"
+    },
+    {
+      "index": 40,
+      "reference": "mov byte ptr [esp + 0x16], al",
+      "candidate": "mov ebx, ebp"
+    },
+    {
+      "index": 41,
+      "reference": "movsx eax, word ptr [edi + 0x4]",
+      "candidate": "mov byte ptr [esp + 0x16], al"
+    },
+    {
+      "index": 43,
+      "reference": "mov ebx, eax",
+      "candidate": "xor eax, eax"
+    },
+    {
+      "index": 44,
+      "reference": "mov bp, word ptr [esp + 0x16]",
+      "candidate": "mov ax, word ptr [esp + 0x16]"
+    },
+    {
+      "index": 45,
+      "reference": "and edx, 0xfe",
+      "candidate": "and edx, <addr>"
+    },
+    {
+      "index": 46,
+      "reference": "add edx, edx",
+      "candidate": "and eax, 0xfe"
+    },
+    {
+      "index": 47,
+      "reference": "and ebp, <addr>",
+      "candidate": "add byte ptr [esp + 0x17], cl"
+    },
+    {
+      "index": 48,
+      "reference": "or edx, ebp",
+      "candidate": "add eax, eax"
+    },
+    {
+      "index": 49,
+      "reference": "add byte ptr [esp + 0x17], cl",
+      "candidate": "or eax, edx"
+    },
+    {
+      "index": 50,
+      "reference": "movsx ebp, word ptr [4*edx + <addr>]",
+      "candidate": "sub byte ptr [esp + 0x16], 0x2"
+    },
+    {
+      "index": 51,
+      "reference": "sub ebx, ebp",
+      "candidate": "movsx edx, word ptr [4*eax + <addr>]"
+    },
+    {
+      "index": 52,
+      "reference": "xor edx, edx",
+      "candidate": "sub ebx, edx"
+    },
+    {
+      "index": 53,
+      "reference": "sub byte ptr [esp + 0x16], 0x2",
+      "candidate": "xor eax, eax"
+    },
+    {
+      "index": 54,
+      "reference": "mov dx, word ptr [esp + 0x16]",
+      "candidate": "mov ax, word ptr [esp + 0x16]"
+    },
+    {
+      "index": 55,
+      "reference": "xor ebp, ebp",
+      "candidate": "xor edx, edx"
+    },
+    {
+      "index": 56,
+      "reference": "mov bp, word ptr [esp + 0x16]",
+      "candidate": "mov dx, word ptr [esp + 0x16]"
+    },
+    {
+      "index": 57,
+      "reference": "and edx, 0xfe",
+      "candidate": "and eax, 0xfe"
+    },
+    {
+      "index": 58,
+      "reference": "add edx, edx",
+      "candidate": "add eax, eax"
+    },
+    {
+      "index": 59,
+      "reference": "and ebp, <addr>",
+      "candidate": "and edx, <addr>"
+    },
+    {
+      "index": 60,
+      "reference": "or edx, ebp",
+      "candidate": "or eax, edx"
+    },
+    {
+      "index": 61,
+      "reference": "movsx edx, word ptr [4*edx + <addr>]",
+      "candidate": "movsx edx, word ptr [4*eax + <addr>]"
+    },
+    {
+      "index": 62,
+      "reference": "sub edx, eax",
+      "candidate": "sub edx, ebp"
+    }
+  ]
+}
