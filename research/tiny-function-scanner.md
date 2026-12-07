@@ -613,3 +613,38 @@ Negative results preserved in the probe file but not claimed:
 - `BlockCopy00004a2920`: the `memcpy` intrinsic loads the destination
   register before the `+0x1c0` source adjustment; the reference adjusts the
   source first. Operation stream is otherwise identical.
+
+### Thiscall-shaped bodies via `__fastcall` (371 exact ranges)
+
+The pinned MSVC 4.2 rejects `__thiscall` in C with error C4234 ("reserved
+for future use"), so ordinary probe bodies cannot place a value in `ecx`.
+`__fastcall` with a single dummy parameter does: the first argument is
+passed in `ecx`, and an `ecx`-only body compiles to the same bytes as the
+thiscall reference. Symbols are decorated (`@name@4`), so the harness
+declaration must also be `__fastcall`; `splitbuild.py` now recognizes the
+keyword when splitting probe TUs. This unlocked forty-nine functions from
+the tiny scanner's remaining vein, all raw exact:
+
+- member getters (`mov eax, [ecx+off]; ret`), including byte and word
+  returns (`mov al`/`mov ax`) and the zero-extended `xor eax, eax; mov ax`
+  form
+- zero-initializers that set one or several members through a `long z = 0;`
+  value (MSVC uses `xor eax, eax` and register stores rather than immediate
+  stores), with the self-returning variants ending in `mov eax, ecx`
+- constant tag stores (`mov dword ptr [ecx], imm`)
+- `lea eax, [ecx+8]`, member difference and byte-flag setters
+
+The increment getter `0x460880` is a useful allocation witness: the memory
+form `(*(long *)(p + 8))++` compiles to `inc dword ptr [ecx+8]`, while the
+reference loads, increments and stores. Writing `return ++*(long *)(...)`
+makes the value live and reproduces `mov eax, [ecx+8]; inc eax; mov
+[ecx+8], eax`.
+
+Limit: this trick only covers bodies whose arguments arrive through `ecx`
+alone. A thiscall function with stack arguments cannot match because
+`__fastcall` would move the next argument into `edx` instead of leaving it
+on the stack. Those remain in the unclaimed backlog.
+
+The setters harness now covers **371 ranges / 7419 bytes** with zero
+unmatched bytes (`research/global-setters-ranges.json`,
+`research/global-setters-byteexact-report.json`).
