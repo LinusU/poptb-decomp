@@ -63,6 +63,22 @@ python3 -m tools.compare_image_ranges original/D3DPopTB.exe \
 
 Exit status was **2**, as required for a non-exact result. The checked-in semantic source SHA-256 is `55268570d9e2976fba399d7a5543f5d2a3f8e59644bc84d4835f17818a214345`. Its unmatched spans remain visible; no normalized or call-masked result is presented as raw equality.
 
+## Stack-frame reconstruction follow-up
+
+A four-union `ScanFrame` now records the observed layout directly: `cell` at `esp+0x10`, `start` at `esp+0x12`, `pos` at `esp+0x14`, and `mark` at `esp+0x16`. This was checked from the compiled instructions, not assumed from C layout rules. Reusing `frame.cell` in the object loop reproduces the reference's `[esp+0x10]` copy without moving the other slots. The checked-in source now independently scores **90/186 normalized positions** with the same 30-instruction prefix (184 candidate instructions).
+
+The rebuilt full linked diagnostic is recorded in [update-terrain-object-area-frame-report.json](update-terrain-object-area-frame-report.json). It again covers 424 reference bytes and the complete 675-byte candidate function, with **280 matched, 144 unmatched reference, and 395 unmatched candidate bytes** (exit 2). Candidate SHA-256: `9492f2a5e5560d70dc34c587fbf78616bb3edcd49e9b916280a79f6d1efe1d29`. Source SHA-256: `fc832844bd9d368a4f26756a14c4cabbac382e89e489761e8108f9df90cabfad`. The raw byte count is unchanged from the earlier layout, but the stack-slot and object-copy mismatches are resolved and the normalized score rose from 82 to 90.
+
+Additional negative results from this pass:
+
+- Block-scoped per-loop unions fixed the object copy but moved `start`/`pos`; the explicit frame was needed to keep all four slots stable.
+- 120 brightness declaration permutations and 32 height/difference type combinations did not change the 90-position plateau.
+- 200 randomized/simple predecessors did not exceed 90 positions with the frame layout.
+- `register` declarations, object-only `__inline` helpers, block-scoped brightness locals, and ten countdown-loop formulations did not reproduce the remaining allocation.
+- A `short` object-index temporary reached 186 instructions and 93 positions, but introduced 16-bit index arithmetic and an extra sign extension; it was not promoted.
+- An early-copy brightness variant reached 100 positions, but compiled the east difference as a 16-bit subtraction. That is not equivalent to the reference's 32-bit subtraction and was rejected.
+- `/Ox` reached 186 instructions but appended two non-reference padding instructions after `ret`; `/O1`, `/Ob0`, `/Ol-`, `/G5`, `/Oa`, and `/Ow` were worse.
+
 ## Next steps
 
 - Iterate on loop-structure details: the reference inner loops are `do/while`-shaped with the `cols` test inside, the row counter memory-resident in the brightness scan but register-resident (`edi`) in the object scan.

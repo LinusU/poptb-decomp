@@ -2,8 +2,12 @@
  * Semantic reconstruction of UpdateTerrainObjectArea (PC RVA 0x000bdd40).
  *
  * NOT a certified implementation match. The isolated MSVC 4.2 probe has 184
- * instructions versus 186 in the reference and matches 82 normalized positions
+ * instructions versus 186 in the reference and matches 90 normalized positions
  * with a 30-instruction prefix. See research/update-terrain-object-area.md.
+ *
+ * ScanFrame records the observed two-byte stack slots. Keeping the four unions
+ * together makes the compiler reproduce cell=0x10, start=0x12, pos=0x14 and
+ * mark=0x16, and allows the object loop to reuse the cell slot.
  */
 typedef unsigned char BYTE;
 typedef unsigned short WORD;
@@ -43,6 +47,13 @@ union CellBytes {
     struct { unsigned char x; unsigned char y; } b;
 };
 
+typedef struct ScanFrame {
+    union CellBytes cell;
+    union CellBytes start;
+    union CellBytes pos;
+    union CellBytes mark;
+} ScanFrame;
+
 #define cell_index(w) (((w) & 0xfe) << 1 | ((w) & 0xfe00))
 #define cell_ptr(w) ((LandPos *)((long *)level_data + cell_index(w)))
 
@@ -51,10 +62,7 @@ void TerrainObjectUpdateB(union CellBytes packed, long offset);
 
 void UpdateTerrainObjectArea(unsigned short center, short radius)
 {
-    union CellBytes start;
-    union CellBytes pos;
-    union CellBytes cell;
-    union CellBytes mark;
+    ScanFrame frame;
     LandPos *tile;
     short center_height;
     short east_height;
@@ -74,28 +82,28 @@ void UpdateTerrainObjectArea(unsigned short center, short radius)
     if (terrain_mode_5d45a8 != 3)
         return;
     side = radius * 2 + 1;
-    start.w = center;
+    frame.start.w = center;
     width = (unsigned char)radius;
     width += width;
-    start.b.x -= width;
-    start.b.y -= width;
-    pos.w = start.w;
+    frame.start.b.x -= width;
+    frame.start.b.y -= width;
+    frame.pos.w = frame.start.w;
     rows = side;
     if (side != 0) {
         while (rows != 0) {
             cols = side;
             if (cols != 0) {
                 do {
-                    cell.w = pos.w;
-                    tile = cell_ptr(cell.w);
+                    frame.cell.w = frame.pos.w;
+                    tile = cell_ptr(frame.cell.w);
                     center_height = tile->height;
-                    mark = cell;
-                    mark.b.x += 2;
-                    east_height = (short)((short *)cell_ptr(mark.w))[2];
+                    frame.mark = frame.cell;
+                    frame.mark.b.x += 2;
+                    east_height = (short)((short *)cell_ptr(frame.mark.w))[2];
                     eastdiff = center_height - east_height;
-                    mark.b.y += 2;
-                    mark.b.x -= 2;
-                    south_height = (short)((short *)cell_ptr(mark.w))[2];
+                    frame.mark.b.y += 2;
+                    frame.mark.b.x -= 2;
+                    south_height = (short)((short *)cell_ptr(frame.mark.w))[2];
                     southdiff = south_height - center_height;
                     value = (light_z + light_y * southdiff - light_x * eastdiff) / 350;
                     value += ((tile->unit_shadow & 0xf) + 8) << 4;
@@ -106,21 +114,21 @@ void UpdateTerrainObjectArea(unsigned short center, short radius)
                     }
                     tile->brightness = (unsigned char)value;
                     cols--;
-                    pos.b.x += 2;
+                    frame.pos.b.x += 2;
                 } while (cols != 0);
             }
             rows--;
-            pos.b.y += 2;
-            pos.b.x = start.b.x;
+            frame.pos.b.y += 2;
+            frame.pos.b.x = frame.start.b.x;
         }
     }
 
-    start.w = center;
+    frame.start.w = center;
     width = (unsigned char)radius;
     width += width;
-    start.b.x -= width;
-    start.b.y -= width;
-    pos.w = start.w;
+    frame.start.b.x -= width;
+    frame.start.b.y -= width;
+    frame.pos.w = frame.start.w;
     rows = side;
     if (side != 0) {
         while (rows != 0) {
@@ -128,9 +136,9 @@ void UpdateTerrainObjectArea(unsigned short center, short radius)
             if (cols != 0) {
                 do {
                     if (terrain_mode_5d45a8 == 3) {
-                        mark.w = pos.w;
-                        x = mark.b.x >> 1;
-                        y = mark.b.y >> 1;
+                        frame.cell.w = frame.pos.w;
+                        x = frame.cell.b.x >> 1;
+                        y = frame.cell.b.y >> 1;
                         object = object_index_9bcfc8[y * 128 + x];
                         if (object >= 0) {
                             object_base_9bcfd8[object * 8 + 2] &= ~2;
@@ -142,19 +150,19 @@ void UpdateTerrainObjectArea(unsigned short center, short radius)
                             + ((x & 0x1f) << 3)
                             + ((y & 0x1f) << 11);
                         if ((terrain_flag_895da8 & 4) != 0) {
-                            TerrainObjectUpdateA(mark, offset);
+                            TerrainObjectUpdateA(frame.cell, offset);
                         } else {
-                            TerrainObjectUpdateB(mark, offset);
+                            TerrainObjectUpdateB(frame.cell, offset);
                         }
                         occupancy_9bc318[(x >> 2) + (y & ~3) * 8] = 1;
                     }
-                    pos.b.x += 2;
+                    frame.pos.b.x += 2;
                     cols--;
                 } while (cols != 0);
             }
             rows--;
-            pos.b.y += 2;
-            pos.b.x = start.b.x;
+            frame.pos.b.y += 2;
+            frame.pos.b.x = frame.start.b.x;
         }
     }
     TerrainFlush_4206d0();
