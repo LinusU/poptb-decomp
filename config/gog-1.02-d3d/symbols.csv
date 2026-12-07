@@ -29,6 +29,7 @@ rva,kind,label,identity,evidence
 0x000f2220,function,SetObjectBytes,descriptive,PC-OBJECT-BYTE-SETTER
 0x000f2460,function,ByteFieldEquals,descriptive,PC-BYTE-FIELD-EQUALS
 0x000f24a0,function,ByteFieldEqualsA2,descriptive,PC-BYTE-FIELD-EQUALS-A2
+0x000f5050,function,ByteInRange,descriptive,PC-BYTE-RANGE
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE
 0x0015da40,function,CrtStrchr,descriptive,PC-MAP-CRT
 0x0015dafc,function,CrtSetjmp3,descriptive,PC-MAP-CRT

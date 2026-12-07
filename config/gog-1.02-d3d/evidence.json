@@ -19,5 +19,6 @@
   "PC-DETACHED-BYTE-PREDICATE": "Pinned PE bytes and direct-call evidence for the nested byte-field predicate at RVA 0x000baaf0. See research/detached-byte-predicate.md.",
   "PC-RANGE-CHECKSUM": "Pinned PE bytes and direct-call evidence for the range checksum at RVA 0x0009afb0. See research/range-checksum.md.",
   "PC-TYPE-FIVE-MATCH": "Pinned PE bytes, adjacent setter and direct-call evidence for the type-five field predicate at RVA 0x000de7b0. See research/type-five-field-match.md.",
-  "PC-OBJECT-BYTE-SETTER": "Pinned PE bytes and direct-call evidence for the object byte/word setter at RVA 0x000f2220. See research/object-byte-setter.md."
+  "PC-OBJECT-BYTE-SETTER": "Pinned PE bytes and direct-call evidence for the object byte/word setter at RVA 0x000f2220. See research/object-byte-setter.md.",
+  "PC-BYTE-RANGE": "Pinned PE bytes and direct-call evidence for the byte range predicate at RVA 0x000f5050. See research/byte-range.md."
 }

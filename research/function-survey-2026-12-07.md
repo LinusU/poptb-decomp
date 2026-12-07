@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Twelve functions totaling **429 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Thirteen functions totaling **450 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -24,12 +24,13 @@ Twelve functions totaling **429 reference bytes** are reconstructed in `src/reco
 | `0x000f2220` | `SetObjectBytes` | 59 | [source](../src/reconstructed/object_bytes.c) | [report](object-byte-setter-byteexact-report.json) |
 | `0x000f2460` | `ByteFieldEquals` | 24 | [source](../src/reconstructed/byte_field_equals.c) | [report](byte-field-equals-byteexact-report.json) |
 | `0x000f24a0` | `ByteFieldEqualsA2` | 24 | [source](../src/reconstructed/byte_field_equals_a2.c) | [report](byte-field-equals-a2-byteexact-report.json) |
+| `0x000f5050` | `ByteInRange` | 21 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-range-byteexact-report.json) |
 
 Each row has zero unmatched reference and candidate bytes in its report. The individual notes record ABI evidence, field widths, caller counts, formulation details and limitations.
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 429-byte total.
+These candidates are **not** implementation matches and are not counted in the 450-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 
