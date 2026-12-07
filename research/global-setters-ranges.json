@@ -299,5 +299,131 @@
   "reference_size": 11,
   "candidate_rva": "0x1330",
   "candidate_size": 11
+ },
+ {
+  "symbol": "OrMember9c00040bae0",
+  "reference_rva": "0xbae0",
+  "reference_size": 12,
+  "candidate_rva": "0x1340",
+  "candidate_size": 12
+ },
+ {
+  "symbol": "StoreMember3000040fdd0",
+  "reference_rva": "0xfdd0",
+  "reference_size": 12,
+  "candidate_rva": "0x1350",
+  "candidate_size": 12
+ },
+ {
+  "symbol": "AddMember95500041a4f0",
+  "reference_rva": "0x1a4f0",
+  "reference_size": 15,
+  "candidate_rva": "0x1360",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "SaveArgs0004a5d20",
+  "reference_rva": "0xa5d20",
+  "reference_size": 30,
+  "candidate_rva": "0x1370",
+  "candidate_size": 30
+ },
+ {
+  "symbol": "AndFlags0004a5ee0",
+  "reference_rva": "0xa5ee0",
+  "reference_size": 8,
+  "candidate_rva": "0x1390",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "InitBytes00049d040",
+  "reference_rva": "0x9d040",
+  "reference_size": 20,
+  "candidate_rva": "0x13a0",
+  "candidate_size": 20
+ },
+ {
+  "symbol": "ZeroQuad00049dad0",
+  "reference_rva": "0x9dad0",
+  "reference_size": 23,
+  "candidate_rva": "0x13c0",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "MaskBytes0004a25e0",
+  "reference_rva": "0xa25e0",
+  "reference_size": 24,
+  "candidate_rva": "0x13e0",
+  "candidate_size": 24
+ },
+ {
+  "symbol": "OrByte300004a2600",
+  "reference_rva": "0xa2600",
+  "reference_size": 8,
+  "candidate_rva": "0x1400",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "OrByte290004a2610",
+  "reference_rva": "0xa2610",
+  "reference_size": 8,
+  "candidate_rva": "0x1410",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "TestBit200004999d0",
+  "reference_rva": "0x999d0",
+  "reference_size": 18,
+  "candidate_rva": "0x1420",
+  "candidate_size": 18
+ },
+ {
+  "symbol": "IndexedBase00042f430",
+  "reference_rva": "0x2f430",
+  "reference_size": 13,
+  "candidate_rva": "0x1440",
+  "candidate_size": 13
+ },
+ {
+  "symbol": "StoreArg000428760",
+  "reference_rva": "0x28760",
+  "reference_size": 15,
+  "candidate_rva": "0x1450",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "CopySlot00040d620",
+  "reference_rva": "0xd620",
+  "reference_size": 19,
+  "candidate_rva": "0x1480",
+  "candidate_size": 19
+ },
+ {
+  "symbol": "CopySlot00040d680",
+  "reference_rva": "0xd680",
+  "reference_size": 19,
+  "candidate_rva": "0x14a0",
+  "candidate_size": 19
+ },
+ {
+  "symbol": "StoreMemberAddr00040d7c0",
+  "reference_rva": "0xd7c0",
+  "reference_size": 12,
+  "candidate_rva": "0x14c0",
+  "candidate_size": 12
+ },
+ {
+  "symbol": "XorPtr00040fa00",
+  "reference_rva": "0xfa00",
+  "reference_size": 15,
+  "candidate_rva": "0x14d0",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "ZeroWords0004a3940",
+  "reference_rva": "0xa3940",
+  "reference_size": 21,
+  "candidate_rva": "0x14e0",
+  "candidate_size": 21
  }
 ]

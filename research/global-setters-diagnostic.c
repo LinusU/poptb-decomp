@@ -246,3 +246,112 @@ void OrByte00049cf90(char v)
 {
     BV(0x96ead4 - 0x58f150) |= v;
 }
+
+void OrMember9c00040bae0(long p)
+{
+    *(BYTE *)((BYTE *)p + 0x9c) |= 0x10;
+}
+
+void StoreMember3000040fdd0(long p)
+{
+    *(LONG *)((BYTE *)p + 0x30) = 0;
+}
+
+void AddMember95500041a4f0(long p, long v)
+{
+    *(LONG *)((BYTE *)p + 0x955) += v;
+}
+
+void SaveArgs0004a5d20(long a, long b)
+{
+    LV(0x96a85c - 0x58f150) = a;
+    LV(0x96a864 - 0x58f150) = b;
+    LV(0x96a860 - 0x58f150) = 3;
+}
+
+void AndFlags0004a5ee0(void)
+{
+    LV(0x96a860 - 0x58f150) &= -3;
+}
+
+void InitBytes00049d040(void)
+{
+    BV(0x5cae80 - 0x58f150) = 0xff;
+    BV(0x5cae74 - 0x58f150) = 0;
+    BV(0x5cae78 - 0x58f150) = 0;
+}
+
+void ZeroQuad00049dad0(void)
+{
+    LV(0x98db3c - 0x58f150) = 0;
+    LV(0x98db38 - 0x58f150) = 0;
+    LV(0x98db34 - 0x58f150) = 0;
+    LV(0x98db30 - 0x58f150) = 0;
+}
+
+void MaskBytes0004a25e0(void)
+{
+    BYTE m = 0xf7;
+    BV(0x5cafa7 - 0x58f150) &= m;
+    BV(0x5cafe9 - 0x58f150) &= m;
+    BV(0x5cb02b - 0x58f150) &= m;
+}
+
+void OrByte300004a2600(void)
+{
+    BV(0x5cb02b - 0x58f150) |= 8;
+}
+
+void OrByte290004a2610(void)
+{
+    BV(0x5cafe9 - 0x58f150) |= 8;
+}
+
+long TestBit200004999d0(void)
+{
+    return !(LV(0x895da8 - 0x58f150) & 0x100000);
+}
+
+long IndexedBase00042f430(long v)
+{
+    return (v << 8) + (long)(dta_58f150 + (0x682a70 - 0x58f150));
+}
+
+long StoreArg000428760(long v)
+{
+    LV(0x59c28c - 0x58f150) = v;
+    return (long)(dta_58f150 + (0x6712d8 - 0x58f150));
+}
+
+long Counter0004286e0(void)
+{
+    long i = LV(0x59c288 - 0x58f150);
+    LV(0x59c288 - 0x58f150) = i + 1;
+    return (long)(dta_58f150 + (0x679348 - 0x58f150)) + i * 32;
+}
+
+void CopySlot00040d620(long p)
+{
+    LV(0x8957a1 - 0x58f150) = (*(LONG **)((BYTE *)p + 0x2c))[*(LONG *)((BYTE *)p + 0x30)];
+}
+
+void CopySlot00040d680(long p)
+{
+    LV(0x8957a5 - 0x58f150) = (*(LONG **)((BYTE *)p + 0x2c))[*(LONG *)((BYTE *)p + 0x30)];
+}
+
+void StoreMemberAddr00040d7c0(long p)
+{
+    *(LONG *)((BYTE *)p + 0x18) = (long)(dta_58f150 + (0x894acd - 0x58f150));
+}
+
+void XorPtr00040fa00(void)
+{
+    *(LONG *)(*(LONG *)((BYTE *)LV(0x5d9da0 - 0x58f150) + 4)) ^= 0x80;
+}
+
+void ZeroWords0004a3940(long p)
+{
+    *(WORD *)((BYTE *)p + 0x9d) = 0;
+    *(WORD *)((BYTE *)p + 0x89) = 0;
+}
