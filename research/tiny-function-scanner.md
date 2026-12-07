@@ -471,3 +471,10 @@ Four more forward-branch no-call functions byte-exact in the per-probe-TU harnes
 - `ModeBit0004b36b0`: two sentinel values (0 and 0x100) sharing a merged and-mask epilogue; written as `if (v != 0 && v != 0x100) {or; store} else {and}`.
 - `CondByteStore0004ba5b0`: byte member store guarded by the `0xff`/`== -1` sentinel.
 - Negative: `RangeTest000493210`/`RangeBitTest000499970` compare-chain layout noise (MSVC chose memory-direct compares where the reference loads once into a register); `LazyClamp0004a2530` -- MSVC eliminates the unconditionally-overwritten inner store, so the original must have a formulation that keeps it live (perhaps a structure where the overwritten-store deduction does not apply). All three preserved in probe form.
+
+### Conditional member vein (297 exact)
+
+Nine first-try matches from the `0x4c50f0`-`0x4de720` band: mode-selected member stores (test-bit and cmp-byte-zero variants in both polarities), double-sentinel byte store, sar-9 clamped byte store, or/and member flag propagation, the bitfield-extract-or-signextended-member select. Two lessons:
+
+- The disassembly cache conflates adjacent small functions -- `0x4c4cb0`+0x20 and `0x4c5110`+0x20 turned out to be *separate* functions; correct boundary detection requires counting the actual instruction bytes to the first ret rather than trusting the scan size. Encoding with the true boundary fixed a phantom mismatch immediately.
+- Negative: `BitTestRet0004c31e0` -- the reference uses a branchy `test dword[mem], edx` after precomputing `1<<v` in edx, but MSVC compiles the C form branchless (and/sbb booleanization) in both the direct and temp formulations. The original likely differs in a way that defeats the booleanization -- perhaps the return values or the test form. Noise backlog.
