@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "72858514cba1b82859052c948531b59374192cf6ea447429fdd2c775e3f0b54e",
+  "matched_bytes": 302,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "TerrainResources",
+      "status": "exact",
+      "reference_rva": "0xbd820",
+      "reference_bytes": 302,
+      "candidate_rva": "0x1b630",
+      "candidate_bytes": 302,
+      "matched_bytes": 302,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

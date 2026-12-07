@@ -330,5 +330,14 @@
   "acceptance": "compare_image_ranges exact over [0x000bda70,0x000bdb4f)",
   "result": "The 223-byte diagnostic candidate compare is exact (223/223 raw bytes); see research/terrain-lighting-load-byteexact-report.json. Probe matched 54/54 instruction shapes essentially on first writing; the only correction was typing the flags global as dword.",
   "blocker": "Exact bytes depend on filler padding, callee stubs and diagnostic data placement; final coverage needs the real translation unit."
+ },
+ {
+  "id": "FUNC-000BD820",
+  "title": "TerrainResources resource orchestrator",
+  "status": "diagnostic-exact",
+  "owner": "Devin",
+  "function_rva": "0x000bd820",
+  "evidence": "research/terrain-resources-byteexact-report.json",
+  "notes": "302/302 bytes exact; unified mode branch discovery resolved the add-esp-8 mystery"
  }
 ]
