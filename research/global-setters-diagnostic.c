@@ -1682,6 +1682,42 @@ void PixelFmt00052a8a0(void)
     LV2(0xd05c14 - 0xd05000) = 0;
 }
 
+
+void MemberWordSeq00050bc90(long p, long b, long w1, long w2, long w3, long w4)
+{
+    *(BYTE *)((BYTE *)p + 0x68) = (char)b;
+    *(WORD *)((BYTE *)p + 0x6a) = (short)w1;
+    *(WORD *)((BYTE *)p + 0x6e) = (short)w2;
+    *(WORD *)((BYTE *)p + 0x70) = (short)w3;
+    *(WORD *)((BYTE *)p + 0x72) = (short)w4;
+    *(WORD *)((BYTE *)p + 0x6c) = (short)w2;
+}
+
+void MemberQuadStore00052c1e0(long p, long a, long b, long c, long d)
+{
+    *(LONG *)p = a;
+    *(LONG *)((BYTE *)p + 4) = b;
+    *(LONG *)((BYTE *)p + 8) = c;
+    *(LONG *)((BYTE *)p + 0xc) = d;
+}
+
+void CopyToGlobal20004afac0(long p)
+{
+    BYTE *d = dta_58f150 + (0x89bbaf - 0x58f150);
+    long v;
+    BV(0x89bb87 - 0x58f150) = 1;
+    BV(0x89bb81 - 0x58f150) = 3;
+    v = *(LONG *)p;
+    *(LONG *)d = v;
+    v = *(LONG *)((BYTE *)p + 4);
+    *(LONG *)(d + 4) = v;
+    v = *(LONG *)((BYTE *)p + 8);
+    *(LONG *)(d + 8) = v;
+    v = *(LONG *)((BYTE *)p + 0xc);
+    BV(0x89bb88 - 0x58f150) = 0;
+    *(LONG *)(d + 0xc) = v;
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;
