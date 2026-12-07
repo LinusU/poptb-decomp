@@ -443,3 +443,9 @@ Four more forward-branch no-call functions byte-exact in the per-probe-TU harnes
 - `ModeFlag00041fad0`: early-return guard on a word mode global, then a read-modify-write byte whose set/clear branch is selected by a second byte global -- written as a single if/else updating a local then storing once.
 - `Accum00041b550`: `table[12*a + b] += c` with a signed char index (`movsx`), the `0xff` sentinel encoded as `a == -1`. The scaled-index-add `[ecx*4 + base]` reproduces directly.
 - splitbuild.py now recognizes `char`/`unsigned` return types when splitting probes (TableProbe was silently dropped, breaking the link with an unresolved external -- the empty-map failure mode is now documented here: when lk.map is zero bytes, run the LINK step manually to see the error).
+
+### Conditional batch three (275 exact)
+
+- `WordTableStore0004236d0`: `word_table[3*a + c] = b` with all three args `short` -- negative-index guard `if (a < 0) return` (`test ax,ax; jl`), movsx sign extension of the indexes, scaled word store `[ecx*2 + base]`.
+- `ModeCopy000442a60` (70 bytes): conditional byte-copy cascade. MSVC hoists `cmp byte[mem],2` *before* an intervening byte copy because `mov` doesn't clobber flags, deferring the `jne` until after -- the C source needs no special ordering, the compiler reproduces the layout from the natural `if (x == 2)` form.
+- `CondWordUpdate000442480`: comparing two zero-extended words as a 32-bit `cmp eax, ecx` requires the values to be promoted to `long` temporaries in the C source. Writing `unsigned short` variables and comparing them directly lets MSVC narrow the compare to a 16-bit memory form (`cmp ax, word[mem]`), which is a structural mismatch. Rule: when the reference shows xor-zero + partial-width load + 32-bit compare, the original variables were int-width.
