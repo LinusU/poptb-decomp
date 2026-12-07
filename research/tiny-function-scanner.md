@@ -283,3 +283,13 @@ rather than re-litigating the formulation.
 - ScanClear000462730: scan for first entry with a flag bit CLEAR, returning
   the index or -1 — encode as `if (!(*sp & 1)) return i;` inside a do-while
   with `return -1` after the loop.
+
+## The byte-swap countdown loop and conditional list-clear walk
+
+ByteSwap00055ce40 (CRT reverse-copy byte swapper) and ListWalkClear0004f2520
+(list walk clearing a byte and two flag masks when a byte member matches)
+both matched first-try. The swap loop is `while (n-- != 0)` with the
+interleaving `t = *a; *a = *b; a++; *b = t; b++` — encode the increments
+between the stores exactly as the reference schedules them. The list-clear
+walk is a plain while form; byte member comparisons use a zero-extended load
+`(long)(unsigned char)member == v`.
