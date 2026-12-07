@@ -1,0 +1,90 @@
+# UpdateTerrainObject — RVA 0x000bdff0
+
+Status: characterized; MSVC 4.2 probe reproduces the instruction count, frame layout and operation stream, but register allocation does not yet match the reference. No byte-exact diagnostic yet.
+
+## Reference evidence
+
+The pinned GOG Direct3D executable contains a contiguous **188-byte** interval at RVA `0x000bdff0` through `0x000be0ab` inclusive (VA `0x004bdff0` through `0x004be0ab`), immediately before `UpdateTerrainBrightnessArea` at RVA `0x000be0b0`. The interval contains **56 executable instructions**. The indexed reference listing is preserved in the local probe directory as `build/revtest/bdff0-indexed.txt`.
+
+Observed behavior, instruction by instruction:
+
+1. Early-out: returns unless byte `0x005d45a8 == 3` (terrain mode test).
+2. The packed `unsigned short` argument is copied to a two-byte local at `esp+6` inside a four-byte aligned slot. The low byte is halved into `ebx` (`x`) and the high byte is halved into `cl` (`y`); both shifts are byte shifts on zero-extended values.
+3. `y` is copied to a dword local at `esp+8` and reloaded from memory twice later; the multiply-by-128 use reuses the still-live register copy. Frame size is exactly 8 bytes (`sub esp, 8`).
+4. Table lookup: sign-extended `short` load from the pointer global at `0x009bcfc8`, indexed `(y << 7) + x` — the same halved-coordinate grid idiom as `occupancy_grid[pos.b.y >> 1][pos.b.x >> 1]` in `TerrainCellScan` with row stride 128.
+5. If the index is non-negative, byte `+2` of the 8-byte records at pointer global `0x009bcfd8` is ANDed with `-3` (clears bits 0–1) and byte `+3` is incremented. The table base is reloaded from the global for each operation, so the original source performs two independent global accesses rather than caching a struct pointer.
+6. A bit-interleaved offset is computed in `ecx` in strict term order: `(x & ~31) << 11`, then `(y & ~31) << 13`, then `(x & 31) * 8` (as `lea`), then `(y & 31) << 11`; the dword global `0x005d45b0` is added. `y` is reloaded from `esp+8` for both `y` terms.
+7. The packed argument is reloaded as a dirty dword from the cell memory at `esp+6` into `eax` — the upper halfword is whatever the union copy left behind, so the callee parameter cannot be semantically wider than `unsigned short`.
+8. Call dispatch: if byte `0x00895da8 & 4` is zero, calls RVA `0x000bf1b0`; otherwise calls RVA `0x000bee20`. Arguments are pushed offset-first then packed, consistent with right-to-left cdecl of `callee(unsigned short packed, long offset)`.
+9. After the call and the 8-byte argument cleanup, a byte store writes `1` to `(x >> 2) + (packed & ~3) * 8 + 0x009bc318`; `x` survives the calls in callee-saved `ebx` and is shifted with `sar ebx, 2`, while the packed argument dword is reloaded from the argument stack slot before the `add esp, 8` cleanup and ANDed with `-4` as a full dword.
+
+Only `eax`, `ebx` and `ecx` are used in the entire reference function; `edx` never appears.
+
+## Probe reconstruction
+
+The probe source is preserved in [update-terrain-object-probe.c](update-terrain-object-probe.c); the closest variant (with `y` marked `volatile` as a spill-shape experiment) is the local file `build/revtest/bdff0/probe_vy.c`. Its semantic reconstruction:
+
+```c
+void UpdateTerrainObject(unsigned short packed)
+{
+    union CellBytes cell;
+    int x;
+    int y;
+    int object;
+    long offset;
+
+    if (terrain_mode_5d45a8 != 3)
+        return;
+    cell.w = packed;
+    x = cell.b.x >> 1;
+    y = cell.b.y >> 1;
+    object = object_index_9bcfc8[(y << 7) + x];
+    if (object >= 0) {
+        object_base_9bcfd8[object * 8 + 2] &= -3;
+        object_base_9bcfd8[object * 8 + 3]++;
+    }
+    offset = ((x & ~31) << 11) + ((y & ~31) << 13)
+           + ((x & 31) * 8) + ((y & 31) << 11)
+           + object_base_offset_5d45b0;
+    if (terrain_flag_895da8 & 4)
+        TerrainObjectUpdateB(cell.w, offset);
+    else
+        TerrainObjectUpdateA(cell.w, offset);
+    occupancy_9bc318[(x >> 2) + (packed & ~3) * 8] = 1;
+}
+```
+
+Two ABI facts had to be corrected relative to the first probe attempt:
+
+- The callee prototypes must take `unsigned short` as the first parameter. With `unsigned long` prototypes MSVC zero-extends the push, which the reference does not do — it pushes the dirty dword at `esp+6`.
+- The frame is exactly 8 bytes: a four-byte aligned slot holding the two-byte cell union at `esp+6`, plus a dword copy of `y` at `esp+8`.
+
+With the correction, the isolated `/O2 /MT` probe has the exact reference instruction count (**56/56**), the exact prologue/epilogue sizes, the same stack offsets, and the same operation stream. The closest isolated variant (with `y` temporarily forced memory-resident through `volatile`) reaches 19/56 exact positional matches before relocation normalization artifacts, with the residual differences being almost entirely systematic.
+
+## Residual mismatch
+
+The remaining differences are register-allocation artifacts, not operational differences:
+
+- The reference allocates the whole `y`/object-index/offset chain in `ecx`; every probe variant allocates it in `edx` instead.
+- The reference loads the packed argument into `ax` and reuses `al` directly for the `x` shift. The probes load it into `cx` and need an extra `mov al, cl` — compensated elsewhere so the instruction count still matches.
+- The reference zeroes `ebx`/`ecx` up front; the probes interleave the zeroing with the shifts.
+- The reference evaluates the offset terms strictly left-to-right as written; the probes reassociate the commutative additions, batching the memory-reload terms.
+- The `volatile` device used to force the `y` dword spill adds one reload the reference does not have (the multiply uses the live register copy), so `volatile` is evidence about the spill shape, not a final source claim.
+
+The `y` spill itself is now explained: because the reference keeps the chain in `ecx`, `ecx` is needed for the object index (`movsx`) immediately after the multiply, so the zero-extended `y` is spilled to `esp+8` once and reloaded for the two later `y` terms. In probe variants the chain lands in `edx` and no spill is ever needed, which is why non-volatile probes produce a 4-byte frame.
+
+## Negative results
+
+Searches performed with the local probe harness, all without improvement beyond the systematic-allocation plateau:
+
+- Local declaration-order permutations: all 120 permutations of the five locals crossed with `long`/`short`/`int` object-index types (360 compilations) produce identical allocation, shape score 16/56.
+- `x`/`y` types `unsigned char`, `char`, `short`, `unsigned short`, `long`, `unsigned int`: all worse or identical; byte types add movzx/incorrect-width sequences.
+- Extraction forms: `(packed & 0xff) >> 1` produces 16-bit `and`/`movzx` noise; extracting `x` before the union copy does not move the packed load to `eax`.
+- Two-step extraction (`y = cell.b.y; y >>= 1`), index-expression forms (`x + y * 128`), object-index `short` type, union-memory mutation (`cell.b.y >>= 1`): all identical or worse.
+- First synthetic-context scan (120 randomized predecessor-function variants, half volatile): best shape 19/56 with the volatile form; no variant changed the `edx` allocation of the chain.
+
+## Interpretation and next claim
+
+The operation stream is essentially established; what remains is a compiler-allocation context problem of the kind documented in [compiler-probe.md](compiler-probe.md): the reference compilation never uses `edx` at all, while isolated compiles prefer `edx` for the main chain. The neighboring `TerrainCellScan` matched exactly without context, so the key missing evidence may be either the real preceding translation-unit functions (the most promising being the terrain-scan/brightness module shared with `UpdateTerrainBrightnessArea` at `0x000be0b0` and `UpdateTerrainBrightness` at `0x000be230`) or a source construct that makes `ecx` — not `edx` — the natural first scratch register for the byte extraction chain.
+
+Recommended next claim: reconstruct the two callee routines at RVA `0x000bee20` and `0x000bf1b0`. They share this function's packed-coordinate and bit-interleaved-offset idioms, are the only two call targets, and their translation-unit relationship is the most direct evidence for the context that produced the reference allocation. A secondary avenue is a wider synthetic-context scan seeded with byte-oriented predecessor functions.

@@ -1,238 +1,255 @@
 [
-  {
-    "id": "BUILD-001",
-    "title": "Run the pinned MSVC 4.2 probe twice from clean build directories",
-    "state": "done",
-    "owner": "",
-    "depends_on": [],
-    "scope": [
-      "tools/probe.cmd",
-      "tools/probe-wibo.sh",
-      "docs/build.md"
-    ],
-    "acceptance": "Record compiler and linker hashes, PE32 metadata, PDB presence and raw differences between independent rebuilds.",
-    "result": "Both pinned MSVC runs built and executed, reccmp detected the GOG target and matched the probe main at 100%. Raw differences are classified in research/compiler-probe.md."
-  },
-  {
-    "id": "MAP-001",
-    "title": "Reconcile the Direct3D analysis seeds against the original PE",
-    "state": "done",
-    "owner": "",
-    "depends_on": [],
-    "scope": [
-      "config/gog-1.02-d3d/symbols.csv",
-      "PC .text and executable CSEG inventory"
-    ],
-    "acceptance": "Report confirmed entry points, uncertain code/data boundaries and indirect target candidates with evidence.",
-    "result": "All 4,215 export entries land in executable mapped bytes. Documented six apparent overlaps, two matched CRT contributions and the first indirect table leads in research/function-inventory.md."
-  },
-  {
-    "id": "PS1-001",
-    "title": "Trace the PS1 diagnostic to the single-packet handler",
-    "state": "review",
-    "owner": "Codex",
-    "depends_on": [],
-    "scope": [
-      "PC RVA 0x0003e890\u20130x0003e8e0",
-      "research/ps1-crosscheck.md"
-    ],
-    "acceptance": "Establish a PS1 code cross-reference and compare packet-field usage, opcode dispatch, and caller role before upgrading the association.",
-    "result": "Verified both opcode table decodings and the shared RNG reset case. Independent review is pending before promoting the historical PC name. See research/ps1-crosscheck.md."
-  },
-  {
-    "id": "ORACLE-001",
-    "title": "Record the original behavior baseline with Drydock",
-    "state": "done",
-    "owner": "",
-    "depends_on": [],
-    "scope": [
-      "Drydock oracle for map 84",
-      "local baseline reports"
-    ],
-    "acceptance": "Repeat the walk, build-hut and spawn-blast scenarios and report whether turn-level outputs are stable across runs.",
-    "result": "All three map 84 trace pairs were byte-identical from two independent cold boot checkpoints. See research/oracle-baseline.md."
-  },
-  {
-    "id": "PILOT-001",
-    "title": "Establish the function comparison and review workflow",
-    "state": "done",
-    "owner": "",
-    "depends_on": [
-      "BUILD-001",
-      "MAP-001"
-    ],
-    "scope": [
-      "PC RVA 0x0004e940",
-      "PC RVA 0x0009a2f0",
-      "PC RVA 0x0009a3f0"
-    ],
-    "acceptance": "Demonstrate the raw comparison loop using both positive and negative probe controls. Record proposed pilot intervals, ABI evidence and unresolved bytes.",
-    "result": "Both MSVC probe controls passed. Recorded proposed bounds and ABI evidence for three routines and 1,215 uncompared reference bytes in research/pilot-001.md."
-  },
-  {
-    "id": "D3D-001",
-    "title": "Record the Direct3D startup and first terrain draw trace",
-    "state": "ready",
-    "owner": "",
-    "depends_on": [
-      "MAP-001",
-      "ORACLE-001"
-    ],
-    "scope": [
-      "PC RVA 0x000b0290",
-      "DirectDraw and Direct3D interface traces"
-    ],
-    "acceptance": "Record call ordering, device/surface state, primitive counts and reproducible input for the first terrain frame."
-  },
-  {
-    "id": "FUNC-0009A2F0",
-    "title": "Characterize BeginCellRing and verify any supplied candidate",
-    "state": "blocked",
-    "owner": "",
-    "function_rva": "0x0009a2f0",
-    "depends_on": [
-      "PILOT-001"
-    ],
-    "scope": [
-      "PC RVA 0x0009a2f0",
-      "entry, range, ABI and raw comparison evidence"
-    ],
-    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-    "result": "The 244-byte diagnostic candidate compare is exact (244/244 raw bytes); see research/begin-cell-ring-byteexact-report.json. Implementation coverage remains open because the probe uses synthetic translation-unit context and diagnostic data padding.",
-    "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage."
-  },
-  {
-    "id": "FUNC-0004DDF0",
-    "title": "Characterize TerrainCellScan and verify any supplied candidate",
-    "state": "blocked",
-    "owner": "",
-    "function_rva": "0x0004ddf0",
-    "depends_on": [
-      "PILOT-001"
-    ],
-    "scope": [
-      "PC RVA 0x0004ddf0",
-      "entry, range, ABI and raw comparison evidence"
-    ],
-    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-    "result": "The 327-byte diagnostic candidate compare is exact (327/327 raw bytes); see research/terrain-cell-scan-byteexact-report.json. The isolated MSVC probe reproduces all 88 instructions in reference order. Implementation coverage remains open because the diagnostic uses artificial initialized data padding, independent diagnostic globals, an empty queue-drain stub, and explicit candidate range mapping.",
-    "blocker": "Exact diagnostic bytes must be reproduced from reviewed data-layout source and the real queue-drain routine at PC RVA 0x0004df40 before counting final implementation coverage."
-  },
-  {
-    "id": "FUNC-0004DF40",
-    "title": "Characterize the terrain queue-drain routine and verify any supplied candidate",
-    "state": "blocked",
-    "owner": "",
-    "function_rva": "0x0004df40",
-    "depends_on": [
-      "PILOT-001"
-    ],
-    "scope": [
-      "PC RVA 0x0004df40",
-      "entry, range, ABI and raw comparison evidence"
-    ],
-    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-    "result": "The routine is characterized in research/terrain-queue-drain.md: 2306 bytes, 622 instructions, four queue-processing passes, direct calls to PC RVA 0x000be230 and PC RVA 0x000bdff0, and exit queue/data cleanup. No candidate comparison is available yet.",
-    "blocker": "The routine is large and depends on precise terrain type/flag semantics and map-layout evidence. Reconstructing the object/occupancy callback at PC RVA 0x000bdff0 and resolving the brightness-area allocation context are recommended before a full candidate."
-  },
-  {
-    "id": "FUNC-0004E850",
-    "title": "Characterize terrain cell-scan invocation and verify any supplied candidate",
-    "state": "blocked",
-    "owner": "",
-    "function_rva": "0x0004e850",
-    "depends_on": [
-      "PILOT-001"
-    ],
-    "scope": [
-      "PC RVA 0x0004e850",
-      "entry, range, ABI and raw comparison evidence"
-    ],
-    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-    "result": "The 15-byte diagnostic candidate compare is exact (15/15 raw bytes); see research/terrain-cell-scan-invoke-byteexact-report.json. Implementation coverage remains open because the diagnostic uses artificial filler to reproduce the call-target displacement.",
-    "blocker": "Exact diagnostic bytes must be reproduced after reconstructing the real scan routine at PC RVA 0x0004ddf0, the queue-drain routine at PC RVA 0x0004df40, and their reviewed layout."
-  },
-  {
-    "id": "FUNC-0004E860",
-    "title": "Characterize object-aware terrain height and verify any supplied candidate",
-    "state": "blocked",
-    "owner": "",
-    "function_rva": "0x0004e860",
-    "depends_on": [
-      "PILOT-001"
-    ],
-    "scope": [
-      "PC RVA 0x0004e860",
-      "entry, range, ABI and raw comparison evidence"
-    ],
-    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-    "result": "The 220-byte diagnostic candidate compare is exact (220/220 raw bytes); see research/object-terrain-height-byteexact-report.json. Implementation coverage remains open because the probe uses synthetic translation-unit context, diagnostic data padding, and a SampleTerrainHeight call-target stub.",
-    "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage."
-  },
-  {
-    "id": "FUNC-000BE0B0",
-    "title": "Characterize UpdateTerrainBrightnessArea and verify any supplied candidate",
-    "state": "blocked",
-    "owner": "",
-    "function_rva": "0x000be0b0",
-    "depends_on": [
-      "PILOT-001"
-    ],
-    "scope": [
-      "PC RVA 0x000be0b0",
-      "entry, range, ABI and raw comparison evidence"
-    ],
-    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-    "result": "The 375-byte area routine is characterized and a 103-instruction MSVC probe has the exact reference instruction count; see research/update-terrain-brightness-area-probe-report.json. The probe matches 67/103 positions after expected relocation normalization, reproduces the scan control flow, arithmetic tail and loop tails, but is not byte exact.",
-    "blocker": "A compact MSVC 4.2 register-allocation mismatch remains in the neighbor-index calculation: the reference keeps center height in eax and uses edx/ebp for compressed indexes, while the probe uses ebp for center and mostly eax/edx for indexes. Synthetic statement-order/type/context probes did not solve it; real adjacent translation-unit context at PC RVA 0x000bdff0 and the preceding loop routine is the next evidence source."
-  },
-  {
-    "id": "FUNC-000BE230",
-    "title": "Characterize UpdateTerrainBrightness and verify any supplied candidate",
-    "state": "blocked",
-    "owner": "",
-    "function_rva": "0x000be230",
-    "depends_on": [
-      "PILOT-001"
-    ],
-    "scope": [
-      "PC RVA 0x000be230",
-      "entry, range, ABI and raw comparison evidence"
-    ],
-    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-    "result": "The 247-byte diagnostic candidate compare is exact (247/247 raw bytes); see research/update-terrain-brightness-byteexact-report.json. The isolated MSVC probe reproduces all 76 instructions in reference order. Implementation coverage remains open because the diagnostic uses artificial initialized data padding, independent diagnostic globals, a separate data-layout object, and explicit candidate range mapping.",
-    "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage. The neighboring area routine at PC RVA 0x000be0b0 and queue-drain routine at PC RVA 0x0004df40 are the recommended context claims."
-  },
-  {
-    "id": "FUNC-0004E940",
-    "title": "Characterize SampleTerrainHeight and verify any supplied candidate",
-    "state": "ready",
-    "owner": "",
-    "function_rva": "0x0004e940",
-    "depends_on": [
-      "PILOT-001"
-    ],
-    "scope": [
-      "PC RVA 0x0004e940",
-      "entry, range, ABI and raw comparison evidence"
-    ],
-    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-    "result": "SampleTerrainHeight itself remains unverified. Its preceding object-aware neighbor at RVA 0x0004e860 was characterized and reproduced exactly as a 220-byte diagnostic candidate (research/object-terrain-height-byteexact-report.json), establishing important translation-unit context for the next leaf comparison."
-  },
-  {
-    "id": "FUNC-0009A3F0",
-    "title": "Characterize NextCellInRing and verify any supplied candidate",
-    "state": "claimed",
-    "owner": "Devin",
-    "function_rva": "0x0009a3f0",
-    "depends_on": [
-      "PILOT-001"
-    ],
-    "scope": [
-      "PC RVA 0x0009a3f0",
-      "entry, range, ABI and raw comparison evidence"
-    ],
-    "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
-    "result": "Characterized the 462-byte reference range, ABI, jump-table dispatch, slot layout and type behavior in research/next-cell-in-ring.md. A synthetic-context MSVC probe now reaches the reference instruction count (135) and reproduces the type-1 dispatch plus type-2 radius tail; the remaining substantive mismatch is the type-2 position-update ordering/pointer sequence. Strict comparison remains not_compared because no independently linked candidate exists."
-  }
+ {
+  "id": "BUILD-001",
+  "title": "Run the pinned MSVC 4.2 probe twice from clean build directories",
+  "state": "done",
+  "owner": "",
+  "depends_on": [],
+  "scope": [
+   "tools/probe.cmd",
+   "tools/probe-wibo.sh",
+   "docs/build.md"
+  ],
+  "acceptance": "Record compiler and linker hashes, PE32 metadata, PDB presence and raw differences between independent rebuilds.",
+  "result": "Both pinned MSVC runs built and executed, reccmp detected the GOG target and matched the probe main at 100%. Raw differences are classified in research/compiler-probe.md."
+ },
+ {
+  "id": "MAP-001",
+  "title": "Reconcile the Direct3D analysis seeds against the original PE",
+  "state": "done",
+  "owner": "",
+  "depends_on": [],
+  "scope": [
+   "config/gog-1.02-d3d/symbols.csv",
+   "PC .text and executable CSEG inventory"
+  ],
+  "acceptance": "Report confirmed entry points, uncertain code/data boundaries and indirect target candidates with evidence.",
+  "result": "All 4,215 export entries land in executable mapped bytes. Documented six apparent overlaps, two matched CRT contributions and the first indirect table leads in research/function-inventory.md."
+ },
+ {
+  "id": "PS1-001",
+  "title": "Trace the PS1 diagnostic to the single-packet handler",
+  "state": "review",
+  "owner": "Codex",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0003e890\u20130x0003e8e0",
+   "research/ps1-crosscheck.md"
+  ],
+  "acceptance": "Establish a PS1 code cross-reference and compare packet-field usage, opcode dispatch, and caller role before upgrading the association.",
+  "result": "Verified both opcode table decodings and the shared RNG reset case. Independent review is pending before promoting the historical PC name. See research/ps1-crosscheck.md."
+ },
+ {
+  "id": "ORACLE-001",
+  "title": "Record the original behavior baseline with Drydock",
+  "state": "done",
+  "owner": "",
+  "depends_on": [],
+  "scope": [
+   "Drydock oracle for map 84",
+   "local baseline reports"
+  ],
+  "acceptance": "Repeat the walk, build-hut and spawn-blast scenarios and report whether turn-level outputs are stable across runs.",
+  "result": "All three map 84 trace pairs were byte-identical from two independent cold boot checkpoints. See research/oracle-baseline.md."
+ },
+ {
+  "id": "PILOT-001",
+  "title": "Establish the function comparison and review workflow",
+  "state": "done",
+  "owner": "",
+  "depends_on": [
+   "BUILD-001",
+   "MAP-001"
+  ],
+  "scope": [
+   "PC RVA 0x0004e940",
+   "PC RVA 0x0009a2f0",
+   "PC RVA 0x0009a3f0"
+  ],
+  "acceptance": "Demonstrate the raw comparison loop using both positive and negative probe controls. Record proposed pilot intervals, ABI evidence and unresolved bytes.",
+  "result": "Both MSVC probe controls passed. Recorded proposed bounds and ABI evidence for three routines and 1,215 uncompared reference bytes in research/pilot-001.md."
+ },
+ {
+  "id": "D3D-001",
+  "title": "Record the Direct3D startup and first terrain draw trace",
+  "state": "ready",
+  "owner": "",
+  "depends_on": [
+   "MAP-001",
+   "ORACLE-001"
+  ],
+  "scope": [
+   "PC RVA 0x000b0290",
+   "DirectDraw and Direct3D interface traces"
+  ],
+  "acceptance": "Record call ordering, device/surface state, primitive counts and reproducible input for the first terrain frame."
+ },
+ {
+  "id": "FUNC-0009A2F0",
+  "title": "Characterize BeginCellRing and verify any supplied candidate",
+  "state": "blocked",
+  "owner": "",
+  "function_rva": "0x0009a2f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0009a2f0",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "The 244-byte diagnostic candidate compare is exact (244/244 raw bytes); see research/begin-cell-ring-byteexact-report.json. Implementation coverage remains open because the probe uses synthetic translation-unit context and diagnostic data padding.",
+  "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage."
+ },
+ {
+  "id": "FUNC-0004DDF0",
+  "title": "Characterize TerrainCellScan and verify any supplied candidate",
+  "state": "blocked",
+  "owner": "",
+  "function_rva": "0x0004ddf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0004ddf0",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "The 327-byte diagnostic candidate compare is exact (327/327 raw bytes); see research/terrain-cell-scan-byteexact-report.json. The isolated MSVC probe reproduces all 88 instructions in reference order. Implementation coverage remains open because the diagnostic uses artificial initialized data padding, independent diagnostic globals, an empty queue-drain stub, and explicit candidate range mapping.",
+  "blocker": "Exact diagnostic bytes must be reproduced from reviewed data-layout source and the real queue-drain routine at PC RVA 0x0004df40 before counting final implementation coverage."
+ },
+ {
+  "id": "FUNC-0004DF40",
+  "title": "Characterize the terrain queue-drain routine and verify any supplied candidate",
+  "state": "blocked",
+  "owner": "",
+  "function_rva": "0x0004df40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0004df40",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "The routine is characterized in research/terrain-queue-drain.md: 2306 bytes, 622 instructions, four queue-processing passes, direct calls to PC RVA 0x000be230 and PC RVA 0x000bdff0, and exit queue/data cleanup. No candidate comparison is available yet.",
+  "blocker": "The routine is large and depends on precise terrain type/flag semantics and map-layout evidence. Reconstructing the object/occupancy callback at PC RVA 0x000bdff0 and resolving the brightness-area allocation context are recommended before a full candidate."
+ },
+ {
+  "id": "FUNC-0004E850",
+  "title": "Characterize terrain cell-scan invocation and verify any supplied candidate",
+  "state": "blocked",
+  "owner": "",
+  "function_rva": "0x0004e850",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0004e850",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "The 15-byte diagnostic candidate compare is exact (15/15 raw bytes); see research/terrain-cell-scan-invoke-byteexact-report.json. Implementation coverage remains open because the diagnostic uses artificial filler to reproduce the call-target displacement.",
+  "blocker": "Exact diagnostic bytes must be reproduced after reconstructing the real scan routine at PC RVA 0x0004ddf0, the queue-drain routine at PC RVA 0x0004df40, and their reviewed layout."
+ },
+ {
+  "id": "FUNC-0004E860",
+  "title": "Characterize object-aware terrain height and verify any supplied candidate",
+  "state": "blocked",
+  "owner": "",
+  "function_rva": "0x0004e860",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0004e860",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "The 220-byte diagnostic candidate compare is exact (220/220 raw bytes); see research/object-terrain-height-byteexact-report.json. Implementation coverage remains open because the probe uses synthetic translation-unit context, diagnostic data padding, and a SampleTerrainHeight call-target stub.",
+  "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage."
+ },
+ {
+  "id": "FUNC-000BE0B0",
+  "title": "Characterize UpdateTerrainBrightnessArea and verify any supplied candidate",
+  "state": "blocked",
+  "owner": "",
+  "function_rva": "0x000be0b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000be0b0",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "The 375-byte area routine is characterized and a 103-instruction MSVC probe has the exact reference instruction count; see research/update-terrain-brightness-area-probe-report.json. The probe matches 67/103 positions after expected relocation normalization, reproduces the scan control flow, arithmetic tail and loop tails, but is not byte exact.",
+  "blocker": "A compact MSVC 4.2 register-allocation mismatch remains in the neighbor-index calculation: the reference keeps center height in eax and uses edx/ebp for compressed indexes, while the probe uses ebp for center and mostly eax/edx for indexes. Synthetic statement-order/type/context probes did not solve it; real adjacent translation-unit context at PC RVA 0x000bdff0 and the preceding loop routine is the next evidence source."
+ },
+ {
+  "id": "FUNC-000BE230",
+  "title": "Characterize UpdateTerrainBrightness and verify any supplied candidate",
+  "state": "blocked",
+  "owner": "",
+  "function_rva": "0x000be230",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000be230",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "The 247-byte diagnostic candidate compare is exact (247/247 raw bytes); see research/update-terrain-brightness-byteexact-report.json. The isolated MSVC probe reproduces all 76 instructions in reference order. Implementation coverage remains open because the diagnostic uses artificial initialized data padding, independent diagnostic globals, a separate data-layout object, and explicit candidate range mapping.",
+  "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage. The neighboring area routine at PC RVA 0x000be0b0 and queue-drain routine at PC RVA 0x0004df40 are the recommended context claims."
+ },
+ {
+  "id": "FUNC-0004E940",
+  "title": "Characterize SampleTerrainHeight and verify any supplied candidate",
+  "state": "ready",
+  "owner": "",
+  "function_rva": "0x0004e940",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0004e940",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "SampleTerrainHeight itself remains unverified. Its preceding object-aware neighbor at RVA 0x0004e860 was characterized and reproduced exactly as a 220-byte diagnostic candidate (research/object-terrain-height-byteexact-report.json), establishing important translation-unit context for the next leaf comparison."
+ },
+ {
+  "id": "FUNC-0009A3F0",
+  "title": "Characterize NextCellInRing and verify any supplied candidate",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009a3f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0009a3f0",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "Characterized the 462-byte reference range, ABI, jump-table dispatch, slot layout and type behavior in research/next-cell-in-ring.md. A synthetic-context MSVC probe now reaches the reference instruction count (135) and reproduces the type-1 dispatch plus type-2 radius tail; the remaining substantive mismatch is the type-2 position-update ordering/pointer sequence. Strict comparison remains not_compared because no independently linked candidate exists."
+ },
+ {
+  "id": "FUNC-000BDFF0",
+  "title": "Characterize UpdateTerrainObject and verify any supplied candidate",
+  "state": "blocked",
+  "owner": "",
+  "function_rva": "0x000bdff0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bdff0",
+   "entry, range, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
+  "result": "The 188-byte routine is characterized in research/update-terrain-object.md; the MSVC 4.2 probe reproduces the exact 56-instruction count, 8-byte frame layout, stack offsets and operation stream, but the reference allocates the y/object/offset chain in ecx (never touching edx) while every isolated and synthetic-context probe variant allocates it in edx. 420+ randomized predecessor contexts, 360 declaration permutations and extraction/type/form variants all plateau at the same systematic allocation divergence; comparison pending.",
+  "blocker": "Register allocation mismatch: the reference keeps the y/object-index/offset chain in ecx and never uses edx, but isolated and synthetic-context MSVC 4.2 probes all allocate edx; needs the real translation-unit context (likely the callees at RVA 0x000bee20/0x000bf1b0) or a source construct that changes scratch preference."
+ }
 ]
