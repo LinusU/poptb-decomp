@@ -338,6 +338,15 @@
   "owner": "Devin",
   "function_rva": "0x000bd820",
   "evidence": "research/terrain-resources-byteexact-report.json",
-  "notes": "302/302 bytes exact; unified mode branch discovery resolved the add-esp-8 mystery"
+  "notes": "302/302 bytes exact in joint diagnostic with TerrainSetup"
+ },
+ {
+  "id": "FUNC-000BD950",
+  "title": "TerrainSetup object-system initializer",
+  "status": "diagnostic-exact",
+  "owner": "Devin",
+  "function_rva": "0x000bd950",
+  "evidence": "research/terrain-resources-byteexact-report.json",
+  "notes": "284/284 bytes exact in joint diagnostic with TerrainResources"
  }
 ]

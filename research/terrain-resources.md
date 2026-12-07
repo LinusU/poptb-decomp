@@ -86,10 +86,18 @@ cluster gap, display byte 0x895da7 between clusters, object free-list dwords
 9bcfbc/9bcfc0). Code spans converge except a quantization deadlock at the
 trim floor (Open/Read/malloc/free +0x30); data placement converges slowly with
 +-1/+-4 alignment-quantization oscillation on the odd-aligned display byte.
-Progress: ALL CODE SPANS NOW EXACT (Close/Free/Setup/Open/Read/malloc/free at
-exact reference distances) after the manual chain-count nudge. Remaining: data
-placement oscillates +-4/+-8 in the object cluster (alignment-quantized feedback
-coupling) and the odd-aligned display byte sits stubbornly at +1 (suggests
-even/4 rounding of byte-array sizes in .data). Next step: brute-force scan of
-padM1/padX/padN +-0..3 residues in one frozen-trims build loop, or split bulk
-padding into dword arrays plus byte-sized fine pads.
+SOLVED -- both functions BYTE-EXACT in a single linked diagnostic:
+TerrainResources 302/302 bytes and TerrainSetup 284/284 bytes
+(research/terrain-resources-byteexact-report.json).
+
+The data-placement oscillation was root-caused: MSVC 4.2 4-aligns EVERY data
+symbol start in .data (even byte scalars occupy a full dword slot each), and
+array footprints round up to the next dword boundary. Consequences:
+- all mod-4-aligned targets are reachable with analytic pad sizes (no feedback
+  needed once the rounding rule is accounted for);
+- the odd-aligned display byte 0x895da7 is UNREACHABLE as a standalone symbol.
+  Solution: reference it as an array element -- extern BYTE
+  display_mode_895da4[] with base at the 4-aligned 0x895da4, indexed [3] in the
+  probe. MSVC folds the constant index into the displacement, producing byte-
+  identical test instructions. This is a general technique for oddly-aligned
+  original data symbols.

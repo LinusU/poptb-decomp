@@ -25,7 +25,7 @@ def build(trims,pads):
  o3+='void *frefs[] = {'+','.join('(void*)%s'%n for n in allnames)+',(void*)noop1};\n'
  o3+='BYTE pad0[%d] = { 1 };\nLONG terrain_flags_5d45ac = 0;\n'%pads['pad0']
  o3+='BYTE gapA0[%d] = { 1 };\nBYTE *mem_5d45b4 = 0;\nBYTE gapA1[%d] = { 1 };\nBYTE *mem_5d45c0 = 0;\nBYTE *mem_5d45c4 = 0;\n'%(pads['gapA0'],pads['gapA1'])
- o3+='BYTE padM1[%d] = { 1 };\nBYTE display_895da7 = 0;\nBYTE padM2[%d] = { 1 };\nBYTE *mem_9bcda4 = 0;\n'%(pads['padM1'],pads['padM2'])
+ o3+='BYTE padM1[%d] = { 1 };\nBYTE display_mode_895da4[4] = { 1 };\nBYTE padM2[%d] = { 1 };\nBYTE *mem_9bcda4 = 0;\n'%(pads['padM1'],pads['padM2'])
  o3+='BYTE padX[%d] = { 1 };\nLONG object_tail_9bcfbc = 0;\nLONG object_free_9bcfc0 = 0;\nBYTE padN[%d] = { 1 };\nSHORT *object_index_9bcfc8 = 0;\n'%(pads['padX'],pads['padN'])
  o3+='BYTE gapB[%d] = { 1 };\nBYTE *object_base_9bcfd8 = 0;\n'%pads['gapB']
  open('o3.c','w').write(o3)
@@ -39,11 +39,11 @@ def build(trims,pads):
  def addr(sym):
   mm=re.search(re.escape('_'+sym)+r'\s+([0-9a-fA-F]+)',m)
   return int(mm.group(1),16) if mm else None
- return {k:addr(k) for k in ['TerrainResources','mem_5d45b4','display_895da7','object_tail_9bcfbc','object_free_9bcfc0','Close_4a3200','Free_4a3d20','TerrainSetup_4bd950','Open_5001b0','Read_525f80','MemAlloc_526630','MemFree_526650','terrain_flags_5d45ac','mem_5d45c0','mem_5d45c4','object_base_9bcfd8','mem_9bcda4','object_index_9bcfc8']}
+ return {k:addr(k) for k in ['TerrainResources','mem_5d45b4','display_mode_895da4','object_tail_9bcfbc','object_free_9bcfc0','Close_4a3200','Free_4a3d20','TerrainSetup_4bd950','Open_5001b0','Read_525f80','MemAlloc_526630','MemFree_526650','terrain_flags_5d45ac','mem_5d45c0','mem_5d45c4','object_base_9bcfd8','mem_9bcda4','object_index_9bcfc8']}
 RT={'Close_4a3200':-0x1a620,'Free_4a3d20':-0x19b00,'TerrainSetup_4bd950':0x130,'Open_5001b0':0x42990,'Read_525f80':0x68760,'MemAlloc_526630':0x68e10,'MemFree_526650':0x68e30}
-DT={'mem_5d45b4':0x5d45b4,'display_895da7':0x895da7,'object_tail_9bcfbc':0x9bcfbc,'object_free_9bcfc0':0x9bcfc0,'terrain_flags_5d45ac':0x5d45ac,'mem_5d45c0':0x5d45c0,'mem_5d45c4':0x5d45c4,'object_base_9bcfd8':0x9bcfd8,'mem_9bcda4':0x9bcda4,'object_index_9bcfc8':0x9bcfc8}
+DT={'mem_5d45b4':0x5d45b4,'display_mode_895da4':0x895da4,'object_tail_9bcfbc':0x9bcfbc,'object_free_9bcfc0':0x9bcfc0,'terrain_flags_5d45ac':0x5d45ac,'mem_5d45c0':0x5d45c0,'mem_5d45c4':0x5d45c4,'object_base_9bcfd8':0x9bcfd8,'mem_9bcda4':0x9bcda4,'object_index_9bcfc8':0x9bcfc8}
 trims={'trimA1':564,'trimA2':284,'trimB1':292,'trimB2':100,'trimB3':100,'trimB4':1}
-pads={'pad0':1372164,'gapA0':4,'gapA1':8,'padM1':2889692,'padM2':1208302,'padX':524,'padN':4,'gapB':12}
+pads={'pad0':1372164,'gapA0':4,'gapA1':8,'padM1':3413980,'padM2':1208316,'padX':532,'padN':4,'gapB':12}
 for it in range(20):
  r=build(trims,pads)
  if not r: break
@@ -78,8 +78,8 @@ for it in range(20):
  fb=[('pad0',dd.get('terrain_flags_5d45ac',0)),
      ('gapA0',rel('mem_5d45b4','terrain_flags_5d45ac')),
      ('gapA1',rel('mem_5d45c0','mem_5d45b4')),
-     ('padM1',rel('display_895da7','mem_5d45c4')),
-     ('padM2',rel('mem_9bcda4','display_895da7')),
+     ('padM1',rel('display_mode_895da4','mem_5d45c4')),
+     ('padM2',rel('mem_9bcda4','display_mode_895da4')),
      ('padX',rel('object_tail_9bcfbc','mem_9bcda4')),
      ('padN',rel('object_index_9bcfc8','object_free_9bcfc0')),
      ('gapB',rel('object_base_9bcfd8','object_index_9bcfc8'))]
