@@ -633,5 +633,23 @@
   "acceptance": "Record the 48-byte reference range, cdecl start/end arguments, dword loop, overlap-correction tail, caller evidence and exact branch/register behavior. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The range checksum is reconstructed in src/reconstructed/range_checksum.c. The linked MSVC 4.2 candidate matches all 48 reference bytes at [0x0009afb0,0x0009afe0) with zero unmatched bytes; see research/range-checksum-byteexact-report.json and research/range-checksum.md. The dword loop, over-read/overlap tail, unsigned pointer comparisons and register/branch order are recorded, with four direct callers found. Historical name and translation-unit boundary remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000DE7B0",
+  "title": "Reconstruct the type-five field predicate",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000de7b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000de7b0 through 0x000de7eb",
+   "src/reconstructed/type_five_field_matches.c",
+   "entry, ABI, packed fields, branches and raw comparison evidence"
+  ],
+  "acceptance": "Record the 59-byte reference range, cdecl object/value arguments, type byte at +0x2b, flag byte at +0xb2, signed byte at +0x2f, three outcomes, adjacent setter and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The type-five field predicate is reconstructed in src/reconstructed/type_five_field_matches.c. The linked MSVC 4.2 candidate matches all 59 reference bytes at [0x000de7b0,0x000de7eb) with zero unmatched bytes; see research/type-five-field-match-byteexact-report.json and research/type-five-field-match.md. The +0x2b/+0xb2/+0x2f fields, three outcomes, shared zero return and adjacent setter are recorded, with 37 direct callers found. Historical names and the complete object layout remain unclaimed.",
+  "status": "byteexact"
  }
 ]

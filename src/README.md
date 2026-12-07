@@ -22,6 +22,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/range_checksum.c` reconstructs the 48-byte checksum loop at PC RVA `0x0009afb0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0009afb0,0x0009afe0)`; evidence is in `research/range-checksum.md`. The original dword over-read and overlap-correction tail are preserved rather than replaced with a bounds-safe variant; the historical split remains unclaimed.
 
+`reconstructed/type_five_field_matches.c` reconstructs the 59-byte predicate at PC RVA `0x000de7b0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000de7b0,0x000de7eb)`; evidence is in `research/type-five-field-match.md`. The `+0x2b`, `+0xb2`, and signed `+0x2f` fields and three outcomes are recorded without claiming the complete object layout or historical split.
+
 `reconstructed/terrain_height.c` contains the semantic reconstruction of `SampleTerrainHeight` at PC RVA `0x0004e940`. It is deliberately not presented as a matching implementation: the pinned compiler probe is still 145/168 normalized instruction positions. Its evidence and reproducible compiler invocation are in `research/sample-terrain-height.md`.
 
 `reconstructed/terrain_object_area.c` contains the two-scan-loop reconstruction of `UpdateTerrainObjectArea` at PC RVA `0x000bdd40`, including the final terrain-flush call. Its isolated probe is 184 instructions versus 186 reference instructions; the linked raw comparison and unresolved spans are in `research/update-terrain-object-area.md`. Neither file counts as final implementation coverage.
