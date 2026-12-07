@@ -118,3 +118,15 @@ The diagonal correction applied to the horizontal edges each row is what shears 
 | `0x005d45cc` | second palette byte table indexed by pix + cliff 128-blocks |
 | `0x005d45d0` | texture base offset added to the coordinate seed |
 | `0x008a03e4` | LandPos array base (cells indexed by cell_index*4 bytes) |
+
+## Probe status for 0x000bee20
+
+A first full reconstruction probe is preserved in [terrain-quad-plain-probe.c](terrain-quad-plain-probe.c). It implements the complete decoded semantics: four corner evaluations with the union byte-mutation idiom, three-channel fixed-point interpolation setup, texture coordinate seed, and the 8x8 rasterizer loop with palette shading. Compiled isolated with MSVC 4.2 `/O2 /MT` it produces **227 instructions versus 254 in the reference**, with only incidental positional matches so far.
+
+Known structural divergences visible even in the prologue:
+
+- The reference keeps two copies of the packed position: an initial word store at `esp+0` and a mutated working copy at `esp+0x10/0x11`, and re-reads the original argument bytes from the argument stack slot (`esp+0x74`) when advancing east — suggesting a `mark = cell` aggregate copy structure rather than in-place mutation of a single union.
+- The reference frame is `0x60` bytes versus the probe's `0x40`: MSVC memory-allocates considerably more intermediates in the reference, the same allocation-scale divergence documented for `UpdateTerrainObject`.
+- The corner blocks in the reference store every attribute to the frame immediately; the probe's registers-first allocation coalesces them.
+
+These are the expected first-pass differences for a function of this size; the probe's purpose is to fix the semantic skeleton so subsequent allocation work has a stable base. Comparison status: pending, not byte-exact.
