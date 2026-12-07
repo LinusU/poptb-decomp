@@ -478,3 +478,27 @@ Nine first-try matches from the `0x4c50f0`-`0x4de720` band: mode-selected member
 
 - The disassembly cache conflates adjacent small functions -- `0x4c4cb0`+0x20 and `0x4c5110`+0x20 turned out to be *separate* functions; correct boundary detection requires counting the actual instruction bytes to the first ret rather than trusting the scan size. Encoding with the true boundary fixed a phantom mismatch immediately.
 - Negative: `BitTestRet0004c31e0` -- the reference uses a branchy `test dword[mem], edx` after precomputing `1<<v` in edx, but MSVC compiles the C form branchless (and/sbb booleanization) in both the direct and temp formulations. The original likely differs in a way that defeats the booleanization -- perhaps the return values or the test form. Noise backlog.
+
+### Conditional batch six (304 exact ranges)
+
+Nine more probes from the `0x4e9b70`-`0x4f6020` band, all raw-exact. The
+setters harness now compares 304 ranges / 6316 bytes with zero unmatched
+bytes (`research/global-setters-ranges.json`,
+`research/global-setters-byteexact-report.json`):
+
+- `RingDist20004e9b70` (33 bytes): the `RingDist` idiom with a `0x800` ring and `0x400` half. `long v = (long)a - b; if (v < 0) v = -v; if (v > 0x400) v = 0x800 - v;` keeps the absolute-value subtraction and `mov ecx,0x800; sub ecx,eax` tail exactly as written.
+- `MemberOps0004f2440` (26 bytes): byte bit-clear at `+0x7f`, byte store of the low arg byte at `+0xaf`, then a dword `and [p+0x14], ~0x2000` guarded by `v == 0`. The guard tests the retained dword argument after the byte store -- `mov` does not clobber flags, so the natural statement order is the reference order.
+- `IndexedBitTest0004f25b0` (37 bytes): `long i = (unsigned char)p[0x2c]` reproduces `xor ecx,ecx; mov cl,[eax+0x2c]`; the stride-5 bit table is addressed as `test byte [ecx + 4*ecx + 0x5a6f79], 8`, which the spanning-array idiom reproduces from inline `BV(base + i*5) & 8`. Positive nested guard on `p[0xaf] == 0` merges both zero returns into one `xor eax,eax; ret`.
+- `NestedByteTest0004f39f0` (40 bytes): `p[0x2c] == 0x21` gate, then a kept-in-`cl` `p[0x2d]` tested for 3, then 2 with `p[0xa8] <= 4`. Plain nested positive conditions give the reference `cmp 3 / je +1; cmp 2 / jne -1; cmp [p+0xa8],4 / jbe -1` layout and shared one-return.
+- `LazyInit0004fcf90` (30 bytes): one-shot initializer guard on dword global `0x5d5730`; the zero path stores 1 and copies dword `0xa68fd0` into `0x5d572c`. No idiom surprises.
+- `FlagPairTest0004feed0` (27 bytes): nested positive bit test (`[0x87cabc] & 1`, then `[0x89c6e7] == 0`) reproduces the shared-one-return shape already seen in `FlagPair00040cc10`.
+- `TripleCond0004feef0` (45 bytes): three-level positive guard (`[0x89d17c] & 0x20`, `[0x87cac0] & 1`, then `[0x89c6e7] == 0 || == 0xd`) also merges to a single one-return epilogue.
+- `WordSelect0004f6020` (29 bytes): word selected from `p+0x5a2` or `p+0x36a` by `p[0x5b4]`. Two separate `mov ax,[...]; ret` tails confirm the `short` return type; the upper `eax` is never zeroed.
+- `MemberTest0004f4f40` (27 bytes): `if (v == 0 || v == 6 || v == 0x13) return 0; return 1;` matches the three branch-to-zero tests and final inline zero return.
+
+The last one was initially filed as an allocation mismatch: the first probe
+used the negative-guard formulation `if (v != 0 && v != 6 && v != 0x13)
+return 0; return 1;`, which is the logical inverse of the reference and
+produces the opposite branch polarity. Compare the probe's return values
+against the reference before diagnosing register allocation -- a wrong
+predicate can look like layout noise at the instruction level.

@@ -434,13 +434,6 @@
   "candidate_size": 17
  },
  {
-  "symbol": "SetStride45000430e40",
-  "reference_rva": "0x30e40",
-  "reference_size": 29,
-  "candidate_rva": "0x1520",
-  "candidate_size": 29
- },
- {
   "symbol": "OrStride12000451330",
   "reference_rva": "0x51330",
   "reference_size": 18,
@@ -1190,13 +1183,6 @@
   "candidate_size": 41
  },
  {
-  "symbol": "InitRect00040cde0",
-  "reference_rva": "0xcde0",
-  "reference_size": 70,
-  "candidate_rva": "0x2280",
-  "candidate_size": 70
- },
- {
   "symbol": "IndexedStore00048c650",
   "reference_rva": "0x8c650",
   "reference_size": 47,
@@ -1209,13 +1195,6 @@
   "reference_size": 25,
   "candidate_rva": "0x24e0",
   "candidate_size": 25
- },
- {
-  "symbol": "WordStoreArg0004f5d10",
-  "reference_rva": "0xf5d10",
-  "reference_size": 13,
-  "candidate_rva": "0x2520",
-  "candidate_size": 13
  },
  {
   "symbol": "ByteEq0xd0004ff080",
@@ -1263,448 +1242,889 @@
   "symbol": "StridedSnap0004b47b0",
   "reference_rva": "0xb47b0",
   "reference_size": 95,
-  "candidate_rva": "0x26c0",
+  "candidate_rva": "0x2690",
   "candidate_size": 95
  },
  {
   "symbol": "Store000412920",
   "reference_rva": "0x12920",
   "reference_size": 10,
-  "candidate_rva": "0x27c0",
+  "candidate_rva": "0x2790",
   "candidate_size": 10
  },
  {
   "symbol": "StoreRetAddr000428770",
   "reference_rva": "0x28770",
   "reference_size": 15,
-  "candidate_rva": "0x27d0",
+  "candidate_rva": "0x27a0",
   "candidate_size": 15
  },
  {
   "symbol": "Get000442f420",
   "reference_rva": "0x2f420",
   "reference_size": 6,
-  "candidate_rva": "0x27e0",
+  "candidate_rva": "0x27b0",
   "candidate_size": 6
  },
  {
   "symbol": "Get000444bb70",
   "reference_rva": "0x4bb70",
   "reference_size": 6,
-  "candidate_rva": "0x27f0",
+  "candidate_rva": "0x27c0",
   "candidate_size": 6
  },
  {
   "symbol": "SetOne00044cf70",
   "reference_rva": "0x4cf70",
   "reference_size": 11,
-  "candidate_rva": "0x2800",
+  "candidate_rva": "0x27d0",
   "candidate_size": 11
  },
  {
   "symbol": "GetByte0004527f0",
   "reference_rva": "0x527f0",
   "reference_size": 8,
-  "candidate_rva": "0x2810",
+  "candidate_rva": "0x27e0",
   "candidate_size": 8
  },
  {
   "symbol": "Const000455160",
   "reference_rva": "0x55160",
   "reference_size": 6,
-  "candidate_rva": "0x2820",
+  "candidate_rva": "0x27f0",
   "candidate_size": 6
  },
  {
   "symbol": "MemberTest00040bac0",
   "reference_rva": "0xbac0",
   "reference_size": 17,
-  "candidate_rva": "0x2830",
+  "candidate_rva": "0x2800",
   "candidate_size": 17
  },
  {
   "symbol": "StorePair000472c10",
   "reference_rva": "0x72c10",
   "reference_size": 22,
-  "candidate_rva": "0x2850",
+  "candidate_rva": "0x2820",
   "candidate_size": 22
  },
  {
   "symbol": "Zero000476560",
   "reference_rva": "0x76560",
   "reference_size": 3,
-  "candidate_rva": "0x2870",
+  "candidate_rva": "0x2840",
   "candidate_size": 3
  },
  {
   "symbol": "Zero000480510",
   "reference_rva": "0x80510",
   "reference_size": 3,
-  "candidate_rva": "0x2880",
+  "candidate_rva": "0x2850",
   "candidate_size": 3
  },
  {
   "symbol": "Zero000499900",
   "reference_rva": "0x99900",
   "reference_size": 3,
-  "candidate_rva": "0x2890",
+  "candidate_rva": "0x2860",
   "candidate_size": 3
  },
  {
   "symbol": "Zero0004b25c0",
   "reference_rva": "0xb25c0",
   "reference_size": 3,
-  "candidate_rva": "0x28a0",
+  "candidate_rva": "0x2870",
   "candidate_size": 3
  },
  {
   "symbol": "Zero0004b2690",
   "reference_rva": "0xb2690",
   "reference_size": 3,
-  "candidate_rva": "0x28b0",
+  "candidate_rva": "0x2880",
   "candidate_size": 3
  },
  {
   "symbol": "Zero0005209f0",
   "reference_rva": "0x1209f0",
   "reference_size": 3,
-  "candidate_rva": "0x28c0",
+  "candidate_rva": "0x2890",
   "candidate_size": 3
  },
  {
   "symbol": "Zero0005648d0",
   "reference_rva": "0x1648d0",
   "reference_size": 3,
-  "candidate_rva": "0x28d0",
+  "candidate_rva": "0x28a0",
   "candidate_size": 3
  },
  {
   "symbol": "Zero0005690b0",
   "reference_rva": "0x1690b0",
   "reference_size": 3,
-  "candidate_rva": "0x28e0",
+  "candidate_rva": "0x28b0",
   "candidate_size": 3
  },
  {
   "symbol": "ZeroStore00047e270",
   "reference_rva": "0x7e270",
   "reference_size": 11,
-  "candidate_rva": "0x28f0",
+  "candidate_rva": "0x28c0",
   "candidate_size": 11
  },
  {
   "symbol": "FlagShift0004998b0",
   "reference_rva": "0x998b0",
   "reference_size": 14,
-  "candidate_rva": "0x2900",
+  "candidate_rva": "0x28d0",
   "candidate_size": 14
  },
  {
   "symbol": "OrByte00049a060",
   "reference_rva": "0x9a060",
   "reference_size": 8,
-  "candidate_rva": "0x2910",
+  "candidate_rva": "0x28e0",
   "candidate_size": 8
  },
  {
   "symbol": "One0004a9c30",
   "reference_rva": "0xa9c30",
   "reference_size": 6,
-  "candidate_rva": "0x2920",
+  "candidate_rva": "0x28f0",
   "candidate_size": 6
  },
  {
   "symbol": "Two0004f5d20",
   "reference_rva": "0xf5d20",
   "reference_size": 6,
-  "candidate_rva": "0x2930",
+  "candidate_rva": "0x2900",
   "candidate_size": 6
  },
  {
   "symbol": "Store0004e35b0",
   "reference_rva": "0xe35b0",
   "reference_size": 10,
-  "candidate_rva": "0x2940",
+  "candidate_rva": "0x2910",
   "candidate_size": 10
  },
  {
   "symbol": "Store000529730",
   "reference_rva": "0x129730",
   "reference_size": 10,
-  "candidate_rva": "0x2950",
+  "candidate_rva": "0x2920",
   "candidate_size": 10
  },
  {
   "symbol": "ByteMember0004f2490",
   "reference_rva": "0xf2490",
   "reference_size": 13,
-  "candidate_rva": "0x2960",
+  "candidate_rva": "0x2930",
   "candidate_size": 13
  },
  {
   "symbol": "MemberTest2000004f2a40",
   "reference_rva": "0xf2a40",
   "reference_size": 11,
-  "candidate_rva": "0x2970",
+  "candidate_rva": "0x2940",
   "candidate_size": 11
  },
  {
   "symbol": "MemberAnd0004f20f0",
   "reference_rva": "0xf20f0",
   "reference_size": 15,
-  "candidate_rva": "0x2980",
+  "candidate_rva": "0x2950",
   "candidate_size": 15
  },
  {
   "symbol": "MemberAnd0004f2280",
   "reference_rva": "0xf2280",
   "reference_size": 15,
-  "candidate_rva": "0x2990",
+  "candidate_rva": "0x2960",
   "candidate_size": 15
  },
  {
   "symbol": "MemberAnd0004f2a70",
   "reference_rva": "0xf2a70",
   "reference_size": 15,
-  "candidate_rva": "0x29a0",
+  "candidate_rva": "0x2970",
   "candidate_size": 15
  },
  {
   "symbol": "MemberOr0004f2a80",
   "reference_rva": "0xf2a80",
   "reference_size": 15,
-  "candidate_rva": "0x29b0",
+  "candidate_rva": "0x2980",
   "candidate_size": 15
  },
  {
   "symbol": "MemberAnd0004f2a90",
   "reference_rva": "0xf2a90",
   "reference_size": 15,
-  "candidate_rva": "0x29c0",
+  "candidate_rva": "0x2990",
   "candidate_size": 15
  },
  {
   "symbol": "MemberOr0004f2aa0",
   "reference_rva": "0xf2aa0",
   "reference_size": 15,
-  "candidate_rva": "0x29d0",
+  "candidate_rva": "0x29a0",
   "candidate_size": 15
  },
  {
   "symbol": "MemberAnd0004f2ab0",
   "reference_rva": "0xf2ab0",
   "reference_size": 15,
-  "candidate_rva": "0x29e0",
+  "candidate_rva": "0x29b0",
   "candidate_size": 15
  },
  {
   "symbol": "MemberOr0004f2e30",
   "reference_rva": "0xf2e30",
   "reference_size": 15,
-  "candidate_rva": "0x29f0",
+  "candidate_rva": "0x29c0",
   "candidate_size": 15
  },
  {
   "symbol": "MemberAnd0004f52c0",
   "reference_rva": "0xf52c0",
   "reference_size": 12,
-  "candidate_rva": "0x2a00",
+  "candidate_rva": "0x29d0",
   "candidate_size": 12
  },
  {
   "symbol": "MemberOrByte0004f3b10",
   "reference_rva": "0xf3b10",
   "reference_size": 9,
-  "candidate_rva": "0x2a10",
+  "candidate_rva": "0x29e0",
   "candidate_size": 9
  },
  {
   "symbol": "MemberByteStore0004f3db0",
   "reference_rva": "0xf3db0",
   "reference_size": 15,
-  "candidate_rva": "0x2a20",
+  "candidate_rva": "0x29f0",
   "candidate_size": 15
  },
  {
   "symbol": "MemberTest200004f5270",
   "reference_rva": "0xf5270",
   "reference_size": 14,
-  "candidate_rva": "0x2a30",
+  "candidate_rva": "0x2a00",
   "candidate_size": 14
  },
  {
   "symbol": "MemberTest100004f52b0",
   "reference_rva": "0xf52b0",
   "reference_size": 14,
-  "candidate_rva": "0x2a40",
+  "candidate_rva": "0x2a10",
   "candidate_size": 14
  },
  {
   "symbol": "TestNonzero0004f65d0",
   "reference_rva": "0xf65d0",
   "reference_size": 11,
-  "candidate_rva": "0x2a50",
+  "candidate_rva": "0x2a20",
   "candidate_size": 11
  },
  {
   "symbol": "Addr000556080",
   "reference_rva": "0x156080",
   "reference_size": 6,
-  "candidate_rva": "0x2a60",
+  "candidate_rva": "0x2a30",
   "candidate_size": 6
  },
  {
   "symbol": "Addr000556a10",
   "reference_rva": "0x156a10",
   "reference_size": 6,
-  "candidate_rva": "0x2a70",
+  "candidate_rva": "0x2a40",
   "candidate_size": 6
  },
  {
   "symbol": "Addr000559990",
   "reference_rva": "0x159990",
   "reference_size": 6,
-  "candidate_rva": "0x2a80",
+  "candidate_rva": "0x2a50",
   "candidate_size": 6
  },
  {
   "symbol": "MemberOrByte000515690",
   "reference_rva": "0x115690",
   "reference_size": 24,
-  "candidate_rva": "0x2aa0",
+  "candidate_rva": "0x2a70",
   "candidate_size": 24
  },
  {
   "symbol": "MemberOrByte0005156f0",
   "reference_rva": "0x1156f0",
   "reference_size": 24,
-  "candidate_rva": "0x2ac0",
+  "candidate_rva": "0x2a90",
   "candidate_size": 24
  },
  {
   "symbol": "InitQuad0004ffa60",
   "reference_rva": "0xffa60",
   "reference_size": 41,
-  "candidate_rva": "0x2ae0",
+  "candidate_rva": "0x2ab0",
   "candidate_size": 41
  },
  {
   "symbol": "InitQuad0004ffab0",
   "reference_rva": "0xffab0",
   "reference_size": 33,
-  "candidate_rva": "0x2b10",
+  "candidate_rva": "0x2ae0",
   "candidate_size": 33
  },
  {
   "symbol": "InitSix000529610",
   "reference_rva": "0x129610",
   "reference_size": 43,
-  "candidate_rva": "0x2b40",
+  "candidate_rva": "0x2b10",
   "candidate_size": 43
  },
  {
   "symbol": "ListInsert00054de40",
   "reference_rva": "0x14de40",
   "reference_size": 23,
-  "candidate_rva": "0x2b70",
+  "candidate_rva": "0x2b40",
   "candidate_size": 23
  },
  {
   "symbol": "MemberTriple0005513b0",
   "reference_rva": "0x1513b0",
   "reference_size": 26,
-  "candidate_rva": "0x2b90",
+  "candidate_rva": "0x2b60",
   "candidate_size": 26
  },
  {
   "symbol": "MemberByteNe0004de700",
   "reference_rva": "0xde700",
   "reference_size": 18,
-  "candidate_rva": "0x2be0",
+  "candidate_rva": "0x2bb0",
   "candidate_size": 18
- },
- {
-  "symbol": "IndexedWords0005279d0",
-  "reference_rva": "0x1279d0",
-  "reference_size": 39,
-  "candidate_rva": "0x2c60",
-  "candidate_size": 39
  },
  {
   "symbol": "MemberTest400000004f20d0",
   "reference_rva": "0xf20d0",
   "reference_size": 14,
-  "candidate_rva": "0x2bb0",
+  "candidate_rva": "0x2b80",
   "candidate_size": 14
  },
  {
   "symbol": "MemberTest200000004f2260",
   "reference_rva": "0xf2260",
   "reference_size": 14,
-  "candidate_rva": "0x2bc0",
+  "candidate_rva": "0x2b90",
   "candidate_size": 14
  },
  {
   "symbol": "GlobalTest10004ff3d0",
   "reference_rva": "0xff3d0",
   "reference_size": 12,
-  "candidate_rva": "0x2bd0",
+  "candidate_rva": "0x2ba0",
   "candidate_size": 12
  },
  {
   "symbol": "ZeroTwelve000527c00",
   "reference_rva": "0x127c00",
   "reference_size": 71,
-  "candidate_rva": "0x2cc0",
+  "candidate_rva": "0x2c90",
   "candidate_size": 71
  },
  {
   "symbol": "PixelFmt000529650",
   "reference_rva": "0x129650",
   "reference_size": 53,
-  "candidate_rva": "0x2d10",
+  "candidate_rva": "0x2ce0",
   "candidate_size": 53
  },
  {
   "symbol": "PixelFmt0005296a0",
   "reference_rva": "0x1296a0",
   "reference_size": 53,
-  "candidate_rva": "0x2d50",
+  "candidate_rva": "0x2d20",
   "candidate_size": 53
  },
  {
   "symbol": "PixelFmt0005296f0",
   "reference_rva": "0x1296f0",
   "reference_size": 61,
-  "candidate_rva": "0x2d90",
+  "candidate_rva": "0x2d60",
   "candidate_size": 61
  },
  {
   "symbol": "PixelFmt00052a850",
   "reference_rva": "0x12a850",
   "reference_size": 53,
-  "candidate_rva": "0x2dd0",
+  "candidate_rva": "0x2da0",
   "candidate_size": 53
  },
  {
   "symbol": "PixelFmt00052a8a0",
   "reference_rva": "0x12a8a0",
   "reference_size": 53,
-  "candidate_rva": "0x2e10",
+  "candidate_rva": "0x2de0",
   "candidate_size": 53
  },
  {
   "symbol": "MemberWordSeq00050bc90",
   "reference_rva": "0x10bc90",
   "reference_size": 49,
-  "candidate_rva": "0x2e50",
+  "candidate_rva": "0x2e20",
   "candidate_size": 49
  },
  {
   "symbol": "MemberQuadStore00052c1e0",
   "reference_rva": "0x12c1e0",
   "reference_size": 29,
-  "candidate_rva": "0x2e90",
+  "candidate_rva": "0x2e60",
   "candidate_size": 29
+ },
+ {
+  "symbol": "WordAddCopy000401ac0",
+  "reference_rva": "0x1ac0",
+  "reference_size": 31,
+  "candidate_rva": "0x3640",
+  "candidate_size": 31
+ },
+ {
+  "symbol": "CondStore00040fc60",
+  "reference_rva": "0xfc60",
+  "reference_size": 29,
+  "candidate_rva": "0x3690",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "CondStore00040fcb0",
+  "reference_rva": "0xfcb0",
+  "reference_size": 29,
+  "candidate_rva": "0x36b0",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "CondStore00040fdf0",
+  "reference_rva": "0xfdf0",
+  "reference_size": 29,
+  "candidate_rva": "0x36d0",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "BitTestRet00040abc0",
+  "reference_rva": "0xabc0",
+  "reference_size": 27,
+  "candidate_rva": "0x3750",
+  "candidate_size": 27
+ },
+ {
+  "symbol": "CondByteStore000408d00",
+  "reference_rva": "0x8d00",
+  "reference_size": 20,
+  "candidate_rva": "0x3770",
+  "candidate_size": 20
+ },
+ {
+  "symbol": "CountdownInit000410b80",
+  "reference_rva": "0x10b80",
+  "reference_size": 71,
+  "candidate_rva": "0x3790",
+  "candidate_size": 71
+ },
+ {
+  "symbol": "CondBytePair000442ae0",
+  "reference_rva": "0x42ae0",
+  "reference_size": 21,
+  "candidate_rva": "0x37e0",
+  "candidate_size": 21
+ },
+ {
+  "symbol": "CondOrAnd000449060",
+  "reference_rva": "0x49060",
+  "reference_size": 23,
+  "candidate_rva": "0x3800",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "ListWalkClear0004f27a0",
+  "reference_rva": "0xf27a0",
+  "reference_size": 21,
+  "candidate_rva": "0x3850",
+  "candidate_size": 21
+ },
+ {
+  "symbol": "ListWalkCount000418d70",
+  "reference_rva": "0x18d70",
+  "reference_size": 35,
+  "candidate_rva": "0x39d0",
+  "candidate_size": 35
+ },
+ {
+  "symbol": "CountedMatch000462d40",
+  "reference_rva": "0x62d40",
+  "reference_size": 44,
+  "candidate_rva": "0x3de0",
+  "candidate_size": 44
+ },
+ {
+  "symbol": "ScanStrideC000563cc0",
+  "reference_rva": "0x163cc0",
+  "reference_size": 49,
+  "candidate_rva": "0x3e50",
+  "candidate_size": 49
+ },
+ {
+  "symbol": "ScanStrideC000564fd0",
+  "reference_rva": "0x164fd0",
+  "reference_size": 47,
+  "candidate_rva": "0x3e90",
+  "candidate_size": 47
+ },
+ {
+  "symbol": "ZeroByteTable00042c130",
+  "reference_rva": "0x2c130",
+  "reference_size": 22,
+  "candidate_rva": "0x4010",
+  "candidate_size": 22
+ },
+ {
+  "symbol": "CountDual00041b5e0",
+  "reference_rva": "0x1b5e0",
+  "reference_size": 43,
+  "candidate_rva": "0x4090",
+  "candidate_size": 43
+ },
+ {
+  "symbol": "ListWalkFlag0004f5f40",
+  "reference_rva": "0xf5f40",
+  "reference_size": 34,
+  "candidate_rva": "0x41c0",
+  "candidate_size": 34
+ },
+ {
+  "symbol": "ByteSwap00055ce40",
+  "reference_rva": "0x15ce40",
+  "reference_size": 45,
+  "candidate_rva": "0x41f0",
+  "candidate_size": 45
+ },
+ {
+  "symbol": "ListWalkClear0004f2520",
+  "reference_rva": "0xf2520",
+  "reference_size": 56,
+  "candidate_rva": "0x4220",
+  "candidate_size": 56
+ },
+ {
+  "symbol": "MemberFlagSeq0004e9b40",
+  "reference_rva": "0xe9b40",
+  "reference_size": 44,
+  "candidate_rva": "0x43a0",
+  "candidate_size": 44
+ },
+ {
+  "symbol": "ScanLen00055b680",
+  "reference_rva": "0x15b680",
+  "reference_size": 24,
+  "candidate_rva": "0x38f0",
+  "candidate_size": 24
+ },
+ {
+  "symbol": "CondStore00049cc10",
+  "reference_rva": "0x9cc10",
+  "reference_size": 23,
+  "candidate_rva": "0x4480",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "NotAndCopy00049cfa0",
+  "reference_rva": "0x9cfa0",
+  "reference_size": 25,
+  "candidate_rva": "0x44a0",
+  "candidate_size": 25
+ },
+ {
+  "symbol": "CondByteCopy00049da20",
+  "reference_rva": "0x9da20",
+  "reference_size": 19,
+  "candidate_rva": "0x44c0",
+  "candidate_size": 19
+ },
+ {
+  "symbol": "FlagPair00040cc10",
+  "reference_rva": "0xcc10",
+  "reference_size": 27,
+  "candidate_rva": "0x4530",
+  "candidate_size": 27
+ },
+ {
+  "symbol": "CondClearPtr00040d7d0",
+  "reference_rva": "0xd7d0",
+  "reference_size": 43,
+  "candidate_rva": "0x4550",
+  "candidate_size": 43
+ },
+ {
+  "symbol": "ModeStore00040fd10",
+  "reference_rva": "0xfd10",
+  "reference_size": 68,
+  "candidate_rva": "0x4580",
+  "candidate_size": 68
+ },
+ {
+  "symbol": "ClampSpeed000417470",
+  "reference_rva": "0x17470",
+  "reference_size": 59,
+  "candidate_rva": "0x45d0",
+  "candidate_size": 59
+ },
+ {
+  "symbol": "ModeReset000417c00",
+  "reference_rva": "0x17c00",
+  "reference_size": 51,
+  "candidate_rva": "0x4610",
+  "candidate_size": 51
+ },
+ {
+  "symbol": "TableProbe0004194b0",
+  "reference_rva": "0x194b0",
+  "reference_size": 53,
+  "candidate_rva": "0x4650",
+  "candidate_size": 53
+ },
+ {
+  "symbol": "ModeFlag00041fad0",
+  "reference_rva": "0x1fad0",
+  "reference_size": 57,
+  "candidate_rva": "0x4690",
+  "candidate_size": 57
+ },
+ {
+  "symbol": "Accum00041b550",
+  "reference_rva": "0x1b550",
+  "reference_size": 33,
+  "candidate_rva": "0x46d0",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "CondWordUpdate000442480",
+  "reference_rva": "0x42480",
+  "reference_size": 44,
+  "candidate_rva": "0x4700",
+  "candidate_size": 44
+ },
+ {
+  "symbol": "WordTableStore0004236d0",
+  "reference_rva": "0x236d0",
+  "reference_size": 37,
+  "candidate_rva": "0x4730",
+  "candidate_size": 37
+ },
+ {
+  "symbol": "ModeCopy000442a60",
+  "reference_rva": "0x42a60",
+  "reference_size": 70,
+  "candidate_rva": "0x4760",
+  "candidate_size": 70
+ },
+ {
+  "symbol": "CondByteCopy000442ab0",
+  "reference_rva": "0x42ab0",
+  "reference_size": 34,
+  "candidate_rva": "0x47b0",
+  "candidate_size": 34
+ },
+ {
+  "symbol": "ModeStore000451b40",
+  "reference_rva": "0x51b40",
+  "reference_size": 57,
+  "candidate_rva": "0x47e0",
+  "candidate_size": 57
+ },
+ {
+  "symbol": "WordCmp000451b80",
+  "reference_rva": "0x51b80",
+  "reference_size": 29,
+  "candidate_rva": "0x4820",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "RingDist000461d40",
+  "reference_rva": "0x61d40",
+  "reference_size": 35,
+  "candidate_rva": "0x4880",
+  "candidate_size": 35
+ },
+ {
+  "symbol": "CondSubWord000466f00",
+  "reference_rva": "0x66f00",
+  "reference_size": 34,
+  "candidate_rva": "0x48b0",
+  "candidate_size": 34
+ },
+ {
+  "symbol": "InitOrClear00047ac30",
+  "reference_rva": "0x7ac30",
+  "reference_size": 38,
+  "candidate_rva": "0x48e0",
+  "candidate_size": 38
+ },
+ {
+  "symbol": "TableGet00048c680",
+  "reference_rva": "0x8c680",
+  "reference_size": 43,
+  "candidate_rva": "0x4b50",
+  "candidate_size": 43
+ },
+ {
+  "symbol": "CondStore00049cc30",
+  "reference_rva": "0x9cc30",
+  "reference_size": 23,
+  "candidate_rva": "0x4bd0",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "CondStore0004a3e80",
+  "reference_rva": "0xa3e80",
+  "reference_size": 23,
+  "candidate_rva": "0x4bf0",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "FlagPairTest0004a5ec0",
+  "reference_rva": "0xa5ec0",
+  "reference_size": 27,
+  "candidate_rva": "0x4c10",
+  "candidate_size": 27
+ },
+ {
+  "symbol": "ModeBit0004b36b0",
+  "reference_rva": "0xb36b0",
+  "reference_size": 42,
+  "candidate_rva": "0x4c60",
+  "candidate_size": 42
+ },
+ {
+  "symbol": "SelectGlobal0004afeb0",
+  "reference_rva": "0xafeb0",
+  "reference_size": 44,
+  "candidate_rva": "0x4c90",
+  "candidate_size": 44
+ },
+ {
+  "symbol": "CondByteStore0004ba5b0",
+  "reference_rva": "0xba5b0",
+  "reference_size": 20,
+  "candidate_rva": "0x4cc0",
+  "candidate_size": 20
+ },
+ {
+  "symbol": "ModeMember0004c50f0",
+  "reference_rva": "0xc50f0",
+  "reference_size": 29,
+  "candidate_rva": "0x4ce0",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "ModeMember0004c5260",
+  "reference_rva": "0xc5260",
+  "reference_size": 29,
+  "candidate_rva": "0x4d00",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "DoubleSentinel0004da0d0",
+  "reference_rva": "0xda0d0",
+  "reference_size": 26,
+  "candidate_rva": "0x4d20",
+  "candidate_size": 26
+ },
+ {
+  "symbol": "ClampByte0004c4cb0",
+  "reference_rva": "0xc4cb0",
+  "reference_size": 32,
+  "candidate_rva": "0x4d40",
+  "candidate_size": 32
+ },
+ {
+  "symbol": "CondMember0004c4cd0",
+  "reference_rva": "0xc4cd0",
+  "reference_size": 29,
+  "candidate_rva": "0x4d60",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "OrAndMember0004c5110",
+  "reference_rva": "0xc5110",
+  "reference_size": 32,
+  "candidate_rva": "0x4d80",
+  "candidate_size": 32
+ },
+ {
+  "symbol": "CondMemberInv0004c5133",
+  "reference_rva": "0xc5130",
+  "reference_size": 29,
+  "candidate_rva": "0x4da0",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "ExtractOrMember0004de720",
+  "reference_rva": "0xde720",
+  "reference_size": 28,
+  "candidate_rva": "0x4de0",
+  "candidate_size": 28
+ },
+ {
+  "symbol": "CondStore20004c59d0",
+  "reference_rva": "0xc59d0",
+  "reference_size": 34,
+  "candidate_rva": "0x4e00",
+  "candidate_size": 34
+ },
+ {
+  "symbol": "RingDist20004e9b70",
+  "reference_rva": "0xe9b70",
+  "reference_size": 33,
+  "candidate_rva": "0x4e30",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "IndexedBitTest0004f25b0",
+  "reference_rva": "0xf25b0",
+  "reference_size": 37,
+  "candidate_rva": "0x4e80",
+  "candidate_size": 37
+ },
+ {
+  "symbol": "MemberTest0004f4f40",
+  "reference_rva": "0xf4f40",
+  "reference_size": 27,
+  "candidate_rva": "0x4ee0",
+  "candidate_size": 27
+ },
+ {
+  "symbol": "WordSelect0004f6020",
+  "reference_rva": "0xf6020",
+  "reference_size": 29,
+  "candidate_rva": "0x4f00",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "LazyInit0004fcf90",
+  "reference_rva": "0xfcf90",
+  "reference_size": 30,
+  "candidate_rva": "0x4f20",
+  "candidate_size": 30
+ },
+ {
+  "symbol": "FlagPairTest0004feed0",
+  "reference_rva": "0xfeed0",
+  "reference_size": 27,
+  "candidate_rva": "0x4f40",
+  "candidate_size": 27
+ },
+ {
+  "symbol": "TripleCond0004feef0",
+  "reference_rva": "0xfeef0",
+  "reference_size": 45,
+  "candidate_rva": "0x4f60",
+  "candidate_size": 45
  }
 ]
