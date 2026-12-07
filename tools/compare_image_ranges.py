@@ -37,13 +37,18 @@ class Image:
         return data
 
 
-def comparison(reference, candidate):
+def comparison(reference, candidate, mask_calls=False):
     common_size = min(len(reference), len(candidate))
+    masked = set()
+    if mask_calls:
+        for offset in range(common_size - 4):
+            if reference[offset] == candidate[offset] and reference[offset] in (0xE8, 0xE9):
+                masked.update((offset + 1, offset + 2, offset + 3, offset + 4))
     spans = []
     matched = 0
     start = None
     for offset in range(common_size):
-        if reference[offset] != candidate[offset]:
+        if reference[offset] != candidate[offset] and offset not in masked:
             if start is None:
                 start = offset
         else:
@@ -60,7 +65,7 @@ def comparison(reference, candidate):
     return matched, spans
 
 
-def compare_ranges(entries, reference, candidate=None):
+def compare_ranges(entries, reference, candidate=None, mask_calls=False):
     rows = []
     for entry in entries:
         ref_rva = int(entry["reference_rva"], 16)
@@ -77,7 +82,7 @@ def compare_ranges(entries, reference, candidate=None):
         else:
             cand = b""
 
-        matched, spans = comparison(ref, cand)
+        matched, spans = comparison(ref, cand, mask_calls)
         unresolved = []
         for kind, start, end in spans:
             unresolved.append({
@@ -110,14 +115,17 @@ def main():
     parser.add_argument("--reference-sha256", help="explicit digest for a separate reference, such as a test probe")
     parser.add_argument("--require-exact", action="store_true",
                         help="exit 2 unless every selected range is mapped and byte-identical")
+    parser.add_argument("--mask-calls", action="store_true",
+                        help="treat the rel32 bytes of coincident call/jmp instructions as matched; "
+                             "the comparison is then normalized rather than raw and must be recorded as such")
     args = parser.parse_args()
     try:
         expected = args.reference_sha256 or load_json(CONFIG / "target.json")["sha256"]
         reference = Image(args.reference, expected)
         candidate = Image(args.candidate) if args.candidate else None
-        ranges = compare_ranges(load_json(args.ranges), reference, candidate)
+        ranges = compare_ranges(load_json(args.ranges), reference, candidate, args.mask_calls)
         print(json.dumps({
-            "comparison": "raw",
+            "comparison": "call-masked" if args.mask_calls else "raw",
             "reference_sha256": reference.digest,
             "candidate_sha256": candidate.digest if candidate else None,
             "matched_bytes": sum(row["matched_bytes"] for row in ranges),
