@@ -293,3 +293,14 @@ interleaving `t = *a; *a = *b; a++; *b = t; b++` — encode the increments
 between the stores exactly as the reference schedules them. The list-clear
 walk is a plain while form; byte member comparisons use a zero-extended load
 `(long)(unsigned char)member == v`.
+
+## Pointer-array flag loops with straight-line mask tails
+
+MaskObjects00040eb00 (98 bytes) matched after one declaration-order flip: a
+counted loop OR-ing flags through a pointer array (stride 8, member +4) with
+the count global reloaded in the do-while condition, followed by four
+straight-line and-mask operations that reload the base global each statement
+plus a conditional fifth. Key points: write the base reload literally per
+statement (no caching local — the reference reloads because memory may
+alias), and declare the cursor before the counter when the reference loads
+the base into eax first.
