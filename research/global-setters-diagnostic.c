@@ -1718,6 +1718,102 @@ void CopyToGlobal20004afac0(long p)
     *(LONG *)(d + 0xc) = v;
 }
 
+
+void callee_48d1f0(void);
+void callee_48be30(void);
+void callee_49e310(void);
+
+void Thunk00040c910(void)
+{
+    ((void (*)(void *))callee_48d1f0)(dta_58f150 + (0x5a65f0 - 0x58f150));
+}
+
+void Thunk00040eae0(void)
+{
+    BV(0x89569c - 0x58f150) = 0;
+    ((void (*)(long))callee_48be30)(8);
+}
+
+void Thunk00040ebb0(void)
+{
+    ((void (*)(long))callee_48be30)(8);
+}
+
+void Thunk00040d590(void)
+{
+    LV(0x59991c - 0x58f150) = 1;
+    ((void (*)(long))callee_49e310)(0);
+}
+
+
+void callee_any(void);
+
+void Wrap3arg00044e850(void)
+{
+    ((void (*)(long, long, long))callee_any)(0, 0x40, 1);
+}
+
+void WrapGlobal00045d8b0(void)
+{
+    ((void (*)(long))callee_any)(LV(0x749ec0 - 0x58f150));
+}
+
+void WrapStore00045b6c0(void)
+{
+    LV(0x749cdc - 0x58f150) = 0;
+    ((void (*)(long))callee_any)(LV(0x749cd8 - 0x58f150));
+}
+
+void WrapAddr00047e4f0(void)
+{
+    ((void (*)(void *))callee_any)(dta_58f150 + (0x985a80 - 0x58f150));
+}
+
+void WrapDec00047ed40(long v)
+{
+    ((void (*)(long))callee_any)(v - 1);
+}
+
+void WrapOrFlag0004998c0(void)
+{
+    ((void (*)(long))callee_any)(1);
+    LV(0x895da8 - 0x58f150) |= 0x4000000;
+}
+
+void WrapAndFlag0004998e0(void)
+{
+    ((void (*)(long))callee_any)(0);
+    LV(0x895da8 - 0x58f150) &= ~0x4000000;
+}
+
+void WrapMember00049da00(long p)
+{
+    ((void (*)(long))callee_any)(*(LONG *)((BYTE *)p + 0x63));
+}
+
+void WrapWordStore000409bb0(long a, long b)
+{
+    ((void (*)(long))callee_any)(b);
+    *(WORD *)((BYTE *)a + 0x85) = 0;
+}
+
+void WrapPair00040e970(void)
+{
+    long v = LV(0x749cd8 - 0x58f150);
+    LV(0x5d4688 - 0x58f150) = v;
+    LV(0x5d468c - 0x58f150) = v;
+    BV(0x89569c - 0x58f150) = 0;
+    ((void (*)(long))callee_any)(7);
+}
+
+void WrapPair00040eac0(void)
+{
+    long v = LV(0x749cd8 - 0x58f150);
+    BV(0x89569c - 0x58f150) = 0;
+    LV(0x5d468c - 0x58f150) = v;
+    ((void (*)(long))callee_any)(0xa);
+}
+
 long zztrail200000000(void)
 {
     return 0xbeef;

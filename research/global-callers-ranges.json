@@ -26,5 +26,68 @@
   "reference_size": 21,
   "candidate_rva": "0x2f30",
   "candidate_size": 21
+ },
+ {
+  "symbol": "Wrap3arg00044e850",
+  "reference_rva": "0x4e850",
+  "reference_size": 15,
+  "candidate_rva": "0x2f50",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "WrapGlobal00045d8b0",
+  "reference_rva": "0x5d8b0",
+  "reference_size": 15,
+  "candidate_rva": "0x2f60",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "WrapStore00045b6c0",
+  "reference_rva": "0x5b6c0",
+  "reference_size": 25,
+  "candidate_rva": "0x2f70",
+  "candidate_size": 25
+ },
+ {
+  "symbol": "WrapAddr00047e4f0",
+  "reference_rva": "0x7e4f0",
+  "reference_size": 14,
+  "candidate_rva": "0x2f90",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "WrapDec00047ed40",
+  "reference_rva": "0x7ed40",
+  "reference_size": 15,
+  "candidate_rva": "0x2fa0",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "WrapOrFlag0004998c0",
+  "reference_rva": "0x998c0",
+  "reference_size": 21,
+  "candidate_rva": "0x2fb0",
+  "candidate_size": 21
+ },
+ {
+  "symbol": "WrapAndFlag0004998e0",
+  "reference_rva": "0x998e0",
+  "reference_size": 21,
+  "candidate_rva": "0x2fd0",
+  "candidate_size": 21
+ },
+ {
+  "symbol": "WrapMember00049da00",
+  "reference_rva": "0x9da00",
+  "reference_size": 17,
+  "candidate_rva": "0x2ff0",
+  "candidate_size": 17
+ },
+ {
+  "symbol": "WrapPair00040eac0",
+  "reference_rva": "0xeac0",
+  "reference_size": 28,
+  "candidate_rva": "0x3060",
+  "candidate_size": 28
  }
 ]
