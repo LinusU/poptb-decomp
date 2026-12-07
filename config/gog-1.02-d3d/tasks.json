@@ -362,5 +362,12 @@
   "status": "diagnostic-exact",
   "owner": "Devin",
   "notes": "EntityResources byte-exact 176/176 in joint bd820 harness; research/entity-resources-byteexact-report.json"
+ },
+ {
+  "id": "FUNC-000BD440",
+  "function_rva": "0x000bd440",
+  "status": "diagnostic-exact",
+  "owner": "Devin",
+  "notes": "ShutdownTerrainResources byte-exact 115/115 in joint bd820 harness; research/shutdown-resources-byteexact-report.json"
  }
 ]

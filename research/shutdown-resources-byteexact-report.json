@@ -1,0 +1,70 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "9318f97774d27bcc0fef04d76e187afa1737388df78e05679a26a40dccaa8113",
+  "matched_bytes": 1268,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ShutdownTerrainResources",
+      "status": "exact",
+      "reference_rva": "0xbd440",
+      "reference_bytes": 115,
+      "candidate_rva": "0x1b250",
+      "candidate_bytes": 115,
+      "matched_bytes": 115,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ResourceInit",
+      "status": "exact",
+      "reference_rva": "0xbd4c0",
+      "reference_bytes": 391,
+      "candidate_rva": "0x1b2d0",
+      "candidate_bytes": 391,
+      "matched_bytes": 391,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "EntityResources",
+      "status": "exact",
+      "reference_rva": "0xbd650",
+      "reference_bytes": 176,
+      "candidate_rva": "0x1b460",
+      "candidate_bytes": 176,
+      "matched_bytes": 176,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TerrainResources",
+      "status": "exact",
+      "reference_rva": "0xbd820",
+      "reference_bytes": 302,
+      "candidate_rva": "0x1b630",
+      "candidate_bytes": 302,
+      "matched_bytes": 302,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TerrainSetup",
+      "status": "exact",
+      "reference_rva": "0xbd950",
+      "reference_bytes": 284,
+      "candidate_rva": "0x1b760",
+      "candidate_bytes": 284,
+      "matched_bytes": 284,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

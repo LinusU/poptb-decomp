@@ -72,3 +72,35 @@ Harness techniques added:
   padding naturally — no filler needed (ResourceInit is exactly 0x187 bytes; EntityResources follows at +0x190).
 - The resource handles at `0x9bcd98`/`0x9bcfb0` are exactly three dwords each, confirmed by the adjacent
   `mem_9bcda4` and `object_tail` placements.
+
+## ShutdownTerrainResources byte-exact verification — and the memory-RMW breakthrough
+
+`ShutdownTerrainResources` (`0x000bd440`–`0x000bd4b2`, 115 bytes) verifies **byte-exact, 115/115 bytes**,
+linked jointly with the other four resource functions — **1268/1268 bytes exact across five functions**
+(`research/shutdown-resources-byteexact-report.json`).
+
+### The memory-RMW form is a TU-context artifact — and it is controllable
+
+The register-form wall documented above is cracked. Empirical mechanism:
+
+- `x &= ~4` compiles to memory-form `and dword [x], -5` in a trivial function ONLY when an earlier function
+  in the same translation unit already used memory-RMW form (e.g. `*ptr &= -5` through a pointer, or a
+  memory-form `and` on the same variable). In isolation the same expression always yields load/and/store.
+- Once the TU contains a memory-RMW precedent, subsequent RMW operations use memory form whenever the value
+  is not otherwise needed in a register — including the byte-narrowed tests (`test byte [flags+1], 1` for bit 8).
+- This strongly implies the original translation units simply had natural preceding code using these idioms;
+  no volatile, bitfields, or unusual source constructs are required.
+
+The probe therefore carries two tiny synthetic predecessors (`pred1`/`pred2` using pointer RMW) at the top of
+its TU — they only affect compiler state, and their bytes are absorbed into the harness padding before the
+function. With them, the shutdown probe matches the complete 29-instruction reference stream exactly
+(including both memory-form `and`s and the byte-narrowed tests), and the linked bytes compare exact.
+
+### Harness notes added
+
+- `trimE` quantization: when a probe compiles to exactly the reference length and the next function follows
+  with zero padding in the reference, the filler must be omitted entirely — linker 16-alignment reproduces
+  the adjacency naturally. The tuner now drops zero-size trim fillers (and their `frefs` entries) completely.
+- `LightingResources` participates as a position-only stub at `0x000bd700` until its own reconstruction lands;
+  the `mem_5d45bc` pointer slots into the flags cluster exactly between `mem_5d45b4` and `mem_5d45c0`,
+  and `shutdown_flag_5d45a8` sits immediately before `terrain_flags_5d45ac`.
