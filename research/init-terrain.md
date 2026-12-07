@@ -1,0 +1,40 @@
+# InitTerrain (0x000bd230-0x000bd437, 520 bytes)
+
+The master terrain initialization entry point — the integrator that ties together the entire
+resource-management module. Discovered while scanning backwards from `ShutdownTerrainResources`.
+
+## Structure (from the reference instruction stream)
+
+1. `terrain_mode_5d45a8 = 3` — the same byte the shutdown sets to 1; the renderer update path tests it for 3.
+2. `ResourceInit(0)` — tears down file resources first (clean-state idiom).
+3. Display-config branch on **`test byte [0x895da6], 1`** — note: a *different* byte at `0x895da6`,
+   one before the display-mode byte `0x895da7` (both inside the display array region `0x895da4`):
+   - bit clear: allocate entity tables if bit4 clear (0x80000/0x28000 — same sizes as `EntityResources`),
+     then run **inline copies of the exact EntityResources fill loops** (0x10000 stride-8 records,
+     0x4000 stride-0xa records, same -1 sentinels and register patterns) and zero `entity_count_9bcfd0`;
+   - bit set: the teardown branch — free the entity tables if bit4 set (`and flags, -5` memory-form).
+4. `LightingResources(1)`, `TerrainResources(1)` — init mode this time.
+5. If flags bit 0x100 clear: allocate 0x10000 to `mem_5d45bc`, Close/Free/Open/Read the shade-index
+   resource (name string at `0x5d45dc` — inside the strings region) into it, `flags |= 0x100`.
+   This confirms the `0x5d45bc` buffer is the base shade-index table copied by `LoadTerrainLighting`.
+6. `LoadTerrainLighting()`.
+7. If mode byte == 3: **two sequential full-map scan double-loops** (0x81 x 0x81 cells):
+   - first loop calls `0x000be230` per cell (the unexplored per-cell brightness routine, task FUNC-000BE230);
+   - second loop calls `UpdateTerrainObject` per cell.
+   Both use the family halved-coordinate scan idiom: byte increments of 2 per cell (`bl = 2`),
+   packed union copies at frame slots, start offset `+= 0x80` per axis.
+   `0x4206d0` is called after the scans, inside the mode-3 branch.
+8. Tail: `0x42b1b0()`, `0x42af10()` — then `pop edi/esi/ebx; add esp, 8; ret` (frame 8 + 3 saved regs).
+
+## Significance
+
+- This function is the missing link documented in several notes: it proves the scan-loop inlining pattern
+  of the whole family originates in real translation-unit context — the `0x000be230` per-cell routine and
+  `UpdateTerrainObject` are both called through the identical scan-frame structure as the area-scan inlines.
+- The inline entity-fill loops are an independent second copy of the `EntityResources` loop shapes —
+  compiling this probe will cross-validate the entity loop source structure in its original context.
+- `FUNC-000BE230` (the per-cell routine at `0x000be230`) is now the most valuable unexplored target
+  in the terrain update module: it is the per-cell leaf of the initial brightness scan, presumably
+  sharing structure with `UpdateTerrainBrightness` and the area-scan inline.
+- The mode-3 full scan explains the recursion-guarded second pass in `ScanSeed` (`radius == 0x40`):
+  0x81 = 129 = 2*0x40+1 — the full-map scan dimensions match exactly.
