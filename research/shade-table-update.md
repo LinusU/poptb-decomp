@@ -27,6 +27,7 @@ The residual mismatch is a pure register-permutation: the reference keeps the wr
 
 - All 120 declaration-order permutations of the five locals: no allocation change; the written order is already the best-scoring arrangement.
 - `out++; out[-1] = ...` versus `*++out = ...`: identical output.
+- `while` loops in place of the `for` loops: identical output; MSVC canonicalizes the loop form.
 
 ## Interpretation and next step
 
