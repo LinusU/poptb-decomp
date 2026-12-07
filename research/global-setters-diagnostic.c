@@ -1794,7 +1794,7 @@ void WrapMember00049da00(long p)
 void WrapWordStore000409bb0(long a, long b)
 {
     ((void (*)(long))callee_any)(b);
-    *(WORD *)((BYTE *)a + 0x85) = 0;
+    *(WORD *)((BYTE *)a + 0x85) = (short)0;
 }
 
 void WrapPair00040e970(void)
@@ -1802,7 +1802,7 @@ void WrapPair00040e970(void)
     long v = LV(0x749cd8 - 0x58f150);
     LV(0x5d4688 - 0x58f150) = v;
     LV(0x5d468c - 0x58f150) = v;
-    BV(0x89569c - 0x58f150) = 0;
+    BV(0x89569c - 0x58f150) = 1;
     ((void (*)(long))callee_any)(7);
 }
 
@@ -1812,6 +1812,241 @@ void WrapPair00040eac0(void)
     BV(0x89569c - 0x58f150) = 0;
     LV(0x5d468c - 0x58f150) = v;
     ((void (*)(long))callee_any)(0xa);
+}
+
+
+void ZeroBytesWrap000480e70(void)
+{
+    long z = 0;
+    BV(0x985b56 - 0x58f150) = (char)z;
+    BV(0x987a1e - 0x58f150) = (char)z;
+    BV(0x988a96 - 0x58f150) = (char)z;
+    BV(0x988a76 - 0x58f150) = (char)z;
+    BV(0x986bae - 0x58f150) = (char)z;
+    BV(0x98c5b6 - 0x58f150) = (char)z;
+    ((void (*)(long))callee_any)(4);
+}
+
+void WrapTriple00044a030(long p)
+{
+    long a = (long)(unsigned char)*(BYTE *)((BYTE *)p + 1);
+    long w = (long)(unsigned short)*(WORD *)((BYTE *)p + 2);
+    ((void (*)(long, long, long))callee_any)(a, w, LV(0x969cf8 - 0x58f150));
+}
+
+void WrapTriple0004a41b0(long v)
+{
+    LV(0x5cd928 - 0x58f150) = 1;
+    ((void (*)(void *, long, long))callee_any)(dta_58f150 + (0x98e5c8 - 0x58f150), v, 0x100);
+}
+
+
+void WrapAndFlags0004b26b0(void)
+{
+    ((void (*)(void))callee_any)();
+    LV(0x895da8 - 0x58f150) &= ~0x10;
+}
+
+void WrapConst0004c3600(void)
+{
+    ((void (*)(long))callee_any)(4);
+}
+
+void WrapConst0004ff550(void)
+{
+    ((void (*)(long))callee_any)(4);
+}
+
+long WrapBool0004ff430(void)
+{
+    return !((long (*)(long))callee_any)(2);
+}
+
+void WrapFwd000502080(long v)
+{
+    ((void (*)(long))callee_any)(v);
+}
+
+void FloatThunk000509b90(void)
+{
+    ((void (*)(long, long, long, long))callee_any)(0xf, 0x3f800000, 0x40400000, 0x3f000000);
+}
+
+void FloatThunk000509bb0(void)
+{
+    ((void (*)(long, long, long, long))callee_any)(0x11, 0x3f800000, 0x40a00000, 0x3f800000);
+}
+
+void FloatThunk000509bd0(void)
+{
+    ((void (*)(long, long, long, long))callee_any)(0x16, 0x3f800000, 0x40400000, 0x3f800000);
+}
+
+void FloatThunk000509bf0(void)
+{
+    ((void (*)(long, long, long, long))callee_any)(0xb, 0x3f800000, 0x40800000, 0x3f000000);
+}
+
+void WrapFwd30005168c0(long a, long b, long c)
+{
+    ((void (*)(long, long, long))callee_any)(a, b, c);
+}
+
+void WrapFwd30005169e0(long a, long b, long c)
+{
+    ((void (*)(long, long, long))callee_any)(a, b, c);
+}
+
+void WrapFwd3000526280(long a, long b, long c)
+{
+    ((void (*)(long, long, long))callee_any)(a, b, c);
+}
+
+void WrapFwd000526650(long v)
+{
+    ((void (*)(long))callee_any)(v);
+}
+
+void WrapBoolArg0005231c0(long v)
+{
+    ((void (*)(long))callee_any)((unsigned char)v != 0);
+}
+
+
+void WrapZero3000526ff0(void)
+{
+    ((void (*)(long, long, long))callee_any)(0, 0, 0);
+}
+
+void WrapFwd300052fb70(long a, long b, long c)
+{
+    ((void (*)(long, long, long))callee_any)(a, b, c);
+}
+
+void WrapMix000546e80(long a, long b)
+{
+    ((void (*)(long, long, long))callee_any)(a, 0, b);
+}
+
+void WrapFwd2000546f10(long a, long b)
+{
+    ((void (*)(long, long))callee_any)(a, b);
+}
+
+void WrapFwd200054e6a0(long a, long b, long c)
+{
+    ((void (*)(long, long))callee_any)(b, c);
+}
+
+void WrapFwd100054e6c0(long a, long b)
+{
+    ((void (*)(long))callee_any)(b);
+}
+
+void WrapFwd100055ad50(long v)
+{
+    ((void (*)(long))callee_any)(v);
+}
+
+void WrapConst00055b710(void)
+{
+    ((void (*)(long))callee_any)(0x19);
+}
+
+void WrapMix00055c210(long v)
+{
+    ((void (*)(long, long))callee_any)(v, LV(0x5e34b4 - 0x58f150));
+}
+
+
+void WrapAndMask00055c7b0(long a, long b)
+{
+    ((void (*)(long, long))callee_any)(a, b & ~0x80000);
+}
+
+void WrapAddr00055d2b0(void)
+{
+    ((void (*)(void *))callee_any)(dta_58f150 + (0x5e23d0 - 0x58f150));
+}
+
+void WrapFwd100055d4d0(long v)
+{
+    ((void (*)(long))callee_any)(v);
+}
+
+void WrapMix00055d5a0(long v)
+{
+    ((void (*)(long, long, long))callee_any)(v, 1, 0);
+}
+
+void WrapConst00055d680(void)
+{
+    ((void (*)(long))callee_any)(0xd);
+}
+
+void WrapConst00055d690(void)
+{
+    ((void (*)(long))callee_any)(0xd);
+}
+
+void WrapConst00055e370(void)
+{
+    ((void (*)(long))callee_any)(1);
+}
+
+long WrapAdd800055e880(void)
+{
+    return ((long (*)(void))callee_any)() + 8;
+}
+
+long WrapAddC00055e890(void)
+{
+    return ((long (*)(void))callee_any)() + 0xc;
+}
+
+void WrapPairConst0005617b0(void)
+{
+    ((void (*)(long, long))callee_any)(0x10000, 0x30000);
+}
+
+void WrapMix000565000(long v)
+{
+    ((void (*)(long, long, long))callee_any)(v, 0, 4);
+}
+
+void WrapConst000565860(void)
+{
+    ((void (*)(long))callee_any)(0xfd);
+}
+
+void WrapConst000566dd0(void)
+{
+    ((void (*)(long))callee_any)(2);
+}
+
+void WrapAddrMix000567240(long a, long b)
+{
+    ((void (*)(long, long, void *))callee_any)(a, b, dta_58f150 + (0x5e3c60 - 0x58f150));
+}
+
+void WrapAddrMix000567260(long a, long b)
+{
+    ((void (*)(long, long, void *))callee_any)(a, b, dta_58f150 + (0x5e3c78 - 0x58f150));
+}
+
+
+void TwoCall000459ce0(void)
+{
+    ((void (*)(void *))callee_any)(dta_58f150 + (0x749d30 - 0x58f150));
+    ((void (*)(void *))callee_any)(dta_58f150 + (0x749d50 - 0x58f150));
+}
+
+void TwoCallCopy00042cea0(void)
+{
+    ((void (*)(void))callee_any)();
+    ((void (*)(void))callee_any)();
+    LV(0x5fc9e0 - 0x58f150) = LV(0x749df4 - 0x58f150);
+    LV(0x5fc9e4 - 0x58f150) = LV(0x749df8 - 0x58f150);
 }
 
 long zztrail200000000(void)

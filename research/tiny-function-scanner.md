@@ -176,3 +176,13 @@ itself is recovered. First four thunk wrappers (0x40c910/0x40eae0/0x40ebb0/
 match first-try with plain C function-pointer calls to harness-local callee
 stubs. The raw comparison is always run alongside to confirm the only diffs
 are call-target bytes.
+
+## Caller batch state (as of 48 normalized-exact)
+
+The trivially-filterable one-call vein is nearly exhausted (~30 remain, mostly
+complex: sub-esp locals, member-indirect calls, mixed-width args). Two-call
+sequential pairs (0x459ce0, 0x42cea0) encode directly in statement order.
+Dropped/unencoded negatives: fastcall-ish ecx-implicit-parameter float thunks
+(0x509b90 family), push-code-address functions (0x526980/0x52be70 — need
+function-address constants in the harness), and various scheduling-noise cases
+listed in sprobe.c.

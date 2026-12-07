@@ -1,8 +1,8 @@
 {
   "comparison": "call-masked",
   "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
-  "candidate_sha256": "d7c0db47fec6e70ebae4108caad8756e433a866df8fa06ff3d2f02f0267e44f3",
-  "matched_bytes": 827,
+  "candidate_sha256": "2c3a8836df95da0f4f97566b6f2460d20c5effdb499015fd2ed1fc64cd4e8977",
+  "matched_bytes": 887,
   "unmatched_reference_bytes": 0,
   "unmatched_candidate_bytes": 0,
   "ranges": [
@@ -554,6 +554,30 @@
       "candidate_rva": "0x3480",
       "candidate_bytes": 24,
       "matched_bytes": 24,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TwoCall000459ce0",
+      "status": "exact",
+      "reference_rva": "0x59ce0",
+      "reference_bytes": 27,
+      "candidate_rva": "0x34a0",
+      "candidate_bytes": 27,
+      "matched_bytes": 27,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TwoCallCopy00042cea0",
+      "status": "exact",
+      "reference_rva": "0x2cea0",
+      "reference_bytes": 33,
+      "candidate_rva": "0x34c0",
+      "candidate_bytes": 33,
+      "matched_bytes": 33,
       "unmatched_reference_bytes": 0,
       "unmatched_candidate_bytes": 0,
       "unmatched": []

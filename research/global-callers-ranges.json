@@ -320,5 +320,19 @@
   "reference_size": 24,
   "candidate_rva": "0x3480",
   "candidate_size": 24
+ },
+ {
+  "symbol": "TwoCall000459ce0",
+  "reference_rva": "0x59ce0",
+  "reference_size": 27,
+  "candidate_rva": "0x34a0",
+  "candidate_size": 27
+ },
+ {
+  "symbol": "TwoCallCopy00042cea0",
+  "reference_rva": "0x2cea0",
+  "reference_size": 33,
+  "candidate_rva": "0x34c0",
+  "candidate_size": 33
  }
 ]
