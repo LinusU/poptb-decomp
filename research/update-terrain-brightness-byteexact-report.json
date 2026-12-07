@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "3bf105e0e494eb7e96957f763c1aa4df1226c98055d7f8dc184ecbe26e9bdfa1",
+  "matched_bytes": 247,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "UpdateTerrainBrightness",
+      "status": "exact",
+      "reference_rva": "0xbe230",
+      "reference_bytes": 247,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 247,
+      "matched_bytes": 247,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
