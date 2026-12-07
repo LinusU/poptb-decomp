@@ -194,3 +194,15 @@ when both immediates lie inside their respective image's `.text` section. This
 normalizes function-pointer arguments (atexit-style registration thunks such as
 0x526980/0x52be70); the target identity is verified separately through the
 reconstruction call graph. First two atexit thunks matched immediately.
+
+## Conditional and loop idioms cracked
+
+Forward-branch conditionals encode directly: `if (global & bit) member = 1; else
+member = 0;` reproduces test/je/store/store exactly (0x40fc60 family, three
+bit variants). `return cond ? 4 : 0` via explicit `long r = 0; if (...) r = 4;`
+reproduces xor/zero-init + branch (0x40abc0). The first byte-exact LOOP:
+0x42c150 is a do-while — MSVC emits no initial test, body first, `cmp` against
+an immediate end address with backward `jb` at the tail. Key formulation:
+`do { *p = (char)i; p += stride; i++; } while ((unsigned long)p < (unsigned long)END);`
+with both bounds as compile-time constant expressions. While-loop form produces
+a different structure (preloaded end register, upfront test) and does not match.
