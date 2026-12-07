@@ -190,7 +190,7 @@
   "id": "FUNC-000BE230",
   "title": "Characterize UpdateTerrainBrightness and verify any supplied candidate",
   "state": "blocked",
-  "owner": "",
+  "owner": "Devin",
   "function_rva": "0x000be230",
   "depends_on": [
    "PILOT-001"
@@ -201,7 +201,9 @@
   ],
   "acceptance": "Record entry, exits, dependencies and range evidence against the pinned PE. For a supplied independent candidate, record its build and unmasked comparison result. If no candidate is available, mark comparison pending in the result.",
   "result": "The 247-byte diagnostic candidate compare is exact (247/247 raw bytes); see research/update-terrain-brightness-byteexact-report.json. The isolated MSVC probe reproduces all 76 instructions in reference order. Implementation coverage remains open because the diagnostic uses artificial initialized data padding, independent diagnostic globals, a separate data-layout object, and explicit candidate range mapping.",
-  "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage. The neighboring area routine at PC RVA 0x000be0b0 and queue-drain routine at PC RVA 0x0004df40 are the recommended context claims."
+  "blocker": "Exact diagnostic bytes must be reproduced from reviewed translation-unit and data-layout source before counting final implementation coverage. The neighboring area routine at PC RVA 0x000be0b0 and queue-drain routine at PC RVA 0x0004df40 are the recommended context claims.",
+  "status": "diagnostic-exact",
+  "notes": "UpdateTerrainBrightness byte-exact 247/247; research/update-terrain-brightness-byteexact-report.json"
  },
  {
   "id": "FUNC-0004E940",
@@ -369,5 +371,12 @@
   "status": "diagnostic-exact",
   "owner": "Devin",
   "notes": "ShutdownTerrainResources byte-exact 115/115 in joint bd820 harness; research/shutdown-resources-byteexact-report.json"
+ },
+ {
+  "id": "FUNC-000BD230",
+  "function_rva": "0x000bd230",
+  "status": "in-progress",
+  "owner": "Devin",
+  "notes": "InitTerrain master initializer; characterized in research/init-terrain.md"
  }
 ]
