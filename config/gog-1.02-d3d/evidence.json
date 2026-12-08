@@ -110,5 +110,6 @@
   "PC-LIST-OBJECT-OPERATIONS": "Pinned PE bytes for list/object operations at RVAs 0x0000cbb0, 0x00001a90, and 0x00018d70. See research/list-object-operations.md.",
   "PC-SMALL-FIELD-OPERATIONS": "Pinned PE bytes for nine small field operations around RVAs 0x000e96f0 through 0x001485f0. See research/small-field-operations.md.",
   "PC-OBJECT-ACCESSORS": "Pinned PE bytes for thirteen object accessors around RVAs 0x000f2430 through 0x000f6720. See research/object-accessors.md.",
-  "PC-STATE-ACCESSORS": "Pinned PE bytes for seven state accessors around RVAs 0x00099ab0 through 0x000f5d10. See research/state-accessors.md."
+  "PC-STATE-ACCESSORS": "Pinned PE bytes for seven state accessors around RVAs 0x00099ab0 through 0x000f5d10. See research/state-accessors.md.",
+  "PC-PAIR-OPERATIONS": "Pinned PE bytes for six pair operations. See research/pair-operations.md."
 }

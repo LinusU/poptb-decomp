@@ -4220,8 +4220,8 @@
  {
   "id": "FUNC-001513B0",
   "title": "Reconstruct the pair or field operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001513b0",
   "depends_on": [
    "PILOT-001"
@@ -4232,14 +4232,14 @@
    "ABI, operation ordering and comparison evidence"
   ],
   "acceptance": "Record the 26-byte reference range and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/pair_operations.c; byte-exact per research/pair-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0014E170",
   "title": "Reconstruct the pair or field operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e170",
   "depends_on": [
    "PILOT-001"
@@ -4250,14 +4250,14 @@
    "ABI, operation ordering and comparison evidence"
   ],
   "acceptance": "Record the 18-byte reference range and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/pair_operations.c; byte-exact per research/pair-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0012C230",
   "title": "Reconstruct the pair or field operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012c230",
   "depends_on": [
    "PILOT-001"
@@ -4268,14 +4268,14 @@
    "ABI, operation ordering and comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/pair_operations.c; byte-exact per research/pair-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0012C240",
   "title": "Reconstruct the pair or field operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012c240",
   "depends_on": [
    "PILOT-001"
@@ -4286,14 +4286,14 @@
    "ABI, operation ordering and comparison evidence"
   ],
   "acceptance": "Record the 11-byte reference range and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/pair_operations.c; byte-exact per research/pair-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0012C2B0",
   "title": "Reconstruct the pair or field operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012c2b0",
   "depends_on": [
    "PILOT-001"
@@ -4304,14 +4304,14 @@
    "ABI, operation ordering and comparison evidence"
   ],
   "acceptance": "Record the 16-byte reference range and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/pair_operations.c; byte-exact per research/pair-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0012DD20",
   "title": "Reconstruct the pair or field operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012dd20",
   "depends_on": [
    "PILOT-001"
@@ -4322,7 +4322,7 @@
    "ABI, operation ordering and comparison evidence"
   ],
   "acceptance": "Record the 20-byte reference range and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/pair_operations.c; byte-exact per research/pair-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

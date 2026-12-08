@@ -1,0 +1,82 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "85e43f55ecaba12125b6bd2a67e69520c4bba114ba022a90c74e1d46fc5de3e5",
+  "matched_bytes": 101,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "SetObjectTriple40",
+      "status": "exact",
+      "reference_rva": "0x1513b0",
+      "reference_bytes": 26,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 26,
+      "matched_bytes": 26,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetObjectPair",
+      "status": "exact",
+      "reference_rva": "0x14e170",
+      "reference_bytes": 18,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 18,
+      "matched_bytes": 18,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GetObjectWidth",
+      "status": "exact",
+      "reference_rva": "0x12c230",
+      "reference_bytes": 10,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 10,
+      "matched_bytes": 10,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GetObjectHeight",
+      "status": "exact",
+      "reference_rva": "0x12c240",
+      "reference_bytes": 11,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CopyObjectPairForward",
+      "status": "exact",
+      "reference_rva": "0x12c2b0",
+      "reference_bytes": 16,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 16,
+      "matched_bytes": 16,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CopyPairToObjectField8",
+      "status": "exact",
+      "reference_rva": "0x12dd20",
+      "reference_bytes": 20,
+      "candidate_rva": "0x1070",
+      "candidate_bytes": 20,
+      "matched_bytes": 20,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
