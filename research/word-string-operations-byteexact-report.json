@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "d616477b06f58a4a9d83c8b5e6e8b5a7100fb2cebc821ded5976b416bed7f4e4",
+  "matched_bytes": 44,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "FindWordInString",
+      "status": "exact",
+      "reference_rva": "0x15c560",
+      "reference_bytes": 44,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 44,
+      "matched_bytes": 44,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
