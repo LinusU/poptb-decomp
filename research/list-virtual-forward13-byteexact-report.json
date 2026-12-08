@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "98fe627aeeaa34d0a150f906b5bd1a6299625379aebbcc4e34ea134d8612092a",
+  "matched_bytes": 13,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "DoublyLinkedListNode::ForwardVirtualSlot13",
+      "status": "exact",
+      "reference_rva": "0x1785a0",
+      "reference_bytes": 13,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

@@ -64,6 +64,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/list_virtual_forward12.c` reconstructs the 25-byte virtual slot twelve forwarder at PC RVA `0x00178550`. The linked MSVC 4.2 `/TP` probe is raw byte-exact over `[0x00178550,0x00178569)`; evidence is in `research/list-virtual-forward12.md`. The next-link guard and zero fallback are recorded without claiming exact virtual semantics or a historical split.
 
+`reconstructed/list_virtual_forward13.c` reconstructs the 13-byte virtual slot thirteen tail forwarder at PC RVA `0x001785a0`. The linked MSVC 4.2 `/TP` probe is raw byte-exact over `[0x001785a0,0x001785ad)`; evidence is in `research/list-virtual-forward13.md`. The guarded virtual tail jump is recorded without claiming exact virtual semantics or a historical split.
+
 `reconstructed/range_checksum.c` reconstructs the 48-byte checksum loop at PC RVA `0x0009afb0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0009afb0,0x0009afe0)`; evidence is in `research/range-checksum.md`. The original dword over-read and overlap-correction tail are preserved rather than replaced with a bounds-safe variant; the historical split remains unclaimed.
 
 `reconstructed/object_byte_b0.c` reconstructs the 26-byte guarded byte setter at PC RVA `0x000da0d0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000da0d0,0x000da0ea)`; evidence is in `research/object-byte-b0.md`. The `+0x2f` object guard, `0xff` value sentinel, and `+0xb0` store are recorded without claiming the complete object layout or historical split.
