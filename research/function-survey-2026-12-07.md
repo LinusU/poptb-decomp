@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Two hundred fifty-nine functions totaling **4,780 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Two hundred sixty-five functions totaling **4,853 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -252,6 +252,12 @@ Two hundred fifty-nine functions totaling **4,780 reference bytes** are reconstr
 | `0x0012e060` | `Object12E060::GetConditionalField` | 19 | [source](../src/reconstructed/high_object_operations.c) | [report](high-object-operations-byteexact-report.json) |
 | `0x00173fd0` | `ZeroedObject12::ZeroedObject12` | 13 | [source](../src/reconstructed/high_object_operations.c) | [report](high-object-operations-byteexact-report.json) |
 | `0x001756b0` | `NegatedObject8::NegatedObject8` | 16 | [source](../src/reconstructed/high_object_operations.c) | [report](high-object-operations-byteexact-report.json) |
+| `0x00099aa0` | `SetObjectByte7fBit2` | 9 | [source](../src/reconstructed/scattered_object_operations.c) | [report](scattered-object-operations-byteexact-report.json) |
+| `0x000a8e10` | `TestObjectByte12Bit10Clear` | 15 | [source](../src/reconstructed/scattered_object_operations.c) | [report](scattered-object-operations-byteexact-report.json) |
+| `0x000f25e0` | `TestObjectByte2cNot17` | 15 | [source](../src/reconstructed/scattered_object_operations.c) | [report](scattered-object-operations-byteexact-report.json) |
+| `0x00118620` | `SetObjectByte31` | 9 | [source](../src/reconstructed/scattered_object_operations.c) | [report](scattered-object-operations-byteexact-report.json) |
+| `0x0011fcd0` | `TestObjectByteB2Zero` | 16 | [source](../src/reconstructed/scattered_object_operations.c) | [report](scattered-object-operations-byteexact-report.json) |
+| `0x0014be90` | `SetObjectFlag68Bit1` | 9 | [source](../src/reconstructed/scattered_object_operations.c) | [report](scattered-object-operations-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
 | `0x000da0d0` | `SetObjectByteB0` | 26 | [source](../src/reconstructed/object_byte_b0.c) | [report](object-byte-b0-byteexact-report.json) |

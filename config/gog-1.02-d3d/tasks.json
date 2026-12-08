@@ -5173,8 +5173,8 @@
  {
   "id": "FUNC-00099AA0",
   "title": "Reconstruct the scattered object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00099aa0",
   "depends_on": [
    "PILOT-001"
@@ -5185,14 +5185,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/scattered_object_operations.c; byte-exact per research/scattered-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000A8E10",
   "title": "Reconstruct the scattered object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000a8e10",
   "depends_on": [
    "PILOT-001"
@@ -5203,14 +5203,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/scattered_object_operations.c; byte-exact per research/scattered-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F25E0",
   "title": "Reconstruct the scattered object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f25e0",
   "depends_on": [
    "PILOT-001"
@@ -5221,14 +5221,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/scattered_object_operations.c; byte-exact per research/scattered-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00118620",
   "title": "Reconstruct the scattered object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00118620",
   "depends_on": [
    "PILOT-001"
@@ -5239,14 +5239,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/scattered_object_operations.c; byte-exact per research/scattered-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0011FCD0",
   "title": "Reconstruct the scattered object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0011fcd0",
   "depends_on": [
    "PILOT-001"
@@ -5257,14 +5257,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 16-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/scattered_object_operations.c; byte-exact per research/scattered-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0014BE90",
   "title": "Reconstruct the scattered object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014be90",
   "depends_on": [
    "PILOT-001"
@@ -5275,7 +5275,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/scattered_object_operations.c; byte-exact per research/scattered-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

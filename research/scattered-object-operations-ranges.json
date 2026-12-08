@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "SetObjectByte7fBit2",
+  "reference_rva": "0x00099aa0",
+  "reference_size": 9,
+  "candidate_rva": "0x1000",
+  "candidate_size": 9
+ },
+ {
+  "symbol": "TestObjectByte12Bit10Clear",
+  "reference_rva": "0x000a8e10",
+  "reference_size": 15,
+  "candidate_rva": "0x1010",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "TestObjectByte2cNot17",
+  "reference_rva": "0x000f25e0",
+  "reference_size": 15,
+  "candidate_rva": "0x1020",
+  "candidate_size": 15
+ },
+ {
+  "symbol": "SetObjectByte31",
+  "reference_rva": "0x00118620",
+  "reference_size": 9,
+  "candidate_rva": "0x1030",
+  "candidate_size": 9
+ },
+ {
+  "symbol": "TestObjectByteB2Zero",
+  "reference_rva": "0x0011fcd0",
+  "reference_size": 16,
+  "candidate_rva": "0x1040",
+  "candidate_size": 16
+ },
+ {
+  "symbol": "SetObjectFlag68Bit1",
+  "reference_rva": "0x0014be90",
+  "reference_size": 9,
+  "candidate_rva": "0x1050",
+  "candidate_size": 9
+ }
+]

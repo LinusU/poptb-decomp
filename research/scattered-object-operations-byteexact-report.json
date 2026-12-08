@@ -1,0 +1,82 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "a4d50289d0c28ccf4c5b7e20e7805de581518bb2f095b47a47c0d520b2618e90",
+  "matched_bytes": 73,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "SetObjectByte7fBit2",
+      "status": "exact",
+      "reference_rva": "0x99aa0",
+      "reference_bytes": 9,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 9,
+      "matched_bytes": 9,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TestObjectByte12Bit10Clear",
+      "status": "exact",
+      "reference_rva": "0xa8e10",
+      "reference_bytes": 15,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 15,
+      "matched_bytes": 15,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TestObjectByte2cNot17",
+      "status": "exact",
+      "reference_rva": "0xf25e0",
+      "reference_bytes": 15,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 15,
+      "matched_bytes": 15,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetObjectByte31",
+      "status": "exact",
+      "reference_rva": "0x118620",
+      "reference_bytes": 9,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 9,
+      "matched_bytes": 9,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TestObjectByteB2Zero",
+      "status": "exact",
+      "reference_rva": "0x11fcd0",
+      "reference_bytes": 16,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 16,
+      "matched_bytes": 16,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetObjectFlag68Bit1",
+      "status": "exact",
+      "reference_rva": "0x14be90",
+      "reference_bytes": 9,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 9,
+      "matched_bytes": 9,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

@@ -251,6 +251,12 @@ rva,kind,label,identity,evidence
 0x0012e060,function,Object12E060::GetConditionalField,descriptive,PC-HIGH-OBJECT-OPERATIONS
 0x00173fd0,function,ZeroedObject12::ZeroedObject12,descriptive,PC-HIGH-OBJECT-OPERATIONS
 0x001756b0,function,NegatedObject8::NegatedObject8,descriptive,PC-HIGH-OBJECT-OPERATIONS
+0x00099aa0,function,SetObjectByte7fBit2,descriptive,PC-SCATTERED-OBJECT-OPERATIONS
+0x000a8e10,function,TestObjectByte12Bit10Clear,descriptive,PC-SCATTERED-OBJECT-OPERATIONS
+0x000f25e0,function,TestObjectByte2cNot17,descriptive,PC-SCATTERED-OBJECT-OPERATIONS
+0x00118620,function,SetObjectByte31,descriptive,PC-SCATTERED-OBJECT-OPERATIONS
+0x0011fcd0,function,TestObjectByteB2Zero,descriptive,PC-SCATTERED-OBJECT-OPERATIONS
+0x0014be90,function,SetObjectFlag68Bit1,descriptive,PC-SCATTERED-OBJECT-OPERATIONS
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE
