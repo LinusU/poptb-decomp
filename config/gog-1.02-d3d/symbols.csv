@@ -305,6 +305,7 @@ rva,kind,label,identity,evidence
 0x0014e110,function,RangeRecordObject::InitializeRecord,descriptive,PC-MATH-OBJECT-OPERATIONS
 0x0015c560,function,FindWordInString,descriptive,PC-WORD-STRING-OPERATIONS
 0x0014e030,function,RangeRecordObject::FindByteBackward,descriptive,PC-RANGE-BACKWARD-SEARCH
+0x0014e140,function,RangeRecordObject::InitializeRemainderRecord,descriptive,PC-RANGE-REMAINDER-RECORD
 0x000f4f40,function,ByteTypeIsAvailable,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f4ff0,function,ClearMatchingByte,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f5020,function,FindSpecialByte,descriptive,PC-BYTE-LIST-OPERATIONS

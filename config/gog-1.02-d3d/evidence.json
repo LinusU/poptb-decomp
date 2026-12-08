@@ -129,5 +129,6 @@
   "PC-TINY-VALUE-METHODS": "Pinned PE bytes for one identity function and two tiny first-dword initializer methods. See research/tiny-value-methods.md.",
   "PC-MATH-OBJECT-OPERATIONS": "Pinned PE bytes for four math and object initialization operations around RVAs 0x0014c290 through 0x00177af0. See research/math-object-operations.md.",
   "PC-WORD-STRING-OPERATIONS": "Pinned PE bytes for the word string search at RVA 0x0015c560. See research/word-string-operations.md.",
-  "PC-RANGE-BACKWARD-SEARCH": "Pinned PE bytes for the backward byte search at RVA 0x0014e030. See research/range-backward-search.md."
+  "PC-RANGE-BACKWARD-SEARCH": "Pinned PE bytes for the backward byte search at RVA 0x0014e030. See research/range-backward-search.md.",
+  "PC-RANGE-REMAINDER-RECORD": "Pinned PE bytes for the remainder record initializer at RVA 0x0014e140. See research/range-remainder-record.md."
 }
