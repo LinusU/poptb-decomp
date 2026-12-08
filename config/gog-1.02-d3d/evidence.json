@@ -106,5 +106,6 @@
   "PC-OBJECT-TRIPLE-INITIALIZERS": "Pinned PE bytes for object triple initializers at RVAs 0x0016e710, 0x0016e780, and 0x0016e790. See research/object-triple-initializers.md.",
   "PC-FLAGGED-FIELD-SETTERS": "Pinned PE bytes for five flagged object field setters around RVAs 0x0016cd70 through 0x0016cdf0. See research/flagged-field-setters.md.",
   "PC-ADJACENT-OBJECT-METHODS": "Pinned PE bytes for six adjacent object methods around RVAs 0x0016ccc0 through 0x0016ce50. See research/adjacent-object-methods.md.",
-  "PC-INDEXED-OBJECT-ACCESSORS": "Pinned PE bytes for indexed item accessors at RVAs 0x000251c0/0x000251e0 and a dword-grid initializer at 0x0002a070. See research/indexed-object-accessors.md."
+  "PC-INDEXED-OBJECT-ACCESSORS": "Pinned PE bytes for indexed item accessors at RVAs 0x000251c0/0x000251e0 and a dword-grid initializer at 0x0002a070. See research/indexed-object-accessors.md.",
+  "PC-LIST-OBJECT-OPERATIONS": "Pinned PE bytes for list/object operations at RVAs 0x0000cbb0, 0x00001a90, and 0x00018d70. See research/list-object-operations.md."
 }

@@ -3644,8 +3644,8 @@
  {
   "id": "FUNC-0000CBB0",
   "title": "Reconstruct the small list/object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0000cbb0",
   "depends_on": [
    "PILOT-001"
@@ -3656,14 +3656,14 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 30-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/list_object_operations.c. The MSVC 4.2 candidate is byte-exact; see research/list-object-operations-byteexact-report.json and research/list-object-operations.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00001A90",
   "title": "Reconstruct the small list/object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00001a90",
   "depends_on": [
    "PILOT-001"
@@ -3674,14 +3674,14 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 42-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/list_object_operations.c. The MSVC 4.2 candidate is byte-exact; see research/list-object-operations-byteexact-report.json and research/list-object-operations.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00018D70",
   "title": "Reconstruct the small list/object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00018d70",
   "depends_on": [
    "PILOT-001"
@@ -3692,7 +3692,7 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 35-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/list_object_operations.c. The MSVC 4.2 candidate is byte-exact; see research/list-object-operations-byteexact-report.json and research/list-object-operations.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
