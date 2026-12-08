@@ -5277,5 +5277,59 @@
   "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed in src/reconstructed/scattered_object_operations.c; byte-exact per research/scattered-object-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F4F40",
+  "title": "Reconstruct the byte list operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f4f40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f4f40 through 0x000f4f5a",
+   "src/reconstructed/byte_list_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 27-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F4FF0",
+  "title": "Reconstruct the byte list operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f4ff0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f4ff0 through 0x000f5011",
+   "src/reconstructed/byte_list_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 34-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F5020",
+  "title": "Reconstruct the byte list operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f5020",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f5020 through 0x000f5043",
+   "src/reconstructed/byte_list_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 36-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
