@@ -62,5 +62,6 @@
   "PC-STRIDED-WORD-VECTOR-ADD": "Pinned PE bytes for the strided word vector add at RVA 0x00001ac0. See research/strided-word-vector-add.md.",
   "PC-OBJECT-TWO-BIT-PREDICATE": "Pinned PE bytes for the object two-bit predicate at RVA 0x0000cc10. See research/object-two-bit-predicate.md.",
   "PC-OBJECT-CONDITIONAL-FLAG-CLEAR": "Pinned PE bytes for the conditional object flag clear at RVA 0x0000cbf0. See research/object-conditional-flag-clear.md.",
-  "PC-OBJECT-BYTE-FLAG-PAIR": "Pinned PE bytes for the object byte and paired flag update at RVA 0x0000cb90. See research/object-byte-flag-pair.md."
+  "PC-OBJECT-BYTE-FLAG-PAIR": "Pinned PE bytes for the object byte and paired flag update at RVA 0x0000cb90. See research/object-byte-flag-pair.md.",
+  "PC-OBJECT-MULTI-FIELD-WRITE": "Pinned PE bytes for the object multi-field write at RVA 0x0000cc30. See research/object-multi-field-write.md."
 }

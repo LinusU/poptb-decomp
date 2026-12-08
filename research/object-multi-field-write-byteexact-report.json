@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "3d0df9115e3b537e790f3d3c5f5265b086b050ea67d48f2a1fe3f911b868a24a",
+  "matched_bytes": 38,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "WriteObjectFields",
+      "status": "exact",
+      "reference_rva": "0xcc30",
+      "reference_bytes": 38,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 38,
+      "matched_bytes": 38,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
