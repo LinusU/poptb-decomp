@@ -6861,5 +6861,23 @@
   "acceptance": "Record the 73-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as BufferedCopyObject::CopyFromBuffer with byte-exact raw comparison in research/buffered-object-copy-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00035C10",
+  "title": "Reconstruct list flag update",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00035c10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00035c10 through 0x00035c38",
+   "src/reconstructed/list_flag_update.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 41-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
