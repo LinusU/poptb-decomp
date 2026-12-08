@@ -1,0 +1,4 @@
+[
+{"symbol":"ZeroedObject4A::ZeroedObject4A","reference_rva":"0x0007e2c0","reference_size":9,"candidate_rva":"0x00001000","candidate_size":9},
+{"symbol":"ZeroedObject4B::ZeroedObject4B","reference_rva":"0x001762a0","reference_size":9,"candidate_rva":"0x00001010","candidate_size":9}
+]

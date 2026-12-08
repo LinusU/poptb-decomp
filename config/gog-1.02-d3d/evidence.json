@@ -114,5 +114,6 @@
   "PC-PAIR-OPERATIONS": "Pinned PE bytes for six pair operations. See research/pair-operations.md.",
   "PC-OBJECT-BYTE-AF-DUPLICATE": "Pinned PE bytes for the duplicate byte +0xaf getter at RVA 0x000f2480.",
   "PC-COMPACT-OBJECT-OPERATIONS": "Pinned PE bytes for seven compact object operations around RVAs 0x000f20b0 through 0x0010c830. See research/compact-object-operations.md.",
-  "PC-LINK-DECODE-OPERATIONS": "Pinned PE bytes for eight link and decode operations around RVAs 0x0014de20 through 0x0015a260. See research/link-decode-operations.md."
+  "PC-LINK-DECODE-OPERATIONS": "Pinned PE bytes for eight link and decode operations around RVAs 0x0014de20 through 0x0015a260. See research/link-decode-operations.md.",
+  "PC-OBJECT4-INITIALIZERS": "Pinned PE bytes for two identical four-byte object initializers at RVAs 0x0007e2c0 and 0x001762a0. See research/object4-initializers.md."
 }

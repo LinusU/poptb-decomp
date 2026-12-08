@@ -4615,8 +4615,8 @@
  {
   "id": "FUNC-0007E2C0",
   "title": "Reconstruct the object field initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0007e2c0",
   "depends_on": [
    "PILOT-001"
@@ -4627,14 +4627,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/object4_initializers.c; byte-exact per research/object4-initializers-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001762A0",
   "title": "Reconstruct the object field initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001762a0",
   "depends_on": [
    "PILOT-001"
@@ -4645,7 +4645,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/object4_initializers.c; byte-exact per research/object4-initializers-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]
