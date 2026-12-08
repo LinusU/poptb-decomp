@@ -1641,5 +1641,23 @@
   "acceptance": "Record the 20-byte reference range, constructor-like ecx object form, zero stores at +0x20/+0x2c/+0x30/+0x34/+0x50, object result and compare_image_ranges exact result.",
   "result": "The five-field object initializer is reconstructed in src/reconstructed/object_five_field_initializer.c. The MSVC 4.2 /TP candidate matches all 20 reference bytes at [0x00087360,0x00087374); see research/object-five-field-initializer-byteexact-report.json and research/object-five-field-initializer.md. The constructor-like ecx form, five zero stores and object result are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0002D130",
+  "title": "Reconstruct the object field 38 setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002d130",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0002d130 through 0x0002d139",
+   "src/reconstructed/object_field38_setter.c",
+   "entry, ABI, field store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, thiscall object form, argument store at +0x38, ret-4 ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
