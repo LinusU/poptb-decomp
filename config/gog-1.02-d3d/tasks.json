@@ -1065,5 +1065,23 @@
   "acceptance": "Record the 31-byte reference range, stdcall object argument, guard at +0x04, pointed reset through +0x24, zero result and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The object link reset is reconstructed in src/reconstructed/object_link_reset.c. The linked MSVC 4.2 candidate matches all 31 reference bytes at [0x00087e10,0x00087e2f) with zero unmatched bytes; see research/object-link-reset-byteexact-report.json and research/object-link-reset.md. The stdcall object argument, guard at +0x04, pointed reset through +0x24, zero result and one direct caller are recorded. Historical names and complete layouts remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-001627C0",
+  "title": "Reconstruct AdjustPointer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001627c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001627c0 through 0x001627e1",
+   "src/reconstructed/adjust_pointer.c",
+   "entry, ABI, pointer adjustment and raw comparison evidence"
+  ],
+  "acceptance": "Record the 33-byte reference range, two cdecl arguments, signed offset guard, byte-address arithmetic, five direct callers and raw comparison evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
