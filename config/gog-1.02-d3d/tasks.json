@@ -1321,8 +1321,8 @@
  {
   "id": "FUNC-00178680",
   "title": "Reconstruct the virtual slot eight constant result",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00178680",
   "depends_on": [
    "PILOT-001"
@@ -1333,7 +1333,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall form, three stack arguments, constant -1 result, vtable evidence and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The virtual slot eight constant result is reconstructed in src/reconstructed/list_virtual_constant8.c. The MSVC 4.2 /TP candidate matches all 8 reference bytes at [0x00178680,0x00178688); see research/list-virtual-constant8-byteexact-report.json and research/list-virtual-constant8.md. The three-argument callee-pop ABI, -1 result and vtable position are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

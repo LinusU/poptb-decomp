@@ -53,5 +53,6 @@
   "PC-LIST-VIRTUAL-FORWARD10": "Pinned PE bytes and vtable evidence for the virtual slot ten predicate forwarder at RVA 0x001785b0. See research/list-virtual-forward10.md.",
   "PC-LIST-KEY-SEARCH": "Pinned PE bytes and vtable evidence for the linked-list key search at RVA 0x00178600. See research/list-key-search.md.",
   "PC-LIST-PREVIOUS-SETTER": "Pinned PE bytes and vtable evidence for the previous-link setter at RVA 0x00178530. See research/list-previous-setter.md.",
-  "PC-LIST-NEXT-SETTER": "Pinned PE bytes and vtable evidence for the next-link setter at RVA 0x00178540. See research/list-next-setter.md."
+  "PC-LIST-NEXT-SETTER": "Pinned PE bytes and vtable evidence for the next-link setter at RVA 0x00178540. See research/list-next-setter.md.",
+  "PC-LIST-VIRTUAL-CONSTANT8": "Pinned PE bytes and vtable evidence for the virtual slot eight constant result at RVA 0x00178680. See research/list-virtual-constant8.md."
 }
