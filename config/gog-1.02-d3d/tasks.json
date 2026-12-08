@@ -2866,5 +2866,239 @@
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
   "result": "The constant-result object stub is reconstructed in src/reconstructed/constant_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/constant-result-stubs-byteexact-report.json and research/constant-result-stubs.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0016F170",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f170",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f170 through 0x0016f177",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F180",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f180",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f180 through 0x0016f187",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F1C0",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f1c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f1c0 through 0x0016f1c7",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F1D0",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f1d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f1d0 through 0x0016f1d7",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F2C0",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f2c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f2c0 through 0x0016f2c7",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F2D0",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f2d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f2d0 through 0x0016f2d7",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F2E0",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f2e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f2e0 through 0x0016f2e7",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F2F0",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f2f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f2f0 through 0x0016f2f7",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F300",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f300",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f300 through 0x0016f307",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F310",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f310",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f310 through 0x0016f317",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F320",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f320",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f320 through 0x0016f327",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F330",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f330",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f330 through 0x0016f337",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F340",
+  "title": "Reconstruct the object negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f340",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f340 through 0x0016f347",
+   "src/reconstructed/negative_result_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
