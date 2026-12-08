@@ -961,8 +961,8 @@
  {
   "id": "FUNC-0014BEA0",
   "title": "Reconstruct the thresholded object byte update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014bea0",
   "depends_on": [
    "PILOT-001"
@@ -973,7 +973,7 @@
    "entry, ABI, field mutations and raw comparison evidence"
   ],
   "acceptance": "Record the 25-byte reference range, cdecl object argument, unsigned byte threshold at +0x11f, flag update at +0x68, byte write at +0x120 and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
-  "result": "",
-  "status": ""
+  "result": "The thresholded object byte update is reconstructed in src/reconstructed/object_threshold_update.c. The linked MSVC 4.2 candidate matches all 25 reference bytes at [0x0014bea0,0x0014beb9) with zero unmatched bytes; see research/object-threshold-update-byteexact-report.json and research/object-threshold-update.md. The unsigned byte threshold at +0x11f, flag bit at +0x68, byte write at +0x120 and one direct caller are recorded. Historical names and complete layouts remain unclaimed.",
+  "status": "byteexact"
  }
 ]

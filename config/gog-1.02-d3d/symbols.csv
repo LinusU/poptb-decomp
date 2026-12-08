@@ -19,6 +19,7 @@ rva,kind,label,identity,evidence
 0x0017bb20,function,CountLowZeroBits,descriptive,PC-LOW-ZERO-BIT-COUNT
 0x00177310,function,DecrementObjectCounter,descriptive,PC-OBJECT-COUNTER-DECREMENT
 0x0011ff40,function,ClearObjectFlagAndDecrementByte,descriptive,PC-OBJECT-FLAG-BYTE-DECREMENT
+0x0014bea0,function,UpdateObjectThreshold,descriptive,PC-OBJECT-THRESHOLD-UPDATE
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE
