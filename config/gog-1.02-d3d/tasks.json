@@ -1573,8 +1573,8 @@
  {
   "id": "FUNC-00059E60",
   "title": "Reconstruct the inverted range index",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00059e60",
   "depends_on": [
    "PILOT-001"
@@ -1585,7 +1585,7 @@
    "entry, ABI, subtraction and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, cdecl integer argument, 0x3f subtraction and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The inverted range index is reconstructed in src/reconstructed/inverted_range_index.c. The MSVC 4.2 candidate matches all 10 reference bytes at [0x00059e60,0x00059e6a); see research/inverted-range-index-byteexact-report.json and research/inverted-range-index.md. The 0x3f subtraction is recorded; exact input semantics and historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
