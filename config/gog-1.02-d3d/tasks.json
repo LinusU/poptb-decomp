@@ -6793,8 +6793,8 @@
  {
   "id": "FUNC-00166F90",
   "title": "Reconstruct the three-field object clear",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00166f90",
   "depends_on": [
    "PILOT-001"
@@ -6805,7 +6805,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as ClearThreeFields with byte-exact raw comparison in research/three-field-clear-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]
