@@ -6667,8 +6667,8 @@
  {
   "id": "FUNC-0012C2C0",
   "title": "Reconstruct the rectangle coordinate sort",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012c2c0",
   "depends_on": [
    "PILOT-001"
@@ -6679,14 +6679,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 58-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as SortRectangleCoordinates with byte-exact raw comparison in research/rectangle-sort-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00146D00",
   "title": "Reconstruct the rectangle corner sort",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00146d00",
   "depends_on": [
    "PILOT-001"
@@ -6697,7 +6697,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 54-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as RectangleObject::SortCorners with byte-exact raw comparison in research/rectangle-sort-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

@@ -356,6 +356,8 @@ rva,kind,label,identity,evidence
 0x00170b70,function,IndexedCopyObject::CopyIndexedRecord,descriptive,PC-RECORD-COPY-OPERATIONS
 0x0012a800,function,CopyFortyByteRecord,descriptive,PC-RECORD-COPY-OPERATIONS
 0x001293c0,function,RecordCopyObject::InitializeCopy,descriptive,PC-RECORD-COPY-OPERATIONS
+0x0012c2c0,function,SortRectangleCoordinates,descriptive,PC-RECTANGLE-SORT-OPERATIONS
+0x00146d00,function,RectangleObject::SortCorners,descriptive,PC-RECTANGLE-SORT-OPERATIONS
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE
 0x0015da40,function,CrtStrchr,descriptive,PC-MAP-CRT
 0x0015dafc,function,CrtSetjmp3,descriptive,PC-MAP-CRT

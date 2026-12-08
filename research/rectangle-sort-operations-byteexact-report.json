@@ -1,0 +1,34 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "8accad916ff0dd5e5716eff6745b03a2b3cf4d53a629bcce9d580e4b4b72cae9",
+  "matched_bytes": 112,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "SortRectangleCoordinates",
+      "status": "exact",
+      "reference_rva": "0x12c2c0",
+      "reference_bytes": 58,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 58,
+      "matched_bytes": 58,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "RectangleObject::SortCorners",
+      "status": "exact",
+      "reference_rva": "0x146d00",
+      "reference_bytes": 54,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 54,
+      "matched_bytes": 54,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

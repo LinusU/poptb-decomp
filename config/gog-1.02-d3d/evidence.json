@@ -147,5 +147,6 @@
   "PC-EVEN-BYTE-WORD-EXPANSION": "Pinned PE bytes for the even-byte word expansion at RVA 0x000badd0. See research/even-byte-word-expansion.md.",
   "PC-OBJECT-STRING-LEAF-OPERATIONS": "Pinned PE bytes for object and string leaf operations at RVAs 0x00061500, 0x000958d0, 0x00100040 and 0x0017b390. See research/object-string-leaf-operations.md.",
   "PC-CONDITIONAL-COPY-OPERATIONS": "Pinned PE bytes for conditional copy operations at RVAs 0x000a32d0 and 0x0012d430. See research/conditional-copy-operations.md.",
-  "PC-RECORD-COPY-OPERATIONS": "Pinned PE bytes for record copy operations at RVAs 0x00170b70, 0x0012a800 and 0x001293c0. See research/record-copy-operations.md."
+  "PC-RECORD-COPY-OPERATIONS": "Pinned PE bytes for record copy operations at RVAs 0x00170b70, 0x0012a800 and 0x001293c0. See research/record-copy-operations.md.",
+  "PC-RECTANGLE-SORT-OPERATIONS": "Pinned PE bytes for rectangle sort operations at RVAs 0x0012c2c0 and 0x00146d00. See research/rectangle-sort-operations.md."
 }
