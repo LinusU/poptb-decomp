@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "6eff283a6ebc0b81041f70956be125bedd63321596072db0215698863caefdf4",
+  "matched_bytes": 85,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "TakeNextItem",
+      "status": "exact",
+      "reference_rva": "0x251c0",
+      "reference_bytes": 24,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 24,
+      "matched_bytes": 24,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TakePreviousItem",
+      "status": "exact",
+      "reference_rva": "0x251e0",
+      "reference_bytes": 23,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 23,
+      "matched_bytes": 23,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InitializeDwordGrid",
+      "status": "exact",
+      "reference_rva": "0x2a070",
+      "reference_bytes": 38,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 38,
+      "matched_bytes": 38,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

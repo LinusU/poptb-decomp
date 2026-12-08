@@ -3590,8 +3590,8 @@
  {
   "id": "FUNC-000251C0",
   "title": "Reconstruct the small object/index method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000251c0",
   "depends_on": [
    "PILOT-001"
@@ -3602,14 +3602,14 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 24-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/indexed_object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/indexed-object-accessors-byteexact-report.json and research/indexed-object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000251E0",
   "title": "Reconstruct the small object/index method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000251e0",
   "depends_on": [
    "PILOT-001"
@@ -3620,14 +3620,14 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 23-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/indexed_object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/indexed-object-accessors-byteexact-report.json and research/indexed-object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0002A070",
   "title": "Reconstruct the small object/index method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0002a070",
   "depends_on": [
    "PILOT-001"
@@ -3638,7 +3638,7 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 38-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/indexed_object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/indexed-object-accessors-byteexact-report.json and research/indexed-object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
