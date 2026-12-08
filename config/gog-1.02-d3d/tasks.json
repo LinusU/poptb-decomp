@@ -1047,5 +1047,23 @@
   "acceptance": "Record the 29-byte reference range, two cdecl pointer arguments, three-dword copy loop and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The three-word copy is reconstructed in src/reconstructed/three_word_copy.c. The linked MSVC 4.2 candidate matches all 29 reference bytes at [0x00166f70,0x00166f8d) with zero unmatched bytes; see research/three-word-copy-byteexact-report.json and research/three-word-copy.md. The two-pointer cdecl form, forward three-dword countdown loop and two direct callers are recorded. Historical names and pointed-to object types remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00087E10",
+  "title": "Reconstruct the object link reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00087e10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00087e10 through 0x00087e2f",
+   "src/reconstructed/object_link_reset.c",
+   "entry, ABI, conditional field reset and raw comparison evidence"
+  ],
+  "acceptance": "Record the 31-byte reference range, stdcall object argument, guard at +0x04, pointed reset through +0x24, zero result and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
