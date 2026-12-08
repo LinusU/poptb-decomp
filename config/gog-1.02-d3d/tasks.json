@@ -1515,5 +1515,23 @@
   "acceptance": "Record the 39-byte reference range, two cdecl object arguments, sign-extended +0x41 word result, +0x9e range guard, second-object high-bit test and compare_image_ranges exact result.",
   "result": "The guarded object word result is reconstructed in src/reconstructed/object_guarded_word_result.c. The MSVC 4.2 candidate matches all 39 reference bytes at [0x000043f0,0x00004417); see research/object-guarded-word-result-byteexact-report.json and research/object-guarded-word-result.md. The +0x41 sign-extended result, +0x9e range guard and peer high-bit test are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00001AE0",
+  "title": "Reconstruct the conditional object word update",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00001ae0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00001ae0 through 0x00001b0f",
+   "src/reconstructed/object_conditional_word_update.c",
+   "entry, ABI, guarded word writes, wrapped angle update and raw comparison evidence"
+  ],
+  "acceptance": "Record the 48-byte reference range, cdecl object and word arguments, +0x0c flag tests, writes at +0x57/+0x5d/+0x26, modular +0x400 adjustment and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
