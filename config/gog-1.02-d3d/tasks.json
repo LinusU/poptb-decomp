@@ -993,5 +993,23 @@
   "acceptance": "Record the 24-byte reference range, cdecl string argument, two-byte scan, length result and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The wide string length scan is reconstructed in src/reconstructed/wide_string_length.c. The linked MSVC 4.2 candidate matches all 24 reference bytes at [0x0015b680,0x0015b698) with zero unmatched bytes; see research/wide-string-length-byteexact-report.json and research/wide-string-length.md. The cdecl pointer argument, two-byte post-increment scan, length result and 22 direct callers are recorded. Historical names and exact element typing remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-001588C0",
+  "title": "Reconstruct the guarded object flag and value write",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001588c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001588c0 through 0x001588db",
+   "src/reconstructed/object_guarded_flag_value.c",
+   "entry, ABI, field mutations and raw comparison evidence"
+  ],
+  "acceptance": "Record the 27-byte reference range, three cdecl arguments, guard behavior, bit-6 update at +0x08, value write at +0x7c and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
