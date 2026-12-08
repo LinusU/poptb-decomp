@@ -90,5 +90,6 @@
   "PC-OBJECT-FIELD10-GETTER": "Pinned PE bytes for the object field 10 getter at RVA 0x00159cf0. See research/object-field10-getter.md.",
   "PC-GUARDED-BYTE-INVERT": "Pinned PE bytes for the guarded byte inverter at RVA 0x0014bee0. See research/guarded-byte-invert.md.",
   "PC-GUARDED-BYTE-PAIR-SWAP": "Pinned PE bytes for the guarded byte-pair swap at RVA 0x0014bf10. See research/guarded-byte-pair-swap.md.",
-  "PC-OBJECT-FIELD-PAIR-SETTERS": "Pinned PE bytes for adjacent object field setters at RVAs 0x001775e0 and 0x001775f0. See research/object-field-pair-setters.md."
+  "PC-OBJECT-FIELD-PAIR-SETTERS": "Pinned PE bytes for adjacent object field setters at RVAs 0x001775e0 and 0x001775f0. See research/object-field-pair-setters.md.",
+  "PC-GUARDED-MODE-WRITES": "Pinned PE bytes for guarded object mode writes at RVAs 0x00158990 and 0x00158b20. See research/guarded-mode-writes.md."
 }

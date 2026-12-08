@@ -1,0 +1,1 @@
+[{"symbol":"WriteGuardedMode64","reference_rva":"0x00158990","reference_size":44,"candidate_rva":"0x00001000","candidate_size":44},{"symbol":"WriteGuardedMode70","reference_rva":"0x00158b20","reference_size":44,"candidate_rva":"0x00001030","candidate_size":44}]

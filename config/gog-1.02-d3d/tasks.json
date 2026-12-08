@@ -2294,8 +2294,8 @@
  {
   "id": "FUNC-00158990",
   "title": "Reconstruct the guarded object mode write at +0x64",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00158990",
   "depends_on": [
    "PILOT-001"
@@ -2306,14 +2306,14 @@
    "entry, ABI, object guards, multi-field write and raw comparison evidence"
   ],
   "acceptance": "Record the 44-byte reference range, cdecl arguments, two object null guards, dword pair store, flag-or, byte store and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The guarded object mode write at +0x64 is reconstructed in src/reconstructed/guarded_mode_writes.c. The MSVC 4.2 candidate matches all 44 reference bytes at [0x00158990,0x001589bc); see research/guarded-mode-writes-byteexact-report.json and research/guarded-mode-writes.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00158B20",
   "title": "Reconstruct the guarded object mode write at +0x70",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00158b20",
   "depends_on": [
    "PILOT-001"
@@ -2324,7 +2324,7 @@
    "entry, ABI, object guards, multi-field write and raw comparison evidence"
   ],
   "acceptance": "Record the 44-byte reference range, cdecl arguments, two object null guards, dword pair store, flag-or, byte store and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The guarded object mode write at +0x70 is reconstructed in src/reconstructed/guarded_mode_writes.c. The MSVC 4.2 candidate matches all 44 reference bytes at [0x00158b20,0x00158b4c); see research/guarded-mode-writes-byteexact-report.json and research/guarded-mode-writes.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
