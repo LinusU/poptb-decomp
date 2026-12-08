@@ -2326,5 +2326,23 @@
   "acceptance": "Record the 44-byte reference range, cdecl arguments, two object null guards, dword pair store, flag-or, byte store and compare_image_ranges exact result.",
   "result": "The guarded object mode write at +0x70 is reconstructed in src/reconstructed/guarded_mode_writes.c. The MSVC 4.2 candidate matches all 44 reference bytes at [0x00158b20,0x00158b4c); see research/guarded-mode-writes-byteexact-report.json and research/guarded-mode-writes.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0016E0F0",
+  "title": "Reconstruct the object rectangle copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016e0f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016e0f0 through 0x0016e118",
+   "src/reconstructed/object_rectangle_copy.c",
+   "entry, ABI, four-field copy, flag update and raw comparison evidence"
+  ],
+  "acceptance": "Record the 41-byte reference range, thiscall object form, four dword copies from the argument to object +0x10 through +0x1c, flag-or at +0x2c, ret-4 ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
