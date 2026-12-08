@@ -2776,5 +2776,23 @@
   "acceptance": "Record the 10-byte reference range, ABI, value access and compare_image_ranges exact result.",
   "result": "The small value accessor is reconstructed in src/reconstructed/small_value_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/small-value-accessors-byteexact-report.json and research/small-value-accessors.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00177950",
+  "title": "Reconstruct the low-bit argument mask",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00177950",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00177950 through 0x00177959",
+   "src/reconstructed/low_bit_mask.c",
+   "entry, ABI, mask and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, stdcall-shaped argument mask, ret-4 ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
