@@ -58,5 +58,6 @@
   "PC-OBJECT-KEY-SETTER": "Pinned PE bytes and vtable evidence for the object key setter at RVA 0x00176960. See research/object-key-setter.md.",
   "PC-LIST-VIRTUAL-EMPTY9": "Pinned PE bytes and vtable evidence for the empty virtual method at RVA 0x00176950. See research/list-virtual-empty9.md.",
   "PC-OBJECT-FLAG-BIT-SETTER": "Pinned PE bytes and adjacent predicate evidence for the object flag bit setter at RVA 0x0000bae0. See research/object-flag-bit-setter.md.",
-  "PC-OBJECT-FLAG-BIT-PREDICATE": "Pinned PE bytes and adjacent setter evidence for the object flag bit predicate at RVA 0x0000bac0. See research/object-flag-bit-predicate.md."
+  "PC-OBJECT-FLAG-BIT-PREDICATE": "Pinned PE bytes and adjacent setter evidence for the object flag bit predicate at RVA 0x0000bac0. See research/object-flag-bit-predicate.md.",
+  "PC-STRIDED-WORD-VECTOR-ADD": "Pinned PE bytes for the strided word vector add at RVA 0x00001ac0. See research/strided-word-vector-add.md."
 }

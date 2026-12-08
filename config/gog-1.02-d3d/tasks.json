@@ -1411,8 +1411,8 @@
  {
   "id": "FUNC-00001AC0",
   "title": "Reconstruct the strided word vector add",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00001ac0",
   "depends_on": [
    "PILOT-001"
@@ -1423,7 +1423,7 @@
    "entry, ABI, word additions and raw comparison evidence"
   ],
   "acceptance": "Record the 31-byte reference range, two cdecl pointer arguments, three strided word additions and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The strided word vector add is reconstructed in src/reconstructed/strided_word_vector_add.c. The MSVC 4.2 candidate matches all 31 reference bytes at [0x00001ac0,0x00001adf); see research/strided-word-vector-add-byteexact-report.json and research/strided-word-vector-add.md. The three cross-strided additions are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
