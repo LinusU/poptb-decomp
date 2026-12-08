@@ -817,8 +817,8 @@
  {
   "id": "FUNC-00062730",
   "title": "Reconstruct the inactive object-item scan",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00062730",
   "depends_on": [
    "PILOT-001"
@@ -828,6 +828,8 @@
    "src/reconstructed/inactive_object_item.c",
    "entry, ABI, packed item layout, scan loop and raw comparison evidence"
   ],
-  "acceptance": "Record the 29-byte reference range, cdecl object argument, ten 0x52-byte items at +0x74, item flags at +0x00, first-clear-index result, negative-one result and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes."
+  "acceptance": "Record the 29-byte reference range, cdecl object argument, ten 0x52-byte items at +0x74, item flags at +0x00, first-clear-index result, negative-one result and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The inactive object-item scan is reconstructed in src/reconstructed/inactive_object_item.c. The linked MSVC 4.2 candidate matches all 29 reference bytes at [0x00062730,0x0006274d) with zero unmatched bytes; see research/inactive-object-item-byteexact-report.json and research/inactive-object-item.md. The ten packed 0x52-byte slots, first-clear-index result, negative-one result and 18 direct callers are recorded. Historical names and complete layouts remain unclaimed.",
+  "status": "byteexact"
  }
 ]

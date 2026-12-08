@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Twenty functions totaling **754 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Twenty-one functions totaling **783 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -16,6 +16,7 @@ Twenty functions totaling **754 reference bytes** are reconstructed in `src/reco
 | `0x00005090` | `AdvanceCellPair` | 35 | [source](../src/reconstructed/advance_cell_pair.c) | [report](advance-cell-pair-byteexact-report.json) |
 | `0x00008d00` | `SetObjectByteAf` | 20 | [source](../src/reconstructed/object_byte_af.c) | [report](object-byte-af-byteexact-report.json) |
 | `0x0000cbd0` | `SetClearWordFlags` | 25 | [source](../src/reconstructed/word_flag_update.c) | [report](word-flag-update-byteexact-report.json) |
+| `0x00062730` | `FindInactiveObjectItem` | 29 | [source](../src/reconstructed/inactive_object_item.c) | [report](inactive-object-item-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
 | `0x000da0d0` | `SetObjectByteB0` | 26 | [source](../src/reconstructed/object_byte_b0.c) | [report](object-byte-b0-byteexact-report.json) |
@@ -37,7 +38,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 754-byte total.
+These candidates are **not** implementation matches and are not counted in the 783-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 
