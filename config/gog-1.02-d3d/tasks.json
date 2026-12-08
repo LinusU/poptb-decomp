@@ -1537,8 +1537,8 @@
  {
   "id": "FUNC-00004C50",
   "title": "Reconstruct the packed high-byte pair",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00004c50",
   "depends_on": [
    "PILOT-001"
@@ -1549,7 +1549,7 @@
    "entry, ABI, byte extraction, pair packing and raw comparison evidence"
   ],
   "acceptance": "Record the 44-byte reference range, cdecl input pointer, two high-byte extractions, even-bit masks, packed word result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The packed high-byte pair is reconstructed in src/reconstructed/packed_high_byte_pair.c. The MSVC 4.2 candidate matches all 44 reference bytes at [0x00004c50,0x00004c7c); see research/packed-high-byte-pair-byteexact-report.json and research/packed-high-byte-pair.md. The two high-byte extractions, even-bit masks and packed word return are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
