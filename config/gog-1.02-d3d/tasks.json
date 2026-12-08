@@ -903,5 +903,23 @@
   "acceptance": "Record the 16-byte reference range, register-based argument evidence, arithmetic shift loop, count result and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The low-zero bit count is reconstructed in src/reconstructed/low_zero_bit_count.c. The linked MSVC 4.2 /O1 candidate matches all 16 reference bytes at [0x0017bb20,0x0017bb30) with zero unmatched bytes; see research/low-zero-bit-count-byteexact-report.json and research/low-zero-bit-count.md. The fastcall ecx argument, arithmetic shift loop, count result and three direct callers are recorded. Historical names and complete production flags remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00177310",
+  "title": "Reconstruct the guarded object counter decrement",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00177310",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00177310 through 0x00177322",
+   "src/reconstructed/object_counter_decrement.c",
+   "entry, register argument, counter mutation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 18-byte reference range, register-based object argument, dword counter at +0x2c, 9999 guard, returned counter and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
