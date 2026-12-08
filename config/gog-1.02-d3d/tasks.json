@@ -1389,5 +1389,23 @@
   "acceptance": "Record the 12-byte reference range, cdecl object argument, bit-4 update at byte +0x9c and compare_image_ranges exact result.",
   "result": "The object flag bit setter is reconstructed in src/reconstructed/object_flag_bit_setter.c. The MSVC 4.2 candidate matches all 12 reference bytes at [0x0000bae0,0x0000baec); see research/object-flag-bit-setter-byteexact-report.md if present and research/object-flag-bit-setter.md. The bit-4 update at byte +0x9c is recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0000BAC0",
+  "title": "Reconstruct the object flag bit predicate",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000bac0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0000bac0 through 0x0000bad0",
+   "src/reconstructed/object_flag_bit_predicate.c",
+   "entry, ABI, flag test and raw comparison evidence"
+  ],
+  "acceptance": "Record the 17-byte reference range, cdecl object argument, word load at +0x9c, masked bit-4 result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
