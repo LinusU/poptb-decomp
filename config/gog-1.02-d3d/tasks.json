@@ -1893,5 +1893,77 @@
   "acceptance": "Record the 10-byte reference range, thiscall object form, observed access at +0x04 and compare_image_ranges exact result.",
   "result": "ObjectWithRegionFields::SetField04 is reconstructed in src/reconstructed/object_region_accessors.c as part of the adjacent accessor family. The MSVC 4.2 /TP candidate matches all 10 reference bytes at [0x00177670,0x00177679]; see research/object-region-accessors-byteexact-report.json and research/object-region-accessors.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0012D680",
+  "title": "Reconstruct the object field c getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012d680",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012d680 through 0x0012d683",
+   "src/reconstructed/object_value_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, thiscall object form, observed access at +0x0c and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0012D690",
+  "title": "Reconstruct the object field 10 setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012d690",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012d690 through 0x0012d699",
+   "src/reconstructed/object_value_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, thiscall object form, observed access at +0x10 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0012D6A0",
+  "title": "Reconstruct the object field 10 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012d6a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012d6a0 through 0x0012d6a3",
+   "src/reconstructed/object_value_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, thiscall object form, observed access at +0x10 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0012D6B0",
+  "title": "Reconstruct the object field 14 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012d6b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012d6b0 through 0x0012d6b3",
+   "src/reconstructed/object_value_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, thiscall object form, observed access at +0x14 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
