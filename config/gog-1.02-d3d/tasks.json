@@ -1965,5 +1965,131 @@
   "acceptance": "Record the 4-byte reference range, thiscall object form, observed access at +0x14 and compare_image_ranges exact result.",
   "result": "ObjectWithValueFields::GetField14 is reconstructed in src/reconstructed/object_value_accessors.c as part of the adjacent accessor family. The MSVC 4.2 /TP candidate matches all 4 reference bytes at [0x0012d6b0,0x0012d6b3]; see research/object-value-accessors-byteexact-report.json and research/object-value-accessors.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0016F220",
+  "title": "Reconstruct the object field 4 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f220",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f220 through 0x0016f223",
+   "src/reconstructed/object_flag_methods.c",
+   "entry, ABI, flag or result operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, thiscall object form, field +0x04 load and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F230",
+  "title": "Reconstruct the object flag setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f230",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f230 through 0x0016f239",
+   "src/reconstructed/object_flag_methods.c",
+   "entry, ABI, flag or result operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, thiscall object form, inclusive-or at +0x08 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F240",
+  "title": "Reconstruct the object flag clear",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f240",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f240 through 0x0016f24b",
+   "src/reconstructed/object_flag_methods.c",
+   "entry, ABI, flag or result operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, thiscall object form, masked clear at +0x08 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F250",
+  "title": "Reconstruct the two-argument negative-result method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f250",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f250 through 0x0016f257",
+   "src/reconstructed/object_flag_methods.c",
+   "entry, ABI, flag or result operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall object form, constant -1 result with ret 8 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F260",
+  "title": "Reconstruct the one-argument negative-result method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f260",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f260 through 0x0016f267",
+   "src/reconstructed/object_flag_methods.c",
+   "entry, ABI, flag or result operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall object form, constant -1 result with ret 4 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F270",
+  "title": "Reconstruct the second two-argument negative-result method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f270",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f270 through 0x0016f277",
+   "src/reconstructed/object_flag_methods.c",
+   "entry, ABI, flag or result operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall object form, constant -1 result with ret 8 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F280",
+  "title": "Reconstruct the zero-result method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f280",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f280 through 0x0016f282",
+   "src/reconstructed/object_flag_methods.c",
+   "entry, ABI, flag or result operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 3-byte reference range, thiscall object form, constant zero result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
