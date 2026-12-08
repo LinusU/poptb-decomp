@@ -5817,5 +5817,41 @@
   "acceptance": "Record the 52-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "",
   "status": ""
+ },
+ {
+  "id": "FUNC-00164D60",
+  "title": "Reconstruct the bounded byte length",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00164d60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00164d60 through 0x00164d8c",
+   "src/reconstructed/bounded_length_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 45-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016B750",
+  "title": "Reconstruct the inclusive bounded word length",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016b750",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016b750 through 0x0016b781",
+   "src/reconstructed/bounded_length_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 50-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
