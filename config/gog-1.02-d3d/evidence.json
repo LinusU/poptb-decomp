@@ -70,5 +70,6 @@
   "PC-OBJECT-STATE-RESET": "Pinned PE bytes for the object state reset at RVA 0x0000fdd0. See research/object-state-reset.md.",
   "PC-INVERTED-RANGE-INDEX": "Pinned PE bytes for the inverted range index at RVA 0x00059e60. See research/inverted-range-index.md.",
   "PC-OBJECT-FIELD-ACCUMULATE": "Pinned PE bytes for the object field accumulation at RVA 0x0001a4f0. See research/object-field-accumulate.md.",
-  "PC-OBJECT16-INITIALIZER": "Pinned PE bytes for the sixteen-byte object initializer at RVA 0x0007c6d0. See research/object16-initializer.md."
+  "PC-OBJECT16-INITIALIZER": "Pinned PE bytes for the sixteen-byte object initializer at RVA 0x0007c6d0. See research/object16-initializer.md.",
+  "PC-OBJECT-FIVE-FIELD-INITIALIZER": "Pinned PE bytes for the five-field object initializer at RVA 0x00087360. See research/object-five-field-initializer.md."
 }

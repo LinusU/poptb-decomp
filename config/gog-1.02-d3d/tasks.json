@@ -1627,8 +1627,8 @@
  {
   "id": "FUNC-00087360",
   "title": "Reconstruct the five-field object initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00087360",
   "depends_on": [
    "PILOT-001"
@@ -1639,7 +1639,7 @@
    "entry, ABI, field initialization and raw comparison evidence"
   ],
   "acceptance": "Record the 20-byte reference range, constructor-like ecx object form, zero stores at +0x20/+0x2c/+0x30/+0x34/+0x50, object result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The five-field object initializer is reconstructed in src/reconstructed/object_five_field_initializer.c. The MSVC 4.2 /TP candidate matches all 20 reference bytes at [0x00087360,0x00087374); see research/object-five-field-initializer-byteexact-report.json and research/object-five-field-initializer.md. The constructor-like ecx form, five zero stores and object result are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
