@@ -1191,5 +1191,23 @@
   "acceptance": "Record the 30-byte reference range, thiscall form, guarded virtual release call, assignment, virtual attach call and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The doubly linked list link replacement is reconstructed in src/reconstructed/list_link_replace.c. The linked MSVC 4.2 /TP candidate matches all 30 reference bytes at [0x00178510,0x0017852e) with zero unmatched bytes; see research/list-link-replace-byteexact-report.json and research/list-link-replace.md. The thiscall ABI, guarded virtual slot-3 call, +0x14 store, virtual slot-1 previous-link call, vtable evidence at RVA 0x00194c68 and absence of direct callers are recorded. Historical names, exact virtual semantics and complete layouts remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00178550",
+  "title": "Reconstruct the virtual slot twelve forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00178550",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00178550 through 0x00178568",
+   "src/reconstructed/list_virtual_forward12.c",
+   "entry, ABI, conditional virtual forward and raw comparison evidence"
+  ],
+  "acceptance": "Record the 25-byte reference range, thiscall form, next-link guard, one-argument virtual slot-12 forward, zero fallback, vtable evidence and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
