@@ -6501,5 +6501,77 @@
   "acceptance": "Record the 65-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as ExpandEvenBytesToWords with byte-exact raw comparison in research/even-byte-word-expansion-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00061500",
+  "title": "Reconstruct the indexed object value load",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00061500",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00061500 through 0x0006150d",
+   "src/reconstructed/object_string_leaf_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 14-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-000958D0",
+  "title": "Reconstruct the object byte write and flag update",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000958d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000958d0 through 0x000958e2",
+   "src/reconstructed/object_string_leaf_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 19-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-00100040",
+  "title": "Reconstruct the counted string copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00100040",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00100040 through 0x00100069",
+   "src/reconstructed/object_string_leaf_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 42-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-0017B390",
+  "title": "Reconstruct the high object field initialization",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0017b390",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0017b390 through 0x0017b3b0",
+   "src/reconstructed/object_string_leaf_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 33-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
