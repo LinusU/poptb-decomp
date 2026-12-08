@@ -6609,5 +6609,59 @@
   "acceptance": "Record the 29-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as PairObject::CopyPair with byte-exact raw comparison in research/conditional-copy-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00170B70",
+  "title": "Reconstruct the indexed record copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00170b70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00170b70 through 0x00170b93",
+   "src/reconstructed/record_copy_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 36-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-0012A800",
+  "title": "Reconstruct the forty-byte record copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012a800",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012a800 through 0x0012a830",
+   "src/reconstructed/record_copy_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 49-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-001293C0",
+  "title": "Reconstruct the record copy initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001293c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001293c0 through 0x001293f8",
+   "src/reconstructed/record_copy_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 57-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
