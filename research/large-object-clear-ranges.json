@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "LargeDataObject::ClearData",
+  "reference_rva": "0x1726f0",
+  "reference_size": 18,
+  "candidate_rva": "0x1000",
+  "candidate_size": 18
+ }
+]

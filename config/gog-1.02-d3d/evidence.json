@@ -141,5 +141,6 @@
   "PC-PACKED-BIT-OPERATIONS": "Pinned PE bytes for packed bit operations at RVAs 0x00170bd0, 0x00175b90 and 0x000f5e50. See research/packed-bit-operations.md.",
   "PC-OBJECT-BYTE-WRITE-OPERATIONS": "Pinned PE bytes for object byte-write operations at RVAs 0x0012ecb0 and 0x000f5280. See research/object-byte-write-operations.md.",
   "PC-ITEM-SCAN-OPERATIONS": "Pinned PE bytes for item scan operations at RVAs 0x00062d40 and 0x000769c0. See research/item-scan-operations.md.",
-  "PC-MEMORY-LEAF-OPERATIONS": "Pinned PE bytes for memory leaf operations at RVAs 0x000fcc90, 0x00147010, 0x001594b0, 0x00036ff0, 0x000e3430 and 0x001588a0. See research/memory-leaf-operations.md."
+  "PC-MEMORY-LEAF-OPERATIONS": "Pinned PE bytes for memory leaf operations at RVAs 0x000fcc90, 0x00147010, 0x001594b0, 0x00036ff0, 0x000e3430 and 0x001588a0. See research/memory-leaf-operations.md.",
+  "PC-LARGE-OBJECT-CLEAR": "Pinned PE bytes for the large object clear at RVA 0x001726f0. See research/large-object-clear.md."
 }

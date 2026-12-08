@@ -6397,8 +6397,8 @@
  {
   "id": "FUNC-001726F0",
   "title": "Reconstruct the large object data clear",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001726f0",
   "depends_on": [
    "PILOT-001"
@@ -6409,7 +6409,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 18-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as LargeDataObject::ClearData with byte-exact raw comparison in research/large-object-clear-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

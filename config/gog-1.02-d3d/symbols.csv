@@ -331,6 +331,7 @@ rva,kind,label,identity,evidence
 0x00036ff0,function,ZeroObjectByteRange,descriptive,PC-MEMORY-LEAF-OPERATIONS
 0x000e3430,function,ObjectFlagPredicate,descriptive,PC-MEMORY-LEAF-OPERATIONS
 0x001588a0,function,GuardedFloatStore,descriptive,PC-MEMORY-LEAF-OPERATIONS
+0x001726f0,function,LargeDataObject::ClearData,descriptive,PC-LARGE-OBJECT-CLEAR
 0x0014e030,function,RangeRecordObject::FindByteBackward,descriptive,PC-RANGE-BACKWARD-SEARCH
 0x0014e140,function,RangeRecordObject::InitializeRemainderRecord,descriptive,PC-RANGE-REMAINDER-RECORD
 0x00164af0,function,BoundedWordLength,descriptive,PC-BOUNDED-LENGTH-OPERATIONS
