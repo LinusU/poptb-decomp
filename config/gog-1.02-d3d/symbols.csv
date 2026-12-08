@@ -347,6 +347,10 @@ rva,kind,label,identity,evidence
 0x001514a0,function,CountedMemoryCopy,descriptive,PC-COUNTED-MEMORY-OPERATIONS
 0x001514d0,function,CountedMemoryFill,descriptive,PC-COUNTED-MEMORY-OPERATIONS
 0x000badd0,function,ExpandEvenBytesToWords,descriptive,PC-EVEN-BYTE-WORD-EXPANSION
+0x00061500,function,IndexedObject::GetIndexedValue,descriptive,PC-OBJECT-STRING-LEAF-OPERATIONS
+0x000958d0,function,WriteObjectByteA8AndFlag,descriptive,PC-OBJECT-STRING-LEAF-OPERATIONS
+0x00100040,function,CopyStringBytes,descriptive,PC-OBJECT-STRING-LEAF-OPERATIONS
+0x0017b390,function,InitializeHighObjectFields,descriptive,PC-OBJECT-STRING-LEAF-OPERATIONS
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE
 0x0015da40,function,CrtStrchr,descriptive,PC-MAP-CRT
 0x0015dafc,function,CrtSetjmp3,descriptive,PC-MAP-CRT

@@ -1,0 +1,58 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "b02464946859a545fe36a257d5205731f9d367a54fff2f980d6de85d66e62c02",
+  "matched_bytes": 108,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "IndexedObject::GetIndexedValue",
+      "status": "exact",
+      "reference_rva": "0x61500",
+      "reference_bytes": 14,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "WriteObjectByteA8AndFlag",
+      "status": "exact",
+      "reference_rva": "0x958d0",
+      "reference_bytes": 19,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 19,
+      "matched_bytes": 19,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CopyStringBytes",
+      "status": "exact",
+      "reference_rva": "0x100040",
+      "reference_bytes": 42,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 42,
+      "matched_bytes": 42,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InitializeHighObjectFields",
+      "status": "exact",
+      "reference_rva": "0x17b390",
+      "reference_bytes": 33,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 33,
+      "matched_bytes": 33,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

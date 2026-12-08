@@ -6505,8 +6505,8 @@
  {
   "id": "FUNC-00061500",
   "title": "Reconstruct the indexed object value load",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00061500",
   "depends_on": [
    "PILOT-001"
@@ -6517,14 +6517,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 14-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as IndexedObject::GetIndexedValue with byte-exact raw comparison in research/object-string-leaf-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000958D0",
   "title": "Reconstruct the object byte write and flag update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000958d0",
   "depends_on": [
    "PILOT-001"
@@ -6535,14 +6535,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 19-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as WriteObjectByteA8AndFlag with byte-exact raw comparison in research/object-string-leaf-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00100040",
   "title": "Reconstruct the counted string copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00100040",
   "depends_on": [
    "PILOT-001"
@@ -6553,14 +6553,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 42-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as CopyStringBytes with byte-exact raw comparison in research/object-string-leaf-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0017B390",
   "title": "Reconstruct the high object field initialization",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0017b390",
   "depends_on": [
    "PILOT-001"
@@ -6571,7 +6571,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 33-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as InitializeHighObjectFields with byte-exact raw comparison in research/object-string-leaf-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

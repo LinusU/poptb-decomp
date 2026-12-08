@@ -1,0 +1,30 @@
+[
+ {
+  "symbol": "IndexedObject::GetIndexedValue",
+  "reference_rva": "0x61500",
+  "reference_size": 14,
+  "candidate_rva": "0x1000",
+  "candidate_size": 14
+ },
+ {
+  "symbol": "WriteObjectByteA8AndFlag",
+  "reference_rva": "0x958d0",
+  "reference_size": 19,
+  "candidate_rva": "0x1010",
+  "candidate_size": 19
+ },
+ {
+  "symbol": "CopyStringBytes",
+  "reference_rva": "0x100040",
+  "reference_size": 42,
+  "candidate_rva": "0x1030",
+  "candidate_size": 42
+ },
+ {
+  "symbol": "InitializeHighObjectFields",
+  "reference_rva": "0x17b390",
+  "reference_size": 33,
+  "candidate_rva": "0x1060",
+  "candidate_size": 33
+ }
+]

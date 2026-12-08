@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Three hundred thirty functions totaling **6,737 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Three hundred thirty-four functions totaling **6,845 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -337,6 +337,10 @@ Three hundred thirty functions totaling **6,737 reference bytes** are reconstruc
 | `0x001514a0` | `CountedMemoryCopy` | 33 | [source](../src/reconstructed/counted_memory_operations.c) | [report](counted-memory-operations-byteexact-report.json) |
 | `0x001514d0` | `CountedMemoryFill` | 49 | [source](../src/reconstructed/counted_memory_operations.c) | [report](counted-memory-operations-byteexact-report.json) |
 | `0x000badd0` | `ExpandEvenBytesToWords` | 65 | [source](../src/reconstructed/even_byte_word_expansion.c) | [report](even-byte-word-expansion-byteexact-report.json) |
+| `0x00061500` | `IndexedObject::GetIndexedValue` | 14 | [source](../src/reconstructed/object_string_leaf_operations.c) | [report](object-string-leaf-operations-byteexact-report.json) |
+| `0x000958d0` | `WriteObjectByteA8AndFlag` | 19 | [source](../src/reconstructed/object_string_leaf_operations.c) | [report](object-string-leaf-operations-byteexact-report.json) |
+| `0x00100040` | `CopyStringBytes` | 42 | [source](../src/reconstructed/object_string_leaf_operations.c) | [report](object-string-leaf-operations-byteexact-report.json) |
+| `0x0017b390` | `InitializeHighObjectFields` | 33 | [source](../src/reconstructed/object_string_leaf_operations.c) | [report](object-string-leaf-operations-byteexact-report.json) |
 | `0x000f5050` | `ByteInRange` | 21 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-range-byteexact-report.json) |
 | `0x000f7920` | `FindIndexedItem` | 63 | [source](../src/reconstructed/indexed_item_scan.c) | [report](indexed-item-scan-byteexact-report.json) |
 
@@ -344,7 +348,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 6,737-byte total.
+These candidates are **not** implementation matches and are not counted in the 6,845-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 
