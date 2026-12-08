@@ -1029,5 +1029,23 @@
   "acceptance": "Record the 28-byte reference range, cdecl object argument, twelve-word scan at +0x6a, byte count write at +0x69 and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The object word scan count is reconstructed in src/reconstructed/object_word_scan_count.c. The linked MSVC 4.2 candidate matches all 28 reference bytes at [0x00102060,0x0010207c) with zero unmatched bytes; see research/object-word-scan-count-byteexact-report.json and research/object-word-scan-count.md. The twelve-word scan at +0x6a, byte count write at +0x69 and two direct callers are recorded. Historical names and complete layouts remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00166F70",
+  "title": "Reconstruct the three-word copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00166f70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00166f70 through 0x00166f8d",
+   "src/reconstructed/three_word_copy.c",
+   "entry, ABI, copy loop and raw comparison evidence"
+  ],
+  "acceptance": "Record the 29-byte reference range, two cdecl pointer arguments, three-dword copy loop and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
