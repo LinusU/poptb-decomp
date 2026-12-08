@@ -795,5 +795,21 @@
   "acceptance": "Record the 35-byte reference range, cdecl object argument, unaligned object pointer at +0x881, node link at +0x08, byte predicate at +0x2c, count behavior and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The object-list byte counter is reconstructed in src/reconstructed/object_list_counter.c. The linked MSVC 4.2 candidate matches all 35 reference bytes at [0x000f21f0,0x000f2213) with zero unmatched bytes; see research/object-list-counter-byteexact-report.json and research/object-list-counter.md. The unaligned +0x881 head pointer, +0x08 node link, +0x2c byte predicate, for-loop codegen distinction and sole direct caller are recorded. Historical names and the complete object layout remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F2520",
+  "title": "Reconstruct the object-list byte reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2520",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2520 through 0x000f2558",
+   "src/reconstructed/object_list_byte_reset.c",
+   "entry, ABI, linked-list walk, byte predicate, flag clears and raw comparison evidence"
+  ],
+  "acceptance": "Record the 56-byte reference range, cdecl object/value arguments, unaligned object pointer at +0x881, node link at +0x08, zero-extended byte comparison at +0xaf, +0x7f and +0x14 flag clears, reset behavior and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes."
  }
 ]
