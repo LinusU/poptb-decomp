@@ -1429,8 +1429,8 @@
  {
   "id": "FUNC-0000CC10",
   "title": "Reconstruct the object two-bit predicate",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0000cc10",
   "depends_on": [
    "PILOT-001"
@@ -1441,7 +1441,7 @@
    "entry, ABI, flag predicate and raw comparison evidence"
   ],
   "acceptance": "Record the 27-byte reference range, cdecl object argument, +0x35 flags, 0x400 set and 0x800 clear predicate and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object two-bit predicate is reconstructed in src/reconstructed/object_two_bit_predicate.c. The MSVC 4.2 candidate matches all 27 reference bytes at [0x0000cc10,0x0000cc2b); see research/object-two-bit-predicate-byteexact-report.json and research/object-two-bit-predicate.md. The 0x400-set/0x800-clear predicate at +0x35 is recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
