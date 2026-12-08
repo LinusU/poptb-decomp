@@ -5799,5 +5799,23 @@
   "acceptance": "Record the 43-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as RangeRecordObject::InitializeRemainderRecord with byte-exact raw comparison in research/range-remainder-record-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00164AF0",
+  "title": "Reconstruct the bounded word length",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00164af0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00164af0 through 0x00164b23",
+   "src/reconstructed/bounded_word_length.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 52-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
