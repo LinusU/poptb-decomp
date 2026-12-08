@@ -799,8 +799,8 @@
  {
   "id": "FUNC-000F2520",
   "title": "Reconstruct the object-list byte reset",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f2520",
   "depends_on": [
    "PILOT-001"
@@ -810,6 +810,8 @@
    "src/reconstructed/object_list_byte_reset.c",
    "entry, ABI, linked-list walk, byte predicate, flag clears and raw comparison evidence"
   ],
-  "acceptance": "Record the 56-byte reference range, cdecl object/value arguments, unaligned object pointer at +0x881, node link at +0x08, zero-extended byte comparison at +0xaf, +0x7f and +0x14 flag clears, reset behavior and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes."
+  "acceptance": "Record the 56-byte reference range, cdecl object/value arguments, unaligned object pointer at +0x881, node link at +0x08, zero-extended byte comparison at +0xaf, +0x7f and +0x14 flag clears, reset behavior and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The object-list byte reset is reconstructed in src/reconstructed/object_list_byte_reset.c. The linked MSVC 4.2 candidate matches all 56 reference bytes at [0x000f2520,0x000f2558) with zero unmatched bytes; see research/object-list-byte-reset-byteexact-report.json and research/object-list-byte-reset.md. The unaligned +0x881 head pointer, +0x08 node link, zero-extended +0xaf comparison, +0x7f/+0x14 flag clears and eight direct callers are recorded. Historical names and complete layouts remain unclaimed.",
+  "status": "byteexact"
  }
 ]

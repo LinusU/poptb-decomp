@@ -36,6 +36,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/byte_in_range.c` reconstructs the 21-byte predicate at PC RVA `0x000f5050`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f5050,0x000f5065)`; evidence is in `research/byte-range.md`. The inclusive `[2,0x11]` range and `int` result are recorded without claiming a historical split.
 
+`reconstructed/object_list_byte_reset.c` reconstructs the 56-byte object-list byte reset at PC RVA `0x000f2520`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f2520,0x000f2558)`; evidence is in `research/object-list-byte-reset.md`. The zero-extended `+0xaf` comparison, `+0x7f` bit clear, `+0x14` flag clear, and list walk are recorded without claiming complete layouts or a historical split.
+
 `reconstructed/object_item_scan.c` reconstructs the 74-byte ten-item scan at PC RVA `0x000f2840`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f2840,0x000f288a)`; evidence is in `research/object-item-scan.md`. The packed `0x52`-byte items, `+0x89d` target pointer, `+0xaf` target byte, and two failure blocks are recorded without claiming the complete object layout or historical split.
 
 `reconstructed/indexed_item_scan.c` reconstructs the 63-byte indexed scan at PC RVA `0x000f7920`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f7920,0x000f795f)`; evidence is in `research/indexed-item-scan.md`. The packed items, `item-0x0c` id dword, `+0x24` source word, and indexed loop are recorded without claiming the complete object layout or historical split.

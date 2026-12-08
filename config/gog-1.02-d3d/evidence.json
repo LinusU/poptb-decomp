@@ -26,5 +26,6 @@
   "PC-OBJECT-BYTE-AF": "Pinned PE bytes, adjacent tail evidence and direct callers for the conditional +0xaf byte setter at RVA 0x00008d00. See research/object-byte-af.md.",
   "PC-OBJECT-BYTE-B0": "Pinned PE bytes, adjacent tail evidence and direct callers for the guarded +0xb0 byte setter at RVA 0x000da0d0. See research/object-byte-b0.md.",
   "PC-OBJECT-BYTE-AF-FLAGS": "Pinned PE bytes, neighboring accessor evidence and direct callers for the object byte/flag setter at RVA 0x000f2440. See research/object-byte-af-flags.md.",
-  "PC-OBJECT-LIST-COUNTER": "Pinned PE bytes, loop-codegen evidence and the direct caller for the object-list byte counter at RVA 0x000f21f0. See research/object-list-counter.md."
+  "PC-OBJECT-LIST-COUNTER": "Pinned PE bytes, loop-codegen evidence and the direct caller for the object-list byte counter at RVA 0x000f21f0. See research/object-list-counter.md.",
+  "PC-OBJECT-LIST-BYTE-RESET": "Pinned PE bytes, node-field evidence and direct callers for the object-list byte reset at RVA 0x000f2520. See research/object-list-byte-reset.md."
 }
