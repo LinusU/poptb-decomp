@@ -325,6 +325,12 @@ rva,kind,label,identity,evidence
 0x000f5280,function,WriteObjectPackedBytePair,descriptive,PC-OBJECT-BYTE-WRITE-OPERATIONS
 0x00062d40,function,CountMatchingScanItems,descriptive,PC-ITEM-SCAN-OPERATIONS
 0x000769c0,function,WidthScalingObject::ScaleByWidth,descriptive,PC-ITEM-SCAN-OPERATIONS
+0x000fcc90,function,CopyFiveByteRecord,descriptive,PC-MEMORY-LEAF-OPERATIONS
+0x00147010,function,ZeroFortySixDwords,descriptive,PC-MEMORY-LEAF-OPERATIONS
+0x001594b0,function,FillNegativeVolume,descriptive,PC-MEMORY-LEAF-OPERATIONS
+0x00036ff0,function,ZeroObjectByteRange,descriptive,PC-MEMORY-LEAF-OPERATIONS
+0x000e3430,function,ObjectFlagPredicate,descriptive,PC-MEMORY-LEAF-OPERATIONS
+0x001588a0,function,GuardedFloatStore,descriptive,PC-MEMORY-LEAF-OPERATIONS
 0x0014e030,function,RangeRecordObject::FindByteBackward,descriptive,PC-RANGE-BACKWARD-SEARCH
 0x0014e140,function,RangeRecordObject::InitializeRemainderRecord,descriptive,PC-RANGE-REMAINDER-RECORD
 0x00164af0,function,BoundedWordLength,descriptive,PC-BOUNDED-LENGTH-OPERATIONS

@@ -1,0 +1,82 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "e8e3076e24c7e36e3f455f63c1595b178fb3cf148194fd8be7a0128b35fef814",
+  "matched_bytes": 149,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "CopyFiveByteRecord",
+      "status": "exact",
+      "reference_rva": "0xfcc90",
+      "reference_bytes": 22,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 22,
+      "matched_bytes": 22,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ZeroFortySixDwords",
+      "status": "exact",
+      "reference_rva": "0x147010",
+      "reference_bytes": 16,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 16,
+      "matched_bytes": 16,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FillNegativeVolume",
+      "status": "exact",
+      "reference_rva": "0x1594b0",
+      "reference_bytes": 32,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 32,
+      "matched_bytes": 32,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ZeroObjectByteRange",
+      "status": "exact",
+      "reference_rva": "0x36ff0",
+      "reference_bytes": 24,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 24,
+      "matched_bytes": 24,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectFlagPredicate",
+      "status": "exact",
+      "reference_rva": "0xe3430",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1070",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GuardedFloatStore",
+      "status": "exact",
+      "reference_rva": "0x1588a0",
+      "reference_bytes": 27,
+      "candidate_rva": "0x1090",
+      "candidate_bytes": 27,
+      "matched_bytes": 27,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

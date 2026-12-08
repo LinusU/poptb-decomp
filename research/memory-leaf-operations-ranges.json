@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "CopyFiveByteRecord",
+  "reference_rva": "0xfcc90",
+  "reference_size": 22,
+  "candidate_rva": "0x1000",
+  "candidate_size": 22
+ },
+ {
+  "symbol": "ZeroFortySixDwords",
+  "reference_rva": "0x147010",
+  "reference_size": 16,
+  "candidate_rva": "0x1020",
+  "candidate_size": 16
+ },
+ {
+  "symbol": "FillNegativeVolume",
+  "reference_rva": "0x1594b0",
+  "reference_size": 32,
+  "candidate_rva": "0x1030",
+  "candidate_size": 32
+ },
+ {
+  "symbol": "ZeroObjectByteRange",
+  "reference_rva": "0x36ff0",
+  "reference_size": 24,
+  "candidate_rva": "0x1050",
+  "candidate_size": 24
+ },
+ {
+  "symbol": "ObjectFlagPredicate",
+  "reference_rva": "0xe3430",
+  "reference_size": 28,
+  "candidate_rva": "0x1070",
+  "candidate_size": 28
+ },
+ {
+  "symbol": "GuardedFloatStore",
+  "reference_rva": "0x1588a0",
+  "reference_size": 27,
+  "candidate_rva": "0x1090",
+  "candidate_size": 27
+ }
+]

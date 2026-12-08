@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Three hundred eighteen functions totaling **6,376 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Three hundred twenty-four functions totaling **6,525 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -325,6 +325,12 @@ Three hundred eighteen functions totaling **6,376 reference bytes** are reconstr
 | `0x000f5280` | `WriteObjectPackedBytePair` | 46 | [source](../src/reconstructed/object_packed_byte_pair.c) | [report](object-byte-write-operations-byteexact-report.json) |
 | `0x00062d40` | `CountMatchingScanItems` | 44 | [source](../src/reconstructed/item_match_scan.c) | [report](item-scan-operations-byteexact-report.json) |
 | `0x000769c0` | `WidthScalingObject::ScaleByWidth` | 43 | [source](../src/reconstructed/width_scaling.c) | [report](item-scan-operations-byteexact-report.json) |
+| `0x000fcc90` | `CopyFiveByteRecord` | 22 | [source](../src/reconstructed/memory_leaf_operations.c) | [report](memory-leaf-operations-byteexact-report.json) |
+| `0x00147010` | `ZeroFortySixDwords` | 16 | [source](../src/reconstructed/memory_leaf_operations.c) | [report](memory-leaf-operations-byteexact-report.json) |
+| `0x001594b0` | `FillNegativeVolume` | 32 | [source](../src/reconstructed/memory_leaf_operations.c) | [report](memory-leaf-operations-byteexact-report.json) |
+| `0x00036ff0` | `ZeroObjectByteRange` | 24 | [source](../src/reconstructed/memory_leaf_operations.c) | [report](memory-leaf-operations-byteexact-report.json) |
+| `0x000e3430` | `ObjectFlagPredicate` | 28 | [source](../src/reconstructed/memory_leaf_operations.c) | [report](memory-leaf-operations-byteexact-report.json) |
+| `0x001588a0` | `GuardedFloatStore` | 27 | [source](../src/reconstructed/memory_leaf_operations.c) | [report](memory-leaf-operations-byteexact-report.json) |
 | `0x000f5050` | `ByteInRange` | 21 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-range-byteexact-report.json) |
 | `0x000f7920` | `FindIndexedItem` | 63 | [source](../src/reconstructed/indexed_item_scan.c) | [report](indexed-item-scan-byteexact-report.json) |
 

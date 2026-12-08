@@ -6289,8 +6289,8 @@
  {
   "id": "FUNC-000FCC90",
   "title": "Reconstruct the five-byte record copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000fcc90",
   "depends_on": [
    "PILOT-001"
@@ -6301,14 +6301,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 22-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as CopyFiveByteRecord with byte-exact raw comparison in research/memory-leaf-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00147010",
   "title": "Reconstruct the forty-six-dword object clear",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00147010",
   "depends_on": [
    "PILOT-001"
@@ -6319,14 +6319,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 16-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as ZeroFortySixDwords with byte-exact raw comparison in research/memory-leaf-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001594B0",
   "title": "Reconstruct the cubic-count negative fill",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001594b0",
   "depends_on": [
    "PILOT-001"
@@ -6337,14 +6337,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 32-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as FillNegativeVolume with byte-exact raw comparison in research/memory-leaf-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00036FF0",
   "title": "Reconstruct the object byte-range clear",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00036ff0",
   "depends_on": [
    "PILOT-001"
@@ -6355,14 +6355,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 24-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as ZeroObjectByteRange with byte-exact raw comparison in research/memory-leaf-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000E3430",
   "title": "Reconstruct the object flag predicate",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000e3430",
   "depends_on": [
    "PILOT-001"
@@ -6373,14 +6373,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 28-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as ObjectFlagPredicate with byte-exact raw comparison in research/memory-leaf-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001588A0",
   "title": "Reconstruct the guarded floating-point store",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001588a0",
   "depends_on": [
    "PILOT-001"
@@ -6391,7 +6391,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 27-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as GuardedFloatStore with byte-exact raw comparison in research/memory-leaf-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]
