@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Two hundred forty-three functions totaling **4,459 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Two hundred forty-eight functions totaling **4,547 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -236,6 +236,11 @@ Two hundred forty-three functions totaling **4,459 reference bytes** are reconst
 | `0x000f2e20` | `ClearObjectFlag596_400` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
 | `0x000f2e30` | `SetObjectFlag596_400` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
 | `0x000f2e00` | `TestObjectFlag596_400Clear` | 23 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x0015fce0` | `ReadCursorDword` | 15 | [source](../src/reconstructed/cursor_readers.c) | [report](cursor-readers-byteexact-report.json) |
+| `0x0015fcf0` | `ReadCursorQword` | 21 | [source](../src/reconstructed/cursor_readers.c) | [report](cursor-readers-byteexact-report.json) |
+| `0x0015fd10` | `ReadCursorWord` | 16 | [source](../src/reconstructed/cursor_readers.c) | [report](cursor-readers-byteexact-report.json) |
+| `0x00161780` | `ReadCursorDwordDuplicate` | 15 | [source](../src/reconstructed/cursor_readers.c) | [report](cursor-readers-byteexact-report.json) |
+| `0x00161790` | `ReadCursorQwordDuplicate` | 21 | [source](../src/reconstructed/cursor_readers.c) | [report](cursor-readers-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
 | `0x000da0d0` | `SetObjectByteB0` | 26 | [source](../src/reconstructed/object_byte_b0.c) | [report](object-byte-b0-byteexact-report.json) |

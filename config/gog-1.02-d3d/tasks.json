@@ -4885,8 +4885,8 @@
  {
   "id": "FUNC-0015FCE0",
   "title": "Reconstruct the cursor reader",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015fce0",
   "depends_on": [
    "PILOT-001"
@@ -4897,14 +4897,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/cursor_readers.c; byte-exact per research/cursor-readers-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0015FCF0",
   "title": "Reconstruct the cursor reader",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015fcf0",
   "depends_on": [
    "PILOT-001"
@@ -4915,14 +4915,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 21-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/cursor_readers.c; byte-exact per research/cursor-readers-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0015FD10",
   "title": "Reconstruct the cursor reader",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015fd10",
   "depends_on": [
    "PILOT-001"
@@ -4933,14 +4933,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 16-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/cursor_readers.c; byte-exact per research/cursor-readers-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00161780",
   "title": "Reconstruct the cursor reader",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00161780",
   "depends_on": [
    "PILOT-001"
@@ -4951,14 +4951,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/cursor_readers.c; byte-exact per research/cursor-readers-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00161790",
   "title": "Reconstruct the cursor reader",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00161790",
   "depends_on": [
    "PILOT-001"
@@ -4969,7 +4969,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 21-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/cursor_readers.c; byte-exact per research/cursor-readers-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

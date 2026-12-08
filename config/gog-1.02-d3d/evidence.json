@@ -116,5 +116,6 @@
   "PC-COMPACT-OBJECT-OPERATIONS": "Pinned PE bytes for seven compact object operations around RVAs 0x000f20b0 through 0x0010c830. See research/compact-object-operations.md.",
   "PC-LINK-DECODE-OPERATIONS": "Pinned PE bytes for eight link and decode operations around RVAs 0x0014de20 through 0x0015a260. See research/link-decode-operations.md.",
   "PC-OBJECT4-INITIALIZERS": "Pinned PE bytes for two identical four-byte object initializers at RVAs 0x0007e2c0 and 0x001762a0. See research/object4-initializers.md.",
-  "PC-OBJECT-FLAG596-OPERATIONS": "Pinned PE bytes for thirteen object flag +0x596 operations around RVAs 0x000f20e0 through 0x000f2e30. See research/object-flag596-operations.md."
+  "PC-OBJECT-FLAG596-OPERATIONS": "Pinned PE bytes for thirteen object flag +0x596 operations around RVAs 0x000f20e0 through 0x000f2e30. See research/object-flag596-operations.md.",
+  "PC-CURSOR-READERS": "Pinned PE bytes for five cursor readers around RVAs 0x0015fce0 through 0x00161790. See research/cursor-readers.md."
 }

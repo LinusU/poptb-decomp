@@ -235,6 +235,11 @@ rva,kind,label,identity,evidence
 0x000f2e20,function,ClearObjectFlag596_400,descriptive,PC-OBJECT-FLAG596-OPERATIONS
 0x000f2e30,function,SetObjectFlag596_400,descriptive,PC-OBJECT-FLAG596-OPERATIONS
 0x000f2e00,function,TestObjectFlag596_400Clear,descriptive,PC-OBJECT-FLAG596-OPERATIONS
+0x0015fce0,function,ReadCursorDword,descriptive,PC-CURSOR-READERS
+0x0015fcf0,function,ReadCursorQword,descriptive,PC-CURSOR-READERS
+0x0015fd10,function,ReadCursorWord,descriptive,PC-CURSOR-READERS
+0x00161780,function,ReadCursorDwordDuplicate,descriptive,PC-CURSOR-READERS
+0x00161790,function,ReadCursorQwordDuplicate,descriptive,PC-CURSOR-READERS
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE
