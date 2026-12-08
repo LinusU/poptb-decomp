@@ -5889,5 +5889,23 @@
   "acceptance": "Record the 34-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as CopyWordString with byte-exact raw comparison in research/word-string-copy-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0015C510",
+  "title": "Reconstruct the word string comparison",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015c510",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015c510 through 0x0015c554",
+   "src/reconstructed/word_string_compare.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 69-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
