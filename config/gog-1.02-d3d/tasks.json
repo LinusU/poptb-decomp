@@ -5745,5 +5745,23 @@
   "acceptance": "Record the 35-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as RangeRecordObject::InitializeRecord with byte-exact raw comparison in research/math-object-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0015C560",
+  "title": "Reconstruct the word string search",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015c560",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015c560 through 0x0015c58b",
+   "src/reconstructed/word_string_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 44-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
