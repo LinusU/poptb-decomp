@@ -1281,5 +1281,23 @@
   "acceptance": "Record the 34-byte reference range, thiscall form, +0x04 key equality, virtual slot-6 forward, object/null result, vtable evidence and compare_image_ranges exact result.",
   "result": "The linked-list key search is reconstructed in src/reconstructed/list_key_search.c. The MSVC 4.2 /TP candidate matches all 35 reference bytes at [0x00178600,0x00178623); see research/list-key-search-byteexact-report.json and research/list-key-search.md. The +0x04 key test, virtual slot-6 forward, object/null result and vtable position are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00178530",
+  "title": "Reconstruct the previous-link setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00178530",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00178530 through 0x00178539",
+   "src/reconstructed/list_previous_setter.c",
+   "entry, ABI, previous-link store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, thiscall form, argument store at +0x18, vtable evidence and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
