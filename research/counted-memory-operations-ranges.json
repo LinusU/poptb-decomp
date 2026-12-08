@@ -1,0 +1,30 @@
+[
+ {
+  "symbol": "CopyObjectBytes",
+  "reference_rva": "0x14c630",
+  "reference_size": 24,
+  "candidate_rva": "0x1000",
+  "candidate_size": 24
+ },
+ {
+  "symbol": "ByteStringLength",
+  "reference_rva": "0x14deb0",
+  "reference_size": 23,
+  "candidate_rva": "0x1020",
+  "candidate_size": 23
+ },
+ {
+  "symbol": "CountedMemoryCopy",
+  "reference_rva": "0x1514a0",
+  "reference_size": 33,
+  "candidate_rva": "0x1040",
+  "candidate_size": 33
+ },
+ {
+  "symbol": "CountedMemoryFill",
+  "reference_rva": "0x1514d0",
+  "reference_size": 49,
+  "candidate_rva": "0x1070",
+  "candidate_size": 49
+ }
+]

@@ -1,0 +1,58 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "f937846461f1518ba9c66f42c46f5566cfc06c9dfe969828d7f01ccd48eb07f1",
+  "matched_bytes": 129,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "CopyObjectBytes",
+      "status": "exact",
+      "reference_rva": "0x14c630",
+      "reference_bytes": 24,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 24,
+      "matched_bytes": 24,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ByteStringLength",
+      "status": "exact",
+      "reference_rva": "0x14deb0",
+      "reference_bytes": 23,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 23,
+      "matched_bytes": 23,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CountedMemoryCopy",
+      "status": "exact",
+      "reference_rva": "0x1514a0",
+      "reference_bytes": 33,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 33,
+      "matched_bytes": 33,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CountedMemoryFill",
+      "status": "exact",
+      "reference_rva": "0x1514d0",
+      "reference_bytes": 49,
+      "candidate_rva": "0x1070",
+      "candidate_bytes": 49,
+      "matched_bytes": 49,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

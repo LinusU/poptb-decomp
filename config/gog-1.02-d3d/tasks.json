@@ -6415,73 +6415,73 @@
  {
   "id": "FUNC-0014C630",
   "title": "Reconstruct the object byte copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014c630",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x0014c630 through 0x0014c647",
-   "src/reconstructed/copy_object_bytes.c",
+   "src/reconstructed/counted_memory_operations.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 24-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as CopyObjectBytes with byte-exact raw comparison in research/counted-memory-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0014DEB0",
   "title": "Reconstruct the byte-string length",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014deb0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x0014deb0 through 0x0014dec6",
-   "src/reconstructed/byte_string_length.c",
+   "src/reconstructed/counted_memory_operations.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 23-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as ByteStringLength with byte-exact raw comparison in research/counted-memory-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001514A0",
   "title": "Reconstruct the counted memory copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001514a0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x001514a0 through 0x001514c0",
-   "src/reconstructed/counted_memory_copy.c",
+   "src/reconstructed/counted_memory_operations.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 33-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as CountedMemoryCopy with byte-exact raw comparison in research/counted-memory-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001514D0",
   "title": "Reconstruct the counted memory fill",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001514d0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x001514d0 through 0x00151500",
-   "src/reconstructed/counted_memory_fill.c",
+   "src/reconstructed/counted_memory_operations.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 49-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as CountedMemoryFill with byte-exact raw comparison in research/counted-memory-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

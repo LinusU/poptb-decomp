@@ -342,6 +342,10 @@ rva,kind,label,identity,evidence
 0x000f5020,function,FindSpecialByte,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f5050,function,ByteInRange,descriptive,PC-BYTE-RANGE
 0x000f7920,function,FindIndexedItem,descriptive,PC-INDEXED-ITEM-SCAN
+0x0014c630,function,CopyObjectBytes,descriptive,PC-COUNTED-MEMORY-OPERATIONS
+0x0014deb0,function,ByteStringLength,descriptive,PC-COUNTED-MEMORY-OPERATIONS
+0x001514a0,function,CountedMemoryCopy,descriptive,PC-COUNTED-MEMORY-OPERATIONS
+0x001514d0,function,CountedMemoryFill,descriptive,PC-COUNTED-MEMORY-OPERATIONS
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE
 0x0015da40,function,CrtStrchr,descriptive,PC-MAP-CRT
 0x0015dafc,function,CrtSetjmp3,descriptive,PC-MAP-CRT
