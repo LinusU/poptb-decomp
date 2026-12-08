@@ -5781,5 +5781,23 @@
   "acceptance": "Record the 61-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as RangeRecordObject::FindByteBackward with byte-exact raw comparison in research/range-backward-search-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0014E140",
+  "title": "Reconstruct the remainder record initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e140",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e140 through 0x0014e16a",
+   "src/reconstructed/range_remainder_record.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 43-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
