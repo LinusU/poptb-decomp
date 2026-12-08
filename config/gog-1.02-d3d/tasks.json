@@ -4324,5 +4324,22 @@
   "acceptance": "Record the 20-byte reference range and compare_image_ranges exact result.",
   "result": "Reconstructed in src/reconstructed/pair_operations.c; byte-exact per research/pair-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F2480",
+  "title": "Reconstruct duplicate object byte getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2480",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2480 through 0x000f248c",
+   "src/reconstructed/object_accessors.c"
+  ],
+  "acceptance": "compare_image_ranges exact result for 13 bytes",
+  "result": "",
+  "status": ""
  }
 ]
