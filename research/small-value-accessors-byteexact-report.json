@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "3c33e7f6792fe61e8fc27794f888077ff681cca9254cb666d2e59bf94a0c5202",
+  "matched_bytes": 28,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "GetObjectField5c",
+      "status": "exact",
+      "reference_rva": "0x1470f0",
+      "reference_bytes": 8,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 8,
+      "matched_bytes": 8,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GetWord17e",
+      "status": "exact",
+      "reference_rva": "0x14dcb0",
+      "reference_bytes": 10,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 10,
+      "matched_bytes": 10,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GetArgumentHighBits",
+      "status": "exact",
+      "reference_rva": "0x170c90",
+      "reference_bytes": 10,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 10,
+      "matched_bytes": 10,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

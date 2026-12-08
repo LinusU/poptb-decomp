@@ -2726,8 +2726,8 @@
  {
   "id": "FUNC-001470F0",
   "title": "Reconstruct the object field +0x5c getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001470f0",
   "depends_on": [
    "PILOT-001"
@@ -2738,14 +2738,14 @@
    "entry, ABI, value access and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, ABI, value access and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The small value accessor is reconstructed in src/reconstructed/small_value_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/small-value-accessors-byteexact-report.json and research/small-value-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0014DCB0",
   "title": "Reconstruct the object word +0x17e getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014dcb0",
   "depends_on": [
    "PILOT-001"
@@ -2756,14 +2756,14 @@
    "entry, ABI, value access and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, ABI, value access and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The small value accessor is reconstructed in src/reconstructed/small_value_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/small-value-accessors-byteexact-report.json and research/small-value-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00170C90",
   "title": "Reconstruct the high-bit argument extraction",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00170c90",
   "depends_on": [
    "PILOT-001"
@@ -2774,7 +2774,7 @@
    "entry, ABI, value access and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, ABI, value access and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The small value accessor is reconstructed in src/reconstructed/small_value_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/small-value-accessors-byteexact-report.json and research/small-value-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

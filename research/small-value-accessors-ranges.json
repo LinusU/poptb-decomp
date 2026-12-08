@@ -1,0 +1,1 @@
+[{"symbol":"GetObjectField5c","reference_rva":"0x001470f0","reference_size":8,"candidate_rva":"0x00001000","candidate_size":8},{"symbol":"GetWord17e","reference_rva":"0x0014dcb0","reference_size":10,"candidate_rva":"0x00001010","candidate_size":10},{"symbol":"GetArgumentHighBits","reference_rva":"0x00170c90","reference_size":10,"candidate_rva":"0x00001020","candidate_size":10}]
