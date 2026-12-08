@@ -3640,5 +3640,59 @@
   "acceptance": "Record the 38-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "The function is reconstructed in src/reconstructed/indexed_object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/indexed-object-accessors-byteexact-report.json and research/indexed-object-accessors.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0000CBB0",
+  "title": "Reconstruct the small list/object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000cbb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0000cbb0 through 0x0000cbcd",
+   "src/reconstructed/list_object_operations.c",
+   "entry, ABI, object operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 30-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00001A90",
+  "title": "Reconstruct the small list/object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00001a90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00001a90 through 0x00001ab9",
+   "src/reconstructed/list_object_operations.c",
+   "entry, ABI, object operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 42-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00018D70",
+  "title": "Reconstruct the small list/object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00018d70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00018d70 through 0x00018d92",
+   "src/reconstructed/list_object_operations.c",
+   "entry, ABI, object operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 35-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
