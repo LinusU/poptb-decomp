@@ -3100,5 +3100,131 @@
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
   "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0016F160",
+  "title": "Reconstruct the remaining object vtable leaf",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f160",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f160 through 0x0016f16a",
+   "src/reconstructed/object_vtable_leaves.c",
+   "entry, ABI, leaf operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 11-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F200",
+  "title": "Reconstruct the remaining object vtable leaf",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f200",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f200 through 0x0016f207",
+   "src/reconstructed/object_vtable_leaves.c",
+   "entry, ABI, leaf operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F210",
+  "title": "Reconstruct the remaining object vtable leaf",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f210",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f210 through 0x0016f217",
+   "src/reconstructed/object_vtable_leaves.c",
+   "entry, ABI, leaf operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F290",
+  "title": "Reconstruct the remaining object vtable leaf",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f290",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f290 through 0x0016f297",
+   "src/reconstructed/object_vtable_leaves.c",
+   "entry, ABI, leaf operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F2A0",
+  "title": "Reconstruct the remaining object vtable leaf",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f2a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f2a0 through 0x0016f2a2",
+   "src/reconstructed/object_vtable_leaves.c",
+   "entry, ABI, leaf operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 3-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F2B0",
+  "title": "Reconstruct the remaining object vtable leaf",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f2b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f2b0 through 0x0016f2b2",
+   "src/reconstructed/object_vtable_leaves.c",
+   "entry, ABI, leaf operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 3-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016F350",
+  "title": "Reconstruct the remaining object vtable leaf",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f350",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f350 through 0x0016f353",
+   "src/reconstructed/object_vtable_leaves.c",
+   "entry, ABI, leaf operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
