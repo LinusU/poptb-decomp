@@ -98,5 +98,6 @@
   "PC-OBJECT-FIELD-RESETS": "Pinned PE bytes for object field reset methods at RVAs 0x00159e20, 0x00176f60, and 0x00177720. See research/object-field-resets.md.",
   "PC-SMALL-VALUE-ACCESSORS": "Pinned PE bytes for small value accessors at RVAs 0x001470f0, 0x0014dcb0, and 0x00170c90. See research/small-value-accessors.md.",
   "PC-LOW-BIT-MASK": "Pinned PE bytes for the low-bit argument mask at RVA 0x00177950. See research/low-bit-mask.md.",
-  "PC-CONSTANT-RESULT-STUBS": "Pinned PE bytes for constant-result object stubs at RVAs 0x00156b50, 0x00156b70, 0x00156b80, and 0x00156fc0. See research/constant-result-stubs.md."
+  "PC-CONSTANT-RESULT-STUBS": "Pinned PE bytes for constant-result object stubs at RVAs 0x00156b50, 0x00156b70, 0x00156b80, and 0x00156fc0. See research/constant-result-stubs.md.",
+  "PC-NEGATIVE-RESULT-STUBS": "Pinned PE bytes for 13 negative-result object stubs around RVAs 0x0016f170 through 0x0016f340. See research/negative-result-stubs.md."
 }

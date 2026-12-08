@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-One hundred thirty-one functions totaling **2,706 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+One hundred forty-four functions totaling **2,810 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -127,6 +127,19 @@ One hundred thirty-one functions totaling **2,706 reference bytes** are reconstr
 | `0x00156b70` | `ConstantResultObject::Method156b70` | 8 | [source](../src/reconstructed/constant_result_stubs.c) | [report](constant-result-stubs-byteexact-report.json) |
 | `0x00156b80` | `ConstantResultObject::Method156b80` | 8 | [source](../src/reconstructed/constant_result_stubs.c) | [report](constant-result-stubs-byteexact-report.json) |
 | `0x00156fc0` | `ConstantResultObject::Method156fc0` | 8 | [source](../src/reconstructed/constant_result_stubs.c) | [report](constant-result-stubs-byteexact-report.json) |
+| `0x0016f170` | `NegativeResultObject::Method16f170` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f180` | `NegativeResultObject::Method16f180` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f1c0` | `NegativeResultObject::Method16f1c0` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f1d0` | `NegativeResultObject::Method16f1d0` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f2c0` | `NegativeResultObject::Method16f2c0` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f2d0` | `NegativeResultObject::Method16f2d0` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f2e0` | `NegativeResultObject::Method16f2e0` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f2f0` | `NegativeResultObject::Method16f2f0` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f300` | `NegativeResultObject::Method16f300` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f310` | `NegativeResultObject::Method16f310` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f320` | `NegativeResultObject::Method16f320` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f330` | `NegativeResultObject::Method16f330` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
+| `0x0016f340` | `NegativeResultObject::Method16f340` | 8 | [source](../src/reconstructed/negative_result_stubs.c) | [report](negative-result-stubs-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
 | `0x000da0d0` | `SetObjectByteB0` | 26 | [source](../src/reconstructed/object_byte_b0.c) | [report](object-byte-b0-byteexact-report.json) |
@@ -148,7 +161,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 2,706-byte total.
+These candidates are **not** implementation matches and are not counted in the 2,810-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 
