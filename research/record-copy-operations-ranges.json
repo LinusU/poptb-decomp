@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "IndexedCopyObject::CopyIndexedRecord",
+  "reference_rva": "0x170b70",
+  "reference_size": 36,
+  "candidate_rva": "0x1000",
+  "candidate_size": 36
+ },
+ {
+  "symbol": "CopyFortyByteRecord",
+  "reference_rva": "0x12a800",
+  "reference_size": 49,
+  "candidate_rva": "0x1030",
+  "candidate_size": 49
+ },
+ {
+  "symbol": "RecordCopyObject::InitializeCopy",
+  "reference_rva": "0x1293c0",
+  "reference_size": 57,
+  "candidate_rva": "0x1070",
+  "candidate_size": 57
+ }
+]

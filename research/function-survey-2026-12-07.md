@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Three hundred thirty-six functions totaling **6,962 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Three hundred thirty-nine functions totaling **7,104 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -346,6 +346,9 @@ Three hundred thirty-six functions totaling **6,962 reference bytes** are recons
 | `0x0017b390` | `InitializeHighObjectFields` | 33 | [source](../src/reconstructed/object_string_leaf_operations.c) | [report](object-string-leaf-operations-byteexact-report.json) |
 | `0x000a32d0` | `InitializeByteTriples` | 96 | [source](../src/reconstructed/conditional_copy_operations.c) | [report](conditional-copy-operations-byteexact-report.json) |
 | `0x0012d430` | `PairObject::CopyPair` | 29 | [source](../src/reconstructed/conditional_copy_operations.c) | [report](conditional-copy-operations-byteexact-report.json) |
+| `0x00170b70` | `IndexedCopyObject::CopyIndexedRecord` | 36 | [source](../src/reconstructed/record_copy_operations.c) | [report](record-copy-operations-byteexact-report.json) |
+| `0x0012a800` | `CopyFortyByteRecord` | 49 | [source](../src/reconstructed/record_copy_operations.c) | [report](record-copy-operations-byteexact-report.json) |
+| `0x001293c0` | `RecordCopyObject::InitializeCopy` | 57 | [source](../src/reconstructed/record_copy_operations.c) | [report](record-copy-operations-byteexact-report.json) |
 | `0x000f5050` | `ByteInRange` | 21 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-range-byteexact-report.json) |
 | `0x000f7920` | `FindIndexedItem` | 63 | [source](../src/reconstructed/indexed_item_scan.c) | [report](indexed-item-scan-byteexact-report.json) |
 
@@ -353,7 +356,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 6,962-byte total.
+These candidates are **not** implementation matches and are not counted in the 7,104-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 

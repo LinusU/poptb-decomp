@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "c89572b2cfeba920d5a252dbffdc8951d3d17239236109570b2274392052dd1a",
+  "matched_bytes": 142,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "IndexedCopyObject::CopyIndexedRecord",
+      "status": "exact",
+      "reference_rva": "0x170b70",
+      "reference_bytes": 36,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 36,
+      "matched_bytes": 36,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CopyFortyByteRecord",
+      "status": "exact",
+      "reference_rva": "0x12a800",
+      "reference_bytes": 49,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 49,
+      "matched_bytes": 49,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "RecordCopyObject::InitializeCopy",
+      "status": "exact",
+      "reference_rva": "0x1293c0",
+      "reference_bytes": 57,
+      "candidate_rva": "0x1070",
+      "candidate_bytes": 57,
+      "matched_bytes": 57,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
