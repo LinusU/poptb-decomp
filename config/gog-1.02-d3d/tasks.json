@@ -4471,145 +4471,145 @@
  {
   "id": "FUNC-0014DE20",
   "title": "Reconstruct the link or decode operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014de20",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x0014de20 through 0x0014de32",
-   "src/reconstructed/link_decode_operations.c",
+   "src/reconstructed/link_structure_operations.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 19-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/link_structure_operations.c; byte-exact per research/link-decode-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0014DE40",
   "title": "Reconstruct the link or decode operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014de40",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x0014de40 through 0x0014de56",
-   "src/reconstructed/link_decode_operations.c",
+   "src/reconstructed/link_structure_operations.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 23-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/link_structure_operations.c; byte-exact per research/link-decode-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0014DE60",
   "title": "Reconstruct the link or decode operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014de60",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x0014de60 through 0x0014de82",
-   "src/reconstructed/link_decode_operations.c",
+   "src/reconstructed/link_structure_operations.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 35-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/link_structure_operations.c; byte-exact per research/link-decode-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0014DE90",
   "title": "Reconstruct the link or decode operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014de90",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x0014de90 through 0x0014dea8",
-   "src/reconstructed/link_decode_operations.c",
+   "src/reconstructed/link_structure_operations.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 25-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/link_structure_operations.c; byte-exact per research/link-decode-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00151640",
   "title": "Reconstruct the link or decode operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00151640",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x00151640 through 0x00151667",
-   "src/reconstructed/link_decode_operations.c",
+   "src/reconstructed/endian_decoders.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 40-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/endian_decoders.c; byte-exact per research/link-decode-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00151670",
   "title": "Reconstruct the link or decode operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00151670",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x00151670 through 0x00151697",
-   "src/reconstructed/link_decode_operations.c",
+   "src/reconstructed/endian_decoders.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 40-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/endian_decoders.c; byte-exact per research/link-decode-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001516A0",
   "title": "Reconstruct the link or decode operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001516a0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x001516a0 through 0x001516b4",
-   "src/reconstructed/link_decode_operations.c",
+   "src/reconstructed/endian_decoders.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 21-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/endian_decoders.c; byte-exact per research/link-decode-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0015A260",
   "title": "Reconstruct the link or decode operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015a260",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x0015a260 through 0x0015a279",
-   "src/reconstructed/link_decode_operations.c",
+   "src/reconstructed/range_object_initializer.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 26-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/range_object_initializer.c; byte-exact per research/link-decode-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

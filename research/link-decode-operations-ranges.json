@@ -1,0 +1,10 @@
+[
+{"symbol":"InitializeLinkTriple","reference_rva":"0x0014de20","reference_size":19,"candidate_rva":"0x00001020","candidate_size":19},
+{"symbol":"InsertLinkNode","reference_rva":"0x0014de40","reference_size":23,"candidate_rva":"0x00001040","candidate_size":23},
+{"symbol":"ChainContainsLink","reference_rva":"0x0014de60","reference_size":35,"candidate_rva":"0x00001060","candidate_size":35},
+{"symbol":"ValidateFirstLink","reference_rva":"0x0014de90","reference_size":25,"candidate_rva":"0x00001000","candidate_size":25},
+{"symbol":"DecodeBigEndian32Forward","reference_rva":"0x00151640","reference_size":40,"candidate_rva":"0x000010c0","candidate_size":40},
+{"symbol":"DecodeBigEndian32Grouped","reference_rva":"0x00151670","reference_size":40,"candidate_rva":"0x00001090","candidate_size":40},
+{"symbol":"DecodeBigEndian16","reference_rva":"0x001516a0","reference_size":21,"candidate_rva":"0x000010f0","candidate_size":21},
+{"symbol":"InitializeObjectRange","reference_rva":"0x0015a260","reference_size":26,"candidate_rva":"0x00001110","candidate_size":26}
+]

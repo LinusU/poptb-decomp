@@ -212,6 +212,14 @@ rva,kind,label,identity,evidence
 0x0010c830,function,SetObjectFlag76Bit2,descriptive,PC-COMPACT-OBJECT-OPERATIONS
 0x0010c820,function,SetObjectFlag76Bit1,descriptive,PC-COMPACT-OBJECT-OPERATIONS
 0x000f3b10,function,SetObjectByte7fBit1,descriptive,PC-COMPACT-OBJECT-OPERATIONS
+0x0014de20,function,InitializeLinkTriple,descriptive,PC-LINK-DECODE-OPERATIONS
+0x0014de40,function,InsertLinkNode,descriptive,PC-LINK-DECODE-OPERATIONS
+0x0014de60,function,ChainContainsLink,descriptive,PC-LINK-DECODE-OPERATIONS
+0x0014de90,function,ValidateFirstLink,descriptive,PC-LINK-DECODE-OPERATIONS
+0x00151640,function,DecodeBigEndian32Forward,descriptive,PC-LINK-DECODE-OPERATIONS
+0x00151670,function,DecodeBigEndian32Grouped,descriptive,PC-LINK-DECODE-OPERATIONS
+0x001516a0,function,DecodeBigEndian16,descriptive,PC-LINK-DECODE-OPERATIONS
+0x0015a260,function,RangeObject::InitializeObjectRange,descriptive,PC-LINK-DECODE-OPERATIONS
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE

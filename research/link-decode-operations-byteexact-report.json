@@ -1,0 +1,106 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "44cb59828ac2a7d0070e63e772c382a5a6e0befed6a8ede91028d76b6e3d670b",
+  "matched_bytes": 229,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "InitializeLinkTriple",
+      "status": "exact",
+      "reference_rva": "0x14de20",
+      "reference_bytes": 19,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 19,
+      "matched_bytes": 19,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InsertLinkNode",
+      "status": "exact",
+      "reference_rva": "0x14de40",
+      "reference_bytes": 23,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 23,
+      "matched_bytes": 23,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ChainContainsLink",
+      "status": "exact",
+      "reference_rva": "0x14de60",
+      "reference_bytes": 35,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 35,
+      "matched_bytes": 35,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ValidateFirstLink",
+      "status": "exact",
+      "reference_rva": "0x14de90",
+      "reference_bytes": 25,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 25,
+      "matched_bytes": 25,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DecodeBigEndian32Forward",
+      "status": "exact",
+      "reference_rva": "0x151640",
+      "reference_bytes": 40,
+      "candidate_rva": "0x10c0",
+      "candidate_bytes": 40,
+      "matched_bytes": 40,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DecodeBigEndian32Grouped",
+      "status": "exact",
+      "reference_rva": "0x151670",
+      "reference_bytes": 40,
+      "candidate_rva": "0x1090",
+      "candidate_bytes": 40,
+      "matched_bytes": 40,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DecodeBigEndian16",
+      "status": "exact",
+      "reference_rva": "0x1516a0",
+      "reference_bytes": 21,
+      "candidate_rva": "0x10f0",
+      "candidate_bytes": 21,
+      "matched_bytes": 21,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InitializeObjectRange",
+      "status": "exact",
+      "reference_rva": "0x15a260",
+      "reference_bytes": 26,
+      "candidate_rva": "0x1110",
+      "candidate_bytes": 26,
+      "matched_bytes": 26,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

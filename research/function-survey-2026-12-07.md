@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Two hundred twenty functions totaling **4,009 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Two hundred twenty-eight functions totaling **4,238 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -213,6 +213,14 @@ Two hundred twenty functions totaling **4,009 reference bytes** are reconstructe
 | `0x000f21e0` | `GetObjectWordA1d` | 14 | [source](../src/reconstructed/compact_object_operations.c) | [report](compact-object-operations-byteexact-report.json) |
 | `0x000f20b0` | `GetShiftedIndexedByte53f` | 21 | [source](../src/reconstructed/compact_object_operations.c) | [report](compact-object-operations-byteexact-report.json) |
 | `0x000f6020` | `GetConditionalObjectWord` | 29 | [source](../src/reconstructed/compact_object_operations.c) | [report](compact-object-operations-byteexact-report.json) |
+| `0x0014de20` | `InitializeLinkTriple` | 19 | [source](../src/reconstructed/link_structure_operations.c) | [report](link-decode-operations-byteexact-report.json) |
+| `0x0014de40` | `InsertLinkNode` | 23 | [source](../src/reconstructed/link_structure_operations.c) | [report](link-decode-operations-byteexact-report.json) |
+| `0x0014de60` | `ChainContainsLink` | 35 | [source](../src/reconstructed/link_structure_operations.c) | [report](link-decode-operations-byteexact-report.json) |
+| `0x0014de90` | `ValidateFirstLink` | 25 | [source](../src/reconstructed/link_structure_operations.c) | [report](link-decode-operations-byteexact-report.json) |
+| `0x00151640` | `DecodeBigEndian32Forward` | 40 | [source](../src/reconstructed/endian_decoders.c) | [report](link-decode-operations-byteexact-report.json) |
+| `0x00151670` | `DecodeBigEndian32Grouped` | 40 | [source](../src/reconstructed/endian_decoders.c) | [report](link-decode-operations-byteexact-report.json) |
+| `0x001516a0` | `DecodeBigEndian16` | 21 | [source](../src/reconstructed/endian_decoders.c) | [report](link-decode-operations-byteexact-report.json) |
+| `0x0015a260` | `RangeObject::InitializeObjectRange` | 26 | [source](../src/reconstructed/range_object_initializer.c) | [report](link-decode-operations-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
 | `0x000da0d0` | `SetObjectByteB0` | 26 | [source](../src/reconstructed/object_byte_b0.c) | [report](object-byte-b0-byteexact-report.json) |
