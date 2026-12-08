@@ -8,12 +8,13 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Fifteen functions totaling **587 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Sixteen functions totaling **607 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
 | `0x00002e20` | `ConstantTruePredicate` | 3 | [source](../src/reconstructed/constant_true_predicate.c) | [report](constant-true-predicate-byteexact-report.json) |
 | `0x00005090` | `AdvanceCellPair` | 35 | [source](../src/reconstructed/advance_cell_pair.c) | [report](advance-cell-pair-byteexact-report.json) |
+| `0x00008d00` | `SetObjectByteAf` | 20 | [source](../src/reconstructed/object_byte_af.c) | [report](object-byte-af-byteexact-report.json) |
 | `0x0000cbd0` | `SetClearWordFlags` | 25 | [source](../src/reconstructed/word_flag_update.c) | [report](word-flag-update-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
@@ -32,7 +33,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 587-byte total.
+These candidates are **not** implementation matches and are not counted in the 607-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 
@@ -56,9 +57,10 @@ The arithmetic semantics match, but isolated codegen differs in pointer load ord
 
 ## Next evidence targets
 
-The easiest unclaimed leaves are now largely exhausted. The next useful claims are either:
+Small unclaimed leaves still exist, as `0x00008d00` demonstrated after the first triage pass. The next useful claims are either:
 
-1. a medium routine whose natural C form fixes register allocation without synthetic predecessors; or
-2. a real adjacent translation-unit cluster, where predecessor context can be reconstructed from verified functions rather than added as filler.
+1. additional small leaves validated for control flow, padding, and caller evidence;
+2. a medium routine whose natural C form fixes register allocation without synthetic predecessors; or
+3. a real adjacent translation-unit cluster, where predecessor context can be reconstructed from verified functions rather than added as filler.
 
-The two near misses above are good probes for the second category because their remaining differences are allocation/canonicalization issues rather than missing semantics.
+The two near misses above are good probes for the third category because their remaining differences are allocation/canonicalization issues rather than missing semantics.

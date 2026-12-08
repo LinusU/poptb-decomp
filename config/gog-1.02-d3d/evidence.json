@@ -22,5 +22,6 @@
   "PC-OBJECT-BYTE-SETTER": "Pinned PE bytes and direct-call evidence for the object byte/word setter at RVA 0x000f2220. See research/object-byte-setter.md.",
   "PC-BYTE-RANGE": "Pinned PE bytes and direct-call evidence for the byte range predicate at RVA 0x000f5050. See research/byte-range.md.",
   "PC-OBJECT-ITEM-SCAN": "Pinned PE bytes and direct-call evidence for the ten-item object scan at RVA 0x000f2840. See research/object-item-scan.md.",
-  "PC-INDEXED-ITEM-SCAN": "Pinned PE bytes and direct-call evidence for the indexed ten-item scan at RVA 0x000f7920. See research/indexed-item-scan.md."
+  "PC-INDEXED-ITEM-SCAN": "Pinned PE bytes and direct-call evidence for the indexed ten-item scan at RVA 0x000f7920. See research/indexed-item-scan.md.",
+  "PC-OBJECT-BYTE-AF": "Pinned PE bytes, adjacent tail evidence and direct callers for the conditional +0xaf byte setter at RVA 0x00008d00. See research/object-byte-af.md."
 }
