@@ -1731,5 +1731,23 @@
   "acceptance": "Record the 21-byte reference range, thiscall object form, copies from +0x18/+0x1c through output pointers, ret-8 ABI and compare_image_ranges exact result.",
   "result": "The object field copy method is reconstructed in src/reconstructed/object_field_copy.c. The MSVC 4.2 /TP candidate matches all 21 reference bytes at [0x0002d040,0x0002d055); see research/object-field-copy-byteexact-report.json and research/object-field-copy.md. The thiscall ABI and copies from +0x18/+0x1c through output pointers are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00025290",
+  "title": "Reconstruct the object word-vector writer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00025290",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00025290 through 0x000252b5",
+   "src/reconstructed/object_word_vector_write.c",
+   "entry, ABI, word stores and raw comparison evidence"
+  ],
+  "acceptance": "Record the 38-byte reference range, thiscall object form, four argument word stores at +0x00/+0x02/+0x04/+0x06, ret-0x10 ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
