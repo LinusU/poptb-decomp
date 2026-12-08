@@ -1,0 +1,4 @@
+[
+{"symbol":"StoreFourFields","reference_rva":"0x0012c1e0","reference_size":32,"candidate_rva":"0x00001000","candidate_size":32},
+{"symbol":"StoreZeroedPairCopy","reference_rva":"0x0012c200","reference_size":33,"candidate_rva":"0x00001020","candidate_size":33}
+]

@@ -4975,8 +4975,8 @@
  {
   "id": "FUNC-0012C1E0",
   "title": "Reconstruct the pair record operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012c1e0",
   "depends_on": [
    "PILOT-001"
@@ -4987,14 +4987,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 32-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/pair_record_operations.c; byte-exact per research/pair-record-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0012C200",
   "title": "Reconstruct the pair record operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012c200",
   "depends_on": [
    "PILOT-001"
@@ -5005,7 +5005,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 33-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/pair_record_operations.c; byte-exact per research/pair-record-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]
