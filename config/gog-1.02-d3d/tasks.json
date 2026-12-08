@@ -871,8 +871,8 @@
  {
   "id": "FUNC-000BA5B0",
   "title": "Reconstruct the guarded object byte write at +0xa0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000ba5b0",
   "depends_on": [
    "PILOT-001"
@@ -883,7 +883,7 @@
    "entry, ABI, byte-field mutation and raw comparison evidence"
   ],
   "acceptance": "Record the 20-byte reference range, two cdecl arguments, byte field at +0xa0, 0xff guard and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
-  "result": "",
-  "status": ""
+  "result": "The guarded object byte write at +0xa0 is reconstructed in src/reconstructed/object_byte_a0.c. The linked MSVC 4.2 candidate matches all 20 reference bytes at [0x000ba5b0,0x000ba5c4) with zero unmatched bytes; see research/object-byte-a0-byteexact-report.json and research/object-byte-a0.md. The two-argument cdecl form, 0xff no-change sentinel and three direct callers are recorded. Historical names and complete layouts remain unclaimed.",
+  "status": "byteexact"
  }
 ]
