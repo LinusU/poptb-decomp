@@ -103,5 +103,6 @@
   "PC-OBJECT-VTABLE-LEAVES": "Pinned PE bytes for seven remaining object vtable leaves around RVAs 0x0016f160 through 0x0016f350. See research/object-vtable-leaves.md.",
   "PC-REMAINING-NEGATIVE-STUBS": "Pinned PE bytes for negative-result object stubs at RVAs 0x001744e0, 0x00174510, and 0x00176450. See research/remaining-negative-stubs.md.",
   "PC-OBJECT-CONDITIONAL-ACCESSORS": "Pinned PE bytes for object conditional accessors at RVAs 0x0012d450, 0x00174dc0, and 0x00175420. See research/object-conditional-accessors.md.",
-  "PC-OBJECT-TRIPLE-INITIALIZERS": "Pinned PE bytes for object triple initializers at RVAs 0x0016e710, 0x0016e780, and 0x0016e790. See research/object-triple-initializers.md."
+  "PC-OBJECT-TRIPLE-INITIALIZERS": "Pinned PE bytes for object triple initializers at RVAs 0x0016e710, 0x0016e780, and 0x0016e790. See research/object-triple-initializers.md.",
+  "PC-FLAGGED-FIELD-SETTERS": "Pinned PE bytes for five flagged object field setters around RVAs 0x0016cd70 through 0x0016cdf0. See research/flagged-field-setters.md."
 }

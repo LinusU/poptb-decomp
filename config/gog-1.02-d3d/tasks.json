@@ -3392,8 +3392,8 @@
  {
   "id": "FUNC-0016CD70",
   "title": "Reconstruct the flagged object field setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016cd70",
   "depends_on": [
    "PILOT-001"
@@ -3404,14 +3404,14 @@
    "entry, ABI, flag update, field store and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, thiscall object form, flag-or, argument store and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The flagged object field setter is reconstructed in src/reconstructed/flagged_field_setters.c. The MSVC 4.2 candidate is byte-exact; see research/flagged-field-setters-byteexact-report.json and research/flagged-field-setters.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016CD90",
   "title": "Reconstruct the flagged object field setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016cd90",
   "depends_on": [
    "PILOT-001"
@@ -3422,14 +3422,14 @@
    "entry, ABI, flag update, field store and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, thiscall object form, flag-or, argument store and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The flagged object field setter is reconstructed in src/reconstructed/flagged_field_setters.c. The MSVC 4.2 candidate is byte-exact; see research/flagged-field-setters-byteexact-report.json and research/flagged-field-setters.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016CDB0",
   "title": "Reconstruct the flagged object field setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016cdb0",
   "depends_on": [
    "PILOT-001"
@@ -3440,14 +3440,14 @@
    "entry, ABI, flag update, field store and raw comparison evidence"
   ],
   "acceptance": "Record the 18-byte reference range, thiscall object form, flag-or, argument store and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The flagged object field setter is reconstructed in src/reconstructed/flagged_field_setters.c. The MSVC 4.2 candidate is byte-exact; see research/flagged-field-setters-byteexact-report.json and research/flagged-field-setters.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016CDD0",
   "title": "Reconstruct the flagged object field setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016cdd0",
   "depends_on": [
    "PILOT-001"
@@ -3458,14 +3458,14 @@
    "entry, ABI, flag update, field store and raw comparison evidence"
   ],
   "acceptance": "Record the 18-byte reference range, thiscall object form, flag-or, argument store and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The flagged object field setter is reconstructed in src/reconstructed/flagged_field_setters.c. The MSVC 4.2 candidate is byte-exact; see research/flagged-field-setters-byteexact-report.json and research/flagged-field-setters.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016CDF0",
   "title": "Reconstruct the flagged object field setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016cdf0",
   "depends_on": [
    "PILOT-001"
@@ -3476,7 +3476,7 @@
    "entry, ABI, flag update, field store and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, thiscall object form, flag-or, argument store and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The flagged object field setter is reconstructed in src/reconstructed/flagged_field_setters.c. The MSVC 4.2 candidate is byte-exact; see research/flagged-field-setters-byteexact-report.json and research/flagged-field-setters.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

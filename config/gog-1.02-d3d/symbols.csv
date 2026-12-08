@@ -152,6 +152,11 @@ rva,kind,label,identity,evidence
 0x0016e790,function,TripleObject::InitializeTripleAgain,descriptive,PC-OBJECT-TRIPLE-INITIALIZERS
 0x0016e780,function,TripleObject::ZeroTriple,descriptive,PC-OBJECT-TRIPLE-INITIALIZERS
 0x0016e710,function,TripleObject::InitializeTriple,descriptive,PC-OBJECT-TRIPLE-INITIALIZERS
+0x0016cdf0,function,FlaggedFieldObject::SetField80,descriptive,PC-FLAGGED-FIELD-SETTERS
+0x0016cdd0,function,FlaggedFieldObject::SetField8c,descriptive,PC-FLAGGED-FIELD-SETTERS
+0x0016cdb0,function,FlaggedFieldObject::SetField88,descriptive,PC-FLAGGED-FIELD-SETTERS
+0x0016cd90,function,FlaggedFieldObject::SetField24,descriptive,PC-FLAGGED-FIELD-SETTERS
+0x0016cd70,function,FlaggedFieldObject::SetField20,descriptive,PC-FLAGGED-FIELD-SETTERS
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE
