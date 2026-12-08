@@ -1393,8 +1393,8 @@
  {
   "id": "FUNC-0000BAC0",
   "title": "Reconstruct the object flag bit predicate",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0000bac0",
   "depends_on": [
    "PILOT-001"
@@ -1405,7 +1405,7 @@
    "entry, ABI, flag test and raw comparison evidence"
   ],
   "acceptance": "Record the 17-byte reference range, cdecl object argument, word load at +0x9c, masked bit-4 result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object flag bit predicate is reconstructed in src/reconstructed/object_flag_bit_predicate.c. The MSVC 4.2 candidate matches all 17 reference bytes at [0x0000bac0,0x0000bad1); see research/object-flag-bit-predicate-byteexact-report.json and research/object-flag-bit-predicate.md. The word load at +0x9c and bit-4 masked result are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
