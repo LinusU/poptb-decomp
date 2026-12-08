@@ -6105,5 +6105,59 @@
   "acceptance": "Record the 21-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as WordPackingObject::ResetFields with byte-exact raw comparison in research/small-object-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00170BD0",
+  "title": "Reconstruct the indexed record address method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00170bd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00170bd0 through 0x00170be1",
+   "src/reconstructed/indexed_record_address.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 18-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00175B90",
+  "title": "Reconstruct the packed dword composition method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00175b90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00175b90 through 0x00175bb1",
+   "src/reconstructed/packed_dword_composition.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 34-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F5E50",
+  "title": "Reconstruct the bit position split",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f5e50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f5e50 through 0x000f5e72",
+   "src/reconstructed/bit_position_split.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 35-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
