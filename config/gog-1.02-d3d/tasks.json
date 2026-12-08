@@ -6789,5 +6789,23 @@
   "acceptance": "Record the 79-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as UpdateObjectThreshold with byte-exact raw comparison in research/object-threshold-update-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00166F90",
+  "title": "Reconstruct the three-field object clear",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00166f90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00166f90 through 0x00166f9e",
+   "src/reconstructed/three_field_clear.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
