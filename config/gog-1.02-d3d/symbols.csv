@@ -364,6 +364,7 @@ rva,kind,label,identity,evidence
 0x0012a950,function,ScanOwner::FindNodeByKey,descriptive,PC-OBJECT-NODE-SCAN
 0x000a8e20,function,UpdateObjectThreshold,descriptive,PC-OBJECT-THRESHOLD-UPDATE
 0x00166f90,function,ClearThreeFields,descriptive,PC-THREE-FIELD-CLEAR
+0x001565d0,function,CopyRecordWithString,descriptive,PC-RECORD-STRING-COPY
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE
 0x0015da40,function,CrtStrchr,descriptive,PC-MAP-CRT
 0x0015dafc,function,CrtSetjmp3,descriptive,PC-MAP-CRT

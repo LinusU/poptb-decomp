@@ -152,5 +152,6 @@
   "PC-STRING-INTRINSIC-OPERATIONS": "Pinned PE bytes for string intrinsic operations at RVAs 0x0014ded0 and 0x0014df20. See research/string-intrinsic-operations.md.",
   "PC-STRIDED-WORD-INITIALIZER": "Pinned PE bytes for strided word initializer at RVA 0x0014e890. See research/strided-word-initializer.md.",
   "PC-OBJECT-NODE-SCAN": "Pinned PE bytes for object node scan at RVA 0x0012a950. See research/object-node-scan.md.",
-  "PC-THREE-FIELD-CLEAR": "Pinned PE bytes for three-field object clear at RVA 0x00166f90. See research/three-field-clear.md."
+  "PC-THREE-FIELD-CLEAR": "Pinned PE bytes for three-field object clear at RVA 0x00166f90. See research/three-field-clear.md.",
+  "PC-RECORD-STRING-COPY": "Pinned PE bytes for record string copy at RVA 0x001565d0. See research/record-string-copy.md."
 }
