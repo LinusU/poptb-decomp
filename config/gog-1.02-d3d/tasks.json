@@ -979,8 +979,8 @@
  {
   "id": "FUNC-0015B680",
   "title": "Reconstruct the wide string length scan",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015b680",
   "depends_on": [
    "PILOT-001"
@@ -991,7 +991,7 @@
    "entry, ABI, scan loop and raw comparison evidence"
   ],
   "acceptance": "Record the 24-byte reference range, cdecl string argument, two-byte scan, length result and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
-  "result": "",
-  "status": ""
+  "result": "The wide string length scan is reconstructed in src/reconstructed/wide_string_length.c. The linked MSVC 4.2 candidate matches all 24 reference bytes at [0x0015b680,0x0015b698) with zero unmatched bytes; see research/wide-string-length-byteexact-report.json and research/wide-string-length.md. The cdecl pointer argument, two-byte post-increment scan, length result and 22 direct callers are recorded. Historical names and exact element typing remain unclaimed.",
+  "status": "byteexact"
  }
 ]

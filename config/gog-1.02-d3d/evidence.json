@@ -35,5 +35,6 @@
   "PC-LOW-ZERO-BIT-COUNT": "Pinned PE bytes, fastcall evidence, direct callers and MSVC 4.2 /O1 encoding evidence for the low-zero bit count at RVA 0x0017bb20. See research/low-zero-bit-count.md.",
   "PC-OBJECT-COUNTER-DECREMENT": "Pinned PE bytes, fastcall evidence and direct callers for the guarded object counter decrement at RVA 0x00177310. See research/object-counter-decrement.md.",
   "PC-OBJECT-FLAG-BYTE-DECREMENT": "Pinned PE bytes, object-field evidence and the direct caller for the object flag clear and byte decrement at RVA 0x0011ff40. See research/object-flag-byte-decrement.md.",
-  "PC-OBJECT-THRESHOLD-UPDATE": "Pinned PE bytes, object-field evidence and the direct caller for the thresholded object byte update at RVA 0x0014bea0. See research/object-threshold-update.md."
+  "PC-OBJECT-THRESHOLD-UPDATE": "Pinned PE bytes, object-field evidence and the direct caller for the thresholded object byte update at RVA 0x0014bea0. See research/object-threshold-update.md.",
+  "PC-WIDE-STRING-LENGTH": "Pinned PE bytes and direct callers for the wide string length scan at RVA 0x0015b680. See research/wide-string-length.md."
 }
