@@ -4647,5 +4647,239 @@
   "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed in src/reconstructed/object4_initializers.c; byte-exact per research/object4-initializers-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F20E0",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f20e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f20e0 through 0x000f20ee",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F20F0",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f20f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f20f0 through 0x000f20fe",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2270",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2270",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2270 through 0x000f227e",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2280",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2280",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2280 through 0x000f228e",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2A60",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2a60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2a60 through 0x000f2a6e",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2A70",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2a70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2a70 through 0x000f2a7e",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2A80",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2a80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2a80 through 0x000f2a8e",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2A90",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2a90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2a90 through 0x000f2a9e",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2AA0",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2aa0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2aa0 through 0x000f2aae",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2AB0",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2ab0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2ab0 through 0x000f2abe",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2E20",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2e20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2e20 through 0x000f2e2e",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2E30",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2e30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2e30 through 0x000f2e3e",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2E00",
+  "title": "Reconstruct the object flag operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2e00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2e00 through 0x000f2e16",
+   "src/reconstructed/object_flag596_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 23-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
