@@ -2722,5 +2722,59 @@
   "acceptance": "Record the 8-byte reference range, thiscall object form, zero dword store and compare_image_ranges exact result.",
   "result": "The object field reset is reconstructed in src/reconstructed/object_field_resets.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/object-field-resets-byteexact-report.json and research/object-field-resets.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-001470F0",
+  "title": "Reconstruct the object field +0x5c getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001470f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001470f0 through 0x001470f7",
+   "src/reconstructed/small_value_accessors.c",
+   "entry, ABI, value access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, ABI, value access and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0014DCB0",
+  "title": "Reconstruct the object word +0x17e getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014dcb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014dcb0 through 0x0014dcb9",
+   "src/reconstructed/small_value_accessors.c",
+   "entry, ABI, value access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, ABI, value access and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00170C90",
+  "title": "Reconstruct the high-bit argument extraction",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00170c90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00170c90 through 0x00170c99",
+   "src/reconstructed/small_value_accessors.c",
+   "entry, ABI, value access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, ABI, value access and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
