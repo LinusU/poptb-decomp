@@ -58,6 +58,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/object_list_flag_scan.c` reconstructs the 34-byte object list flag scan at PC RVA `0x000f5f40`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f5f40,0x000f5f62)`; evidence is in `research/object-list-flag-scan.md`. The head, link, flag-bit test, and null result are recorded without claiming complete layouts or a historical split.
 
+`reconstructed/list_node_insert.c` reconstructs the 30-byte doubly linked list insertion at PC RVA `0x001784f0`. The linked MSVC 4.2 `/TP` probe is raw byte-exact over `[0x001784f0,0x0017850e)`; evidence is in `research/list-node-insert.md`. A real C++ member function is required for the thiscall stack-argument shape; complete layout and historical split remain unclaimed.
+
 `reconstructed/range_checksum.c` reconstructs the 48-byte checksum loop at PC RVA `0x0009afb0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0009afb0,0x0009afe0)`; evidence is in `research/range-checksum.md`. The original dword over-read and overlap-correction tail are preserved rather than replaced with a bounds-safe variant; the historical split remains unclaimed.
 
 `reconstructed/object_byte_b0.c` reconstructs the 26-byte guarded byte setter at PC RVA `0x000da0d0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000da0d0,0x000da0ea)`; evidence is in `research/object-byte-b0.md`. The `+0x2f` object guard, `0xff` value sentinel, and `+0xb0` store are recorded without claiming the complete object layout or historical split.
