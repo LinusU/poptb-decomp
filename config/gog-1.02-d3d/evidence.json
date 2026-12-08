@@ -33,5 +33,6 @@
   "PC-CLEAR-OBJECT-FLAGS": "Pinned PE bytes, object-field evidence and direct callers for the paired object flag clear at RVA 0x00062770. See research/clear-object-flags.md.",
   "PC-OBJECT-BYTE-A0": "Pinned PE bytes, object-field evidence and direct callers for the guarded object byte write at RVA 0x000ba5b0. See research/object-byte-a0.md.",
   "PC-LOW-ZERO-BIT-COUNT": "Pinned PE bytes, fastcall evidence, direct callers and MSVC 4.2 /O1 encoding evidence for the low-zero bit count at RVA 0x0017bb20. See research/low-zero-bit-count.md.",
-  "PC-OBJECT-COUNTER-DECREMENT": "Pinned PE bytes, fastcall evidence and direct callers for the guarded object counter decrement at RVA 0x00177310. See research/object-counter-decrement.md."
+  "PC-OBJECT-COUNTER-DECREMENT": "Pinned PE bytes, fastcall evidence and direct callers for the guarded object counter decrement at RVA 0x00177310. See research/object-counter-decrement.md.",
+  "PC-OBJECT-FLAG-BYTE-DECREMENT": "Pinned PE bytes, object-field evidence and the direct caller for the object flag clear and byte decrement at RVA 0x0011ff40. See research/object-flag-byte-decrement.md."
 }
