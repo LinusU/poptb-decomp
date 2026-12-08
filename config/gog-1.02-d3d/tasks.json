@@ -2258,8 +2258,8 @@
  {
   "id": "FUNC-001775E0",
   "title": "Reconstruct the object field +0x34 setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001775e0",
   "depends_on": [
    "PILOT-001"
@@ -2270,14 +2270,14 @@
    "entry, ABI, object field store and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, thiscall object form, argument store at object +0x34, ret-4 ABI and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object field +0x34 setter is reconstructed in src/reconstructed/object_field_pair_setters.c. The MSVC 4.2 candidate matches all 10 reference bytes at [0x001775e0,0x001775ea); see research/object-field-pair-setters-byteexact-report.json and research/object-field-pair-setters.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001775F0",
   "title": "Reconstruct the object field +0x38 setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001775f0",
   "depends_on": [
    "PILOT-001"
@@ -2288,7 +2288,7 @@
    "entry, ABI, object field store and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, thiscall object form, argument store at object +0x38, ret-4 ABI and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object field +0x38 setter is reconstructed in src/reconstructed/object_field_pair_setters.c. The MSVC 4.2 candidate matches all 10 reference bytes at [0x001775f0,0x001775fa); see research/object-field-pair-setters-byteexact-report.json and research/object-field-pair-setters.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
