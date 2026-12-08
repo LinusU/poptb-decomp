@@ -5011,8 +5011,8 @@
  {
   "id": "FUNC-000DE700",
   "title": "Reconstruct the type-five accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000de700",
   "depends_on": [
    "PILOT-001"
@@ -5023,14 +5023,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 18-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/type_five_accessors.c; byte-exact per research/type-five-accessors-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000DE720",
   "title": "Reconstruct the type-five accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000de720",
   "depends_on": [
    "PILOT-001"
@@ -5041,14 +5041,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 28-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/type_five_accessors.c; byte-exact per research/type-five-accessors-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000DE740",
   "title": "Reconstruct the type-five accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000de740",
   "depends_on": [
    "PILOT-001"
@@ -5059,14 +5059,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 18-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/type_five_accessors.c; byte-exact per research/type-five-accessors-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000DE7F0",
   "title": "Reconstruct the type-five accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000de7f0",
   "depends_on": [
    "PILOT-001"
@@ -5077,7 +5077,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 17-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/type_five_accessors.c; byte-exact per research/type-five-accessors-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

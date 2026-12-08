@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Two hundred fifty functions totaling **4,612 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Two hundred fifty-four functions totaling **4,693 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -243,6 +243,10 @@ Two hundred fifty functions totaling **4,612 reference bytes** are reconstructed
 | `0x00161790` | `ReadCursorQwordDuplicate` | 21 | [source](../src/reconstructed/cursor_readers.c) | [report](cursor-readers-byteexact-report.json) |
 | `0x0012c1e0` | `StoreFourFields` | 32 | [source](../src/reconstructed/pair_record_operations.c) | [report](pair-record-operations-byteexact-report.json) |
 | `0x0012c200` | `StoreZeroedPairCopy` | 33 | [source](../src/reconstructed/pair_record_operations.c) | [report](pair-record-operations-byteexact-report.json) |
+| `0x000de700` | `TypeFiveHasLowBits` | 18 | [source](../src/reconstructed/type_five_accessors.c) | [report](type-five-accessors-byteexact-report.json) |
+| `0x000de720` | `TypeFiveSelectValue` | 28 | [source](../src/reconstructed/type_five_accessors.c) | [report](type-five-accessors-byteexact-report.json) |
+| `0x000de740` | `TypeFiveGetMode` | 18 | [source](../src/reconstructed/type_five_accessors.c) | [report](type-five-accessors-byteexact-report.json) |
+| `0x000de7f0` | `TypeFiveSetMode` | 17 | [source](../src/reconstructed/type_five_accessors.c) | [report](type-five-accessors-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
 | `0x000da0d0` | `SetObjectByteB0` | 26 | [source](../src/reconstructed/object_byte_b0.c) | [report](object-byte-b0-byteexact-report.json) |

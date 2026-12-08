@@ -242,6 +242,10 @@ rva,kind,label,identity,evidence
 0x00161790,function,ReadCursorQwordDuplicate,descriptive,PC-CURSOR-READERS
 0x0012c1e0,function,StoreFourFields,descriptive,PC-PAIR-RECORD-OPERATIONS
 0x0012c200,function,StoreZeroedPairCopy,descriptive,PC-PAIR-RECORD-OPERATIONS
+0x000de700,function,TypeFiveHasLowBits,descriptive,PC-TYPE-FIVE-ACCESSORS
+0x000de720,function,TypeFiveSelectValue,descriptive,PC-TYPE-FIVE-ACCESSORS
+0x000de740,function,TypeFiveGetMode,descriptive,PC-TYPE-FIVE-ACCESSORS
+0x000de7f0,function,TypeFiveSetMode,descriptive,PC-TYPE-FIVE-ACCESSORS
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE

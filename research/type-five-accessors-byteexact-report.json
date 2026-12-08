@@ -1,0 +1,58 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "6dab54c05a305d6c52954406c0a5b6bfb53ec552f29a104baa0c2a1ee2fe1ad7",
+  "matched_bytes": 81,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "TypeFiveHasLowBits",
+      "status": "exact",
+      "reference_rva": "0xde700",
+      "reference_bytes": 18,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 18,
+      "matched_bytes": 18,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TypeFiveSelectValue",
+      "status": "exact",
+      "reference_rva": "0xde720",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TypeFiveGetMode",
+      "status": "exact",
+      "reference_rva": "0xde740",
+      "reference_bytes": 18,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 18,
+      "matched_bytes": 18,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TypeFiveSetMode",
+      "status": "exact",
+      "reference_rva": "0xde7f0",
+      "reference_bytes": 17,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 17,
+      "matched_bytes": 17,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
