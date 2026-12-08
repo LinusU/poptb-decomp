@@ -1,0 +1,70 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "2e597bd02d425bb92062680be5f5944dc52df2637af7d1dc6cc32fb50d0d44c0",
+  "matched_bytes": 87,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ZeroedObject20::ZeroedObject20",
+      "status": "exact",
+      "reference_rva": "0x16e7c0",
+      "reference_bytes": 19,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 19,
+      "matched_bytes": 19,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Object16E0D0::SetFlagAndField",
+      "status": "exact",
+      "reference_rva": "0x16e0d0",
+      "reference_bytes": 20,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 20,
+      "matched_bytes": 20,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Object12E060::GetConditionalField",
+      "status": "exact",
+      "reference_rva": "0x12e060",
+      "reference_bytes": 19,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 19,
+      "matched_bytes": 19,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ZeroedObject12::ZeroedObject12",
+      "status": "exact",
+      "reference_rva": "0x173fd0",
+      "reference_bytes": 13,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "NegatedObject8::NegatedObject8",
+      "status": "exact",
+      "reference_rva": "0x1756b0",
+      "reference_bytes": 16,
+      "candidate_rva": "0x1070",
+      "candidate_bytes": 16,
+      "matched_bytes": 16,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

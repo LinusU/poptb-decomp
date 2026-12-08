@@ -5083,8 +5083,8 @@
  {
   "id": "FUNC-0016E7C0",
   "title": "Reconstruct the high object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e7c0",
   "depends_on": [
    "PILOT-001"
@@ -5095,14 +5095,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 19-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/high_object_operations.c; byte-exact per research/high-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016E0D0",
   "title": "Reconstruct the high object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e0d0",
   "depends_on": [
    "PILOT-001"
@@ -5113,14 +5113,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 20-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/high_object_operations.c; byte-exact per research/high-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0012E060",
   "title": "Reconstruct the high object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012e060",
   "depends_on": [
    "PILOT-001"
@@ -5131,14 +5131,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 19-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/high_object_operations.c; byte-exact per research/high-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00173FD0",
   "title": "Reconstruct the high object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173fd0",
   "depends_on": [
    "PILOT-001"
@@ -5149,14 +5149,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 13-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/high_object_operations.c; byte-exact per research/high-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001756B0",
   "title": "Reconstruct the high object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001756b0",
   "depends_on": [
    "PILOT-001"
@@ -5167,7 +5167,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 16-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/high_object_operations.c; byte-exact per research/high-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

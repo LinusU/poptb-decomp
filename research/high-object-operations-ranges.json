@@ -1,0 +1,7 @@
+[
+{"symbol":"ZeroedObject20::ZeroedObject20","reference_rva":"0x0016e7c0","reference_size":19,"candidate_rva":"0x00001000","candidate_size":19},
+{"symbol":"Object16E0D0::SetFlagAndField","reference_rva":"0x0016e0d0","reference_size":20,"candidate_rva":"0x00001020","candidate_size":20},
+{"symbol":"Object12E060::GetConditionalField","reference_rva":"0x0012e060","reference_size":19,"candidate_rva":"0x00001040","candidate_size":19},
+{"symbol":"ZeroedObject12::ZeroedObject12","reference_rva":"0x00173fd0","reference_size":13,"candidate_rva":"0x00001060","candidate_size":13},
+{"symbol":"NegatedObject8::NegatedObject8","reference_rva":"0x001756b0","reference_size":16,"candidate_rva":"0x00001070","candidate_size":16}
+]

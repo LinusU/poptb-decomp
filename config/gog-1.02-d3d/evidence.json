@@ -119,5 +119,6 @@
   "PC-OBJECT-FLAG596-OPERATIONS": "Pinned PE bytes for thirteen object flag +0x596 operations around RVAs 0x000f20e0 through 0x000f2e30. See research/object-flag596-operations.md.",
   "PC-CURSOR-READERS": "Pinned PE bytes for five cursor readers around RVAs 0x0015fce0 through 0x00161790. See research/cursor-readers.md.",
   "PC-PAIR-RECORD-OPERATIONS": "Pinned PE bytes for two pair record operations at RVAs 0x0012c1e0 and 0x0012c200. See research/pair-record-operations.md.",
-  "PC-TYPE-FIVE-ACCESSORS": "Pinned PE bytes for four type-five accessors around RVAs 0x000de700 through 0x000de7f0. See research/type-five-accessors.md."
+  "PC-TYPE-FIVE-ACCESSORS": "Pinned PE bytes for four type-five accessors around RVAs 0x000de700 through 0x000de7f0. See research/type-five-accessors.md.",
+  "PC-HIGH-OBJECT-OPERATIONS": "Pinned PE bytes for five high object operations around RVAs 0x0012e060 through 0x001756b0. See research/high-object-operations.md."
 }
