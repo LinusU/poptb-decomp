@@ -5857,8 +5857,8 @@
  {
   "id": "FUNC-0015B3E0",
   "title": "Reconstruct the append word string operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015b3e0",
   "depends_on": [
    "PILOT-001"
@@ -5869,14 +5869,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 49-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as AppendWordString with byte-exact raw comparison in research/word-string-copy-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0015B420",
   "title": "Reconstruct the copy word string operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015b420",
   "depends_on": [
    "PILOT-001"
@@ -5887,7 +5887,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 34-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as CopyWordString with byte-exact raw comparison in research/word-string-copy-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

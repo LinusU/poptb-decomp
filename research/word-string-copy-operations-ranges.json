@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "AppendWordString",
+  "reference_rva": "0x15b3e0",
+  "reference_size": 49,
+  "candidate_rva": "0x1000",
+  "candidate_size": 49
+ },
+ {
+  "symbol": "CopyWordString",
+  "reference_rva": "0x15b420",
+  "reference_size": 34,
+  "candidate_rva": "0x1040",
+  "candidate_size": 34
+ }
+]

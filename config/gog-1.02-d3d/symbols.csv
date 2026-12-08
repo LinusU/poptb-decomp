@@ -304,6 +304,8 @@ rva,kind,label,identity,evidence
 0x0016a760,function,AddEndOverflow,descriptive,PC-MATH-OBJECT-OPERATIONS
 0x0014e110,function,RangeRecordObject::InitializeRecord,descriptive,PC-MATH-OBJECT-OPERATIONS
 0x0015c560,function,FindWordInString,descriptive,PC-WORD-STRING-OPERATIONS
+0x0015b3e0,function,AppendWordString,descriptive,PC-WORD-STRING-COPY-OPERATIONS
+0x0015b420,function,CopyWordString,descriptive,PC-WORD-STRING-COPY-OPERATIONS
 0x0014e030,function,RangeRecordObject::FindByteBackward,descriptive,PC-RANGE-BACKWARD-SEARCH
 0x0014e140,function,RangeRecordObject::InitializeRemainderRecord,descriptive,PC-RANGE-REMAINDER-RECORD
 0x00164af0,function,BoundedWordLength,descriptive,PC-BOUNDED-LENGTH-OPERATIONS
