@@ -4094,8 +4094,8 @@
  {
   "id": "FUNC-000F20D0",
   "title": "Reconstruct the small state accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f20d0",
   "depends_on": [
    "PILOT-001"
@@ -4106,14 +4106,14 @@
    "entry, ABI, field access and raw comparison evidence"
   ],
   "acceptance": "Record the 16-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/state_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/state-accessors-byteexact-report.json and research/state-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F2260",
   "title": "Reconstruct the small state accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f2260",
   "depends_on": [
    "PILOT-001"
@@ -4124,14 +4124,14 @@
    "entry, ABI, field access and raw comparison evidence"
   ],
   "acceptance": "Record the 16-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/state_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/state-accessors-byteexact-report.json and research/state-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F5D10",
   "title": "Reconstruct the small state accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f5d10",
   "depends_on": [
    "PILOT-001"
@@ -4142,14 +4142,14 @@
    "entry, ABI, field access and raw comparison evidence"
   ],
   "acceptance": "Record the 13-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/state_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/state-accessors-byteexact-report.json and research/state-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000E4E70",
   "title": "Reconstruct the small state accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000e4e70",
   "depends_on": [
    "PILOT-001"
@@ -4160,14 +4160,14 @@
    "entry, ABI, field access and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/state_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/state-accessors-byteexact-report.json and research/state-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000A3920",
   "title": "Reconstruct the small state accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000a3920",
   "depends_on": [
    "PILOT-001"
@@ -4178,14 +4178,14 @@
    "entry, ABI, field access and raw comparison evidence"
   ],
   "acceptance": "Record the 25-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/state_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/state-accessors-byteexact-report.json and research/state-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000A3940",
   "title": "Reconstruct the small state accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000a3940",
   "depends_on": [
    "PILOT-001"
@@ -4196,14 +4196,14 @@
    "entry, ABI, field access and raw comparison evidence"
   ],
   "acceptance": "Record the 21-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/state_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/state-accessors-byteexact-report.json and research/state-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00099AB0",
   "title": "Reconstruct the small state accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00099ab0",
   "depends_on": [
    "PILOT-001"
@@ -4214,7 +4214,7 @@
    "entry, ABI, field access and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/state_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/state-accessors-byteexact-report.json and research/state-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

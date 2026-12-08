@@ -191,6 +191,13 @@ rva,kind,label,identity,evidence
 0x000f24c0,function,SetObjectByteA2,descriptive,PC-OBJECT-ACCESSORS
 0x000f2490,function,GetObjectByteA2,descriptive,PC-OBJECT-ACCESSORS
 0x000f2430,function,GetObjectByteAf,descriptive,PC-OBJECT-ACCESSORS
+0x00099ab0,function,GetObjectByte7fBit2,descriptive,PC-STATE-ACCESSORS
+0x000a3940,function,ResetObjectWords,descriptive,PC-STATE-ACCESSORS
+0x000a3920,function,ResetObjectWordsAndSetFlag,descriptive,PC-STATE-ACCESSORS
+0x000e4e70,function,Object60::SetObjectField60,descriptive,PC-STATE-ACCESSORS
+0x000f5d10,function,SetSecondObjectWord42,descriptive,PC-STATE-ACCESSORS
+0x000f2260,function,GetObjectFlag20000,descriptive,PC-STATE-ACCESSORS
+0x000f20d0,function,GetObjectFlag40000,descriptive,PC-STATE-ACCESSORS
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE

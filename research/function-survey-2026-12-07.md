@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-One hundred ninety-nine functions totaling **3,670 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Two hundred six functions totaling **3,786 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -192,6 +192,13 @@ One hundred ninety-nine functions totaling **3,670 reference bytes** are reconst
 | `0x000f52d0` | `SetObjectFlag10AndByte5b7` | 22 | [source](../src/reconstructed/object_accessors.c) | [report](object-accessors-byteexact-report.json) |
 | `0x000f52f0` | `SetObjectByte5b8` | 15 | [source](../src/reconstructed/object_accessors.c) | [report](object-accessors-byteexact-report.json) |
 | `0x000f6720` | `GetObjectField14Bit1` | 11 | [source](../src/reconstructed/object_accessors.c) | [report](object-accessors-byteexact-report.json) |
+| `0x000f20d0` | `GetObjectFlag40000` | 16 | [source](../src/reconstructed/state_accessors.c) | [report](state-accessors-byteexact-report.json) |
+| `0x000f2260` | `GetObjectFlag20000` | 16 | [source](../src/reconstructed/state_accessors.c) | [report](state-accessors-byteexact-report.json) |
+| `0x000f5d10` | `SetSecondObjectWord42` | 13 | [source](../src/reconstructed/state_accessors.c) | [report](state-accessors-byteexact-report.json) |
+| `0x000e4e70` | `Object60::SetObjectField60` | 10 | [source](../src/reconstructed/state_accessors.c) | [report](state-accessors-byteexact-report.json) |
+| `0x000a3920` | `ResetObjectWordsAndSetFlag` | 25 | [source](../src/reconstructed/state_accessors.c) | [report](state-accessors-byteexact-report.json) |
+| `0x000a3940` | `ResetObjectWords` | 21 | [source](../src/reconstructed/state_accessors.c) | [report](state-accessors-byteexact-report.json) |
+| `0x00099ab0` | `GetObjectByte7fBit2` | 15 | [source](../src/reconstructed/state_accessors.c) | [report](state-accessors-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
 | `0x000da0d0` | `SetObjectByteB0` | 26 | [source](../src/reconstructed/object_byte_b0.c) | [report](object-byte-b0-byteexact-report.json) |
@@ -213,7 +220,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 3,670-byte total.
+These candidates are **not** implementation matches and are not counted in the 3,786-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 

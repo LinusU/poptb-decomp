@@ -1,0 +1,94 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "7da266f4db5b75b32a3ce7b3a77508b7b782345056cfbe6f19fe59b680ca4401",
+  "matched_bytes": 116,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "GetObjectFlag40000",
+      "status": "exact",
+      "reference_rva": "0xf20d0",
+      "reference_bytes": 16,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 16,
+      "matched_bytes": 16,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GetObjectFlag20000",
+      "status": "exact",
+      "reference_rva": "0xf2260",
+      "reference_bytes": 16,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 16,
+      "matched_bytes": 16,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetSecondObjectWord42",
+      "status": "exact",
+      "reference_rva": "0xf5d10",
+      "reference_bytes": 13,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetObjectField60",
+      "status": "exact",
+      "reference_rva": "0xe4e70",
+      "reference_bytes": 10,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 10,
+      "matched_bytes": 10,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ResetObjectWordsAndSetFlag",
+      "status": "exact",
+      "reference_rva": "0xa3920",
+      "reference_bytes": 25,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 25,
+      "matched_bytes": 25,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ResetObjectWords",
+      "status": "exact",
+      "reference_rva": "0xa3940",
+      "reference_bytes": 21,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 21,
+      "matched_bytes": 21,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GetObjectByte7fBit2",
+      "status": "exact",
+      "reference_rva": "0x99ab0",
+      "reference_bytes": 15,
+      "candidate_rva": "0x1080",
+      "candidate_bytes": 15,
+      "matched_bytes": 15,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
