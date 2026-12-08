@@ -1173,5 +1173,23 @@
   "acceptance": "Record the 30-byte reference range, register-first callee-pop ABI, +0x14/+0x18 links, insertion ordering and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The doubly linked list node insert is reconstructed in src/reconstructed/list_node_insert.c. The linked MSVC 4.2 /TP candidate matches all 30 reference bytes at [0x001784f0,0x0017850e) with zero unmatched bytes; see research/list-node-insert-byteexact-report.json and research/list-node-insert.md. The ecx object plus one-stack-argument callee-pop ABI, +0x14/+0x18 insertion ordering, compile-as-C++ requirement and one direct caller are recorded. Historical names and complete layouts remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00178510",
+  "title": "Reconstruct the list link replacement",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00178510",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00178510 through 0x0017852e",
+   "src/reconstructed/list_link_replace.c",
+   "entry, ABI, virtual calls, link replacement and raw comparison evidence"
+  ],
+  "acceptance": "Record the 30-byte reference range, thiscall form, guarded virtual release call, assignment, virtual attach call and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
