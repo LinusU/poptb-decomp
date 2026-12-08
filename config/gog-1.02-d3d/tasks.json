@@ -5803,26 +5803,26 @@
  {
   "id": "FUNC-00164AF0",
   "title": "Reconstruct the bounded word length",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00164af0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x00164af0 through 0x00164b23",
-   "src/reconstructed/bounded_word_length.c",
+   "src/reconstructed/bounded_length_operations.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 52-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as BoundedWordLength with byte-exact raw comparison in research/bounded-length-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00164D60",
   "title": "Reconstruct the bounded byte length",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00164d60",
   "depends_on": [
    "PILOT-001"
@@ -5833,14 +5833,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 45-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as BoundedByteLength with byte-exact raw comparison in research/bounded-length-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016B750",
   "title": "Reconstruct the inclusive bounded word length",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016b750",
   "depends_on": [
    "PILOT-001"
@@ -5851,7 +5851,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 50-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as BoundedWordLengthInclusive with byte-exact raw comparison in research/bounded-length-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

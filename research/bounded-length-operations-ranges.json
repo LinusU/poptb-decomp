@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "BoundedWordLength",
+  "reference_rva": "0x164af0",
+  "reference_size": 52,
+  "candidate_rva": "0x1070",
+  "candidate_size": 52
+ },
+ {
+  "symbol": "BoundedByteLength",
+  "reference_rva": "0x164d60",
+  "reference_size": 45,
+  "candidate_rva": "0x1040",
+  "candidate_size": 45
+ },
+ {
+  "symbol": "BoundedWordLengthInclusive",
+  "reference_rva": "0x16b750",
+  "reference_size": 50,
+  "candidate_rva": "0x1000",
+  "candidate_size": 50
+ }
+]
