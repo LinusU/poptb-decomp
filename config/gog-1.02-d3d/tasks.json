@@ -6487,8 +6487,8 @@
  {
   "id": "FUNC-000BADD0",
   "title": "Reconstruct the even-byte word expansion",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000badd0",
   "depends_on": [
    "PILOT-001"
@@ -6499,7 +6499,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 65-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as ExpandEvenBytesToWords with byte-exact raw comparison in research/even-byte-word-expansion-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

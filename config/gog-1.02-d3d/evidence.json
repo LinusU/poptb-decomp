@@ -143,5 +143,6 @@
   "PC-ITEM-SCAN-OPERATIONS": "Pinned PE bytes for item scan operations at RVAs 0x00062d40 and 0x000769c0. See research/item-scan-operations.md.",
   "PC-MEMORY-LEAF-OPERATIONS": "Pinned PE bytes for memory leaf operations at RVAs 0x000fcc90, 0x00147010, 0x001594b0, 0x00036ff0, 0x000e3430 and 0x001588a0. See research/memory-leaf-operations.md.",
   "PC-LARGE-OBJECT-CLEAR": "Pinned PE bytes for the large object clear at RVA 0x001726f0. See research/large-object-clear.md.",
-  "PC-COUNTED-MEMORY-OPERATIONS": "Pinned PE bytes for counted memory operations at RVAs 0x0014c630, 0x0014deb0, 0x001514a0 and 0x001514d0. See research/counted-memory-operations.md."
+  "PC-COUNTED-MEMORY-OPERATIONS": "Pinned PE bytes for counted memory operations at RVAs 0x0014c630, 0x0014deb0, 0x001514a0 and 0x001514d0. See research/counted-memory-operations.md.",
+  "PC-EVEN-BYTE-WORD-EXPANSION": "Pinned PE bytes for the even-byte word expansion at RVA 0x000badd0. See research/even-byte-word-expansion.md."
 }
