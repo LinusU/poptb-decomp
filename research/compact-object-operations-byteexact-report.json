@@ -1,0 +1,94 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "103e2f16e6bc3326df338eea6af9b18cb04ff3170cb3f9ff1a75ce5d56ae06a7",
+  "matched_bytes": 99,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "SetObjectByte7fBit1",
+      "status": "exact",
+      "reference_rva": "0xf3b10",
+      "reference_bytes": 9,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 9,
+      "matched_bytes": 9,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetObjectFlag76Bit1",
+      "status": "exact",
+      "reference_rva": "0x10c820",
+      "reference_bytes": 9,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 9,
+      "matched_bytes": 9,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetObjectFlag76Bit2",
+      "status": "exact",
+      "reference_rva": "0x10c830",
+      "reference_bytes": 9,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 9,
+      "matched_bytes": 9,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ResetObjectField5c",
+      "status": "exact",
+      "reference_rva": "0x109b00",
+      "reference_bytes": 8,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 8,
+      "matched_bytes": 8,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GetObjectWordA1d",
+      "status": "exact",
+      "reference_rva": "0xf21e0",
+      "reference_bytes": 14,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GetShiftedIndexedByte53f",
+      "status": "exact",
+      "reference_rva": "0xf20b0",
+      "reference_bytes": 21,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 21,
+      "matched_bytes": 21,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GetConditionalObjectWord",
+      "status": "exact",
+      "reference_rva": "0xf6020",
+      "reference_bytes": 29,
+      "candidate_rva": "0x1070",
+      "candidate_bytes": 29,
+      "matched_bytes": 29,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

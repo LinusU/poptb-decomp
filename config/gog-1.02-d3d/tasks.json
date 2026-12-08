@@ -4345,8 +4345,8 @@
  {
   "id": "FUNC-000F3B10",
   "title": "Reconstruct the compact object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f3b10",
   "depends_on": [
    "PILOT-001"
@@ -4357,14 +4357,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/compact_object_operations.c; byte-exact per research/compact-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0010C820",
   "title": "Reconstruct the compact object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0010c820",
   "depends_on": [
    "PILOT-001"
@@ -4375,14 +4375,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/compact_object_operations.c; byte-exact per research/compact-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0010C830",
   "title": "Reconstruct the compact object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0010c830",
   "depends_on": [
    "PILOT-001"
@@ -4393,14 +4393,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/compact_object_operations.c; byte-exact per research/compact-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00109B00",
   "title": "Reconstruct the compact object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00109b00",
   "depends_on": [
    "PILOT-001"
@@ -4411,14 +4411,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/compact_object_operations.c; byte-exact per research/compact-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F21E0",
   "title": "Reconstruct the compact object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f21e0",
   "depends_on": [
    "PILOT-001"
@@ -4429,14 +4429,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 14-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/compact_object_operations.c; byte-exact per research/compact-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F20B0",
   "title": "Reconstruct the compact object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f20b0",
   "depends_on": [
    "PILOT-001"
@@ -4447,14 +4447,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 21-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/compact_object_operations.c; byte-exact per research/compact-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F6020",
   "title": "Reconstruct the compact object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f6020",
   "depends_on": [
    "PILOT-001"
@@ -4465,7 +4465,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 29-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed in src/reconstructed/compact_object_operations.c; byte-exact per research/compact-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]
