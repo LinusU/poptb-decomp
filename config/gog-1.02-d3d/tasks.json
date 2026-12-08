@@ -2366,8 +2366,8 @@
  {
   "id": "FUNC-00171240",
   "title": "Reconstruct the object virtual stub at 0x00171240",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00171240",
   "depends_on": [
    "PILOT-001"
@@ -2378,14 +2378,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171240,0x171248); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00171250",
   "title": "Reconstruct the object virtual stub at 0x00171250",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00171250",
   "depends_on": [
    "PILOT-001"
@@ -2396,14 +2396,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 1 reference bytes at [0x00171250,0x171251); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00171260",
   "title": "Reconstruct the object virtual stub at 0x00171260",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00171260",
   "depends_on": [
    "PILOT-001"
@@ -2414,14 +2414,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171260,0x171268); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00171270",
   "title": "Reconstruct the object virtual stub at 0x00171270",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00171270",
   "depends_on": [
    "PILOT-001"
@@ -2432,14 +2432,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171270,0x171278); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00171280",
   "title": "Reconstruct the object virtual stub at 0x00171280",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00171280",
   "depends_on": [
    "PILOT-001"
@@ -2450,14 +2450,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171280,0x171288); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00171290",
   "title": "Reconstruct the object virtual stub at 0x00171290",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00171290",
   "depends_on": [
    "PILOT-001"
@@ -2468,14 +2468,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 3 reference bytes at [0x00171290,0x171293); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001712A0",
   "title": "Reconstruct the object virtual stub at 0x001712a0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001712a0",
   "depends_on": [
    "PILOT-001"
@@ -2486,14 +2486,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 6 reference bytes at [0x001712a0,0x1712a6); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001712B0",
   "title": "Reconstruct the object virtual stub at 0x001712b0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001712b0",
   "depends_on": [
    "PILOT-001"
@@ -2504,14 +2504,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x001712b0,0x1712b8); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001712C0",
   "title": "Reconstruct the object virtual stub at 0x001712c0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001712c0",
   "depends_on": [
    "PILOT-001"
@@ -2522,14 +2522,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x001712c0,0x1712c8); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001712D0",
   "title": "Reconstruct the object virtual stub at 0x001712d0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001712d0",
   "depends_on": [
    "PILOT-001"
@@ -2540,14 +2540,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x001712d0,0x1712d8); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001712E0",
   "title": "Reconstruct the object virtual stub at 0x001712e0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001712e0",
   "depends_on": [
    "PILOT-001"
@@ -2558,14 +2558,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x001712e0,0x1712e8); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001712F0",
   "title": "Reconstruct the object virtual stub at 0x001712f0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001712f0",
   "depends_on": [
    "PILOT-001"
@@ -2576,14 +2576,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x001712f0,0x1712f8); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00171300",
   "title": "Reconstruct the object virtual stub at 0x00171300",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00171300",
   "depends_on": [
    "PILOT-001"
@@ -2594,14 +2594,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171300,0x171308); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00171310",
   "title": "Reconstruct the object virtual stub at 0x00171310",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00171310",
   "depends_on": [
    "PILOT-001"
@@ -2612,14 +2612,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171310,0x171318); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00171320",
   "title": "Reconstruct the object virtual stub at 0x00171320",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00171320",
   "depends_on": [
    "PILOT-001"
@@ -2630,14 +2630,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171320,0x171328); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00171330",
   "title": "Reconstruct the object virtual stub at 0x00171330",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00171330",
   "depends_on": [
    "PILOT-001"
@@ -2648,14 +2648,14 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171330,0x171338); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00171340",
   "title": "Reconstruct the object virtual stub at 0x00171340",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00171340",
   "depends_on": [
    "PILOT-001"
@@ -2666,7 +2666,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171340,0x171348); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

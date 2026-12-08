@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-One hundred three functions totaling **2,492 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+One hundred twenty functions totaling **2,614 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -99,6 +99,23 @@ One hundred three functions totaling **2,492 reference bytes** are reconstructed
 | `0x00158b20` | `WriteGuardedMode70` | 44 | [source](../src/reconstructed/guarded_mode_writes.c) | [report](guarded-mode-writes-byteexact-report.json) |
 | `0x0016e0f0` | `RectangleObject::CopyRectangle` | 41 | [source](../src/reconstructed/object_rectangle_copy.c) | [report](object-rectangle-copy-byteexact-report.json) |
 | `0x0016e120` | `InitializableObject::InitializeState` | 23 | [source](../src/reconstructed/object_state_initialize.c) | [report](object-state-initialize-byteexact-report.json) |
+| `0x00171240` | `VirtualStubObject::Method240` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x00171250` | `VirtualStubObject::Method250` | 1 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x00171260` | `VirtualStubObject::Method260` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x00171270` | `VirtualStubObject::Method270` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x00171280` | `VirtualStubObject::Method280` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x00171290` | `VirtualStubObject::Method290` | 3 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x001712a0` | `VirtualStubObject::Method2a0` | 6 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x001712b0` | `VirtualStubObject::Method2b0` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x001712c0` | `VirtualStubObject::Method2c0` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x001712d0` | `VirtualStubObject::Method2d0` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x001712e0` | `VirtualStubObject::Method2e0` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x001712f0` | `VirtualStubObject::Method2f0` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x00171300` | `VirtualStubObject::Method300` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x00171310` | `VirtualStubObject::Method310` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x00171320` | `VirtualStubObject::Method320` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x00171330` | `VirtualStubObject::Method330` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
+| `0x00171340` | `VirtualStubObject::Method340` | 8 | [source](../src/reconstructed/object_virtual_stubs.c) | [report](object-virtual-stubs-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
 | `0x000da0d0` | `SetObjectByteB0` | 26 | [source](../src/reconstructed/object_byte_b0.c) | [report](object-byte-b0-byteexact-report.json) |
@@ -120,7 +137,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 2,492-byte total.
+These candidates are **not** implementation matches and are not counted in the 2,614-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 
