@@ -723,5 +723,21 @@
   "acceptance": "Record the 63-byte reference range, cdecl object/source arguments, ten 0x52-byte items at +0x74, item flags at +0x00, byte at +0x11, dword id at item-0x0c, source word at +0x24, loop and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The indexed ten-item scan is reconstructed in src/reconstructed/indexed_item_scan.c. The linked MSVC 4.2 candidate matches all 63 reference bytes at [0x000f7920,0x000f795f) with zero unmatched bytes; see research/indexed-item-scan-byteexact-report.json and research/indexed-item-scan.md. The packed 0x52-byte items, item-0x0c id dword, +0x24 source word, indexed loop and register roles are recorded, with one direct caller found. Historical names and the complete object layout remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00008D00",
+  "title": "Reconstruct the conditional +0xaf byte setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00008d00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00008d00 through 0x00008d13",
+   "src/reconstructed/object_byte_af.c",
+   "entry, ABI, conditional store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 20-byte reference range, cdecl object/byte arguments, +0xaf unsigned-byte store, 0xff sentinel branch and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes."
  }
 ]
