@@ -2290,5 +2290,41 @@
   "acceptance": "Record the 10-byte reference range, thiscall object form, argument store at object +0x38, ret-4 ABI and compare_image_ranges exact result.",
   "result": "The object field +0x38 setter is reconstructed in src/reconstructed/object_field_pair_setters.c. The MSVC 4.2 candidate matches all 10 reference bytes at [0x001775f0,0x001775fa); see research/object-field-pair-setters-byteexact-report.json and research/object-field-pair-setters.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00158990",
+  "title": "Reconstruct the guarded object mode write at +0x64",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00158990",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00158990 through 0x1589bb",
+   "src/reconstructed/guarded_mode_writes.c",
+   "entry, ABI, object guards, multi-field write and raw comparison evidence"
+  ],
+  "acceptance": "Record the 44-byte reference range, cdecl arguments, two object null guards, dword pair store, flag-or, byte store and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00158B20",
+  "title": "Reconstruct the guarded object mode write at +0x70",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00158b20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00158b20 through 0x158b4b",
+   "src/reconstructed/guarded_mode_writes.c",
+   "entry, ABI, object guards, multi-field write and raw comparison evidence"
+  ],
+  "acceptance": "Record the 44-byte reference range, cdecl arguments, two object null guards, dword pair store, flag-or, byte store and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
