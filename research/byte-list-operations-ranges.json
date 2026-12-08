@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "ByteTypeIsAvailable",
+  "reference_rva": "0x000f4f40",
+  "reference_size": 27,
+  "candidate_rva": "0x00001000",
+  "candidate_size": 27
+ },
+ {
+  "symbol": "ClearMatchingByte",
+  "reference_rva": "0x000f4ff0",
+  "reference_size": 34,
+  "candidate_rva": "0x00001020",
+  "candidate_size": 34
+ },
+ {
+  "symbol": "FindSpecialByte",
+  "reference_rva": "0x000f5020",
+  "reference_size": 36,
+  "candidate_rva": "0x00001070",
+  "candidate_size": 36
+ }
+]

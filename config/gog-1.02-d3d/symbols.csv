@@ -280,6 +280,9 @@ rva,kind,label,identity,evidence
 0x000f24a0,function,ByteFieldEqualsA2,descriptive,PC-BYTE-FIELD-EQUALS-A2
 0x000f2520,function,ResetObjectListBytes,descriptive,PC-OBJECT-LIST-BYTE-RESET
 0x000f2840,function,ScanObjectItems,descriptive,PC-OBJECT-ITEM-SCAN
+0x000f4f40,function,ByteTypeIsAvailable,descriptive,PC-BYTE-LIST-OPERATIONS
+0x000f4ff0,function,ClearMatchingByte,descriptive,PC-BYTE-LIST-OPERATIONS
+0x000f5020,function,FindSpecialByte,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f5050,function,ByteInRange,descriptive,PC-BYTE-RANGE
 0x000f7920,function,FindIndexedItem,descriptive,PC-INDEXED-ITEM-SCAN
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE

@@ -10,3 +10,14 @@ int ByteInRange(long object)
         return value;
     return 0;
 }
+
+unsigned long FindSpecialByte(unsigned char *bytes)
+{
+    long index;
+    for (index = 0; index < 3; index++) {
+        unsigned long value = *(index + bytes);
+        if (value == 6 || value == 0x13)
+            return *(index + bytes);
+    }
+    return 0;
+}

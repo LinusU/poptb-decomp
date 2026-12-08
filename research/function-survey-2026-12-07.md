@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Two hundred sixty-five functions totaling **4,853 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Two hundred sixty-eight functions totaling **4,950 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -272,6 +272,9 @@ Two hundred sixty-five functions totaling **4,853 reference bytes** are reconstr
 | `0x000f24a0` | `ByteFieldEqualsA2` | 24 | [source](../src/reconstructed/byte_field_equals_a2.c) | [report](byte-field-equals-a2-byteexact-report.json) |
 | `0x000f2520` | `ResetObjectListBytes` | 56 | [source](../src/reconstructed/object_list_byte_reset.c) | [report](object-list-byte-reset-byteexact-report.json) |
 | `0x000f2840` | `ScanObjectItems` | 74 | [source](../src/reconstructed/object_item_scan.c) | [report](object-item-scan-byteexact-report.json) |
+| `0x000f4f40` | `ByteTypeIsAvailable` | 27 | [source](../src/reconstructed/byte_list_operations.c) | [report](byte-list-operations-byteexact-report.json) |
+| `0x000f4ff0` | `ClearMatchingByte` | 34 | [source](../src/reconstructed/byte_list_operations.c) | [report](byte-list-operations-byteexact-report.json) |
+| `0x000f5020` | `FindSpecialByte` | 36 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-list-operations-byteexact-report.json) |
 | `0x000f5050` | `ByteInRange` | 21 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-range-byteexact-report.json) |
 | `0x000f7920` | `FindIndexedItem` | 63 | [source](../src/reconstructed/indexed_item_scan.c) | [report](indexed-item-scan-byteexact-report.json) |
 
