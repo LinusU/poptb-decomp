@@ -5335,8 +5335,8 @@
  {
   "id": "FUNC-000E9E50",
   "title": "Reconstruct the guarded object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000e9e50",
   "depends_on": [
    "PILOT-001"
@@ -5347,14 +5347,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 33-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as CopyFirstDwordAndSetFlags with byte-exact raw comparison in research/guarded-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0014BD40",
   "title": "Reconstruct the guarded object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014bd40",
   "depends_on": [
    "PILOT-001"
@@ -5365,14 +5365,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 26-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as MaskedObjectField8 with byte-exact raw comparison in research/guarded-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00158BB0",
   "title": "Reconstruct the guarded object operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00158bb0",
   "depends_on": [
    "PILOT-001"
@@ -5383,7 +5383,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 30-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as GuardedByte2cWrite with byte-exact raw comparison in research/guarded-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

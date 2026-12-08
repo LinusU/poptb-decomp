@@ -84,6 +84,7 @@ rva,kind,label,identity,evidence
 0x000e9b40,function,ResetObjectMode,descriptive,PC-OBJECT-MODE-RESET
 0x000e9b70,function,CircularWordDistance,descriptive,PC-CIRCULAR-WORD-DISTANCE
 0x000e9ba0,function,CircularWordDirection,descriptive,PC-CIRCULAR-WORD-DIRECTION
+0x000e9e50,function,CopyFirstDwordAndSetFlags,descriptive,PC-GUARDED-OBJECT-OPERATIONS
 0x00060880,function,ObjectWithCounter08::IncrementCounter08,descriptive,PC-OBJECT-COUNTER-INCREMENT
 0x0002d380,function,ObjectWithField4c::ResetField4c,descriptive,PC-OBJECT-FIELD4C-RESET
 0x00159cf0,function,ObjectWithField10::GetField10,descriptive,PC-OBJECT-FIELD10-GETTER
@@ -280,6 +281,8 @@ rva,kind,label,identity,evidence
 0x000f24a0,function,ByteFieldEqualsA2,descriptive,PC-BYTE-FIELD-EQUALS-A2
 0x000f2520,function,ResetObjectListBytes,descriptive,PC-OBJECT-LIST-BYTE-RESET
 0x000f2840,function,ScanObjectItems,descriptive,PC-OBJECT-ITEM-SCAN
+0x0014bd40,function,MaskedObjectField8,descriptive,PC-GUARDED-OBJECT-OPERATIONS
+0x00158bb0,function,GuardedByte2cWrite,descriptive,PC-GUARDED-OBJECT-OPERATIONS
 0x000f4f40,function,ByteTypeIsAvailable,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f4ff0,function,ClearMatchingByte,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f5020,function,FindSpecialByte,descriptive,PC-BYTE-LIST-OPERATIONS
