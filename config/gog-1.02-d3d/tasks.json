@@ -6577,8 +6577,8 @@
  {
   "id": "FUNC-000A32D0",
   "title": "Reconstruct the conditional byte triples",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000a32d0",
   "depends_on": [
    "PILOT-001"
@@ -6589,14 +6589,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 96-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as InitializeByteTriples with byte-exact raw comparison in research/conditional-copy-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0012D430",
   "title": "Reconstruct the guarded object pair copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012d430",
   "depends_on": [
    "PILOT-001"
@@ -6607,7 +6607,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 29-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as PairObject::CopyPair with byte-exact raw comparison in research/conditional-copy-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

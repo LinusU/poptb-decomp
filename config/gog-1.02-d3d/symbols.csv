@@ -351,6 +351,8 @@ rva,kind,label,identity,evidence
 0x000958d0,function,WriteObjectByteA8AndFlag,descriptive,PC-OBJECT-STRING-LEAF-OPERATIONS
 0x00100040,function,CopyStringBytes,descriptive,PC-OBJECT-STRING-LEAF-OPERATIONS
 0x0017b390,function,InitializeHighObjectFields,descriptive,PC-OBJECT-STRING-LEAF-OPERATIONS
+0x000a32d0,function,InitializeByteTriples,descriptive,PC-CONDITIONAL-COPY-OPERATIONS
+0x0012d430,function,PairObject::CopyPair,descriptive,PC-CONDITIONAL-COPY-OPERATIONS
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE
 0x0015da40,function,CrtStrchr,descriptive,PC-MAP-CRT
 0x0015dafc,function,CrtSetjmp3,descriptive,PC-MAP-CRT

@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "InitializeByteTriples",
+  "reference_rva": "0xa32d0",
+  "reference_size": 96,
+  "candidate_rva": "0x1000",
+  "candidate_size": 96
+ },
+ {
+  "symbol": "PairObject::CopyPair",
+  "reference_rva": "0x12d430",
+  "reference_size": 29,
+  "candidate_rva": "0x1060",
+  "candidate_size": 29
+ }
+]
