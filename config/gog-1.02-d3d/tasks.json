@@ -1137,5 +1137,23 @@
   "acceptance": "Record the 35-byte reference range, two cdecl arguments, absolute difference, 256-wrap adjustment and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The circular byte distance is reconstructed in src/reconstructed/circular_byte_distance.c. The linked MSVC 4.2 candidate matches all 35 reference bytes at [0x00061d40,0x00061d63) with zero unmatched bytes; see research/circular-byte-distance-byteexact-report.json and research/circular-byte-distance.md. The absolute difference, 256-wrap adjustment and two direct callers are recorded. Historical names and exact input domains remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F5F40",
+  "title": "Reconstruct the object list flag scan",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f5f40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f5f40 through 0x000f5f62",
+   "src/reconstructed/object_list_flag_scan.c",
+   "entry, ABI, list scan and raw comparison evidence"
+  ],
+  "acceptance": "Record the 34-byte reference range, cdecl object argument, list chain at +0x881/+0x08, flag test at +0x10, result semantics and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
