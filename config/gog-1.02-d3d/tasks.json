@@ -2091,5 +2091,23 @@
   "acceptance": "Record the 3-byte reference range, thiscall object form, constant zero result and compare_image_ranges exact result.",
   "result": "ObjectWithFlagMethods::ZeroResult is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 3 reference bytes at [0x0016f280,0x0016f282]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000E9B40",
+  "title": "Reconstruct the object mode reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000e9b40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000e9b40 through 0x000e9b6b",
+   "src/reconstructed/object_mode_reset.c",
+   "entry, ABI, flag updates, zero stores and raw comparison evidence"
+  ],
+  "acceptance": "Record the 44-byte reference range, cdecl object argument, flag updates at +0x0c, zero stores at +0x61/+0x66 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
