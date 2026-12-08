@@ -5997,5 +5997,59 @@
   "acceptance": "Record the 49-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as WriteRecordFields with byte-exact raw comparison in research/small-memory-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0016E630",
+  "title": "Reconstruct the six-field object zero initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016e630",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016e630 through 0x0016e645",
+   "src/reconstructed/six_field_object.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 22-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00166FA0",
+  "title": "Reconstruct the three-dword zero predicate",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00166fa0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00166fa0 through 0x00166fbc",
+   "src/reconstructed/zero_man_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 29-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0015BF70",
+  "title": "Reconstruct the two-digit decimal store",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015bf70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015bf70 through 0x0015bf9d",
+   "src/reconstructed/decimal_digit_store.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 46-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
