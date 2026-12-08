@@ -3482,8 +3482,8 @@
  {
   "id": "FUNC-0016CCC0",
   "title": "Reconstruct the adjacent object method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016ccc0",
   "depends_on": [
    "PILOT-001"
@@ -3494,14 +3494,14 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 3-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The adjacent object method is reconstructed in src/reconstructed/adjacent_object_methods.c. The MSVC 4.2 candidate is byte-exact; see research/adjacent-object-methods-byteexact-report.json and research/adjacent-object-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016CCD0",
   "title": "Reconstruct the adjacent object method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016ccd0",
   "depends_on": [
    "PILOT-001"
@@ -3512,14 +3512,14 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 30-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The adjacent object method is reconstructed in src/reconstructed/adjacent_object_methods.c. The MSVC 4.2 candidate is byte-exact; see research/adjacent-object-methods-byteexact-report.json and research/adjacent-object-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016CD50",
   "title": "Reconstruct the adjacent object method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016cd50",
   "depends_on": [
    "PILOT-001"
@@ -3530,14 +3530,14 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 18-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The adjacent object method is reconstructed in src/reconstructed/adjacent_object_methods.c. The MSVC 4.2 candidate is byte-exact; see research/adjacent-object-methods-byteexact-report.json and research/adjacent-object-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016CE30",
   "title": "Reconstruct the adjacent object method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016ce30",
   "depends_on": [
    "PILOT-001"
@@ -3548,14 +3548,14 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 12-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The adjacent object method is reconstructed in src/reconstructed/adjacent_object_methods.c. The MSVC 4.2 candidate is byte-exact; see research/adjacent-object-methods-byteexact-report.json and research/adjacent-object-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016CE40",
   "title": "Reconstruct the adjacent object method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016ce40",
   "depends_on": [
    "PILOT-001"
@@ -3566,14 +3566,14 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 14-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The adjacent object method is reconstructed in src/reconstructed/adjacent_object_methods.c. The MSVC 4.2 candidate is byte-exact; see research/adjacent-object-methods-byteexact-report.json and research/adjacent-object-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016CE50",
   "title": "Reconstruct the adjacent object method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016ce50",
   "depends_on": [
    "PILOT-001"
@@ -3584,7 +3584,7 @@
    "entry, ABI, object operation and raw comparison evidence"
   ],
   "acceptance": "Record the 12-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The adjacent object method is reconstructed in src/reconstructed/adjacent_object_methods.c. The MSVC 4.2 candidate is byte-exact; see research/adjacent-object-methods-byteexact-report.json and research/adjacent-object-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

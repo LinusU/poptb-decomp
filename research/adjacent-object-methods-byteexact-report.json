@@ -1,0 +1,82 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "65c7f290ecc25079fd9edd6656972df13b678f62a312531b837f641962f37fdc",
+  "matched_bytes": 89,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ReturnThis",
+      "status": "exact",
+      "reference_rva": "0x16ccc0",
+      "reference_bytes": 3,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 3,
+      "matched_bytes": 3,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InitializeQuad",
+      "status": "exact",
+      "reference_rva": "0x16ccd0",
+      "reference_bytes": 30,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetField84",
+      "status": "exact",
+      "reference_rva": "0x16cd50",
+      "reference_bytes": 18,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 18,
+      "matched_bytes": 18,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetField30",
+      "status": "exact",
+      "reference_rva": "0x16ce30",
+      "reference_bytes": 12,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 12,
+      "matched_bytes": 12,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetField00",
+      "status": "exact",
+      "reference_rva": "0x16ce40",
+      "reference_bytes": 14,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetField04",
+      "status": "exact",
+      "reference_rva": "0x16ce50",
+      "reference_bytes": 12,
+      "candidate_rva": "0x1070",
+      "candidate_bytes": 12,
+      "matched_bytes": 12,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
