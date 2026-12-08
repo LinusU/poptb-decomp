@@ -2163,5 +2163,23 @@
   "acceptance": "Record the 8-byte reference range, ecx object form, increment at +0x08 and compare_image_ranges exact result.",
   "result": "The object counter increment is reconstructed in src/reconstructed/object_counter_increment.c. The MSVC 4.2 /TP candidate matches all 8 reference bytes at [0x00060880,0x00060888); see research/object-counter-increment-byteexact-report.json and research/object-counter-increment.md. The method returns the incremented value in eax; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0002D380",
+  "title": "Reconstruct the object field 4c reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002d380",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0002d380 through 0x0002d387",
+   "src/reconstructed/object_field4c_reset.c",
+   "entry, ABI, zero store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, ecx object form, zero store at +0x4c and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
