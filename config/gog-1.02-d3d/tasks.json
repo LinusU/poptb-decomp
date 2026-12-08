@@ -6775,8 +6775,8 @@
  {
   "id": "FUNC-000A8E20",
   "title": "Reconstruct the object threshold update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000a8e20",
   "depends_on": [
    "PILOT-001"
@@ -6787,7 +6787,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 79-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as UpdateObjectThreshold with byte-exact raw comparison in research/object-threshold-update-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

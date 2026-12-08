@@ -1,17 +1,21 @@
-#pragma pack(push, 1)
-typedef struct ObjectWithThreshold {
-    unsigned char observed_prefix[0x68];
-    unsigned long flags_68;
-    unsigned char observed_middle[0xb3];
-    unsigned char byte_11f;
-    unsigned char byte_120;
-} ObjectWithThreshold;
-#pragma pack(pop)
-
-void UpdateObjectThreshold(ObjectWithThreshold *object)
+void UpdateObjectThreshold(unsigned char *object)
 {
-    if (object->byte_11f < 8) {
-        object->flags_68 |= 4;
-        object->byte_120 = 8;
+    unsigned long flags=*(unsigned long *)(object+0x10);
+    if(!(flags&0x100000)) {
+        short value=*(short *)(object+0x84);
+        short divisor=100;
+        long limit=value/divisor;
+        long counter;
+        unsigned char bytecounter;
+        object[0x32]=0x40;
+        if(limit<=0)limit=1;
+        bytecounter=object[0x31];
+        bytecounter++;
+        counter=bytecounter;
+        object[0x31]=bytecounter;
+        if(counter>=limit) {
+            flags|=0x100000;
+            *(unsigned long *)(object+0x10)=flags;
+        }
     }
 }
