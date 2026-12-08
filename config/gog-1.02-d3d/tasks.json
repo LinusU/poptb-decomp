@@ -1083,5 +1083,23 @@
   "acceptance": "Record the 33-byte reference range, two cdecl arguments, signed offset guard, byte-address arithmetic, five direct callers and raw comparison evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "",
   "status": ""
+ },
+ {
+  "id": "FUNC-00150120",
+  "title": "Reconstruct the width-limited bit reversal",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00150120",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00150120 through 0x00150141",
+   "src/reconstructed/bit_reversal.c",
+   "entry, ABI, bit loop and raw comparison evidence"
+  ],
+  "acceptance": "Record the 33-byte reference range, two cdecl arguments, width-limited bit reversal loop, final shift and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
