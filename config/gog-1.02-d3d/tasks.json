@@ -6051,5 +6051,59 @@
   "acceptance": "Record the 46-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as StoreDecimalTwoDigits with byte-exact raw comparison in research/small-utility-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0012BDA0",
+  "title": "Reconstruct the three-field object copy initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012bda0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012bda0 through 0x0012bdba",
+   "src/reconstructed/three_field_object.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 27-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00175760",
+  "title": "Reconstruct the duplicated-word packing method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00175760",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00175760 through 0x0017577b",
+   "src/reconstructed/word_packing_object.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 28-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001757D0",
+  "title": "Reconstruct the word-packing object field reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001757d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001757d0 through 0x001757e4",
+   "src/reconstructed/word_packing_object.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 21-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
