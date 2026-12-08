@@ -1587,5 +1587,23 @@
   "acceptance": "Record the 10-byte reference range, cdecl integer argument, 0x3f subtraction and compare_image_ranges exact result.",
   "result": "The inverted range index is reconstructed in src/reconstructed/inverted_range_index.c. The MSVC 4.2 candidate matches all 10 reference bytes at [0x00059e60,0x00059e6a); see research/inverted-range-index-byteexact-report.json and research/inverted-range-index.md. The 0x3f subtraction is recorded; exact input semantics and historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0001A4F0",
+  "title": "Reconstruct the object field accumulation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001a4f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0001a4f0 through 0x0001a4fe",
+   "src/reconstructed/object_field_accumulate.c",
+   "entry, ABI, field accumulation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, cdecl object and value arguments, add at +0x955 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
