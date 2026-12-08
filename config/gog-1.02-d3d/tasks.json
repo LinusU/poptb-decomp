@@ -2798,8 +2798,8 @@
  {
   "id": "FUNC-00156B50",
   "title": "Reconstruct the constant-result object stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00156b50",
   "depends_on": [
    "PILOT-001"
@@ -2810,14 +2810,14 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The constant-result object stub is reconstructed in src/reconstructed/constant_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/constant-result-stubs-byteexact-report.json and research/constant-result-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00156B70",
   "title": "Reconstruct the constant-result object stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00156b70",
   "depends_on": [
    "PILOT-001"
@@ -2828,14 +2828,14 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The constant-result object stub is reconstructed in src/reconstructed/constant_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/constant-result-stubs-byteexact-report.json and research/constant-result-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00156B80",
   "title": "Reconstruct the constant-result object stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00156b80",
   "depends_on": [
    "PILOT-001"
@@ -2846,14 +2846,14 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The constant-result object stub is reconstructed in src/reconstructed/constant_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/constant-result-stubs-byteexact-report.json and research/constant-result-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00156FC0",
   "title": "Reconstruct the constant-result object stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00156fc0",
   "depends_on": [
    "PILOT-001"
@@ -2864,7 +2864,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The constant-result object stub is reconstructed in src/reconstructed/constant_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/constant-result-stubs-byteexact-report.json and research/constant-result-stubs.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
