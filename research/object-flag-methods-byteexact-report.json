@@ -1,0 +1,94 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "f4121985118ecb1c19ff471069b2fc28340b8bc314d6d654cab5a03bddbc03be",
+  "matched_bytes": 53,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ObjectWithFlagMethods::GetField04",
+      "status": "exact",
+      "reference_rva": "0x16f220",
+      "reference_bytes": 4,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 4,
+      "matched_bytes": 4,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithFlagMethods::SetFlagBits",
+      "status": "exact",
+      "reference_rva": "0x16f230",
+      "reference_bytes": 10,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 10,
+      "matched_bytes": 10,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithFlagMethods::ClearFlagBits",
+      "status": "exact",
+      "reference_rva": "0x16f240",
+      "reference_bytes": 12,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 12,
+      "matched_bytes": 12,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithFlagMethods::NegativeResultTwoArguments",
+      "status": "exact",
+      "reference_rva": "0x16f250",
+      "reference_bytes": 8,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 8,
+      "matched_bytes": 8,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithFlagMethods::NegativeResultOneArgument",
+      "status": "exact",
+      "reference_rva": "0x16f260",
+      "reference_bytes": 8,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 8,
+      "matched_bytes": 8,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithFlagMethods::NegativeResultTwoArgumentsAgain",
+      "status": "exact",
+      "reference_rva": "0x16f270",
+      "reference_bytes": 8,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 8,
+      "matched_bytes": 8,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithFlagMethods::ZeroResult",
+      "status": "exact",
+      "reference_rva": "0x16f280",
+      "reference_bytes": 3,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 3,
+      "matched_bytes": 3,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

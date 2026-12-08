@@ -1969,8 +1969,8 @@
  {
   "id": "FUNC-0016F220",
   "title": "Reconstruct the object field 4 getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f220",
   "depends_on": [
    "PILOT-001"
@@ -1981,14 +1981,14 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, thiscall object form, field +0x04 load and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithFlagMethods::GetField04 is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 4 reference bytes at [0x0016f220,0x0016f223]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016F230",
   "title": "Reconstruct the object flag setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f230",
   "depends_on": [
    "PILOT-001"
@@ -1999,14 +1999,14 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, thiscall object form, inclusive-or at +0x08 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithFlagMethods::SetFlagBits is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 10 reference bytes at [0x0016f230,0x0016f239]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016F240",
   "title": "Reconstruct the object flag clear",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f240",
   "depends_on": [
    "PILOT-001"
@@ -2017,14 +2017,14 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 12-byte reference range, thiscall object form, masked clear at +0x08 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithFlagMethods::ClearFlagBits is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 12 reference bytes at [0x0016f240,0x0016f24b]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016F250",
   "title": "Reconstruct the two-argument negative-result method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f250",
   "depends_on": [
    "PILOT-001"
@@ -2035,14 +2035,14 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall object form, constant -1 result with ret 8 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithFlagMethods::NegativeResultTwoArguments is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 8 reference bytes at [0x0016f250,0x0016f257]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016F260",
   "title": "Reconstruct the one-argument negative-result method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f260",
   "depends_on": [
    "PILOT-001"
@@ -2053,14 +2053,14 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall object form, constant -1 result with ret 4 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithFlagMethods::NegativeResultOneArgument is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 8 reference bytes at [0x0016f260,0x0016f267]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016F270",
   "title": "Reconstruct the second two-argument negative-result method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f270",
   "depends_on": [
    "PILOT-001"
@@ -2071,14 +2071,14 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall object form, constant -1 result with ret 8 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithFlagMethods::NegativeResultTwoArgumentsAgain is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 8 reference bytes at [0x0016f270,0x0016f277]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016F280",
   "title": "Reconstruct the zero-result method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f280",
   "depends_on": [
    "PILOT-001"
@@ -2089,7 +2089,7 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 3-byte reference range, thiscall object form, constant zero result and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithFlagMethods::ZeroResult is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 3 reference bytes at [0x0016f280,0x0016f282]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

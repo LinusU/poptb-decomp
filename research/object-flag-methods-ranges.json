@@ -1,0 +1,9 @@
+[
+{"symbol":"ObjectWithFlagMethods::GetField04","reference_rva":"0x0016f220","reference_size":4,"candidate_rva":"0x00001000","candidate_size":4},
+{"symbol":"ObjectWithFlagMethods::SetFlagBits","reference_rva":"0x0016f230","reference_size":10,"candidate_rva":"0x00001010","candidate_size":10},
+{"symbol":"ObjectWithFlagMethods::ClearFlagBits","reference_rva":"0x0016f240","reference_size":12,"candidate_rva":"0x00001020","candidate_size":12},
+{"symbol":"ObjectWithFlagMethods::NegativeResultTwoArguments","reference_rva":"0x0016f250","reference_size":8,"candidate_rva":"0x00001030","candidate_size":8},
+{"symbol":"ObjectWithFlagMethods::NegativeResultOneArgument","reference_rva":"0x0016f260","reference_size":8,"candidate_rva":"0x00001040","candidate_size":8},
+{"symbol":"ObjectWithFlagMethods::NegativeResultTwoArgumentsAgain","reference_rva":"0x0016f270","reference_size":8,"candidate_rva":"0x00001050","candidate_size":8},
+{"symbol":"ObjectWithFlagMethods::ZeroResult","reference_rva":"0x0016f280","reference_size":3,"candidate_rva":"0x00001060","candidate_size":3}
+]

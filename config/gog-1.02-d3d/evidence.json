@@ -80,5 +80,6 @@
   "PC-OBJECT-WORD-VECTOR-WRITE": "Pinned PE bytes for the object word-vector writer at RVA 0x00025290. See research/object-word-vector-write.md.",
   "PC-OBJECT-LIMIT-SETTER": "Pinned PE bytes for the object limit setter at RVA 0x00177600. See research/object-limit-setter.md.",
   "PC-OBJECT-REGION-ACCESSORS": "Pinned PE bytes for the adjacent object accessor family at RVAs 0x00177610-0x00177679. See research/object-region-accessors.md.",
-  "PC-OBJECT-VALUE-ACCESSORS": "Pinned PE bytes for the adjacent object value accessor family at RVAs 0x0012d680-0x0012d6b3. See research/object-value-accessors.md."
+  "PC-OBJECT-VALUE-ACCESSORS": "Pinned PE bytes for the adjacent object value accessor family at RVAs 0x0012d680-0x0012d6b3. See research/object-value-accessors.md.",
+  "PC-OBJECT-FLAG-METHODS": "Pinned PE bytes for the adjacent object flag method family at RVAs 0x0016f220-0x0016f282. See research/object-flag-methods.md."
 }
