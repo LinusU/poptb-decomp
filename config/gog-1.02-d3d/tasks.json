@@ -4216,5 +4216,113 @@
   "acceptance": "Record the 15-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
   "result": "The function is reconstructed in src/reconstructed/state_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/state-accessors-byteexact-report.json and research/state-accessors.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-001513B0",
+  "title": "Reconstruct the pair or field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001513b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001513b0 through 0x001513c9",
+   "src/reconstructed/pair_operations.c",
+   "ABI, operation ordering and comparison evidence"
+  ],
+  "acceptance": "Record the 26-byte reference range and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0014E170",
+  "title": "Reconstruct the pair or field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e170",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e170 through 0x0014e181",
+   "src/reconstructed/pair_operations.c",
+   "ABI, operation ordering and comparison evidence"
+  ],
+  "acceptance": "Record the 18-byte reference range and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0012C230",
+  "title": "Reconstruct the pair or field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012c230",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012c230 through 0x0012c239",
+   "src/reconstructed/pair_operations.c",
+   "ABI, operation ordering and comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0012C240",
+  "title": "Reconstruct the pair or field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012c240",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012c240 through 0x0012c24a",
+   "src/reconstructed/pair_operations.c",
+   "ABI, operation ordering and comparison evidence"
+  ],
+  "acceptance": "Record the 11-byte reference range and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0012C2B0",
+  "title": "Reconstruct the pair or field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012c2b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012c2b0 through 0x0012c2bf",
+   "src/reconstructed/pair_operations.c",
+   "ABI, operation ordering and comparison evidence"
+  ],
+  "acceptance": "Record the 16-byte reference range and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0012DD20",
+  "title": "Reconstruct the pair or field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012dd20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012dd20 through 0x0012dd33",
+   "src/reconstructed/pair_operations.c",
+   "ABI, operation ordering and comparison evidence"
+  ],
+  "acceptance": "Record the 20-byte reference range and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
