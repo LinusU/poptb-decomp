@@ -41,6 +41,7 @@ rva,kind,label,identity,evidence
 0x00178680,function,DoublyLinkedListNode::VirtualConstantSlot8,descriptive,PC-LIST-VIRTUAL-CONSTANT8
 0x00176960,function,DoublyLinkedListNode::SetKey,descriptive,PC-OBJECT-KEY-SETTER
 0x00176950,function,DoublyLinkedListNode::VirtualEmptySlot9,descriptive,PC-LIST-VIRTUAL-EMPTY9
+0x0000bae0,function,SetObjectFlagBit,descriptive,PC-OBJECT-FLAG-BIT-SETTER
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE
