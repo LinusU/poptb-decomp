@@ -2218,5 +2218,23 @@
   "result": "The 49-byte bounded buffer position setter is characterized in research/buffer-position-set-blocked.md. A /TP /O1 probe reproduced the operation stream, register choices, clamp logic and epilogue, but remained blocked on entry scheduling: MSVC places lea esi,[ecx+4] before the argument load while the reference orders the argument load first. /O2 instead permutes argument/capacity registers. Nonmatching source was not committed.",
   "status": "blocked",
   "blocker": "Isolated MSVC probes do not simultaneously reproduce the reference entry scheduling and register allocation. Test translation-unit context or additional MSVC 4.2 optimization controls before claiming byte equality."
+ },
+ {
+  "id": "FUNC-0014BEE0",
+  "title": "Reconstruct the guarded byte inverter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014bee0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014bee0 through 0x0014bf0a",
+   "src/reconstructed/guarded_byte_invert.c",
+   "entry, ABI, guard, inversion loop and raw comparison evidence"
+  ],
+  "acceptance": "Record the 43-byte reference range, cdecl object and buffer arguments, byte guards at +0x08/+0x09, count at +0x04, inversion loop and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
