@@ -367,6 +367,7 @@ rva,kind,label,identity,evidence
 0x00166f90,function,ClearThreeFields,descriptive,PC-THREE-FIELD-CLEAR
 0x001565d0,function,CopyRecordWithString,descriptive,PC-RECORD-STRING-COPY
 0x00035c10,function,UpdateListFlagBits,descriptive,PC-LIST-FLAG-UPDATE
+0x00001000,function,CircularWordDelta,descriptive,PC-CIRCULAR-WORD-DELTA
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE
 0x0015da40,function,CrtStrchr,descriptive,PC-MAP-CRT
 0x0015dafc,function,CrtSetjmp3,descriptive,PC-MAP-CRT
