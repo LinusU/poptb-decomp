@@ -1123,8 +1123,8 @@
  {
   "id": "FUNC-00061D40",
   "title": "Reconstruct the circular byte distance",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00061d40",
   "depends_on": [
    "PILOT-001"
@@ -1135,7 +1135,7 @@
    "entry, ABI, distance computation and raw comparison evidence"
   ],
   "acceptance": "Record the 35-byte reference range, two cdecl arguments, absolute difference, 256-wrap adjustment and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
-  "result": "",
-  "status": ""
+  "result": "The circular byte distance is reconstructed in src/reconstructed/circular_byte_distance.c. The linked MSVC 4.2 candidate matches all 35 reference bytes at [0x00061d40,0x00061d63) with zero unmatched bytes; see research/circular-byte-distance-byteexact-report.json and research/circular-byte-distance.md. The absolute difference, 256-wrap adjustment and two direct callers are recorded. Historical names and exact input domains remain unclaimed.",
+  "status": "byteexact"
  }
 ]
