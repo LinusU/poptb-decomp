@@ -1623,5 +1623,23 @@
   "acceptance": "Record the 16-byte reference range, constructor-like ecx object form, zero stores at +0x00/+0x04/+0x08/+0x0c, object result and compare_image_ranges exact result.",
   "result": "The sixteen-byte object initializer is reconstructed in src/reconstructed/object16_initializer.c. The MSVC 4.2 /TP candidate matches all 16 reference bytes at [0x0007c6d0,0x0007c6e0); see research/object16-initializer-byteexact-report.json and research/object16-initializer.md. The constructor-like ecx form, four zero stores and object result are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00087360",
+  "title": "Reconstruct the five-field object initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00087360",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00087360 through 0x00087373",
+   "src/reconstructed/object_five_field_initializer.c",
+   "entry, ABI, field initialization and raw comparison evidence"
+  ],
+  "acceptance": "Record the 20-byte reference range, constructor-like ecx object form, zero stores at +0x20/+0x2c/+0x30/+0x34/+0x50, object result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
