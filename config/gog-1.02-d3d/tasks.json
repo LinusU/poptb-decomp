@@ -6811,8 +6811,8 @@
  {
   "id": "FUNC-0009A670",
   "title": "Reconstruct the signed-byte word expansion",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0009a670",
   "depends_on": [
    "PILOT-001"
@@ -6823,8 +6823,8 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 30-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as ExpandSignedBytesToWords with byte-exact raw comparison in research/signed-byte-word-expansion-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001565D0",

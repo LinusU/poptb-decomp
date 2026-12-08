@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Three hundred fifty-three functions totaling **7,979 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Three hundred fifty-four functions totaling **8,009 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -79,6 +79,7 @@ Three hundred fifty-three functions totaling **7,979 reference bytes** are recon
 | `0x00001000` | `CircularWordDelta` | 53 | [source](../src/reconstructed/circular_word_delta.c) | [report](circular-word-delta-byteexact-report.json) |
 | `0x00168ab0` | `NormalizeDigitString` | 67 | [source](../src/reconstructed/digit_string_normalization.c) | [report](digit-string-normalization-byteexact-report.json) |
 | `0x00168d40` | `NormalizeDigitStringDuplicate` | 67 | [source](../src/reconstructed/digit_string_normalization.c) | [report](digit-string-normalization-byteexact-report.json) |
+| `0x0009a670` | `ExpandSignedBytesToWords` | 30 | [source](../src/reconstructed/signed_byte_word_expansion.c) | [report](signed-byte-word-expansion-byteexact-report.json) |
 | `0x0012d680` | `ObjectWithValueFields::GetField0c` | 4 | [source](../src/reconstructed/object_value_accessors.c) | [report](object-value-accessors-byteexact-report.json) |
 | `0x0012d690` | `ObjectWithValueFields::SetField10` | 10 | [source](../src/reconstructed/object_value_accessors.c) | [report](object-value-accessors-byteexact-report.json) |
 | `0x0012d6a0` | `ObjectWithValueFields::GetField10` | 4 | [source](../src/reconstructed/object_value_accessors.c) | [report](object-value-accessors-byteexact-report.json) |
@@ -370,7 +371,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 7,979-byte total.
+These candidates are **not** implementation matches and are not counted in the 8,009-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 

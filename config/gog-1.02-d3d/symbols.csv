@@ -370,6 +370,7 @@ rva,kind,label,identity,evidence
 0x00001000,function,CircularWordDelta,descriptive,PC-CIRCULAR-WORD-DELTA
 0x00168ab0,function,NormalizeDigitString,descriptive,PC-DIGIT-STRING-NORMALIZATION
 0x00168d40,function,NormalizeDigitStringDuplicate,descriptive,PC-DIGIT-STRING-NORMALIZATION
+0x0009a670,function,ExpandSignedBytesToWords,descriptive,PC-SIGNED-BYTE-WORD-EXPANSION
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE
 0x0015da40,function,CrtStrchr,descriptive,PC-MAP-CRT
 0x0015dafc,function,CrtSetjmp3,descriptive,PC-MAP-CRT
