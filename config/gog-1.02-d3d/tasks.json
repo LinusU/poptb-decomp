@@ -4971,5 +4971,41 @@
   "acceptance": "Record the 21-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed in src/reconstructed/cursor_readers.c; byte-exact per research/cursor-readers-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0012C1E0",
+  "title": "Reconstruct the pair record operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012c1e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012c1e0 through 0x0012c1ff",
+   "src/reconstructed/pair_record_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 32-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0012C200",
+  "title": "Reconstruct the pair record operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012c200",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012c200 through 0x0012c220",
+   "src/reconstructed/pair_record_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 33-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
