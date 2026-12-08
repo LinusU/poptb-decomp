@@ -5763,5 +5763,23 @@
   "acceptance": "Record the 44-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as FindWordInString with byte-exact raw comparison in research/word-string-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0014E030",
+  "title": "Reconstruct the backward byte search",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e030",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e030 through 0x0014e06c",
+   "src/reconstructed/range_backward_search.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 61-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
