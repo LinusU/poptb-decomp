@@ -1,0 +1,9 @@
+[
+  {
+   "symbol": "CountLowZeroBits",
+   "reference_rva": "0x0017bb20",
+   "reference_size": 16,
+   "candidate_rva": "0x00001000",
+   "candidate_size": 16
+  }
+ ]
