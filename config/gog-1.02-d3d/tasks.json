@@ -835,8 +835,8 @@
  {
   "id": "FUNC-00062750",
   "title": "Reconstruct the active object-item count",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00062750",
   "depends_on": [
    "PILOT-001"
@@ -847,7 +847,7 @@
    "entry, ABI, packed item layout, count loop and raw comparison evidence"
   ],
   "acceptance": "Record the 27-byte reference range, cdecl object argument, ten 0x52-byte items at +0x74, item flags at +0x00, active-count result and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
-  "result": "",
-  "status": ""
+  "result": "The active object-item count is reconstructed in src/reconstructed/active_object_item_count.c. The linked MSVC 4.2 candidate matches all 27 reference bytes at [0x00062750,0x0006276b) with zero unmatched bytes; see research/active-object-item-count-byteexact-report.json and research/active-object-item-count.md. The ten packed 0x52-byte slots, bit-zero active count and 12 direct callers are recorded. Historical names and complete layouts remain unclaimed.",
+  "status": "byteexact"
  }
 ]

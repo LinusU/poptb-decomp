@@ -26,6 +26,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/inactive_object_item.c` reconstructs the 29-byte inactive object-item scan at PC RVA `0x00062730`. The linked MSVC 4.2 probe is raw byte-exact over `[0x00062730,0x0006274d)`; evidence is in `research/inactive-object-item.md`. The ten packed `0x52`-byte slots, first-clear-index result, and negative-one failure are recorded without claiming complete layouts or a historical split.
 
+`reconstructed/active_object_item_count.c` reconstructs the 27-byte active object-item count at PC RVA `0x00062750`. The linked MSVC 4.2 probe is raw byte-exact over `[0x00062750,0x0006276b)`; evidence is in `research/active-object-item-count.md`. The ten packed `0x52`-byte slots and bit-zero count are recorded without claiming complete layouts or a historical split.
+
 `reconstructed/range_checksum.c` reconstructs the 48-byte checksum loop at PC RVA `0x0009afb0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0009afb0,0x0009afe0)`; evidence is in `research/range-checksum.md`. The original dword over-read and overlap-correction tail are preserved rather than replaced with a bounds-safe variant; the historical split remains unclaimed.
 
 `reconstructed/object_byte_b0.c` reconstructs the 26-byte guarded byte setter at PC RVA `0x000da0d0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000da0d0,0x000da0ea)`; evidence is in `research/object-byte-b0.md`. The `+0x2f` object guard, `0xff` value sentinel, and `+0xb0` store are recorded without claiming the complete object layout or historical split.
