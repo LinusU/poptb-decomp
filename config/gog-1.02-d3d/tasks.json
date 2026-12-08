@@ -6735,5 +6735,23 @@
   "acceptance": "Record the 62-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as ConcatenateStringStdcall with byte-exact raw comparison in research/string-intrinsic-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0014E890",
+  "title": "Reconstruct the strided word-array initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e890",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e890 through 0x0014e8f9",
+   "src/reconstructed/strided_word_initializer.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 106-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
