@@ -360,6 +360,7 @@ rva,kind,label,identity,evidence
 0x00146d00,function,RectangleObject::SortCorners,descriptive,PC-RECTANGLE-SORT-OPERATIONS
 0x0014ded0,function,CopyStringStdcall,descriptive,PC-STRING-INTRINSIC-OPERATIONS
 0x0014df20,function,ConcatenateStringStdcall,descriptive,PC-STRING-INTRINSIC-OPERATIONS
+0x0014e890,function,InitializeStridedWordArrays,descriptive,PC-STRIDED-WORD-INITIALIZER
 0x0015d6c0,function,Win32Entry,descriptive,PC-PE
 0x0015da40,function,CrtStrchr,descriptive,PC-MAP-CRT
 0x0015dafc,function,CrtSetjmp3,descriptive,PC-MAP-CRT
