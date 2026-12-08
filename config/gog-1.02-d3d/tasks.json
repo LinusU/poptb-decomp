@@ -2167,8 +2167,8 @@
  {
   "id": "FUNC-0002D380",
   "title": "Reconstruct the object field 4c reset",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0002d380",
   "depends_on": [
    "PILOT-001"
@@ -2179,7 +2179,7 @@
    "entry, ABI, zero store and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, ecx object form, zero store at +0x4c and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object field 4c reset is reconstructed in src/reconstructed/object_field4c_reset.c. The MSVC 4.2 /TP candidate matches all 8 reference bytes at [0x0002d380,0x0002d388); see research/object-field4c-reset-byteexact-report.json and research/object-field4c-reset.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

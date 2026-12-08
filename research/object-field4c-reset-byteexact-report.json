@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "4eafefe173e9dbe85bfc20aabfc28a8889ad801dc241a50854588623484d74f5",
+  "matched_bytes": 8,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ObjectWithField4c::ResetField4c",
+      "status": "exact",
+      "reference_rva": "0x2d380",
+      "reference_bytes": 8,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 8,
+      "matched_bytes": 8,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

@@ -85,5 +85,6 @@
   "PC-OBJECT-MODE-RESET": "Pinned PE bytes for the object mode reset at RVA 0x000e9b40. See research/object-mode-reset.md.",
   "PC-CIRCULAR-WORD-DISTANCE": "Pinned PE bytes for the circular word distance at RVA 0x000e9b70. See research/circular-word-distance.md.",
   "PC-CIRCULAR-WORD-DIRECTION": "Pinned PE bytes for the circular word direction at RVA 0x000e9ba0. See research/circular-word-direction.md.",
-  "PC-OBJECT-COUNTER-INCREMENT": "Pinned PE bytes for the object counter increment at RVA 0x00060880. See research/object-counter-increment.md."
+  "PC-OBJECT-COUNTER-INCREMENT": "Pinned PE bytes for the object counter increment at RVA 0x00060880. See research/object-counter-increment.md.",
+  "PC-OBJECT-FIELD4C-RESET": "Pinned PE bytes for the object field 4c reset at RVA 0x0002d380. See research/object-field4c-reset.md."
 }
