@@ -939,5 +939,23 @@
   "acceptance": "Record the 27-byte reference range, register-based argument evidence, 31-bit scan, count result and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "",
   "status": ""
+ },
+ {
+  "id": "FUNC-0011FF40",
+  "title": "Reconstruct the object flag clear and byte decrement",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0011ff40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0011ff40 through 0x0011ff58",
+   "src/reconstructed/object_flag_byte_decrement.c",
+   "entry, ABI, field mutations and raw comparison evidence"
+  ],
+  "acceptance": "Record the 24-byte reference range, cdecl object argument, bit clear at +0x10, guarded byte decrement at +0x31 and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
