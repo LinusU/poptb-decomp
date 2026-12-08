@@ -1659,5 +1659,23 @@
   "acceptance": "Record the 10-byte reference range, thiscall object form, argument store at +0x38, ret-4 ABI and compare_image_ranges exact result.",
   "result": "The object field 38 setter is reconstructed in src/reconstructed/object_field38_setter.c. The MSVC 4.2 /TP candidate matches all 10 reference bytes at [0x0002d130,0x0002d13a); see research/object-field38-setter-byteexact-report.json and research/object-field38-setter.md. The thiscall ABI and +0x38 store are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0002D140",
+  "title": "Reconstruct the object field pair setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002d140",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0002d140 through 0x0002d150",
+   "src/reconstructed/object_field_pair_setter.c",
+   "entry, ABI, paired field stores and raw comparison evidence"
+  ],
+  "acceptance": "Record the 17-byte reference range, thiscall object form, argument stores at +0x20/+0x24, ret-8 ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
