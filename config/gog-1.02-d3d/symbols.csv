@@ -146,6 +146,9 @@ rva,kind,label,identity,evidence
 0x00176450,function,RemainingNegativeObject::Method176450,descriptive,PC-REMAINING-NEGATIVE-STUBS
 0x00174510,function,RemainingNegativeObject::Method174510,descriptive,PC-REMAINING-NEGATIVE-STUBS
 0x001744e0,function,RemainingNegativeObject::Method1744e0,descriptive,PC-REMAINING-NEGATIVE-STUBS
+0x00175420,function,ConditionalAccessObject::Method175420,descriptive,PC-OBJECT-CONDITIONAL-ACCESSORS
+0x00174dc0,function,ConditionalAccessObject::Method174dc0,descriptive,PC-OBJECT-CONDITIONAL-ACCESSORS
+0x0012d450,function,ConditionalAccessObject::Method12d450,descriptive,PC-OBJECT-CONDITIONAL-ACCESSORS
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE

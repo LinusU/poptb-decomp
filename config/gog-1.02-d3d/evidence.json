@@ -101,5 +101,6 @@
   "PC-CONSTANT-RESULT-STUBS": "Pinned PE bytes for constant-result object stubs at RVAs 0x00156b50, 0x00156b70, 0x00156b80, and 0x00156fc0. See research/constant-result-stubs.md.",
   "PC-NEGATIVE-RESULT-STUBS": "Pinned PE bytes for 13 negative-result object stubs around RVAs 0x0016f170 through 0x0016f340. See research/negative-result-stubs.md.",
   "PC-OBJECT-VTABLE-LEAVES": "Pinned PE bytes for seven remaining object vtable leaves around RVAs 0x0016f160 through 0x0016f350. See research/object-vtable-leaves.md.",
-  "PC-REMAINING-NEGATIVE-STUBS": "Pinned PE bytes for negative-result object stubs at RVAs 0x001744e0, 0x00174510, and 0x00176450. See research/remaining-negative-stubs.md."
+  "PC-REMAINING-NEGATIVE-STUBS": "Pinned PE bytes for negative-result object stubs at RVAs 0x001744e0, 0x00174510, and 0x00176450. See research/remaining-negative-stubs.md.",
+  "PC-OBJECT-CONDITIONAL-ACCESSORS": "Pinned PE bytes for object conditional accessors at RVAs 0x0012d450, 0x00174dc0, and 0x00175420. See research/object-conditional-accessors.md."
 }
