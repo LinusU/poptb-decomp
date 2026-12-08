@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "e5ae65dc2dfc9b521057e30c990acfb4bd35075e84a61e478e1c673018f3641c",
+  "matched_bytes": 73,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "BufferedCopyObject::CopyFromBuffer",
+      "status": "exact",
+      "reference_rva": "0x1776d0",
+      "reference_bytes": 73,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 73,
+      "matched_bytes": 73,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

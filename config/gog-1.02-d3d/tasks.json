@@ -6847,8 +6847,8 @@
  {
   "id": "FUNC-001776D0",
   "title": "Reconstruct buffered object copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001776d0",
   "depends_on": [
    "PILOT-001"
@@ -6859,7 +6859,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 73-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as BufferedCopyObject::CopyFromBuffer with byte-exact raw comparison in research/buffered-object-copy-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]
