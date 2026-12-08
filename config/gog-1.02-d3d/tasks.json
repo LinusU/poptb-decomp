@@ -1353,5 +1353,23 @@
   "acceptance": "Record the 10-byte reference range, thiscall form, argument store at +0x04, vtable evidence and compare_image_ranges exact result.",
   "result": "The object key setter is reconstructed in src/reconstructed/object_key_setter.c. The MSVC 4.2 /TP candidate matches all 10 reference bytes at [0x00176960,0x0017696a); see research/object-key-setter-byteexact-report.json and research/object-key-setter.md. The +0x04 key store and vtable position are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00176950",
+  "title": "Reconstruct the empty virtual method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00176950",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00176950 through 0x00176950",
+   "src/reconstructed/list_virtual_empty9.c",
+   "entry, ABI, empty method and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, thiscall form, empty return, vtable evidence and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
