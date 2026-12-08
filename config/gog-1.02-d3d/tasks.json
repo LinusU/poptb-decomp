@@ -2222,8 +2222,8 @@
  {
   "id": "FUNC-0014BEE0",
   "title": "Reconstruct the guarded byte inverter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014bee0",
   "depends_on": [
    "PILOT-001"
@@ -2234,7 +2234,7 @@
    "entry, ABI, guard, inversion loop and raw comparison evidence"
   ],
   "acceptance": "Record the 43-byte reference range, cdecl object and buffer arguments, byte guards at +0x08/+0x09, count at +0x04, inversion loop and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The guarded byte inverter is reconstructed in src/reconstructed/guarded_byte_invert.c. The MSVC 4.2 candidate matches all 43 reference bytes at [0x0014bee0,0x0014bf0b); see research/guarded-byte-invert-byteexact-report.json and research/guarded-byte-invert.md. Declaration order of the local pointer and index is documented as register-allocation evidence; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
