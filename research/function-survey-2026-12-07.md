@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Three hundred forty-nine functions totaling **7,751 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Three hundred fifty functions totaling **7,792 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -75,6 +75,7 @@ Three hundred forty-nine functions totaling **7,751 reference bytes** are recons
 | `0x00177660` | `ObjectWithRegionFields::GetField43` | 4 | [source](../src/reconstructed/object_region_accessors.c) | [report](object-region-accessors-byteexact-report.json) |
 | `0x00177670` | `ObjectWithRegionFields::SetField04` | 10 | [source](../src/reconstructed/object_region_accessors.c) | [report](object-region-accessors-byteexact-report.json) |
 | `0x001776d0` | `BufferedCopyObject::CopyFromBuffer` | 73 | [source](../src/reconstructed/buffered_object_copy.c) | [report](buffered-object-copy-byteexact-report.json) |
+| `0x00035c10` | `UpdateListFlagBits` | 41 | [source](../src/reconstructed/list_flag_update.c) | [report](list-flag-update-byteexact-report.json) |
 | `0x0012d680` | `ObjectWithValueFields::GetField0c` | 4 | [source](../src/reconstructed/object_value_accessors.c) | [report](object-value-accessors-byteexact-report.json) |
 | `0x0012d690` | `ObjectWithValueFields::SetField10` | 10 | [source](../src/reconstructed/object_value_accessors.c) | [report](object-value-accessors-byteexact-report.json) |
 | `0x0012d6a0` | `ObjectWithValueFields::GetField10` | 4 | [source](../src/reconstructed/object_value_accessors.c) | [report](object-value-accessors-byteexact-report.json) |
@@ -366,7 +367,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 7,751-byte total.
+These candidates are **not** implementation matches and are not counted in the 7,792-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 
