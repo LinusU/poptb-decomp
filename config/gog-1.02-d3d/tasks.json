@@ -1335,5 +1335,23 @@
   "acceptance": "Record the 8-byte reference range, thiscall form, three stack arguments, constant -1 result, vtable evidence and compare_image_ranges exact result.",
   "result": "The virtual slot eight constant result is reconstructed in src/reconstructed/list_virtual_constant8.c. The MSVC 4.2 /TP candidate matches all 8 reference bytes at [0x00178680,0x00178688); see research/list-virtual-constant8-byteexact-report.json and research/list-virtual-constant8.md. The three-argument callee-pop ABI, -1 result and vtable position are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00176960",
+  "title": "Reconstruct the object key setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00176960",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00176960 through 0x00176969",
+   "src/reconstructed/object_key_setter.c",
+   "entry, ABI, key store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, thiscall form, argument store at +0x04, vtable evidence and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
