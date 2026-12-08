@@ -30,6 +30,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/object_item_scan.c` reconstructs the 74-byte ten-item scan at PC RVA `0x000f2840`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f2840,0x000f288a)`; evidence is in `research/object-item-scan.md`. The packed `0x52`-byte items, `+0x89d` target pointer, `+0xaf` target byte, and two failure blocks are recorded without claiming the complete object layout or historical split.
 
+`reconstructed/indexed_item_scan.c` reconstructs the 63-byte indexed scan at PC RVA `0x000f7920`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f7920,0x000f795f)`; evidence is in `research/indexed-item-scan.md`. The packed items, `item-0x0c` id dword, `+0x24` source word, and indexed loop are recorded without claiming the complete object layout or historical split.
+
 `reconstructed/terrain_height.c` contains the semantic reconstruction of `SampleTerrainHeight` at PC RVA `0x0004e940`. It is deliberately not presented as a matching implementation: the pinned compiler probe is still 145/168 normalized instruction positions. Its evidence and reproducible compiler invocation are in `research/sample-terrain-height.md`.
 
 `reconstructed/terrain_object_area.c` contains the two-scan-loop reconstruction of `UpdateTerrainObjectArea` at PC RVA `0x000bdd40`, including the final terrain-flush call. Its isolated probe is 184 instructions versus 186 reference instructions; the linked raw comparison and unresolved spans are in `research/update-terrain-object-area.md`. Neither file counts as final implementation coverage.

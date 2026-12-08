@@ -1,0 +1,9 @@
+[
+  {
+   "symbol": "FindIndexedItem",
+   "reference_rva": "0x000f7920",
+   "reference_size": 63,
+   "candidate_rva": "0x00001000",
+   "candidate_size": 63
+  }
+ ]
