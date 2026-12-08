@@ -1,0 +1,4 @@
+[
+{"symbol":"NormalizeDigitString first copy","reference_rva":"0x168ab0","reference_size":67,"candidate_rva":"0x1000","candidate_size":67},
+{"symbol":"NormalizeDigitString second copy","reference_rva":"0x168d40","reference_size":67,"candidate_rva":"0x1000","candidate_size":67}
+]

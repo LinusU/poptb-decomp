@@ -6901,8 +6901,8 @@
  {
   "id": "FUNC-00168AB0",
   "title": "Reconstruct digit string normalization",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00168ab0",
   "depends_on": [
    "PILOT-001"
@@ -6913,14 +6913,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 67-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as NormalizeDigitString with byte-exact raw comparison in research/digit-string-normalization-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00168D40",
   "title": "Reconstruct digit string normalization",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00168d40",
   "depends_on": [
    "PILOT-001"
@@ -6931,7 +6931,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 67-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as NormalizeDigitString with byte-exact raw comparison in research/digit-string-normalization-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

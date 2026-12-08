@@ -156,5 +156,6 @@
   "PC-RECORD-STRING-COPY": "Pinned PE bytes for record string copy at RVA 0x001565d0. See research/record-string-copy.md.",
   "PC-BUFFERED-OBJECT-COPY": "Pinned PE bytes for buffered object copy at RVA 0x001776d0. See research/buffered-object-copy.md.",
   "PC-LIST-FLAG-UPDATE": "Pinned PE bytes for list flag update at RVA 0x00035c10. See research/list-flag-update.md.",
-  "PC-CIRCULAR-WORD-DELTA": "Pinned PE bytes for circular word delta at RVA 0x00001000. See research/circular-word-delta.md."
+  "PC-CIRCULAR-WORD-DELTA": "Pinned PE bytes for circular word delta at RVA 0x00001000. See research/circular-word-delta.md.",
+  "PC-DIGIT-STRING-NORMALIZATION": "Pinned PE bytes for digit string normalization at RVAs 0x00168ab0 and 0x00168d40. See research/digit-string-normalization.md."
 }
