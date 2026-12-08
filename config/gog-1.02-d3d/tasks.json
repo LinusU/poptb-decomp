@@ -1479,5 +1479,23 @@
   "acceptance": "Record the 32-byte reference range, cdecl object and byte arguments, +0x70 store, +0x35 bit 0x400 set and 0x800 clear, and compare_image_ranges exact result.",
   "result": "The object byte and paired flag update is reconstructed in src/reconstructed/object_byte_flag_pair.c. The MSVC 4.2 candidate matches all 32 reference bytes at [0x0000cb90,0x0000cbb0); see research/object-byte-flag-pair-byteexact-report.json and research/object-byte-flag-pair.md. The +0x70 byte store, +0x35 bit 0x400 set and 0x800 clear are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0000CC30",
+  "title": "Reconstruct the object multi-field write",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000cc30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0000cc30 through 0x0000cc55",
+   "src/reconstructed/object_multi_field_write.c",
+   "entry, ABI, field writes and raw comparison evidence"
+  ],
+  "acceptance": "Record the 38-byte reference range, cdecl object plus three scalar arguments, observed writes at +0x36/+0x71/+0x72/+0x74/+0x76 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
