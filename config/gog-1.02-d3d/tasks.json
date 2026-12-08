@@ -6231,5 +6231,59 @@
   "acceptance": "Record the 46-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as WriteObjectPackedBytePair with byte-exact raw comparison in research/object-byte-write-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00062D40",
+  "title": "Reconstruct the matching item count scan",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00062d40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00062d40 through 0x00062d6b",
+   "src/reconstructed/item_match_scan.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 44-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-000769C0",
+  "title": "Reconstruct the width-scaling calculation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000769c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000769c0 through 0x000769e8",
+   "src/reconstructed/width_scaling.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 43-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-000F5240",
+  "title": "Reconstruct the object-list byte search",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f5240",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f5240 through 0x000f526c",
+   "src/reconstructed/object_list_byte_search.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 45-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
