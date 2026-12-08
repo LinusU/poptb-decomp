@@ -3226,5 +3226,59 @@
   "acceptance": "Record the 4-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
   "result": "The object vtable leaf is reconstructed in src/reconstructed/object_vtable_leaves.c. The MSVC 4.2 candidate is byte-exact; see research/object-vtable-leaves-byteexact-report.json and research/object-vtable-leaves.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-001744E0",
+  "title": "Reconstruct the remaining negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001744e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001744e0 through 0x001744e7",
+   "src/reconstructed/remaining_negative_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00174510",
+  "title": "Reconstruct the remaining negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00174510",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00174510 through 0x00174517",
+   "src/reconstructed/remaining_negative_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00176450",
+  "title": "Reconstruct the remaining negative-result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00176450",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00176450 through 0x00176457",
+   "src/reconstructed/remaining_negative_stubs.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
