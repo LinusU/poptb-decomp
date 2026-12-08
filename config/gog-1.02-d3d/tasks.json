@@ -1497,5 +1497,23 @@
   "acceptance": "Record the 38-byte reference range, cdecl object plus three scalar arguments, observed writes at +0x36/+0x71/+0x72/+0x74/+0x76 and compare_image_ranges exact result.",
   "result": "The object multi-field write is reconstructed in src/reconstructed/object_multi_field_write.c. The MSVC 4.2 candidate matches all 38 reference bytes at [0x0000cc30,0x0000cc56); see research/object-multi-field-write-byteexact-report.json and research/object-multi-field-write.md. The observed writes at +0x36/+0x71/+0x72/+0x74/+0x76 are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000043F0",
+  "title": "Reconstruct the guarded object word result",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000043f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000043f0 through 0x00004416",
+   "src/reconstructed/object_guarded_word_result.c",
+   "entry, ABI, guarded sign-extended word result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 39-byte reference range, two cdecl object arguments, sign-extended +0x41 word result, +0x9e range guard, second-object high-bit test and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
