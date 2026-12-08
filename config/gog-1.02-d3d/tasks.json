@@ -2668,5 +2668,59 @@
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
   "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171340,0x171348); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00159E20",
+  "title": "Reconstruct the object field +0x10 reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00159e20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00159e20 through 0x00159e27",
+   "src/reconstructed/object_field_resets.c",
+   "entry, ABI, zero store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall object form, zero dword store and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00176F60",
+  "title": "Reconstruct the object field +0x30 reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00176f60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00176f60 through 0x00176f67",
+   "src/reconstructed/object_field_resets.c",
+   "entry, ABI, zero store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall object form, zero dword store and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00177720",
+  "title": "Reconstruct the object field +0x38 reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00177720",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00177720 through 0x00177727",
+   "src/reconstructed/object_field_resets.c",
+   "entry, ABI, zero store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall object form, zero dword store and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
