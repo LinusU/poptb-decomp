@@ -22,6 +22,7 @@ rva,kind,label,identity,evidence
 0x0014bea0,function,UpdateObjectThreshold,descriptive,PC-OBJECT-THRESHOLD-UPDATE
 0x0015b680,function,WideStringLength,descriptive,PC-WIDE-STRING-LENGTH
 0x001588c0,function,SetGuardedObjectFlagValue,descriptive,PC-OBJECT-GUARDED-FLAG-VALUE
+0x00102060,function,StoreObjectWordScanCount,descriptive,PC-OBJECT-WORD-SCAN-COUNT
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE
