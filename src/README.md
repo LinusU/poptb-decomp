@@ -30,6 +30,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/type_five_field_matches.c` reconstructs the 59-byte predicate at PC RVA `0x000de7b0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000de7b0,0x000de7eb)`; evidence is in `research/type-five-field-match.md`. The `+0x2b`, `+0xb2`, and signed `+0x2f` fields and three outcomes are recorded without claiming the complete object layout or historical split.
 
+`reconstructed/object_list_counter.c` reconstructs the 35-byte object-list byte counter at PC RVA `0x000f21f0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f21f0,0x000f2213)`; evidence is in `research/object-list-counter.md`. The unaligned `+0x881` head pointer, `+0x08` node link, `+0x2c` byte predicate, and `for`-loop codegen are recorded without claiming complete layouts or a historical split.
+
 `reconstructed/object_bytes.c` reconstructs the 59-byte setter at PC RVA `0x000f2220`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f2220,0x000f225b)`; evidence is in `research/object-byte-setter.md`. The `+0x5ae` word, `+0x5bb`/`+0x5bc` bytes, and union temporary are recorded without claiming the complete object layout or historical split.
 
 `reconstructed/byte_in_range.c` reconstructs the 21-byte predicate at PC RVA `0x000f5050`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f5050,0x000f5065)`; evidence is in `research/byte-range.md`. The inclusive `[2,0x11]` range and `int` result are recorded without claiming a historical split.

@@ -28,6 +28,7 @@ rva,kind,label,identity,evidence
 0x000ed700,function,UpdateThingByType,descriptive,PC-ENGINE
 0x000f1500,function,UpdateObjectFlags,descriptive,PC-OBJECT-FLAG-UPDATE
 0x000f1590,function,ClearObjectFlags,descriptive,PC-OBJECT-FLAG-CLEAR
+0x000f21f0,function,CountObjectListBytes,descriptive,PC-OBJECT-LIST-COUNTER
 0x000f2220,function,SetObjectBytes,descriptive,PC-OBJECT-BYTE-SETTER
 0x000f2440,function,SetObjectByteAfFlags,descriptive,PC-OBJECT-BYTE-AF-FLAGS
 0x000f2460,function,ByteFieldEquals,descriptive,PC-BYTE-FIELD-EQUALS
