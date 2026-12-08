@@ -1317,5 +1317,23 @@
   "acceptance": "Record the 10-byte reference range, thiscall form, argument store at +0x14, vtable evidence and compare_image_ranges exact result.",
   "result": "The next-link setter is reconstructed in src/reconstructed/list_next_setter.c. The MSVC 4.2 /TP candidate matches all 10 reference bytes at [0x00178540,0x0017854a); see research/list-next-setter-byteexact-report.json and research/list-next-setter.md. The +0x14 store and vtable position are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00178680",
+  "title": "Reconstruct the virtual slot eight constant result",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00178680",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00178680 through 0x00178687",
+   "src/reconstructed/list_virtual_constant8.c",
+   "entry, ABI, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall form, three stack arguments, constant -1 result, vtable evidence and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
