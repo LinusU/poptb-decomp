@@ -1591,8 +1591,8 @@
  {
   "id": "FUNC-0001A4F0",
   "title": "Reconstruct the object field accumulation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0001a4f0",
   "depends_on": [
    "PILOT-001"
@@ -1603,7 +1603,7 @@
    "entry, ABI, field accumulation and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, cdecl object and value arguments, add at +0x955 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object field accumulation is reconstructed in src/reconstructed/object_field_accumulate.c. The MSVC 4.2 candidate matches all 15 reference bytes at [0x0001a4f0,0x0001a4ff); see research/object-field-accumulate-byteexact-report.json and research/object-field-accumulate.md. The add at +0x955 is recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
