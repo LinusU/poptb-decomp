@@ -76,5 +76,6 @@
   "PC-OBJECT-FIELD-PAIR-SETTER": "Pinned PE bytes for the object field pair setter at RVA 0x0002d140. See research/object-field-pair-setter.md.",
   "PC-OBJECT-HIGH-FIELD-PAIR-SETTER": "Pinned PE bytes for the high object field pair setter at RVA 0x0002d160. See research/object-high-field-pair-setter.md.",
   "PC-OBJECT-STATE-INITIALIZER": "Pinned PE bytes for the object state initializer at RVA 0x00060890. See research/object-state-initializer.md.",
-  "PC-OBJECT-FIELD-COPY": "Pinned PE bytes for the object field copy method at RVA 0x0002d040. See research/object-field-copy.md."
+  "PC-OBJECT-FIELD-COPY": "Pinned PE bytes for the object field copy method at RVA 0x0002d040. See research/object-field-copy.md.",
+  "PC-OBJECT-WORD-VECTOR-WRITE": "Pinned PE bytes for the object word-vector writer at RVA 0x00025290. See research/object-word-vector-write.md."
 }
