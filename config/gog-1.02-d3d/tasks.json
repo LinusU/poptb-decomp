@@ -6235,8 +6235,8 @@
  {
   "id": "FUNC-00062D40",
   "title": "Reconstruct the matching item count scan",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00062d40",
   "depends_on": [
    "PILOT-001"
@@ -6247,14 +6247,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 44-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as CountMatchingScanItems with byte-exact raw comparison in research/item-scan-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000769C0",
   "title": "Reconstruct the width-scaling calculation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000769c0",
   "depends_on": [
    "PILOT-001"
@@ -6265,8 +6265,8 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 43-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as WidthScalingObject::ScaleByWidth with byte-exact raw comparison in research/item-scan-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F5240",

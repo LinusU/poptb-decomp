@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "CountMatchingScanItems",
+  "reference_rva": "0x62d40",
+  "reference_size": 44,
+  "candidate_rva": "0x1000",
+  "candidate_size": 44
+ },
+ {
+  "symbol": "WidthScalingObject::ScaleByWidth",
+  "reference_rva": "0x769c0",
+  "reference_size": 43,
+  "candidate_rva": "0x1030",
+  "candidate_size": 43
+ }
+]

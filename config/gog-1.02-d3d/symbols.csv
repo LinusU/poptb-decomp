@@ -323,6 +323,8 @@ rva,kind,label,identity,evidence
 0x000f5e50,function,SplitBitPosition,descriptive,PC-PACKED-BIT-OPERATIONS
 0x0012ecb0,function,WriteBigEndianWordToByteStream,descriptive,PC-OBJECT-BYTE-WRITE-OPERATIONS
 0x000f5280,function,WriteObjectPackedBytePair,descriptive,PC-OBJECT-BYTE-WRITE-OPERATIONS
+0x00062d40,function,CountMatchingScanItems,descriptive,PC-ITEM-SCAN-OPERATIONS
+0x000769c0,function,WidthScalingObject::ScaleByWidth,descriptive,PC-ITEM-SCAN-OPERATIONS
 0x0014e030,function,RangeRecordObject::FindByteBackward,descriptive,PC-RANGE-BACKWARD-SEARCH
 0x0014e140,function,RangeRecordObject::InitializeRemainderRecord,descriptive,PC-RANGE-REMAINDER-RECORD
 0x00164af0,function,BoundedWordLength,descriptive,PC-BOUNDED-LENGTH-OPERATIONS
