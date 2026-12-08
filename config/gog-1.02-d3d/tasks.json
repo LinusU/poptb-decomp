@@ -3478,5 +3478,113 @@
   "acceptance": "Record the 15-byte reference range, thiscall object form, flag-or, argument store and compare_image_ranges exact result.",
   "result": "The flagged object field setter is reconstructed in src/reconstructed/flagged_field_setters.c. The MSVC 4.2 candidate is byte-exact; see research/flagged-field-setters-byteexact-report.json and research/flagged-field-setters.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0016CCC0",
+  "title": "Reconstruct the adjacent object method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016ccc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016ccc0 through 0x0016ccc2",
+   "src/reconstructed/adjacent_object_methods.c",
+   "entry, ABI, object operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 3-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016CCD0",
+  "title": "Reconstruct the adjacent object method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016ccd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016ccd0 through 0x0016cced",
+   "src/reconstructed/adjacent_object_methods.c",
+   "entry, ABI, object operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 30-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016CD50",
+  "title": "Reconstruct the adjacent object method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016cd50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016cd50 through 0x0016cd61",
+   "src/reconstructed/adjacent_object_methods.c",
+   "entry, ABI, object operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 18-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016CE30",
+  "title": "Reconstruct the adjacent object method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016ce30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016ce30 through 0x0016ce3b",
+   "src/reconstructed/adjacent_object_methods.c",
+   "entry, ABI, object operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016CE40",
+  "title": "Reconstruct the adjacent object method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016ce40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016ce40 through 0x0016ce4d",
+   "src/reconstructed/adjacent_object_methods.c",
+   "entry, ABI, object operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 14-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016CE50",
+  "title": "Reconstruct the adjacent object method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016ce50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016ce50 through 0x0016ce5b",
+   "src/reconstructed/adjacent_object_methods.c",
+   "entry, ABI, object operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, thiscall object form, object operation and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
