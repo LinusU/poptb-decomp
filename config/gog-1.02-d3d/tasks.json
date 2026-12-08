@@ -867,5 +867,23 @@
   "acceptance": "Record the 20-byte reference range, cdecl object argument, dword mutation at +0x3e, bit masks and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The paired object flag clear is reconstructed in src/reconstructed/clear_object_flags.c. The linked MSVC 4.2 candidate matches all 20 reference bytes at [0x00062770,0x00062784) with zero unmatched bytes; see research/clear-object-flags-byteexact-report.json and research/clear-object-flags.md. The dword at +0x3e, two stored bit clears, inferred final-value return and 43 direct callers are recorded. Historical names, signedness and complete layouts remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000BA5B0",
+  "title": "Reconstruct the guarded object byte write at +0xa0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ba5b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000ba5b0 through 0x000ba5c4",
+   "src/reconstructed/object_byte_a0.c",
+   "entry, ABI, byte-field mutation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 20-byte reference range, two cdecl arguments, byte field at +0xa0, 0xff guard and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
