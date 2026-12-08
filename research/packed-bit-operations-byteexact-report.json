@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "c4c5b2a56e67399229f3e5f2fa5fe6d1dcdc546c41c348bf0277b93e5569cc3b",
+  "matched_bytes": 87,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "IndexedRecord",
+      "status": "exact",
+      "reference_rva": "0x170bd0",
+      "reference_bytes": 18,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 18,
+      "matched_bytes": 18,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "MakePackedDword",
+      "status": "exact",
+      "reference_rva": "0x175b90",
+      "reference_bytes": 34,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 34,
+      "matched_bytes": 34,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SplitBitPosition",
+      "status": "exact",
+      "reference_rva": "0xf5e50",
+      "reference_bytes": 35,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 35,
+      "matched_bytes": 35,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

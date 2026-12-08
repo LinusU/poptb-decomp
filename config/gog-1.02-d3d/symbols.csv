@@ -318,6 +318,9 @@ rva,kind,label,identity,evidence
 0x0012bda0,function,ThreeFieldObject::InitializeCopy,descriptive,PC-SMALL-OBJECT-OPERATIONS
 0x00175760,function,WordPackingObject::DuplicateWord,descriptive,PC-SMALL-OBJECT-OPERATIONS
 0x001757d0,function,WordPackingObject::ResetFields,descriptive,PC-SMALL-OBJECT-OPERATIONS
+0x00170bd0,function,IndexedRecordContainer::IndexedRecord,descriptive,PC-PACKED-BIT-OPERATIONS
+0x00175b90,function,PackedDwordObject::MakePackedDword,descriptive,PC-PACKED-BIT-OPERATIONS
+0x000f5e50,function,SplitBitPosition,descriptive,PC-PACKED-BIT-OPERATIONS
 0x0014e030,function,RangeRecordObject::FindByteBackward,descriptive,PC-RANGE-BACKWARD-SEARCH
 0x0014e140,function,RangeRecordObject::InitializeRemainderRecord,descriptive,PC-RANGE-REMAINDER-RECORD
 0x00164af0,function,BoundedWordLength,descriptive,PC-BOUNDED-LENGTH-OPERATIONS
