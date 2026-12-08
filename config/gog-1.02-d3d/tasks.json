@@ -1465,8 +1465,8 @@
  {
   "id": "FUNC-0000CB90",
   "title": "Reconstruct the object byte and paired flag update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0000cb90",
   "depends_on": [
    "PILOT-001"
@@ -1477,7 +1477,7 @@
    "entry, ABI, byte store, paired flag updates and raw comparison evidence"
   ],
   "acceptance": "Record the 32-byte reference range, cdecl object and byte arguments, +0x70 store, +0x35 bit 0x400 set and 0x800 clear, and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object byte and paired flag update is reconstructed in src/reconstructed/object_byte_flag_pair.c. The MSVC 4.2 candidate matches all 32 reference bytes at [0x0000cb90,0x0000cbb0); see research/object-byte-flag-pair-byteexact-report.json and research/object-byte-flag-pair.md. The +0x70 byte store, +0x35 bit 0x400 set and 0x800 clear are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
