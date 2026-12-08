@@ -46,3 +46,4 @@ void ClearObjectFlag10(Object596 *object){object->flags_596&=~0x10UL;}
 void SetObjectFlag10AndByte5b7(Object596 *object,unsigned char value){object->flags_596|=0x10;object->byte_5b7=value;}
 void SetObjectByte5b8(Object596 *object,unsigned char value){object->byte_5b8=value;}
 unsigned long GetObjectField14Bit1(Object14 *object){return object->field_14&1;}
+int GetObjectByteAfDuplicate(ObjectA2Af *object){return object->byte_af;}

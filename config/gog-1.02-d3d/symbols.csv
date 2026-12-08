@@ -204,6 +204,7 @@ rva,kind,label,identity,evidence
 0x0012c230,function,GetObjectWidth,descriptive,PC-PAIR-OPERATIONS
 0x0014e170,function,SetObjectPair,descriptive,PC-PAIR-OPERATIONS
 0x001513b0,function,SetObjectTriple40,descriptive,PC-PAIR-OPERATIONS
+0x000f2480,function,GetObjectByteAfDuplicate,descriptive,PC-OBJECT-BYTE-AF-DUPLICATE
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE

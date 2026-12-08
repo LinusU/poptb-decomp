@@ -111,5 +111,6 @@
   "PC-SMALL-FIELD-OPERATIONS": "Pinned PE bytes for nine small field operations around RVAs 0x000e96f0 through 0x001485f0. See research/small-field-operations.md.",
   "PC-OBJECT-ACCESSORS": "Pinned PE bytes for thirteen object accessors around RVAs 0x000f2430 through 0x000f6720. See research/object-accessors.md.",
   "PC-STATE-ACCESSORS": "Pinned PE bytes for seven state accessors around RVAs 0x00099ab0 through 0x000f5d10. See research/state-accessors.md.",
-  "PC-PAIR-OPERATIONS": "Pinned PE bytes for six pair operations. See research/pair-operations.md."
+  "PC-PAIR-OPERATIONS": "Pinned PE bytes for six pair operations. See research/pair-operations.md.",
+  "PC-OBJECT-BYTE-AF-DUPLICATE": "Pinned PE bytes for the duplicate byte +0xaf getter at RVA 0x000f2480."
 }
