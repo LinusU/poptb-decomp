@@ -1681,8 +1681,8 @@
  {
   "id": "FUNC-0002D160",
   "title": "Reconstruct the high object field pair setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0002d160",
   "depends_on": [
    "PILOT-001"
@@ -1693,7 +1693,7 @@
    "entry, ABI, paired field stores and raw comparison evidence"
   ],
   "acceptance": "Record the 23-byte reference range, thiscall object form, argument stores at +0xf8/+0xfc, ret-8 ABI and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The high object field pair setter is reconstructed in src/reconstructed/object_high_field_pair_setter.c. The MSVC 4.2 /TP candidate matches all 23 reference bytes at [0x0002d160,0x0002d177); see research/object-high-field-pair-setter-byteexact-report.json and research/object-high-field-pair-setter.md. The thiscall ABI and +0xf8/+0xfc stores are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
