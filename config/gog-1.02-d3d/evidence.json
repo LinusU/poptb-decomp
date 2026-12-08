@@ -29,5 +29,6 @@
   "PC-OBJECT-LIST-COUNTER": "Pinned PE bytes, loop-codegen evidence and the direct caller for the object-list byte counter at RVA 0x000f21f0. See research/object-list-counter.md.",
   "PC-OBJECT-LIST-BYTE-RESET": "Pinned PE bytes, node-field evidence and direct callers for the object-list byte reset at RVA 0x000f2520. See research/object-list-byte-reset.md.",
   "PC-INACTIVE-OBJECT-ITEM": "Pinned PE bytes, item-layout evidence and direct callers for the inactive object-item scan at RVA 0x00062730. See research/inactive-object-item.md.",
-  "PC-ACTIVE-OBJECT-ITEM-COUNT": "Pinned PE bytes, item-layout evidence and direct callers for the active object-item count at RVA 0x00062750. See research/active-object-item-count.md."
+  "PC-ACTIVE-OBJECT-ITEM-COUNT": "Pinned PE bytes, item-layout evidence and direct callers for the active object-item count at RVA 0x00062750. See research/active-object-item-count.md.",
+  "PC-CLEAR-OBJECT-FLAGS": "Pinned PE bytes, object-field evidence and direct callers for the paired object flag clear at RVA 0x00062770. See research/clear-object-flags.md."
 }
