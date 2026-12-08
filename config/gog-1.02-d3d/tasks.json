@@ -5961,5 +5961,41 @@
   "acceptance": "Record the 41-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as SixFieldObject::CopyFrom with byte-exact raw comparison in research/six-field-object-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0015CE40",
+  "title": "Reconstruct the byte range swap",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015ce40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015ce40 through 0x0015ce6c",
+   "src/reconstructed/byte_range_swap.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 45-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0010BC90",
+  "title": "Reconstruct the record field write",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0010bc90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0010bc90 through 0x0010bcc0",
+   "src/reconstructed/record_field_write.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 49-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
