@@ -6573,5 +6573,41 @@
   "acceptance": "Record the 33-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as InitializeHighObjectFields with byte-exact raw comparison in research/object-string-leaf-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000A32D0",
+  "title": "Reconstruct the conditional byte triples",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a32d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000a32d0 through 0x000a332f",
+   "src/reconstructed/conditional_copy_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 96-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-0012D430",
+  "title": "Reconstruct the guarded object pair copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012d430",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012d430 through 0x0012d44c",
+   "src/reconstructed/conditional_copy_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 29-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
