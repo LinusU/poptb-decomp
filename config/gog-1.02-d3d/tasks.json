@@ -1303,8 +1303,8 @@
  {
   "id": "FUNC-00178540",
   "title": "Reconstruct the next-link setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00178540",
   "depends_on": [
    "PILOT-001"
@@ -1315,7 +1315,7 @@
    "entry, ABI, next-link store and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, thiscall form, argument store at +0x14, vtable evidence and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The next-link setter is reconstructed in src/reconstructed/list_next_setter.c. The MSVC 4.2 /TP candidate matches all 10 reference bytes at [0x00178540,0x0017854a); see research/list-next-setter-byteexact-report.json and research/list-next-setter.md. The +0x14 store and vtable position are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
