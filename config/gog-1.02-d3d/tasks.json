@@ -1245,5 +1245,23 @@
   "acceptance": "Record the 17-byte reference range, thiscall form, next-link guard, one-argument virtual slot-7 forward, vtable evidence and compare_image_ranges exact result.",
   "result": "The virtual slot seven forwarder is reconstructed in src/reconstructed/list_virtual_forward7.c. The linked MSVC 4.2 /TP candidate matches all 17 reference bytes at [0x001785e0,0x001785f4) with zero unmatched bytes; see research/list-virtual-forward7-byteexact-report.json and research/list-virtual-forward7.md. The thiscall ABI, +0x14 guard, one-argument virtual slot-7 forward, vtable position and absence of direct callers are recorded. Historical names and exact virtual semantics remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-001785B0",
+  "title": "Reconstruct the virtual slot ten predicate forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001785b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001785b0 through 0x001785d1",
+   "src/reconstructed/list_virtual_forward10.c",
+   "entry, ABI, conditional virtual predicate forward and raw comparison evidence"
+  ],
+  "acceptance": "Record the 32-byte reference range, thiscall form, next-link guard, virtual slot-10 predicate forward, -1/0 result, vtable evidence and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
