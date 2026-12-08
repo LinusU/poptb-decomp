@@ -1717,8 +1717,8 @@
  {
   "id": "FUNC-0002D040",
   "title": "Reconstruct the object field copy method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0002d040",
   "depends_on": [
    "PILOT-001"
@@ -1729,7 +1729,7 @@
    "entry, ABI, field copies and raw comparison evidence"
   ],
   "acceptance": "Record the 21-byte reference range, thiscall object form, copies from +0x18/+0x1c through output pointers, ret-8 ABI and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object field copy method is reconstructed in src/reconstructed/object_field_copy.c. The MSVC 4.2 /TP candidate matches all 21 reference bytes at [0x0002d040,0x0002d055); see research/object-field-copy-byteexact-report.json and research/object-field-copy.md. The thiscall ABI and copies from +0x18/+0x1c through output pointers are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

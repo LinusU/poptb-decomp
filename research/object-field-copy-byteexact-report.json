@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "0409f58f6d0e00c44491edb52607aa318276ddc6061d6c5da66af8081b8b0bfb",
+  "matched_bytes": 21,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ObjectWithCopyFields::CopyFields",
+      "status": "exact",
+      "reference_rva": "0x2d040",
+      "reference_bytes": 21,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 21,
+      "matched_bytes": 21,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
