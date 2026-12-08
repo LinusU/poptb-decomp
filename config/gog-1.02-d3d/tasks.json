@@ -1447,8 +1447,8 @@
  {
   "id": "FUNC-0000CBF0",
   "title": "Reconstruct the conditional object flag clear",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0000cbf0",
   "depends_on": [
    "PILOT-001"
@@ -1459,7 +1459,7 @@
    "entry, ABI, guarded flag clear and raw comparison evidence"
   ],
   "acceptance": "Record the 23-byte reference range, cdecl object argument, +0x35 word load, 0x1000 guard, 0x400 clear and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The conditional object flag clear is reconstructed in src/reconstructed/object_conditional_flag_clear.c. The MSVC 4.2 candidate matches all 23 reference bytes at [0x0000cbf0,0x0000cc07); see research/object-conditional-flag-clear-byteexact-report.json and research/object-conditional-flag-clear.md. The +0x35 word load, 0x1000 guard and 0x400 clear are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

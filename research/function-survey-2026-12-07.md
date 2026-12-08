@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Fifty-three functions totaling **1,517 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Fifty-four functions totaling **1,540 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -49,6 +49,7 @@ Fifty-three functions totaling **1,517 reference bytes** are reconstructed in `s
 | `0x0000bac0` | `TestObjectFlagBit` | 17 | [source](../src/reconstructed/object_flag_bit_predicate.c) | [report](object-flag-bit-predicate-byteexact-report.json) |
 | `0x00001ac0` | `AddStridedWordVector` | 31 | [source](../src/reconstructed/strided_word_vector_add.c) | [report](strided-word-vector-add-byteexact-report.json) |
 | `0x0000cc10` | `TestObjectTwoBits` | 27 | [source](../src/reconstructed/object_two_bit_predicate.c) | [report](object-two-bit-predicate-byteexact-report.json) |
+| `0x0000cbf0` | `ClearObjectFlagConditionally` | 23 | [source](../src/reconstructed/object_conditional_flag_clear.c) | [report](object-conditional-flag-clear-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
 | `0x000da0d0` | `SetObjectByteB0` | 26 | [source](../src/reconstructed/object_byte_b0.c) | [report](object-byte-b0-byteexact-report.json) |
@@ -70,7 +71,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 1,517-byte total.
+These candidates are **not** implementation matches and are not counted in the 1,540-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 
