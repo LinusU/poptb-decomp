@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Two hundred thirty functions totaling **4,256 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Two hundred forty-three functions totaling **4,459 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -223,6 +223,19 @@ Two hundred thirty functions totaling **4,256 reference bytes** are reconstructe
 | `0x0015a260` | `RangeObject::InitializeObjectRange` | 26 | [source](../src/reconstructed/range_object_initializer.c) | [report](link-decode-operations-byteexact-report.json) |
 | `0x0007e2c0` | `ZeroedObject4A::ZeroedObject4A` | 9 | [source](../src/reconstructed/object4_initializers.c) | [report](object4-initializers-byteexact-report.json) |
 | `0x001762a0` | `ZeroedObject4B::ZeroedObject4B` | 9 | [source](../src/reconstructed/object4_initializers.c) | [report](object4-initializers-byteexact-report.json) |
+| `0x000f20e0` | `SetObjectFlag596_40000` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f20f0` | `ClearObjectFlag596_40000` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f2270` | `SetObjectFlag596_20000` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f2280` | `ClearObjectFlag596_20000` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f2a60` | `SetObjectFlag596_2000` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f2a70` | `ClearObjectFlag596_2000` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f2a80` | `SetObjectFlag596_4000` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f2a90` | `ClearObjectFlag596_4000` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f2aa0` | `SetObjectFlag596_8000` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f2ab0` | `ClearObjectFlag596_8000` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f2e20` | `ClearObjectFlag596_400` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f2e30` | `SetObjectFlag596_400` | 15 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
+| `0x000f2e00` | `TestObjectFlag596_400Clear` | 23 | [source](../src/reconstructed/object_flag596_operations.c) | [report](object-flag596-operations-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
 | `0x000da0d0` | `SetObjectByteB0` | 26 | [source](../src/reconstructed/object_byte_b0.c) | [report](object-byte-b0-byteexact-report.json) |
