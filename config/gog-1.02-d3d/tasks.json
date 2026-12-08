@@ -5673,5 +5673,77 @@
   "acceptance": "Record the 9-byte reference range, ABI and compare_image_ranges exact result.",
   "result": "Reconstructed as FirstDword593e78ResultObject::Initialize with byte-exact raw comparison in research/tiny-value-methods-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0014C290",
+  "title": "Reconstruct the math or object initialization operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014c290",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014c290 through 0x0014c2b8",
+   "src/reconstructed/math_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 41-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00177AF0",
+  "title": "Reconstruct the math or object initialization operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00177af0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00177af0 through 0x00177b15",
+   "src/reconstructed/math_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 38-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016A760",
+  "title": "Reconstruct the math or object initialization operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016a760",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016a760 through 0x0016a782",
+   "src/reconstructed/math_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 35-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0014E110",
+  "title": "Reconstruct the math or object initialization operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e110",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e110 through 0x0014e132",
+   "src/reconstructed/math_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 35-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
