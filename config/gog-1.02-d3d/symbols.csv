@@ -22,6 +22,7 @@ rva,kind,label,identity,evidence
 0x000b0290,function,InitializeDirectDraw,descriptive,PC-D3D-NOTES
 0x000baaf0,function,DetachedWithDifferentByte,descriptive,PC-DETACHED-BYTE-PREDICATE
 0x000d32b0,function,UpdatePerson,descriptive,PC-ENGINE
+0x000da0d0,function,SetObjectByteB0,descriptive,PC-OBJECT-BYTE-B0
 0x000de7b0,function,TypeFiveFieldMatches,descriptive,PC-TYPE-FIVE-MATCH
 0x000e96d0,function,ClampWordNonnegative,descriptive,PC-WORD-CLAMP
 0x000ed700,function,UpdateThingByType,descriptive,PC-ENGINE

@@ -1,0 +1,9 @@
+[
+  {
+   "symbol": "SetObjectByteB0",
+   "reference_rva": "0x000da0d0",
+   "reference_size": 26,
+   "candidate_rva": "0x00001000",
+   "candidate_size": 26
+  }
+ ]
