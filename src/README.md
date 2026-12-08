@@ -10,6 +10,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/object_byte_af.c` reconstructs the 20-byte conditional byte setter at PC RVA `0x00008d00`. The linked MSVC 4.2 probe is raw byte-exact over `[0x00008d00,0x00008d14)`; evidence is in `research/object-byte-af.md`. The `0xff` sentinel, unsigned-byte argument, and `+0xaf` store are recorded without claiming the complete object layout or historical split.
 
+`reconstructed/object_byte_af_flags.c` reconstructs the 30-byte byte/flag setter at PC RVA `0x000f2440`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000f2440,0x000f245e)`; evidence is in `research/object-byte-af-flags.md`. The `+0x7f` bit clear, `+0xaf` low-byte store, full-value zero test, and `+0x14` flag clear are recorded without claiming the complete object layout or historical split.
+
 `reconstructed/byte_field_equals.c` and `reconstructed/byte_field_equals_a2.c` reconstruct the 24-byte predicates at PC RVAs `0x000f2460` and `0x000f24a0`. Both linked MSVC 4.2 probes are raw byte-exact over their full ranges; evidence is in `research/byte-field-equals.md` and `research/byte-field-equals-a2.md`. Adjacent getter/setter routines support the unsigned-byte fields at `+0xaf` and `+0xa2`; historical names and the split remain unclaimed.
 
 `reconstructed/word_flag_update.c` reconstructs the 25-byte packed-word update at PC RVA `0x0000cbd0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0000cbd0,0x0000cbe9)`; evidence is in `research/word-flag-update.md`. Only the observed prefix through the unaligned word at `+0x35` is modeled; the complete object layout and historical split remain unclaimed.

@@ -763,8 +763,8 @@
  {
   "id": "FUNC-000F2440",
   "title": "Reconstruct the object byte and flag setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f2440",
   "depends_on": [
    "PILOT-001"
@@ -774,6 +774,8 @@
    "src/reconstructed/object_byte_af_flags.c",
    "entry, ABI, field ordering, conditional flag clear and raw comparison evidence"
   ],
-  "acceptance": "Record the 30-byte reference range, cdecl object/long arguments, +0x7f bit clear, +0xaf low-byte store, full-dword zero test, conditional +0x14 mask clear and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes."
+  "acceptance": "Record the 30-byte reference range, cdecl object/long arguments, +0x7f bit clear, +0xaf low-byte store, full-dword zero test, conditional +0x14 mask clear and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "The object byte/flag setter is reconstructed in src/reconstructed/object_byte_af_flags.c. The linked MSVC 4.2 candidate matches all 30 reference bytes at [0x000f2440,0x000f245e) with zero unmatched bytes; see research/object-byte-af-flags-byteexact-report.json and research/object-byte-af-flags.md. The +0x7f bit clear, +0xaf low-byte store, full-dword zero test, +0x14 mask clear and 29 direct callers are recorded. Historical names and the complete object layout remain unclaimed.",
+  "status": "byteexact"
  }
 ]
