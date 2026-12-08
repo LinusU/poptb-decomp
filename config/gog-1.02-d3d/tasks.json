@@ -6483,5 +6483,23 @@
   "acceptance": "Record the 49-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as CountedMemoryFill with byte-exact raw comparison in research/counted-memory-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000BADD0",
+  "title": "Reconstruct the even-byte word expansion",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000badd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000badd0 through 0x000bae10",
+   "src/reconstructed/even_byte_word_expansion.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 65-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
