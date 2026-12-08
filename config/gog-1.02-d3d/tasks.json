@@ -3334,5 +3334,59 @@
   "acceptance": "Record the 17-byte reference range, thiscall object form, conditional access and compare_image_ranges exact result.",
   "result": "The object conditional accessor is reconstructed in src/reconstructed/object_conditional_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-conditional-accessors-byteexact-report.json and research/object-conditional-accessors.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0016E710",
+  "title": "Reconstruct the object triple initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016e710",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016e710 through 0x0016e728",
+   "src/reconstructed/object_triple_initializers.c",
+   "entry, ABI, three-field initialization and raw comparison evidence"
+  ],
+  "acceptance": "Record the 25-byte reference range, thiscall object form, three-field initialization, object return and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016E780",
+  "title": "Reconstruct the object triple initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016e780",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016e780 through 0x0016e78c",
+   "src/reconstructed/object_triple_initializers.c",
+   "entry, ABI, three-field initialization and raw comparison evidence"
+  ],
+  "acceptance": "Record the 13-byte reference range, thiscall object form, three-field initialization, object return and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016E790",
+  "title": "Reconstruct the object triple initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016e790",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016e790 through 0x0016e7a8",
+   "src/reconstructed/object_triple_initializers.c",
+   "entry, ABI, three-field initialization and raw comparison evidence"
+  ],
+  "acceptance": "Record the 25-byte reference range, thiscall object form, three-field initialization, object return and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
