@@ -138,6 +138,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/circular_word_direction.c` reconstructs the 63-byte circular word direction at PC RVA `0x000e9ba0`. The linked MSVC 4.2 probe is raw byte-exact; evidence is in `research/circular-word-direction.md`.
 
+`reconstructed/object_counter_increment.c` reconstructs the 8-byte object counter increment at PC RVA `0x00060880`. The linked MSVC 4.2 `/TP` probe is raw byte-exact; evidence is in `research/object-counter-increment.md`.
+
 `reconstructed/range_checksum.c` reconstructs the 48-byte checksum loop at PC RVA `0x0009afb0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0009afb0,0x0009afe0)`; evidence is in `research/range-checksum.md`. The original dword over-read and overlap-correction tail are preserved rather than replaced with a bounds-safe variant; the historical split remains unclaimed.
 
 `reconstructed/object_byte_b0.c` reconstructs the 26-byte guarded byte setter at PC RVA `0x000da0d0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000da0d0,0x000da0ea)`; evidence is in `research/object-byte-b0.md`. The `+0x2f` object guard, `0xff` value sentinel, and `+0xb0` store are recorded without claiming the complete object layout or historical split.
