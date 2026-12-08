@@ -43,5 +43,6 @@
   "PC-OBJECT-LINK-RESET": "Pinned PE bytes, object-field evidence and the direct caller for the object link reset at RVA 0x00087e10. See research/object-link-reset.md.",
   "PC-BIT-REVERSAL": "Pinned PE bytes and the direct caller for the width-limited bit reversal at RVA 0x00150120. See research/bit-reversal.md.",
   "PC-OBJECT-GUARDED-VALUES": "Pinned PE bytes, object-field evidence and the direct caller for the guarded object flag values write at RVA 0x00158b50. See research/object-guarded-values.md.",
-  "PC-CIRCULAR-BYTE-DISTANCE": "Pinned PE bytes and direct callers for the circular byte distance at RVA 0x00061d40. See research/circular-byte-distance.md."
+  "PC-CIRCULAR-BYTE-DISTANCE": "Pinned PE bytes and direct callers for the circular byte distance at RVA 0x00061d40. See research/circular-byte-distance.md.",
+  "PC-OBJECT-LIST-FLAG-SCAN": "Pinned PE bytes and the direct caller for the object list flag scan at RVA 0x000f5f40. See research/object-list-flag-scan.md."
 }
