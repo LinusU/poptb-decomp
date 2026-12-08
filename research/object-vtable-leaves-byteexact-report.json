@@ -1,0 +1,94 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "faaad827087a0f923f44b29727f4c67b0b7cb9497a0903a439a32cb88b1b5402",
+  "matched_bytes": 45,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "Method16f160",
+      "status": "exact",
+      "reference_rva": "0x16f160",
+      "reference_bytes": 11,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Method16f200",
+      "status": "exact",
+      "reference_rva": "0x16f200",
+      "reference_bytes": 8,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 8,
+      "matched_bytes": 8,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Method16f210",
+      "status": "exact",
+      "reference_rva": "0x16f210",
+      "reference_bytes": 8,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 8,
+      "matched_bytes": 8,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Method16f290",
+      "status": "exact",
+      "reference_rva": "0x16f290",
+      "reference_bytes": 8,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 8,
+      "matched_bytes": 8,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Method16f2a0",
+      "status": "exact",
+      "reference_rva": "0x16f2a0",
+      "reference_bytes": 3,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 3,
+      "matched_bytes": 3,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Method16f2b0",
+      "status": "exact",
+      "reference_rva": "0x16f2b0",
+      "reference_bytes": 3,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 3,
+      "matched_bytes": 3,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Method16f350",
+      "status": "exact",
+      "reference_rva": "0x16f350",
+      "reference_bytes": 4,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 4,
+      "matched_bytes": 4,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

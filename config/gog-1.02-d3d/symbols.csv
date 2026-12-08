@@ -136,6 +136,13 @@ rva,kind,label,identity,evidence
 0x0016f1c0,function,NegativeResultObject::Method16f1c0,descriptive,PC-NEGATIVE-RESULT-STUBS
 0x0016f180,function,NegativeResultObject::Method16f180,descriptive,PC-NEGATIVE-RESULT-STUBS
 0x0016f170,function,NegativeResultObject::Method16f170,descriptive,PC-NEGATIVE-RESULT-STUBS
+0x0016f350,function,ObjectVtableLeaves::Method16f350,descriptive,PC-OBJECT-VTABLE-LEAVES
+0x0016f2b0,function,ObjectVtableLeaves::Method16f2b0,descriptive,PC-OBJECT-VTABLE-LEAVES
+0x0016f2a0,function,ObjectVtableLeaves::Method16f2a0,descriptive,PC-OBJECT-VTABLE-LEAVES
+0x0016f290,function,ObjectVtableLeaves::Method16f290,descriptive,PC-OBJECT-VTABLE-LEAVES
+0x0016f210,function,ObjectVtableLeaves::Method16f210,descriptive,PC-OBJECT-VTABLE-LEAVES
+0x0016f200,function,ObjectVtableLeaves::Method16f200,descriptive,PC-OBJECT-VTABLE-LEAVES
+0x0016f160,function,ObjectVtableLeaves::Method16f160,descriptive,PC-OBJECT-VTABLE-LEAVES
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE
