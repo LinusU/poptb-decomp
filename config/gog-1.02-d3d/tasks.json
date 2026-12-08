@@ -5385,5 +5385,77 @@
   "acceptance": "Record the 30-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as GuardedByte2cWrite with byte-exact raw comparison in research/guarded-object-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0012DD40",
+  "title": "Reconstruct the tiny object method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012dd40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012dd40 through 0x0012dd43",
+   "src/reconstructed/tiny_object_methods.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00176940",
+  "title": "Reconstruct the tiny object method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00176940",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00176940 through 0x00176943",
+   "src/reconstructed/tiny_object_methods.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0001FBB0",
+  "title": "Reconstruct the tiny object method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001fbb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0001fbb0 through 0x0001fbb6",
+   "src/reconstructed/tiny_object_methods.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 7-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000B0280",
+  "title": "Reconstruct the tiny object method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b0280",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000b0280 through 0x000b0286",
+   "src/reconstructed/tiny_object_methods.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 7-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
