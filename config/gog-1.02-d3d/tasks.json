@@ -1087,8 +1087,8 @@
  {
   "id": "FUNC-00150120",
   "title": "Reconstruct the width-limited bit reversal",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00150120",
   "depends_on": [
    "PILOT-001"
@@ -1099,7 +1099,7 @@
    "entry, ABI, bit loop and raw comparison evidence"
   ],
   "acceptance": "Record the 33-byte reference range, two cdecl arguments, width-limited bit reversal loop, final shift and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
-  "result": "",
-  "status": ""
+  "result": "The width-limited bit reversal is reconstructed in src/reconstructed/bit_reversal.c. The linked MSVC 4.2 candidate matches all 33 reference bytes at [0x00150120,0x00150141) with zero unmatched bytes; see research/bit-reversal-byteexact-report.json and research/bit-reversal.md. The two-argument cdecl form, positive-width do-loop, final shift and one direct caller are recorded. Historical names and exact argument semantics remain unclaimed.",
+  "status": "byteexact"
  }
 ]

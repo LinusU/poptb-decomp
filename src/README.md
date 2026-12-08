@@ -50,6 +50,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/object_link_reset.c` reconstructs the 31-byte object link reset at PC RVA `0x00087e10`. The linked MSVC 4.2 probe is raw byte-exact over `[0x00087e10,0x00087e2f)`; evidence is in `research/object-link-reset.md`. The stdcall ABI, guard at `+0x04`, and pointed reset through `+0x24` are recorded without claiming a complete layout or historical split.
 
+`reconstructed/bit_reversal.c` reconstructs the 33-byte width-limited bit reversal at PC RVA `0x00150120`. The linked MSVC 4.2 probe is raw byte-exact over `[0x00150120,0x00150141)`; evidence is in `research/bit-reversal.md`. The positive-width do-loop and final shift are recorded without claiming a historical split.
+
 `reconstructed/range_checksum.c` reconstructs the 48-byte checksum loop at PC RVA `0x0009afb0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0009afb0,0x0009afe0)`; evidence is in `research/range-checksum.md`. The original dword over-read and overlap-correction tail are preserved rather than replaced with a bounds-safe variant; the historical split remains unclaimed.
 
 `reconstructed/object_byte_b0.c` reconstructs the 26-byte guarded byte setter at PC RVA `0x000da0d0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000da0d0,0x000da0ea)`; evidence is in `research/object-byte-b0.md`. The `+0x2f` object guard, `0xff` value sentinel, and `+0xb0` store are recorded without claiming the complete object layout or historical split.

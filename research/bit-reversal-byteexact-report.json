@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "5978f8f5d4acdbfdb234e53aced28fc61da655994605be5f453cb71ae1c64570",
+  "matched_bytes": 33,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ReverseBits",
+      "status": "exact",
+      "reference_rva": "0x150120",
+      "reference_bytes": 33,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 33,
+      "matched_bytes": 33,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

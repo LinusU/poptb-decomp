@@ -40,5 +40,6 @@
   "PC-OBJECT-GUARDED-FLAG-VALUE": "Pinned PE bytes, object-field evidence and the direct caller for the guarded object flag and value write at RVA 0x001588c0. See research/object-guarded-flag-value.md.",
   "PC-OBJECT-WORD-SCAN-COUNT": "Pinned PE bytes, object-field evidence and direct callers for the object word scan count at RVA 0x00102060. See research/object-word-scan-count.md.",
   "PC-THREE-WORD-COPY": "Pinned PE bytes and direct callers for the three-word copy at RVA 0x00166f70. See research/three-word-copy.md.",
-  "PC-OBJECT-LINK-RESET": "Pinned PE bytes, object-field evidence and the direct caller for the object link reset at RVA 0x00087e10. See research/object-link-reset.md."
+  "PC-OBJECT-LINK-RESET": "Pinned PE bytes, object-field evidence and the direct caller for the object link reset at RVA 0x00087e10. See research/object-link-reset.md.",
+  "PC-BIT-REVERSAL": "Pinned PE bytes and the direct caller for the width-limited bit reversal at RVA 0x00150120. See research/bit-reversal.md."
 }
