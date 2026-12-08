@@ -26,6 +26,7 @@ rva,kind,label,identity,evidence
 0x00166f70,function,CopyThreeWords,descriptive,PC-THREE-WORD-COPY
 0x00087e10,function,ResetObjectLink,descriptive,PC-OBJECT-LINK-RESET
 0x00150120,function,ReverseBits,descriptive,PC-BIT-REVERSAL
+0x00158b50,function,SetGuardedObjectValues,descriptive,PC-OBJECT-GUARDED-VALUES
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE

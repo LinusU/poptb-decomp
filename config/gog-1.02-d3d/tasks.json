@@ -1105,8 +1105,8 @@
  {
   "id": "FUNC-00158B50",
   "title": "Reconstruct the guarded object flag values write",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00158b50",
   "depends_on": [
    "PILOT-001"
@@ -1117,7 +1117,7 @@
    "entry, ABI, field mutations and raw comparison evidence"
   ],
   "acceptance": "Record the 35-byte reference range, four cdecl arguments, guard behavior, bit-3 update at +0x08, writes at +0x10 and +0x14 and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
-  "result": "",
-  "status": ""
+  "result": "The guarded object flag values write is reconstructed in src/reconstructed/object_guarded_values.c. The linked MSVC 4.2 candidate matches all 35 reference bytes at [0x00158b50,0x00158b73) with zero unmatched bytes; see research/object-guarded-values-byteexact-report.json and research/object-guarded-values.md. The four-argument cdecl form, bit-3 update at +0x08, dword write at +0x10, low-word write at +0x14 and one direct caller are recorded. Historical names and complete layouts remain unclaimed.",
+  "status": "byteexact"
  }
 ]
