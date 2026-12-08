@@ -1551,5 +1551,23 @@
   "acceptance": "Record the 44-byte reference range, cdecl input pointer, two high-byte extractions, even-bit masks, packed word result and compare_image_ranges exact result.",
   "result": "The packed high-byte pair is reconstructed in src/reconstructed/packed_high_byte_pair.c. The MSVC 4.2 candidate matches all 44 reference bytes at [0x00004c50,0x00004c7c); see research/packed-high-byte-pair-byteexact-report.json and research/packed-high-byte-pair.md. The two high-byte extractions, even-bit masks and packed word return are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0000FDD0",
+  "title": "Reconstruct the object state reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000fdd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0000fdd0 through 0x0000fddb",
+   "src/reconstructed/object_state_reset.c",
+   "entry, ABI, state reset and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, cdecl object argument, zero store at +0x30 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
