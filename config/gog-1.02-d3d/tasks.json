@@ -2240,8 +2240,8 @@
  {
   "id": "FUNC-0014BF10",
   "title": "Reconstruct the guarded byte-pair swap",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014bf10",
   "depends_on": [
    "PILOT-001"
@@ -2252,7 +2252,7 @@
    "entry, ABI, guard, byte-pair swap loop and raw comparison evidence"
   ],
   "acceptance": "Record the 59-byte reference range, cdecl object and buffer arguments, byte guard at +0x09, count product from +0x00/+0x0a, byte-pair swap loop and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The guarded byte-pair swap is reconstructed in src/reconstructed/guarded_byte_pair_swap.c. The MSVC 4.2 candidate matches all 59 reference bytes at [0x0014bf10,0x0014bf4b); see research/guarded-byte-pair-swap-byteexact-report.json and research/guarded-byte-pair-swap.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

@@ -88,5 +88,6 @@
   "PC-OBJECT-COUNTER-INCREMENT": "Pinned PE bytes for the object counter increment at RVA 0x00060880. See research/object-counter-increment.md.",
   "PC-OBJECT-FIELD4C-RESET": "Pinned PE bytes for the object field 4c reset at RVA 0x0002d380. See research/object-field4c-reset.md.",
   "PC-OBJECT-FIELD10-GETTER": "Pinned PE bytes for the object field 10 getter at RVA 0x00159cf0. See research/object-field10-getter.md.",
-  "PC-GUARDED-BYTE-INVERT": "Pinned PE bytes for the guarded byte inverter at RVA 0x0014bee0. See research/guarded-byte-invert.md."
+  "PC-GUARDED-BYTE-INVERT": "Pinned PE bytes for the guarded byte inverter at RVA 0x0014bee0. See research/guarded-byte-invert.md.",
+  "PC-GUARDED-BYTE-PAIR-SWAP": "Pinned PE bytes for the guarded byte-pair swap at RVA 0x0014bf10. See research/guarded-byte-pair-swap.md."
 }
