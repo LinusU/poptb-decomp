@@ -66,5 +66,6 @@
   "PC-OBJECT-MULTI-FIELD-WRITE": "Pinned PE bytes for the object multi-field write at RVA 0x0000cc30. See research/object-multi-field-write.md.",
   "PC-OBJECT-GUARDED-WORD-RESULT": "Pinned PE bytes for the guarded object word result at RVA 0x000043f0. See research/object-guarded-word-result.md.",
   "PC-OBJECT-CONDITIONAL-WORD-UPDATE": "Pinned PE bytes for the conditional object word update at RVA 0x00001ae0. See research/object-conditional-word-update.md.",
-  "PC-PACKED-HIGH-BYTE-PAIR": "Pinned PE bytes for the packed high-byte pair at RVA 0x00004c50. See research/packed-high-byte-pair.md."
+  "PC-PACKED-HIGH-BYTE-PAIR": "Pinned PE bytes for the packed high-byte pair at RVA 0x00004c50. See research/packed-high-byte-pair.md.",
+  "PC-OBJECT-STATE-RESET": "Pinned PE bytes for the object state reset at RVA 0x0000fdd0. See research/object-state-reset.md."
 }
