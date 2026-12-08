@@ -1011,5 +1011,23 @@
   "acceptance": "Record the 27-byte reference range, three cdecl arguments, guard behavior, bit-6 update at +0x08, value write at +0x7c and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The guarded object flag and value write is reconstructed in src/reconstructed/object_guarded_flag_value.c. The linked MSVC 4.2 candidate matches all 27 reference bytes at [0x001588c0,0x001588db) with zero unmatched bytes; see research/object-guarded-flag-value-byteexact-report.json and research/object-guarded-flag-value.md. The three-argument cdecl form, bit-6 update at +0x08, value write at +0x7c and one direct caller are recorded. Historical names and complete layouts remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00102060",
+  "title": "Reconstruct the object word scan count",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00102060",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00102060 through 0x0010207c",
+   "src/reconstructed/object_word_scan_count.c",
+   "entry, ABI, word scan and raw comparison evidence"
+  ],
+  "acceptance": "Record the 28-byte reference range, cdecl object argument, twelve-word scan at +0x6a, byte count write at +0x69 and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
