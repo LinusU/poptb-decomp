@@ -759,5 +759,21 @@
   "acceptance": "Record the 26-byte reference range, cdecl object/byte arguments, +0x2f sentinel guard, value sentinel guard, +0xb0 unsigned-byte store and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The guarded +0xb0 byte setter is reconstructed in src/reconstructed/object_byte_b0.c. The linked MSVC 4.2 candidate matches all 26 reference bytes at [0x000da0d0,0x000da0ea) with zero unmatched bytes; see research/object-byte-b0-byteexact-report.json and research/object-byte-b0.md. The +0x2f object guard, 0xff value sentinel, +0xb0 byte store and five direct callers are recorded. Historical names and the complete object layout remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F2440",
+  "title": "Reconstruct the object byte and flag setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2440",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2440 through 0x000f245e",
+   "src/reconstructed/object_byte_af_flags.c",
+   "entry, ABI, field ordering, conditional flag clear and raw comparison evidence"
+  ],
+  "acceptance": "Record the 30-byte reference range, cdecl object/long arguments, +0x7f bit clear, +0xaf low-byte store, full-dword zero test, conditional +0x14 mask clear and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes."
  }
 ]
