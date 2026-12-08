@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "7dd4132f6421e70f1c501943df1e768c80da05100d1ea6c64ad506ff42de23ae",
+  "matched_bytes": 31,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ResetObjectLink",
+      "status": "exact",
+      "reference_rva": "0x87e10",
+      "reference_bytes": 31,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
