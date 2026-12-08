@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "InitializeLeading",
+  "reference_rva": "0x16e650",
+  "reference_size": 36,
+  "candidate_rva": "0x1000",
+  "candidate_size": 36
+ },
+ {
+  "symbol": "InitializeTrailing",
+  "reference_rva": "0x16e680",
+  "reference_size": 36,
+  "candidate_rva": "0x1030",
+  "candidate_size": 36
+ },
+ {
+  "symbol": "CopyFrom",
+  "reference_rva": "0x16e6b0",
+  "reference_size": 41,
+  "candidate_rva": "0x1060",
+  "candidate_size": 41
+ }
+]

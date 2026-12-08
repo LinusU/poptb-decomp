@@ -307,6 +307,9 @@ rva,kind,label,identity,evidence
 0x0015b3e0,function,AppendWordString,descriptive,PC-WORD-STRING-COPY-OPERATIONS
 0x0015b420,function,CopyWordString,descriptive,PC-WORD-STRING-COPY-OPERATIONS
 0x0015c510,function,CompareWordStrings,descriptive,PC-WORD-STRING-COMPARE
+0x0016e650,function,SixFieldObject::InitializeLeading,descriptive,PC-SIX-FIELD-OBJECT
+0x0016e680,function,SixFieldObject::InitializeTrailing,descriptive,PC-SIX-FIELD-OBJECT
+0x0016e6b0,function,SixFieldObject::CopyFrom,descriptive,PC-SIX-FIELD-OBJECT
 0x0014e030,function,RangeRecordObject::FindByteBackward,descriptive,PC-RANGE-BACKWARD-SEARCH
 0x0014e140,function,RangeRecordObject::InitializeRemainderRecord,descriptive,PC-RANGE-REMAINDER-RECORD
 0x00164af0,function,BoundedWordLength,descriptive,PC-BOUNDED-LENGTH-OPERATIONS
