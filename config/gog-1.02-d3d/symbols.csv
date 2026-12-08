@@ -315,6 +315,9 @@ rva,kind,label,identity,evidence
 0x0016e630,function,SixFieldObject::InitializeZero,descriptive,PC-SMALL-UTILITY-OPERATIONS
 0x00166fa0,function,ThreeDwordsAreZero,descriptive,PC-SMALL-UTILITY-OPERATIONS
 0x0015bf70,function,StoreDecimalTwoDigits,descriptive,PC-SMALL-UTILITY-OPERATIONS
+0x0012bda0,function,ThreeFieldObject::InitializeCopy,descriptive,PC-SMALL-OBJECT-OPERATIONS
+0x00175760,function,WordPackingObject::DuplicateWord,descriptive,PC-SMALL-OBJECT-OPERATIONS
+0x001757d0,function,WordPackingObject::ResetFields,descriptive,PC-SMALL-OBJECT-OPERATIONS
 0x0014e030,function,RangeRecordObject::FindByteBackward,descriptive,PC-RANGE-BACKWARD-SEARCH
 0x0014e140,function,RangeRecordObject::InitializeRemainderRecord,descriptive,PC-RANGE-REMAINDER-RECORD
 0x00164af0,function,BoundedWordLength,descriptive,PC-BOUNDED-LENGTH-OPERATIONS

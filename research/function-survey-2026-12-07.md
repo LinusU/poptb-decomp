@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Three hundred eight functions totaling **6,044 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Three hundred eleven functions totaling **6,120 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -315,6 +315,9 @@ Three hundred eight functions totaling **6,044 reference bytes** are reconstruct
 | `0x0016e630` | `SixFieldObject::InitializeZero` | 22 | [source](../src/reconstructed/six_field_object.c) | [report](small-utility-operations-byteexact-report.json) |
 | `0x00166fa0` | `ThreeDwordsAreZero` | 29 | [source](../src/reconstructed/zero_man_operations.c) | [report](small-utility-operations-byteexact-report.json) |
 | `0x0015bf70` | `StoreDecimalTwoDigits` | 46 | [source](../src/reconstructed/decimal_digit_store.c) | [report](small-utility-operations-byteexact-report.json) |
+| `0x0012bda0` | `ThreeFieldObject::InitializeCopy` | 27 | [source](../src/reconstructed/three_field_object.c) | [report](small-object-operations-byteexact-report.json) |
+| `0x00175760` | `WordPackingObject::DuplicateWord` | 28 | [source](../src/reconstructed/word_packing_object.c) | [report](small-object-operations-byteexact-report.json) |
+| `0x001757d0` | `WordPackingObject::ResetFields` | 21 | [source](../src/reconstructed/word_packing_object.c) | [report](small-object-operations-byteexact-report.json) |
 | `0x000f5050` | `ByteInRange` | 21 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-range-byteexact-report.json) |
 | `0x000f7920` | `FindIndexedItem` | 63 | [source](../src/reconstructed/indexed_item_scan.c) | [report](indexed-item-scan-byteexact-report.json) |
 
