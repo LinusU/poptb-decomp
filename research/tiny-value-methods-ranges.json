@@ -1,0 +1,5 @@
+[
+{"symbol":"ReturnFirstArgument","reference_rva":"0x00059e50","reference_size":5,"candidate_rva":"0x00001000","candidate_size":5},
+{"symbol":"FirstDword593068ResultObject::Initialize","reference_rva":"0x00158e10","reference_size":9,"candidate_rva":"0x00001010","candidate_size":9},
+{"symbol":"FirstDword593e78ResultObject::Initialize","reference_rva":"0x0016e6e0","reference_size":9,"candidate_rva":"0x00001020","candidate_size":9}
+]

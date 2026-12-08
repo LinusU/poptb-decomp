@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Two hundred eighty-four functions totaling **5,121 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Two hundred eighty-seven functions totaling **5,144 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -291,6 +291,9 @@ Two hundred eighty-four functions totaling **5,121 reference bytes** are reconst
 | `0x0006c2e0` | `ReturnAddress591698` | 6 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
 | `0x000f5d20` | `ReturnTwo` | 6 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
 | `0x001276f0` | `ReturnAddress62a39` | 6 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
+| `0x00059e50` | `ReturnFirstArgument` | 5 | [source](../src/reconstructed/tiny_value_methods.c) | [report](tiny-value-methods-byteexact-report.json) |
+| `0x00158e10` | `FirstDword593068ResultObject::Initialize` | 9 | [source](../src/reconstructed/tiny_value_methods.c) | [report](tiny-value-methods-byteexact-report.json) |
+| `0x0016e6e0` | `FirstDword593e78ResultObject::Initialize` | 9 | [source](../src/reconstructed/tiny_value_methods.c) | [report](tiny-value-methods-byteexact-report.json) |
 | `0x000f5050` | `ByteInRange` | 21 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-range-byteexact-report.json) |
 | `0x000f7920` | `FindIndexedItem` | 63 | [source](../src/reconstructed/indexed_item_scan.c) | [report](indexed-item-scan-byteexact-report.json) |
 

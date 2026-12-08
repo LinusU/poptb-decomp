@@ -296,6 +296,9 @@ rva,kind,label,identity,evidence
 0x0006c2e0,function,ReturnAddress591698,descriptive,PC-TINY-INITIALIZERS-CONSTANTS
 0x000f5d20,function,ReturnTwo,descriptive,PC-TINY-INITIALIZERS-CONSTANTS
 0x001276f0,function,ReturnAddress62a39,descriptive,PC-TINY-INITIALIZERS-CONSTANTS
+0x00059e50,function,ReturnFirstArgument,descriptive,PC-TINY-VALUE-METHODS
+0x00158e10,function,FirstDword593068ResultObject::Initialize,descriptive,PC-TINY-VALUE-METHODS
+0x0016e6e0,function,FirstDword593e78ResultObject::Initialize,descriptive,PC-TINY-VALUE-METHODS
 0x000f4f40,function,ByteTypeIsAvailable,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f4ff0,function,ClearMatchingByte,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f5020,function,FindSpecialByte,descriptive,PC-BYTE-LIST-OPERATIONS
