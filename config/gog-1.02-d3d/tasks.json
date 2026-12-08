@@ -2185,8 +2185,8 @@
  {
   "id": "FUNC-00159CF0",
   "title": "Reconstruct the object field 10 getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00159cf0",
   "depends_on": [
    "PILOT-001"
@@ -2197,7 +2197,7 @@
    "entry, ABI, field load and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, ecx object form, dword load at +0x10 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object field 10 getter is reconstructed in src/reconstructed/object_field10_getter.c. The MSVC 4.2 /TP candidate matches all 4 reference bytes at [0x00159cf0,0x00159cf4); see research/object-field10-getter-byteexact-report.json and research/object-field10-getter.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

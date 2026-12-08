@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "c1a3cd6396cb70a86eb1f11d30f7905381a929a87e15513f0ef979b2fc2881c2",
+  "matched_bytes": 4,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ObjectWithField10::GetField10",
+      "status": "exact",
+      "reference_rva": "0x159cf0",
+      "reference_bytes": 4,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 4,
+      "matched_bytes": 4,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
