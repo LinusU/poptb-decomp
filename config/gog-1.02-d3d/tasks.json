@@ -5677,8 +5677,8 @@
  {
   "id": "FUNC-0014C290",
   "title": "Reconstruct the math or object initialization operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014c290",
   "depends_on": [
    "PILOT-001"
@@ -5689,14 +5689,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 41-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as InitializeObjectMode with byte-exact raw comparison in research/math-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00177AF0",
   "title": "Reconstruct the math or object initialization operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177af0",
   "depends_on": [
    "PILOT-001"
@@ -5707,14 +5707,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 38-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as ClampPackedCoordinate with byte-exact raw comparison in research/math-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016A760",
   "title": "Reconstruct the math or object initialization operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016a760",
   "depends_on": [
    "PILOT-001"
@@ -5725,14 +5725,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 35-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as AddEndOverflow with byte-exact raw comparison in research/math-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0014E110",
   "title": "Reconstruct the math or object initialization operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e110",
   "depends_on": [
    "PILOT-001"
@@ -5743,7 +5743,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 35-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as RangeRecordObject::InitializeRecord with byte-exact raw comparison in research/math-object-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

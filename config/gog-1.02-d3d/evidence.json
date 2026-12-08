@@ -126,5 +126,6 @@
   "PC-GUARDED-OBJECT-OPERATIONS": "Pinned PE bytes for three guarded object operations around RVAs 0x000e9e50 through 0x00158bb0. See research/guarded-object-operations.md.",
   "PC-TINY-OBJECT-METHODS": "Pinned PE bytes for four tiny object methods at RVAs 0x0012dd40, 0x00176940, 0x0001fbb0 and 0x000b0280. See research/tiny-object-methods.md.",
   "PC-TINY-INITIALIZERS-CONSTANTS": "Pinned PE bytes for six tiny first-dword initializers and three constant-result methods. See research/tiny-initializers-constants.md.",
-  "PC-TINY-VALUE-METHODS": "Pinned PE bytes for one identity function and two tiny first-dword initializer methods. See research/tiny-value-methods.md."
+  "PC-TINY-VALUE-METHODS": "Pinned PE bytes for one identity function and two tiny first-dword initializer methods. See research/tiny-value-methods.md.",
+  "PC-MATH-OBJECT-OPERATIONS": "Pinned PE bytes for four math and object initialization operations around RVAs 0x0014c290 through 0x00177af0. See research/math-object-operations.md."
 }

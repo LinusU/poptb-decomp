@@ -299,6 +299,10 @@ rva,kind,label,identity,evidence
 0x00059e50,function,ReturnFirstArgument,descriptive,PC-TINY-VALUE-METHODS
 0x00158e10,function,FirstDword593068ResultObject::Initialize,descriptive,PC-TINY-VALUE-METHODS
 0x0016e6e0,function,FirstDword593e78ResultObject::Initialize,descriptive,PC-TINY-VALUE-METHODS
+0x0014c290,function,InitializeObjectMode,descriptive,PC-MATH-OBJECT-OPERATIONS
+0x00177af0,function,ClampPackedCoordinate,descriptive,PC-MATH-OBJECT-OPERATIONS
+0x0016a760,function,AddEndOverflow,descriptive,PC-MATH-OBJECT-OPERATIONS
+0x0014e110,function,RangeRecordObject::InitializeRecord,descriptive,PC-MATH-OBJECT-OPERATIONS
 0x000f4f40,function,ByteTypeIsAvailable,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f4ff0,function,ClearMatchingByte,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f5020,function,FindSpecialByte,descriptive,PC-BYTE-LIST-OPERATIONS

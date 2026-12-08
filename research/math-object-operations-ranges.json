@@ -1,0 +1,6 @@
+[
+{"symbol":"InitializeObjectMode","reference_rva":"0x0014c290","reference_size":41,"candidate_rva":"0x00001000","candidate_size":41},
+{"symbol":"ClampPackedCoordinate","reference_rva":"0x00177af0","reference_size":38,"candidate_rva":"0x00001030","candidate_size":38},
+{"symbol":"AddEndOverflow","reference_rva":"0x0016a760","reference_size":35,"candidate_rva":"0x00001060","candidate_size":35},
+{"symbol":"RangeRecordObject::InitializeRecord","reference_rva":"0x0014e110","reference_size":35,"candidate_rva":"0x00001090","candidate_size":35}
+]

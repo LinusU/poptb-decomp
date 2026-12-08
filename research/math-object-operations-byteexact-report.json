@@ -1,0 +1,58 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "7dbb3e05d9f39a80fe4816aad274a46a999be431ba886d17e9aad9f5ef91f10d",
+  "matched_bytes": 149,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "InitializeObjectMode",
+      "status": "exact",
+      "reference_rva": "0x14c290",
+      "reference_bytes": 41,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 41,
+      "matched_bytes": 41,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ClampPackedCoordinate",
+      "status": "exact",
+      "reference_rva": "0x177af0",
+      "reference_bytes": 38,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 38,
+      "matched_bytes": 38,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "AddEndOverflow",
+      "status": "exact",
+      "reference_rva": "0x16a760",
+      "reference_bytes": 35,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 35,
+      "matched_bytes": 35,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "RangeRecordObject::InitializeRecord",
+      "status": "exact",
+      "reference_rva": "0x14e110",
+      "reference_bytes": 35,
+      "candidate_rva": "0x1090",
+      "candidate_bytes": 35,
+      "matched_bytes": 35,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
