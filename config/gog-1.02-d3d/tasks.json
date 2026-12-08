@@ -2145,5 +2145,23 @@
   "acceptance": "Record the 63-byte reference range, cdecl word arguments, sign extension, circular wrap and -1/0/1 word result; compare_image_ranges exact result.",
   "result": "The circular word direction is reconstructed in src/reconstructed/circular_word_direction.c. The MSVC 4.2 candidate matches all 63 reference bytes at [0x000e9ba0,0x000e9bdf); see research/circular-word-direction-byteexact-report.json and research/circular-word-direction.md. The cdecl ABI, sign extension, circular wrap and signed word result are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00060880",
+  "title": "Reconstruct the object counter increment",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00060880",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00060880 through 0x00060887",
+   "src/reconstructed/object_counter_increment.c",
+   "entry, ABI, increment and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, ecx object form, increment at +0x08 and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
