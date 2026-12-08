@@ -123,5 +123,6 @@
   "PC-HIGH-OBJECT-OPERATIONS": "Pinned PE bytes for five high object operations around RVAs 0x0012e060 through 0x001756b0. See research/high-object-operations.md.",
   "PC-SCATTERED-OBJECT-OPERATIONS": "Pinned PE bytes for six scattered object operations around RVAs 0x00099aa0 through 0x0014be90. See research/scattered-object-operations.md.",
   "PC-BYTE-LIST-OPERATIONS": "Pinned PE bytes for three byte-list operations around RVAs 0x000f4f40 through 0x000f5020. See research/byte-list-operations.md.",
-  "PC-GUARDED-OBJECT-OPERATIONS": "Pinned PE bytes for three guarded object operations around RVAs 0x000e9e50 through 0x00158bb0. See research/guarded-object-operations.md."
+  "PC-GUARDED-OBJECT-OPERATIONS": "Pinned PE bytes for three guarded object operations around RVAs 0x000e9e50 through 0x00158bb0. See research/guarded-object-operations.md.",
+  "PC-TINY-OBJECT-METHODS": "Pinned PE bytes for four tiny object methods at RVAs 0x0012dd40, 0x00176940, 0x0001fbb0 and 0x000b0280. See research/tiny-object-methods.md."
 }

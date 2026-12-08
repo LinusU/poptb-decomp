@@ -1,0 +1,58 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "0239b29ba939711a8660a982a9ea4224f44b695c6363af72eb1e9d6b8121b856",
+  "matched_bytes": 22,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "Field8Object::GetField8",
+      "status": "exact",
+      "reference_rva": "0x12dd40",
+      "reference_bytes": 4,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 4,
+      "matched_bytes": 4,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Counter24Object::Increment",
+      "status": "exact",
+      "reference_rva": "0x176940",
+      "reference_bytes": 4,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 4,
+      "matched_bytes": 4,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Vtable58f0f8Object::Initialize",
+      "status": "exact",
+      "reference_rva": "0x1fbb0",
+      "reference_bytes": 7,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 7,
+      "matched_bytes": 7,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Vtable58f690Object::Initialize",
+      "status": "exact",
+      "reference_rva": "0xb0280",
+      "reference_bytes": 7,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 7,
+      "matched_bytes": 7,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

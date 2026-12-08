@@ -283,6 +283,10 @@ rva,kind,label,identity,evidence
 0x000f2840,function,ScanObjectItems,descriptive,PC-OBJECT-ITEM-SCAN
 0x0014bd40,function,MaskedObjectField8,descriptive,PC-GUARDED-OBJECT-OPERATIONS
 0x00158bb0,function,GuardedByte2cWrite,descriptive,PC-GUARDED-OBJECT-OPERATIONS
+0x0012dd40,function,Field8Object::GetField8,descriptive,PC-TINY-OBJECT-METHODS
+0x00176940,function,Counter24Object::Increment,descriptive,PC-TINY-OBJECT-METHODS
+0x0001fbb0,function,Vtable58f0f8Object::Initialize,descriptive,PC-TINY-OBJECT-METHODS
+0x000b0280,function,Vtable58f690Object::Initialize,descriptive,PC-TINY-OBJECT-METHODS
 0x000f4f40,function,ByteTypeIsAvailable,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f4ff0,function,ClearMatchingByte,descriptive,PC-BYTE-LIST-OPERATIONS
 0x000f5020,function,FindSpecialByte,descriptive,PC-BYTE-LIST-OPERATIONS

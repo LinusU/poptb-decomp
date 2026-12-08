@@ -5389,8 +5389,8 @@
  {
   "id": "FUNC-0012DD40",
   "title": "Reconstruct the tiny object method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012dd40",
   "depends_on": [
    "PILOT-001"
@@ -5401,14 +5401,14 @@
    "entry, ABI and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, ABI and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as Field8Object::GetField8 with byte-exact raw comparison in research/tiny-object-methods-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00176940",
   "title": "Reconstruct the tiny object method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00176940",
   "depends_on": [
    "PILOT-001"
@@ -5419,14 +5419,14 @@
    "entry, ABI and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, ABI and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as Counter24Object::Increment with byte-exact raw comparison in research/tiny-object-methods-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0001FBB0",
   "title": "Reconstruct the tiny object method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0001fbb0",
   "depends_on": [
    "PILOT-001"
@@ -5437,14 +5437,14 @@
    "entry, ABI and raw comparison evidence"
   ],
   "acceptance": "Record the 7-byte reference range, ABI and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as Vtable58f0f8Object::Initialize with byte-exact raw comparison in research/tiny-object-methods-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000B0280",
   "title": "Reconstruct the tiny object method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000b0280",
   "depends_on": [
    "PILOT-001"
@@ -5455,7 +5455,7 @@
    "entry, ABI and raw comparison evidence"
   ],
   "acceptance": "Record the 7-byte reference range, ABI and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as Vtable58f690Object::Initialize with byte-exact raw comparison in research/tiny-object-methods-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

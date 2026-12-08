@@ -1,0 +1,6 @@
+[
+{"symbol":"Field8Object::GetField8","reference_rva":"0x0012dd40","reference_size":4,"candidate_rva":"0x00001000","candidate_size":4},
+{"symbol":"Counter24Object::Increment","reference_rva":"0x00176940","reference_size":4,"candidate_rva":"0x00001010","candidate_size":4},
+{"symbol":"Vtable58f0f8Object::Initialize","reference_rva":"0x0001fbb0","reference_size":7,"candidate_rva":"0x00001020","candidate_size":7},
+{"symbol":"Vtable58f690Object::Initialize","reference_rva":"0x000b0280","reference_size":7,"candidate_rva":"0x00001030","candidate_size":7}
+]
