@@ -70,6 +70,10 @@ rva,kind,label,identity,evidence
 0x00177650,function,ObjectWithRegionFields::GetField42,descriptive,PC-OBJECT-REGION-ACCESSORS
 0x00177660,function,ObjectWithRegionFields::GetField43,descriptive,PC-OBJECT-REGION-ACCESSORS
 0x00177670,function,ObjectWithRegionFields::SetField04,descriptive,PC-OBJECT-REGION-ACCESSORS
+0x0012d680,function,ObjectWithValueFields::GetField0c,descriptive,PC-OBJECT-VALUE-ACCESSORS
+0x0012d690,function,ObjectWithValueFields::SetField10,descriptive,PC-OBJECT-VALUE-ACCESSORS
+0x0012d6a0,function,ObjectWithValueFields::GetField10,descriptive,PC-OBJECT-VALUE-ACCESSORS
+0x0012d6b0,function,ObjectWithValueFields::GetField14,descriptive,PC-OBJECT-VALUE-ACCESSORS
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE

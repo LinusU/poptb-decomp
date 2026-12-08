@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Seventy-eight functions totaling **1,983 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eighty-two functions totaling **2,005 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -74,6 +74,10 @@ Seventy-eight functions totaling **1,983 reference bytes** are reconstructed in 
 | `0x00177650` | `ObjectWithRegionFields::GetField42` | 4 | [source](../src/reconstructed/object_region_accessors.c) | [report](object-region-accessors-byteexact-report.json) |
 | `0x00177660` | `ObjectWithRegionFields::GetField43` | 4 | [source](../src/reconstructed/object_region_accessors.c) | [report](object-region-accessors-byteexact-report.json) |
 | `0x00177670` | `ObjectWithRegionFields::SetField04` | 10 | [source](../src/reconstructed/object_region_accessors.c) | [report](object-region-accessors-byteexact-report.json) |
+| `0x0012d680` | `ObjectWithValueFields::GetField0c` | 4 | [source](../src/reconstructed/object_value_accessors.c) | [report](object-value-accessors-byteexact-report.json) |
+| `0x0012d690` | `ObjectWithValueFields::SetField10` | 10 | [source](../src/reconstructed/object_value_accessors.c) | [report](object-value-accessors-byteexact-report.json) |
+| `0x0012d6a0` | `ObjectWithValueFields::GetField10` | 4 | [source](../src/reconstructed/object_value_accessors.c) | [report](object-value-accessors-byteexact-report.json) |
+| `0x0012d6b0` | `ObjectWithValueFields::GetField14` | 4 | [source](../src/reconstructed/object_value_accessors.c) | [report](object-value-accessors-byteexact-report.json) |
 | `0x0009afb0` | `ChecksumRange` | 48 | [source](../src/reconstructed/range_checksum.c) | [report](range-checksum-byteexact-report.json) |
 | `0x000baaf0` | `DetachedWithDifferentByte` | 27 | [source](../src/reconstructed/detached_byte_predicate.c) | [report](detached-byte-predicate-byteexact-report.json) |
 | `0x000da0d0` | `SetObjectByteB0` | 26 | [source](../src/reconstructed/object_byte_b0.c) | [report](object-byte-b0-byteexact-report.json) |
@@ -95,7 +99,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 1,983-byte total.
+These candidates are **not** implementation matches and are not counted in the 2,005-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 

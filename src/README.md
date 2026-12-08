@@ -128,6 +128,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/object_region_accessors.c` reconstructs the adjacent 35-byte object accessor family at PC RVAs `0x00177610`–`0x00177679`. The linked MSVC 4.2 `/TP` probe is raw byte-exact; evidence is in `research/object-region-accessors.md`.
 
+`reconstructed/object_value_accessors.c` reconstructs the adjacent 22-byte object accessor family at PC RVAs `0x0012d680`–`0x0012d6b3`. The linked MSVC 4.2 `/TP` probe is raw byte-exact; evidence is in `research/object-value-accessors.md`.
+
 `reconstructed/range_checksum.c` reconstructs the 48-byte checksum loop at PC RVA `0x0009afb0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0009afb0,0x0009afe0)`; evidence is in `research/range-checksum.md`. The original dword over-read and overlap-correction tail are preserved rather than replaced with a bounds-safe variant; the historical split remains unclaimed.
 
 `reconstructed/object_byte_b0.c` reconstructs the 26-byte guarded byte setter at PC RVA `0x000da0d0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000da0d0,0x000da0ea)`; evidence is in `research/object-byte-b0.md`. The `+0x2f` object guard, `0xff` value sentinel, and `+0xb0` store are recorded without claiming the complete object layout or historical split.
