@@ -1285,8 +1285,8 @@
  {
   "id": "FUNC-00178530",
   "title": "Reconstruct the previous-link setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00178530",
   "depends_on": [
    "PILOT-001"
@@ -1297,7 +1297,7 @@
    "entry, ABI, previous-link store and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, thiscall form, argument store at +0x18, vtable evidence and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The previous-link setter is reconstructed in src/reconstructed/list_previous_setter.c. The MSVC 4.2 /TP candidate matches all 10 reference bytes at [0x00178530,0x0017853a); see research/list-previous-setter-byteexact-report.json and research/list-previous-setter.md. The +0x18 store and vtable position are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
