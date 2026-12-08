@@ -1371,5 +1371,23 @@
   "acceptance": "Record the 1-byte reference range, thiscall form, empty return, vtable evidence and compare_image_ranges exact result.",
   "result": "The empty virtual method is reconstructed in src/reconstructed/list_virtual_empty9.c. The MSVC 4.2 /TP candidate matches the one reference byte at [0x00176950,0x00176951); see research/list-virtual-empty9-byteexact-report.json and research/list-virtual-empty9.md. The no-argument empty return and vtable position are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0000BAE0",
+  "title": "Reconstruct the object flag bit setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000bae0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0000bae0 through 0x0000baeb",
+   "src/reconstructed/object_flag_bit_setter.c",
+   "entry, ABI, flag update and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, cdecl object argument, bit-4 update at byte +0x9c and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
