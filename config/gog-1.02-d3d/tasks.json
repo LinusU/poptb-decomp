@@ -2362,5 +2362,311 @@
   "acceptance": "Record the 23-byte reference range, thiscall object form, ordered zero stores, returned object pointer and compare_image_ranges exact result.",
   "result": "The object state initializer is reconstructed in src/reconstructed/object_state_initialize.c. The MSVC 4.2 candidate matches all 23 reference bytes at [0x0016e120,0x0016e137); see research/object-state-initialize-byteexact-report.json and research/object-state-initialize.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00171240",
+  "title": "Reconstruct the object virtual stub at 0x00171240",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171240",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171240",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00171250",
+  "title": "Reconstruct the object virtual stub at 0x00171250",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171250",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171250",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00171260",
+  "title": "Reconstruct the object virtual stub at 0x00171260",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171260",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171260",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00171270",
+  "title": "Reconstruct the object virtual stub at 0x00171270",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171270",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171270",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00171280",
+  "title": "Reconstruct the object virtual stub at 0x00171280",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171280",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171280",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00171290",
+  "title": "Reconstruct the object virtual stub at 0x00171290",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171290",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171290",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001712A0",
+  "title": "Reconstruct the object virtual stub at 0x001712a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001712a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001712a0",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001712B0",
+  "title": "Reconstruct the object virtual stub at 0x001712b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001712b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001712b0",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001712C0",
+  "title": "Reconstruct the object virtual stub at 0x001712c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001712c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001712c0",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001712D0",
+  "title": "Reconstruct the object virtual stub at 0x001712d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001712d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001712d0",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001712E0",
+  "title": "Reconstruct the object virtual stub at 0x001712e0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001712e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001712e0",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001712F0",
+  "title": "Reconstruct the object virtual stub at 0x001712f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001712f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001712f0",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00171300",
+  "title": "Reconstruct the object virtual stub at 0x00171300",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171300",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171300",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00171310",
+  "title": "Reconstruct the object virtual stub at 0x00171310",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171310",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171310",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00171320",
+  "title": "Reconstruct the object virtual stub at 0x00171320",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171320",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171320",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00171330",
+  "title": "Reconstruct the object virtual stub at 0x00171330",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171330",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171330",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00171340",
+  "title": "Reconstruct the object virtual stub at 0x00171340",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171340",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171340",
+   "src/reconstructed/object_virtual_stubs.c",
+   "entry, ABI, constant/empty stub result and raw comparison evidence"
+  ],
+  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
