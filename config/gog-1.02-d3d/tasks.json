@@ -3856,5 +3856,239 @@
   "acceptance": "Record the 12-byte reference range, ABI, field operation ordering and compare_image_ranges exact result.",
   "result": "The function is reconstructed in src/reconstructed/small_field_operations.c. The MSVC 4.2 candidate is byte-exact; see research/small-field-operations-byteexact-report.json and research/small-field-operations.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F2430",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2430",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2430 through 0x000f243c",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 13-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2490",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2490",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2490 through 0x000f249c",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 13-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F24C0",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f24c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f24c0 through 0x000f24ce",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F25A0",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f25a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f25a0 through 0x000f25aa",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 11-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F3AF0",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f3af0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f3af0 through 0x000f3af9",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F3B00",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f3b00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f3b00 through 0x000f3b0e",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F3DB0",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f3db0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f3db0 through 0x000f3dbe",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F5270",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f5270",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f5270 through 0x000f527d",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 14-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F52B0",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f52b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f52b0 through 0x000f52bd",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 14-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F52C0",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f52c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f52c0 through 0x000f52cb",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F52D0",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f52d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f52d0 through 0x000f52e5",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 22-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F52F0",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f52f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f52f0 through 0x000f52fe",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F6720",
+  "title": "Reconstruct the object accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f6720",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f6720 through 0x000f672a",
+   "src/reconstructed/object_accessors.c",
+   "entry, ABI, accessor operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 11-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
