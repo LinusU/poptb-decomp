@@ -1,0 +1,34 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "ea75d0f4a2a4d4f844fa848d47bd86548cf8e58cd682e1eee83997f86d8501b2",
+  "matched_bytes": 82,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "WriteBigEndianWordToByteStream",
+      "status": "exact",
+      "reference_rva": "0x12ecb0",
+      "reference_bytes": 36,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 36,
+      "matched_bytes": 36,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "WriteObjectPackedBytePair",
+      "status": "exact",
+      "reference_rva": "0xf5280",
+      "reference_bytes": 46,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 46,
+      "matched_bytes": 46,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

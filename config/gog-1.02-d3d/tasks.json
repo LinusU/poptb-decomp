@@ -6163,8 +6163,8 @@
  {
   "id": "FUNC-0012ECB0",
   "title": "Reconstruct the big-endian byte-stream word write",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012ecb0",
   "depends_on": [
    "PILOT-001"
@@ -6175,8 +6175,8 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 36-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as WriteBigEndianWordToByteStream with byte-exact raw comparison in research/object-byte-write-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00158800",
@@ -6217,8 +6217,8 @@
  {
   "id": "FUNC-000F5280",
   "title": "Reconstruct the object packed byte-pair write",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f5280",
   "depends_on": [
    "PILOT-001"
@@ -6229,7 +6229,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 46-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as WriteObjectPackedBytePair with byte-exact raw comparison in research/object-byte-write-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

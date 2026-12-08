@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "WriteBigEndianWordToByteStream",
+  "reference_rva": "0x12ecb0",
+  "reference_size": 36,
+  "candidate_rva": "0x1000",
+  "candidate_size": 36
+ },
+ {
+  "symbol": "WriteObjectPackedBytePair",
+  "reference_rva": "0xf5280",
+  "reference_size": 46,
+  "candidate_rva": "0x1030",
+  "candidate_size": 46
+ }
+]

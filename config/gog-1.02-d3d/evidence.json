@@ -138,5 +138,6 @@
   "PC-SMALL-MEMORY-OPERATIONS": "Pinned PE bytes for byte-range swap and record field write operations at RVAs 0x0015ce40 and 0x0010bc90. See research/small-memory-operations.md.",
   "PC-SMALL-UTILITY-OPERATIONS": "Pinned PE bytes for small utility operations at RVAs 0x0016e630, 0x00166fa0 and 0x0015bf70. See research/small-utility-operations.md.",
   "PC-SMALL-OBJECT-OPERATIONS": "Pinned PE bytes for small object operations at RVAs 0x0012bda0, 0x00175760 and 0x001757d0. See research/small-object-operations.md.",
-  "PC-PACKED-BIT-OPERATIONS": "Pinned PE bytes for packed bit operations at RVAs 0x00170bd0, 0x00175b90 and 0x000f5e50. See research/packed-bit-operations.md."
+  "PC-PACKED-BIT-OPERATIONS": "Pinned PE bytes for packed bit operations at RVAs 0x00170bd0, 0x00175b90 and 0x000f5e50. See research/packed-bit-operations.md.",
+  "PC-OBJECT-BYTE-WRITE-OPERATIONS": "Pinned PE bytes for object byte-write operations at RVAs 0x0012ecb0 and 0x000f5280. See research/object-byte-write-operations.md."
 }
