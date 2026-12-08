@@ -4341,5 +4341,131 @@
   "acceptance": "compare_image_ranges exact result for 13 bytes",
   "result": "Reconstructed in src/reconstructed/object_accessors.c; byte-exact per research/object-byte-af-duplicate-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F3B10",
+  "title": "Reconstruct the compact object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f3b10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f3b10 through 0x000f3b18",
+   "src/reconstructed/compact_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0010C820",
+  "title": "Reconstruct the compact object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0010c820",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0010c820 through 0x0010c828",
+   "src/reconstructed/compact_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0010C830",
+  "title": "Reconstruct the compact object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0010c830",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0010c830 through 0x0010c838",
+   "src/reconstructed/compact_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 9-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00109B00",
+  "title": "Reconstruct the compact object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00109b00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00109b00 through 0x00109b07",
+   "src/reconstructed/compact_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F21E0",
+  "title": "Reconstruct the compact object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f21e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f21e0 through 0x000f21ed",
+   "src/reconstructed/compact_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 14-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F20B0",
+  "title": "Reconstruct the compact object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f20b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f20b0 through 0x000f20c4",
+   "src/reconstructed/compact_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 21-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F6020",
+  "title": "Reconstruct the compact object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f6020",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f6020 through 0x000f603c",
+   "src/reconstructed/compact_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 29-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
