@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "InitializeZero",
+  "reference_rva": "0x16e630",
+  "reference_size": 22,
+  "candidate_rva": "0x1000",
+  "candidate_size": 22
+ },
+ {
+  "symbol": "InitializeLeading",
+  "reference_rva": "0x16e650",
+  "reference_size": 36,
+  "candidate_rva": "0x1020",
+  "candidate_size": 36
+ },
+ {
+  "symbol": "InitializeTrailing",
+  "reference_rva": "0x16e680",
+  "reference_size": 36,
+  "candidate_rva": "0x1050",
+  "candidate_size": 36
+ },
+ {
+  "symbol": "CopyFrom",
+  "reference_rva": "0x16e6b0",
+  "reference_size": 41,
+  "candidate_rva": "0x1080",
+  "candidate_size": 41
+ },
+ {
+  "symbol": "ThreeDwordsAreZero",
+  "reference_rva": "0x166fa0",
+  "reference_size": 29,
+  "candidate_rva": "0x10b0",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "StoreDecimalTwoDigits",
+  "reference_rva": "0x15bf70",
+  "reference_size": 46,
+  "candidate_rva": "0x10d0",
+  "candidate_size": 46
+ }
+]

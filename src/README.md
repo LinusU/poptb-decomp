@@ -240,6 +240,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/byte_range_swap.c` reconstructs the 45-byte byte-range swap. `reconstructed/record_field_write.c` reconstructs the 49-byte record field write. Evidence is in `research/small-memory-operations.md`.
 
+`reconstructed/zero_man_operations.c` reconstructs the 29-byte three-dword zero predicate. `reconstructed/decimal_digit_store.c` reconstructs the 46-byte two-digit decimal store. `reconstructed/six_field_object.c` also includes the 22-byte zero initializer. Evidence is in `research/small-utility-operations.md`.
+
 `reconstructed/range_checksum.c` reconstructs the 48-byte checksum loop at PC RVA `0x0009afb0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0009afb0,0x0009afe0)`; evidence is in `research/range-checksum.md`. The original dword over-read and overlap-correction tail are preserved rather than replaced with a bounds-safe variant; the historical split remains unclaimed.
 
 `reconstructed/object_byte_b0.c` reconstructs the 26-byte guarded byte setter at PC RVA `0x000da0d0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000da0d0,0x000da0ea)`; evidence is in `research/object-byte-b0.md`. The `+0x2f` object guard, `0xff` value sentinel, and `+0xb0` store are recorded without claiming the complete object layout or historical split.

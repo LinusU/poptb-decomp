@@ -1,9 +1,21 @@
 struct SixFieldObject {
     long values[6];
+    SixFieldObject *InitializeZero();
     SixFieldObject *InitializeLeading(long first,long second,long third);
     SixFieldObject *InitializeTrailing(long first,long second,long third);
     void CopyFrom(SixFieldObject *source);
 };
+
+SixFieldObject *SixFieldObject::InitializeZero()
+{
+    values[0]=0;
+    values[1]=0;
+    values[2]=0;
+    values[3]=0;
+    values[4]=0;
+    values[5]=0;
+    return this;
+}
 
 SixFieldObject *SixFieldObject::InitializeLeading(long first,long second,long third)
 {
