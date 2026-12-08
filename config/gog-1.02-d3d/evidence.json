@@ -82,5 +82,6 @@
   "PC-OBJECT-REGION-ACCESSORS": "Pinned PE bytes for the adjacent object accessor family at RVAs 0x00177610-0x00177679. See research/object-region-accessors.md.",
   "PC-OBJECT-VALUE-ACCESSORS": "Pinned PE bytes for the adjacent object value accessor family at RVAs 0x0012d680-0x0012d6b3. See research/object-value-accessors.md.",
   "PC-OBJECT-FLAG-METHODS": "Pinned PE bytes for the adjacent object flag method family at RVAs 0x0016f220-0x0016f282. See research/object-flag-methods.md.",
-  "PC-OBJECT-MODE-RESET": "Pinned PE bytes for the object mode reset at RVA 0x000e9b40. See research/object-mode-reset.md."
+  "PC-OBJECT-MODE-RESET": "Pinned PE bytes for the object mode reset at RVA 0x000e9b40. See research/object-mode-reset.md.",
+  "PC-CIRCULAR-WORD-DISTANCE": "Pinned PE bytes for the circular word distance at RVA 0x000e9b70. See research/circular-word-distance.md."
 }

@@ -82,6 +82,7 @@ rva,kind,label,identity,evidence
 0x0016f270,function,ObjectWithFlagMethods::NegativeResultTwoArgumentsAgain,descriptive,PC-OBJECT-FLAG-METHODS
 0x0016f280,function,ObjectWithFlagMethods::ZeroResult,descriptive,PC-OBJECT-FLAG-METHODS
 0x000e9b40,function,ResetObjectMode,descriptive,PC-OBJECT-MODE-RESET
+0x000e9b70,function,CircularWordDistance,descriptive,PC-CIRCULAR-WORD-DISTANCE
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE

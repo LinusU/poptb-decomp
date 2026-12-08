@@ -2113,8 +2113,8 @@
  {
   "id": "FUNC-000E9B70",
   "title": "Reconstruct the circular word distance",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000e9b70",
   "depends_on": [
    "PILOT-001"
@@ -2125,7 +2125,7 @@
    "entry, ABI, sign extension, absolute difference, circular wrap and raw comparison evidence"
   ],
   "acceptance": "Record the 33-byte reference range, cdecl word arguments, sign extension, absolute difference, wrap at 0x400/0x800 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The circular word distance is reconstructed in src/reconstructed/circular_word_distance.c. The MSVC 4.2 candidate matches all 33 reference bytes at [0x000e9b70,0x000e9b91); see research/circular-word-distance-byteexact-report.json and research/circular-word-distance.md. The cdecl ABI, sign extension, absolute difference and 0x800-domain wrap are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
