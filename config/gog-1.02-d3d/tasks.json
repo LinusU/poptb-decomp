@@ -1119,5 +1119,23 @@
   "acceptance": "Record the 35-byte reference range, four cdecl arguments, guard behavior, bit-3 update at +0x08, writes at +0x10 and +0x14 and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The guarded object flag values write is reconstructed in src/reconstructed/object_guarded_values.c. The linked MSVC 4.2 candidate matches all 35 reference bytes at [0x00158b50,0x00158b73) with zero unmatched bytes; see research/object-guarded-values-byteexact-report.json and research/object-guarded-values.md. The four-argument cdecl form, bit-3 update at +0x08, dword write at +0x10, low-word write at +0x14 and one direct caller are recorded. Historical names and complete layouts remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00061D40",
+  "title": "Reconstruct the circular byte distance",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00061d40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00061d40 through 0x00061d63",
+   "src/reconstructed/circular_byte_distance.c",
+   "entry, ABI, distance computation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 35-byte reference range, two cdecl arguments, absolute difference, 256-wrap adjustment and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
