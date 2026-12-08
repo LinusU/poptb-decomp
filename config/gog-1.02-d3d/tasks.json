@@ -2344,5 +2344,23 @@
   "acceptance": "Record the 41-byte reference range, thiscall object form, four dword copies from the argument to object +0x10 through +0x1c, flag-or at +0x2c, ret-4 ABI and compare_image_ranges exact result.",
   "result": "The object rectangle copy is reconstructed in src/reconstructed/object_rectangle_copy.c. The MSVC 4.2 candidate matches all 41 reference bytes at [0x0016e0f0,0x0016e119); see research/object-rectangle-copy-byteexact-report.json and research/object-rectangle-copy.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0016E120",
+  "title": "Reconstruct the object state initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016e120",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016e120 through 0x0016e136",
+   "src/reconstructed/object_state_initialize.c",
+   "entry, ABI, zero stores, object return and raw comparison evidence"
+  ],
+  "acceptance": "Record the 23-byte reference range, thiscall object form, ordered zero stores, returned object pointer and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
