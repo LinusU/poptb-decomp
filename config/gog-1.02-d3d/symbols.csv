@@ -54,6 +54,7 @@ rva,kind,label,identity,evidence
 0x0000fdd0,function,ResetObjectState,descriptive,PC-OBJECT-STATE-RESET
 0x00059e60,function,InvertRangeIndex,descriptive,PC-INVERTED-RANGE-INDEX
 0x0001a4f0,function,AddObjectField,descriptive,PC-OBJECT-FIELD-ACCUMULATE
+0x0007c6d0,function,ZeroedObject16::ZeroedObject16,descriptive,PC-OBJECT16-INITIALIZER
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE
