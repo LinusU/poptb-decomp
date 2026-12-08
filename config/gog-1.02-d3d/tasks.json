@@ -6753,5 +6753,23 @@
   "acceptance": "Record the 106-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as InitializeStridedWordArrays with byte-exact raw comparison in research/strided-word-initializer-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0012A950",
+  "title": "Reconstruct the object-node scan",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012a950",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012a950 through 0x0012a97d",
+   "src/reconstructed/object_node_scan.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 46-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
