@@ -6807,5 +6807,23 @@
   "acceptance": "Record the 15-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as ClearThreeFields with byte-exact raw comparison in research/three-field-clear-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0009A670",
+  "title": "Reconstruct the signed-byte word expansion",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009a670",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0009a670 through 0x0009a68d",
+   "src/reconstructed/signed_byte_word_expansion.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 30-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
