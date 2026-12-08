@@ -2199,5 +2199,23 @@
   "acceptance": "Record the 4-byte reference range, ecx object form, dword load at +0x10 and compare_image_ranges exact result.",
   "result": "The object field 10 getter is reconstructed in src/reconstructed/object_field10_getter.c. The MSVC 4.2 /TP candidate matches all 4 reference bytes at [0x00159cf0,0x00159cf4); see research/object-field10-getter-byteexact-report.json and research/object-field10-getter.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00159530",
+  "title": "Reconstruct the bounded buffer position setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00159530",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00159530 through 0x00159560",
+   "src/reconstructed/buffer_position_set.c",
+   "entry, ABI, bounds clamp, terminator store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 49-byte reference range, thiscall object form, bounded position selection, status stores at +0x10/+0x04, terminator write through +0x08, ret-4 ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
