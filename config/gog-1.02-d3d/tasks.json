@@ -1749,5 +1749,23 @@
   "acceptance": "Record the 38-byte reference range, thiscall object form, four argument word stores at +0x00/+0x02/+0x04/+0x06, ret-0x10 ABI and compare_image_ranges exact result.",
   "result": "The object word-vector writer is reconstructed in src/reconstructed/object_word_vector_write.c. The MSVC 4.2 /TP candidate matches all 38 reference bytes at [0x00025290,0x000252b6); see research/object-word-vector-write-byteexact-report.json and research/object-word-vector-write.md. The thiscall ABI and four word stores are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00177600",
+  "title": "Reconstruct the object limit setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00177600",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00177600 through 0x00177609",
+   "src/reconstructed/object_limit_setter.c",
+   "entry, ABI, field store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, thiscall object form, argument store at +0x3c, ret-4 ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
