@@ -4090,5 +4090,131 @@
   "acceptance": "Record the 11-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
   "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F20D0",
+  "title": "Reconstruct the small state accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f20d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f20d0 through 0x000f20df",
+   "src/reconstructed/state_accessors.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 16-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F2260",
+  "title": "Reconstruct the small state accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2260",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2260 through 0x000f226f",
+   "src/reconstructed/state_accessors.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 16-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F5D10",
+  "title": "Reconstruct the small state accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f5d10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f5d10 through 0x000f5d1c",
+   "src/reconstructed/state_accessors.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 13-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000E4E70",
+  "title": "Reconstruct the small state accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000e4e70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000e4e70 through 0x000e4e79",
+   "src/reconstructed/state_accessors.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000A3920",
+  "title": "Reconstruct the small state accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a3920",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000a3920 through 0x000a3938",
+   "src/reconstructed/state_accessors.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 25-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000A3940",
+  "title": "Reconstruct the small state accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a3940",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000a3940 through 0x000a3954",
+   "src/reconstructed/state_accessors.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 21-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00099AB0",
+  "title": "Reconstruct the small state accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099ab0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00099ab0 through 0x00099abe",
+   "src/reconstructed/state_accessors.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
