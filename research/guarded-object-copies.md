@@ -1,0 +1,9 @@
+# Guarded object copies
+
+Status: **raw byte-exact**, 89/89 bytes across two functions. The names are descriptive; no historical symbols are claimed.
+
+`CopyGuardedTenBytes` occupies `[0x00158800,0x0015882f)`. `CopyGuardedEightBytes` occupies `[0x00158d80,0x00158daa)`. Both use the observed three-argument cdecl ABI: a guard value, an object pointer, and a source pointer. Each has one direct call-site hit ending in `add esp,0xc`, at `0x00152bbd` for the ten-byte copy and at `0x001532a8` for the eight-byte copy. If the guard or object pointer is zero the functions return without copying. The ten-byte form copies ten source bytes to object offset `+0x5a` and then sets bit `0x20` in object dword `+0x08`. The eight-byte form copies eight source bytes to object offset `+0x3c` and then sets bit `0x200` in the same dword.
+
+The reconstruction is [`guarded_object_copies.c`](../src/reconstructed/guarded_object_copies.c). The MSVC `memcpy` intrinsic is essential to the exact schedule. It reproduces both the argument-load/destination-address order and the unrolled dword/word copy order. Explicit manual copies preserved the final flag-update order but reversed the source load and destination `lea`; a whole-struct assignment fixed that order but moved the final word store after the flag update.
+
+The pinned MSVC 4.2 `/O2 /MT` probe was compiled as C and linked without CRT. It contains no assembly blocks or linked CRT code. The first candidate function was linked at RVA `0x00001000`; the second began at RVA `0x00001030` after the same 16-byte alignment seen in the probe map. The strict unmasked comparison in [the report](guarded-object-copies-byteexact-report.json) matched all 89 reference bytes with zero unmatched candidate bytes. Historical naming, object layout beyond the observed offsets, translation-unit boundaries, and final link order remain unverified.

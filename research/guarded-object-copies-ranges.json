@@ -1,0 +1,4 @@
+[
+{"symbol":"CopyGuardedTenBytes","reference_rva":"0x158800","reference_size":47,"candidate_rva":"0x1000","candidate_size":47},
+{"symbol":"CopyGuardedEightBytes","reference_rva":"0x158d80","reference_size":42,"candidate_rva":"0x1030","candidate_size":42}
+]

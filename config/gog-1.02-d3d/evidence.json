@@ -158,5 +158,6 @@
   "PC-LIST-FLAG-UPDATE": "Pinned PE bytes for list flag update at RVA 0x00035c10. See research/list-flag-update.md.",
   "PC-CIRCULAR-WORD-DELTA": "Pinned PE bytes for circular word delta at RVA 0x00001000. See research/circular-word-delta.md.",
   "PC-DIGIT-STRING-NORMALIZATION": "Pinned PE bytes for digit string normalization at RVAs 0x00168ab0 and 0x00168d40. See research/digit-string-normalization.md",
-  "PC-SIGNED-BYTE-WORD-EXPANSION": "Pinned PE bytes for signed-byte word expansion at RVA 0x0009a670. See research/signed-byte-word-expansion.md."
+  "PC-SIGNED-BYTE-WORD-EXPANSION": "Pinned PE bytes for signed-byte word expansion at RVA 0x0009a670. See research/signed-byte-word-expansion.md",
+  "PC-GUARDED-OBJECT-COPIES": "Pinned PE bytes for guarded object copies at RVAs 0x00158800 and 0x00158d80. See research/guarded-object-copies.md."
 }

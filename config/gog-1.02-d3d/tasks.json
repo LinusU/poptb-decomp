@@ -6181,8 +6181,8 @@
  {
   "id": "FUNC-00158800",
   "title": "Reconstruct the guarded ten-byte object copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00158800",
   "depends_on": [
    "PILOT-001"
@@ -6193,14 +6193,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 47-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as CopyGuardedTenBytes with byte-exact raw comparison in research/guarded-object-copies-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00158D80",
   "title": "Reconstruct the guarded eight-byte object copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00158d80",
   "depends_on": [
    "PILOT-001"
@@ -6211,8 +6211,8 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 42-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as CopyGuardedEightBytes with byte-exact raw comparison in research/guarded-object-copies-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F5280",
