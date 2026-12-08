@@ -1533,5 +1533,23 @@
   "acceptance": "Record the 48-byte reference range, cdecl object and word arguments, +0x0c flag tests, writes at +0x57/+0x5d/+0x26, modular +0x400 adjustment and compare_image_ranges exact result.",
   "result": "The conditional object word update is reconstructed in src/reconstructed/object_conditional_word_update.c. The MSVC 4.2 candidate matches all 48 reference bytes at [0x00001ae0,0x00001b10); see research/object-conditional-word-update-byteexact-report.json and research/object-conditional-word-update.md. The +0x0c flag tests, +0x57/+0x5d/+0x26 writes, 11-bit +0x400 adjustment and word return are recorded; historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00004C50",
+  "title": "Reconstruct the packed high-byte pair",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00004c50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00004c50 through 0x00004c7b",
+   "src/reconstructed/packed_high_byte_pair.c",
+   "entry, ABI, byte extraction, pair packing and raw comparison evidence"
+  ],
+  "acceptance": "Record the 44-byte reference range, cdecl input pointer, two high-byte extractions, even-bit masks, packed word result and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
