@@ -907,8 +907,8 @@
  {
   "id": "FUNC-00177310",
   "title": "Reconstruct the guarded object counter decrement",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177310",
   "depends_on": [
    "PILOT-001"
@@ -919,7 +919,7 @@
    "entry, register argument, counter mutation and raw comparison evidence"
   ],
   "acceptance": "Record the 18-byte reference range, register-based object argument, dword counter at +0x2c, 9999 guard, returned counter and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
-  "result": "",
-  "status": ""
+  "result": "The guarded object counter decrement is reconstructed in src/reconstructed/object_counter_decrement.c. The linked MSVC 4.2 candidate matches all 18 reference bytes at [0x00177310,0x00177322) with zero unmatched bytes; see research/object-counter-decrement-byteexact-report.json and research/object-counter-decrement.md. The fastcall ecx object argument, dword at +0x2c, 9999 sentinel, returned counter and two direct callers are recorded. Historical names and complete layouts remain unclaimed.",
+  "status": "byteexact"
  }
 ]
