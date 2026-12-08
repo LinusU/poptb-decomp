@@ -49,5 +49,6 @@
   "PC-LIST-LINK-REPLACE": "Pinned PE bytes and vtable evidence for the doubly linked list link replacement at RVA 0x00178510. See research/list-link-replace.md.",
   "PC-LIST-VIRTUAL-FORWARD12": "Pinned PE bytes and vtable evidence for the virtual slot twelve forwarder at RVA 0x00178550. See research/list-virtual-forward12.md.",
   "PC-LIST-VIRTUAL-FORWARD13": "Pinned PE bytes and vtable evidence for the virtual slot thirteen tail forwarder at RVA 0x001785a0. See research/list-virtual-forward13.md.",
-  "PC-LIST-VIRTUAL-FORWARD7": "Pinned PE bytes and vtable evidence for the virtual slot seven forwarder at RVA 0x001785e0. See research/list-virtual-forward7.md."
+  "PC-LIST-VIRTUAL-FORWARD7": "Pinned PE bytes and vtable evidence for the virtual slot seven forwarder at RVA 0x001785e0. See research/list-virtual-forward7.md.",
+  "PC-LIST-VIRTUAL-FORWARD10": "Pinned PE bytes and vtable evidence for the virtual slot ten predicate forwarder at RVA 0x001785b0. See research/list-virtual-forward10.md."
 }

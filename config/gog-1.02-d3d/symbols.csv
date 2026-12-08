@@ -34,6 +34,7 @@ rva,kind,label,identity,evidence
 0x00178550,function,DoublyLinkedListNode::ForwardVirtualSlot12,descriptive,PC-LIST-VIRTUAL-FORWARD12
 0x001785a0,function,DoublyLinkedListNode::ForwardVirtualSlot13,descriptive,PC-LIST-VIRTUAL-FORWARD13
 0x001785e0,function,DoublyLinkedListNode::ForwardVirtualSlot7,descriptive,PC-LIST-VIRTUAL-FORWARD7
+0x001785b0,function,DoublyLinkedListNode::ForwardVirtualSlot10,descriptive,PC-LIST-VIRTUAL-FORWARD10
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE
