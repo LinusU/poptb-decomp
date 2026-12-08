@@ -5965,8 +5965,8 @@
  {
   "id": "FUNC-0015CE40",
   "title": "Reconstruct the byte range swap",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015ce40",
   "depends_on": [
    "PILOT-001"
@@ -5977,14 +5977,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 45-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as SwapByteRanges with byte-exact raw comparison in research/small-memory-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0010BC90",
   "title": "Reconstruct the record field write",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0010bc90",
   "depends_on": [
    "PILOT-001"
@@ -5995,7 +5995,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 49-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as WriteRecordFields with byte-exact raw comparison in research/small-memory-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

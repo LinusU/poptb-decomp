@@ -134,5 +134,6 @@
   "PC-BOUNDED-LENGTH-OPERATIONS": "Pinned PE bytes for three bounded byte/word length operations at RVAs 0x00164af0, 0x00164d60 and 0x0016b750. See research/bounded-length-operations.md.",
   "PC-WORD-STRING-COPY-OPERATIONS": "Pinned PE bytes for append/copy word string operations at RVAs 0x0015b3e0 and 0x0015b420. See research/word-string-copy-operations.md.",
   "PC-WORD-STRING-COMPARE": "Pinned PE bytes for the word string comparison at RVA 0x0015c510. See research/word-string-compare.md.",
-  "PC-SIX-FIELD-OBJECT": "Pinned PE bytes for six-field object operations at RVAs 0x0016e650 through 0x0016e6b0. See research/six-field-object.md."
+  "PC-SIX-FIELD-OBJECT": "Pinned PE bytes for six-field object operations at RVAs 0x0016e650 through 0x0016e6b0. See research/six-field-object.md.",
+  "PC-SMALL-MEMORY-OPERATIONS": "Pinned PE bytes for byte-range swap and record field write operations at RVAs 0x0015ce40 and 0x0010bc90. See research/small-memory-operations.md."
 }

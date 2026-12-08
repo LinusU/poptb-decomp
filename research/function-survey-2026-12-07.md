@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Three hundred three functions totaling **5,853 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Three hundred five functions totaling **5,947 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -310,6 +310,8 @@ Three hundred three functions totaling **5,853 reference bytes** are reconstruct
 | `0x0016e650` | `SixFieldObject::InitializeLeading` | 36 | [source](../src/reconstructed/six_field_object.c) | [report](six-field-object-byteexact-report.json) |
 | `0x0016e680` | `SixFieldObject::InitializeTrailing` | 36 | [source](../src/reconstructed/six_field_object.c) | [report](six-field-object-byteexact-report.json) |
 | `0x0016e6b0` | `SixFieldObject::CopyFrom` | 41 | [source](../src/reconstructed/six_field_object.c) | [report](six-field-object-byteexact-report.json) |
+| `0x0015ce40` | `SwapByteRanges` | 45 | [source](../src/reconstructed/byte_range_swap.c) | [report](small-memory-operations-byteexact-report.json) |
+| `0x0010bc90` | `WriteRecordFields` | 49 | [source](../src/reconstructed/record_field_write.c) | [report](small-memory-operations-byteexact-report.json) |
 | `0x000f5050` | `ByteInRange` | 21 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-range-byteexact-report.json) |
 | `0x000f7920` | `FindIndexedItem` | 63 | [source](../src/reconstructed/indexed_item_scan.c) | [report](indexed-item-scan-byteexact-report.json) |
 

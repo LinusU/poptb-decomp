@@ -310,6 +310,8 @@ rva,kind,label,identity,evidence
 0x0016e650,function,SixFieldObject::InitializeLeading,descriptive,PC-SIX-FIELD-OBJECT
 0x0016e680,function,SixFieldObject::InitializeTrailing,descriptive,PC-SIX-FIELD-OBJECT
 0x0016e6b0,function,SixFieldObject::CopyFrom,descriptive,PC-SIX-FIELD-OBJECT
+0x0015ce40,function,SwapByteRanges,descriptive,PC-SMALL-MEMORY-OPERATIONS
+0x0010bc90,function,WriteRecordFields,descriptive,PC-SMALL-MEMORY-OPERATIONS
 0x0014e030,function,RangeRecordObject::FindByteBackward,descriptive,PC-RANGE-BACKWARD-SEARCH
 0x0014e140,function,RangeRecordObject::InitializeRemainderRecord,descriptive,PC-RANGE-REMAINDER-RECORD
 0x00164af0,function,BoundedWordLength,descriptive,PC-BOUNDED-LENGTH-OPERATIONS
