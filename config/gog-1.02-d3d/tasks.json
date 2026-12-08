@@ -2254,5 +2254,41 @@
   "acceptance": "Record the 59-byte reference range, cdecl object and buffer arguments, byte guard at +0x09, count product from +0x00/+0x0a, byte-pair swap loop and compare_image_ranges exact result.",
   "result": "The guarded byte-pair swap is reconstructed in src/reconstructed/guarded_byte_pair_swap.c. The MSVC 4.2 candidate matches all 59 reference bytes at [0x0014bf10,0x0014bf4b); see research/guarded-byte-pair-swap-byteexact-report.json and research/guarded-byte-pair-swap.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-001775E0",
+  "title": "Reconstruct the object field +0x34 setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001775e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001775e0 through 0x1775e9",
+   "src/reconstructed/object_field_pair_setters.c",
+   "entry, ABI, object field store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, thiscall object form, argument store at object +0x34, ret-4 ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001775F0",
+  "title": "Reconstruct the object field +0x38 setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001775f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001775f0 through 0x1775f9",
+   "src/reconstructed/object_field_pair_setters.c",
+   "entry, ABI, object field store and raw comparison evidence"
+  ],
+  "acceptance": "Record the 10-byte reference range, thiscall object form, argument store at object +0x38, ret-4 ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
