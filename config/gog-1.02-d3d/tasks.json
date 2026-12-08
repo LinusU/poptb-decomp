@@ -5893,8 +5893,8 @@
  {
   "id": "FUNC-0015C510",
   "title": "Reconstruct the word string comparison",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015c510",
   "depends_on": [
    "PILOT-001"
@@ -5905,7 +5905,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 69-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed as CompareWordStrings with byte-exact raw comparison in research/word-string-compare-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

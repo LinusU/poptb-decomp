@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Two hundred ninety-nine functions totaling **5,671 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Three hundred functions totaling **5,740 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -306,6 +306,7 @@ Two hundred ninety-nine functions totaling **5,671 reference bytes** are reconst
 | `0x0016b750` | `BoundedWordLengthInclusive` | 50 | [source](../src/reconstructed/bounded_length_operations.c) | [report](bounded-length-operations-byteexact-report.json) |
 | `0x0015b3e0` | `AppendWordString` | 49 | [source](../src/reconstructed/word_string_copy_operations.c) | [report](word-string-copy-operations-byteexact-report.json) |
 | `0x0015b420` | `CopyWordString` | 34 | [source](../src/reconstructed/word_string_copy_operations.c) | [report](word-string-copy-operations-byteexact-report.json) |
+| `0x0015c510` | `CompareWordStrings` | 69 | [source](../src/reconstructed/word_string_compare.c) | [report](word-string-compare-byteexact-report.json) |
 | `0x000f5050` | `ByteInRange` | 21 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-range-byteexact-report.json) |
 | `0x000f7920` | `FindIndexedItem` | 63 | [source](../src/reconstructed/indexed_item_scan.c) | [report](indexed-item-scan-byteexact-report.json) |
 

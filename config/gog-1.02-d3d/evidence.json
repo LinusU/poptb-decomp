@@ -132,5 +132,6 @@
   "PC-RANGE-BACKWARD-SEARCH": "Pinned PE bytes for the backward byte search at RVA 0x0014e030. See research/range-backward-search.md.",
   "PC-RANGE-REMAINDER-RECORD": "Pinned PE bytes for the remainder record initializer at RVA 0x0014e140. See research/range-remainder-record.md.",
   "PC-BOUNDED-LENGTH-OPERATIONS": "Pinned PE bytes for three bounded byte/word length operations at RVAs 0x00164af0, 0x00164d60 and 0x0016b750. See research/bounded-length-operations.md.",
-  "PC-WORD-STRING-COPY-OPERATIONS": "Pinned PE bytes for append/copy word string operations at RVAs 0x0015b3e0 and 0x0015b420. See research/word-string-copy-operations.md."
+  "PC-WORD-STRING-COPY-OPERATIONS": "Pinned PE bytes for append/copy word string operations at RVAs 0x0015b3e0 and 0x0015b420. See research/word-string-copy-operations.md.",
+  "PC-WORD-STRING-COMPARE": "Pinned PE bytes for the word string comparison at RVA 0x0015c510. See research/word-string-compare.md."
 }
