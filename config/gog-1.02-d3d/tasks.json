@@ -6897,5 +6897,41 @@
   "acceptance": "Record the 53-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as CircularWordDelta with byte-exact raw comparison in research/circular-word-delta-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00168AB0",
+  "title": "Reconstruct digit string normalization",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00168ab0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00168ab0 through 0x168af2",
+   "src/reconstructed/digit_string_normalization.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 67-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-00168D40",
+  "title": "Reconstruct digit string normalization",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00168d40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00168d40 through 0x168d82",
+   "src/reconstructed/digit_string_normalization.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 67-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
