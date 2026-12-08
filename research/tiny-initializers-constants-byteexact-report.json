@@ -1,0 +1,118 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "846d888c31ecd3fa9b2d64944608cf78c7fe82debc8e35c59c683a75d661ef5c",
+  "matched_bytes": 60,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "FirstDwordZeroObject::Initialize",
+      "status": "exact",
+      "reference_rva": "0x129ff0",
+      "reference_bytes": 7,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 7,
+      "matched_bytes": 7,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FirstDword591cd8Object::Initialize",
+      "status": "exact",
+      "reference_rva": "0x1484c0",
+      "reference_bytes": 7,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 7,
+      "matched_bytes": 7,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FirstDword593068Object::Initialize",
+      "status": "exact",
+      "reference_rva": "0x158e40",
+      "reference_bytes": 7,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 7,
+      "matched_bytes": 7,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FirstDword593070Object::Initialize",
+      "status": "exact",
+      "reference_rva": "0x159610",
+      "reference_bytes": 7,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 7,
+      "matched_bytes": 7,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FirstDword593e60Object::Initialize",
+      "status": "exact",
+      "reference_rva": "0x16d450",
+      "reference_bytes": 7,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 7,
+      "matched_bytes": 7,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FirstDword593fd0Object::Initialize",
+      "status": "exact",
+      "reference_rva": "0x171140",
+      "reference_bytes": 7,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 7,
+      "matched_bytes": 7,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ReturnAddress591698",
+      "status": "exact",
+      "reference_rva": "0x6c2e0",
+      "reference_bytes": 6,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 6,
+      "matched_bytes": 6,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ReturnTwo",
+      "status": "exact",
+      "reference_rva": "0xf5d20",
+      "reference_bytes": 6,
+      "candidate_rva": "0x1070",
+      "candidate_bytes": 6,
+      "matched_bytes": 6,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ReturnAddress62a39",
+      "status": "exact",
+      "reference_rva": "0x1276f0",
+      "reference_bytes": 6,
+      "candidate_rva": "0x1080",
+      "candidate_bytes": 6,
+      "matched_bytes": 6,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

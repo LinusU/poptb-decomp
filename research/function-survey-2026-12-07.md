@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Two hundred seventy-five functions totaling **5,061 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Two hundred eighty-four functions totaling **5,121 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -282,6 +282,15 @@ Two hundred seventy-five functions totaling **5,061 reference bytes** are recons
 | `0x00176940` | `Counter24Object::Increment` | 4 | [source](../src/reconstructed/tiny_object_methods.c) | [report](tiny-object-methods-byteexact-report.json) |
 | `0x0001fbb0` | `Vtable58f0f8Object::Initialize` | 7 | [source](../src/reconstructed/tiny_object_methods.c) | [report](tiny-object-methods-byteexact-report.json) |
 | `0x000b0280` | `Vtable58f690Object::Initialize` | 7 | [source](../src/reconstructed/tiny_object_methods.c) | [report](tiny-object-methods-byteexact-report.json) |
+| `0x00129ff0` | `FirstDwordZeroObject::Initialize` | 7 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
+| `0x001484c0` | `FirstDword591cd8Object::Initialize` | 7 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
+| `0x00158e40` | `FirstDword593068Object::Initialize` | 7 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
+| `0x00159610` | `FirstDword593070Object::Initialize` | 7 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
+| `0x0016d450` | `FirstDword593e60Object::Initialize` | 7 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
+| `0x00171140` | `FirstDword593fd0Object::Initialize` | 7 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
+| `0x0006c2e0` | `ReturnAddress591698` | 6 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
+| `0x000f5d20` | `ReturnTwo` | 6 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
+| `0x001276f0` | `ReturnAddress62a39` | 6 | [source](../src/reconstructed/tiny_initializers_constants.c) | [report](tiny-initializers-constants-byteexact-report.json) |
 | `0x000f5050` | `ByteInRange` | 21 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-range-byteexact-report.json) |
 | `0x000f7920` | `FindIndexedItem` | 63 | [source](../src/reconstructed/indexed_item_scan.c) | [report](indexed-item-scan-byteexact-report.json) |
 

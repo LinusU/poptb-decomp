@@ -1,0 +1,65 @@
+[
+ {
+  "symbol": "FirstDwordZeroObject::Initialize",
+  "reference_rva": "0x00129ff0",
+  "reference_size": 7,
+  "candidate_rva": "0x1000",
+  "candidate_size": 7
+ },
+ {
+  "symbol": "FirstDword591cd8Object::Initialize",
+  "reference_rva": "0x001484c0",
+  "reference_size": 7,
+  "candidate_rva": "0x1010",
+  "candidate_size": 7
+ },
+ {
+  "symbol": "FirstDword593068Object::Initialize",
+  "reference_rva": "0x00158e40",
+  "reference_size": 7,
+  "candidate_rva": "0x1020",
+  "candidate_size": 7
+ },
+ {
+  "symbol": "FirstDword593070Object::Initialize",
+  "reference_rva": "0x00159610",
+  "reference_size": 7,
+  "candidate_rva": "0x1030",
+  "candidate_size": 7
+ },
+ {
+  "symbol": "FirstDword593e60Object::Initialize",
+  "reference_rva": "0x0016d450",
+  "reference_size": 7,
+  "candidate_rva": "0x1040",
+  "candidate_size": 7
+ },
+ {
+  "symbol": "FirstDword593fd0Object::Initialize",
+  "reference_rva": "0x00171140",
+  "reference_size": 7,
+  "candidate_rva": "0x1050",
+  "candidate_size": 7
+ },
+ {
+  "symbol": "ReturnAddress591698",
+  "reference_rva": "0x0006c2e0",
+  "reference_size": 6,
+  "candidate_rva": "0x1060",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ReturnTwo",
+  "reference_rva": "0x000f5d20",
+  "reference_size": 6,
+  "candidate_rva": "0x1070",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ReturnAddress62a39",
+  "reference_rva": "0x001276f0",
+  "reference_size": 6,
+  "candidate_rva": "0x1080",
+  "candidate_size": 6
+ }
+]
