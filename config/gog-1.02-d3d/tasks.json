@@ -2131,8 +2131,8 @@
  {
   "id": "FUNC-000E9BA0",
   "title": "Reconstruct the circular word direction",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000e9ba0",
   "depends_on": [
    "PILOT-001"
@@ -2143,7 +2143,7 @@
    "entry, ABI, sign extension, wrapped direction and raw comparison evidence"
   ],
   "acceptance": "Record the 63-byte reference range, cdecl word arguments, sign extension, circular wrap and -1/0/1 word result; compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The circular word direction is reconstructed in src/reconstructed/circular_word_direction.c. The MSVC 4.2 candidate matches all 63 reference bytes at [0x000e9ba0,0x000e9bdf); see research/circular-word-direction-byteexact-report.json and research/circular-word-direction.md. The cdecl ABI, sign extension, circular wrap and signed word result are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
