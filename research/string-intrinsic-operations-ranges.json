@@ -1,0 +1,4 @@
+[
+ {"symbol":"CopyStringStdcall","reference_rva":"0x14ded0","reference_size":46,"candidate_rva":"0x1000","candidate_size":46},
+ {"symbol":"ConcatenateStringStdcall","reference_rva":"0x14df20","reference_size":62,"candidate_rva":"0x1030","candidate_size":62}
+]

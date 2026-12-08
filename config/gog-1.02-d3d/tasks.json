@@ -6703,8 +6703,8 @@
  {
   "id": "FUNC-0014DED0",
   "title": "Reconstruct the stdcall string copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014ded0",
   "depends_on": [
    "PILOT-001"
@@ -6715,14 +6715,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 46-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as CopyStringStdcall with byte-exact raw comparison in research/string-intrinsic-operations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0014DF20",
   "title": "Reconstruct the stdcall string concatenation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014df20",
   "depends_on": [
    "PILOT-001"
@@ -6733,7 +6733,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 62-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as ConcatenateStringStdcall with byte-exact raw comparison in research/string-intrinsic-operations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

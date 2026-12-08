@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Three hundred forty-one functions totaling **7,216 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Three hundred forty-three functions totaling **7,324 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -351,6 +351,8 @@ Three hundred forty-one functions totaling **7,216 reference bytes** are reconst
 | `0x001293c0` | `RecordCopyObject::InitializeCopy` | 57 | [source](../src/reconstructed/record_copy_operations.c) | [report](record-copy-operations-byteexact-report.json) |
 | `0x0012c2c0` | `SortRectangleCoordinates` | 58 | [source](../src/reconstructed/rectangle_sort_operations.c) | [report](rectangle-sort-operations-byteexact-report.json) |
 | `0x00146d00` | `RectangleObject::SortCorners` | 54 | [source](../src/reconstructed/rectangle_sort_operations.c) | [report](rectangle-sort-operations-byteexact-report.json) |
+| `0x0014ded0` | `CopyStringStdcall` | 46 | [source](../src/reconstructed/string_intrinsic_operations.c) | [report](string-intrinsic-operations-byteexact-report.json) |
+| `0x0014df20` | `ConcatenateStringStdcall` | 62 | [source](../src/reconstructed/string_intrinsic_operations.c) | [report](string-intrinsic-operations-byteexact-report.json) |
 | `0x000f5050` | `ByteInRange` | 21 | [source](../src/reconstructed/byte_in_range.c) | [report](byte-range-byteexact-report.json) |
 | `0x000f7920` | `FindIndexedItem` | 63 | [source](../src/reconstructed/indexed_item_scan.c) | [report](indexed-item-scan-byteexact-report.json) |
 
@@ -358,7 +360,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 7,216-byte total.
+These candidates are **not** implementation matches and are not counted in the 7,324-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 
