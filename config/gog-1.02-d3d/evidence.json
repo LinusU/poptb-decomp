@@ -78,5 +78,6 @@
   "PC-OBJECT-STATE-INITIALIZER": "Pinned PE bytes for the object state initializer at RVA 0x00060890. See research/object-state-initializer.md.",
   "PC-OBJECT-FIELD-COPY": "Pinned PE bytes for the object field copy method at RVA 0x0002d040. See research/object-field-copy.md.",
   "PC-OBJECT-WORD-VECTOR-WRITE": "Pinned PE bytes for the object word-vector writer at RVA 0x00025290. See research/object-word-vector-write.md.",
-  "PC-OBJECT-LIMIT-SETTER": "Pinned PE bytes for the object limit setter at RVA 0x00177600. See research/object-limit-setter.md."
+  "PC-OBJECT-LIMIT-SETTER": "Pinned PE bytes for the object limit setter at RVA 0x00177600. See research/object-limit-setter.md.",
+  "PC-OBJECT-REGION-ACCESSORS": "Pinned PE bytes for the adjacent object accessor family at RVAs 0x00177610-0x00177679. See research/object-region-accessors.md."
 }

@@ -63,6 +63,13 @@ rva,kind,label,identity,evidence
 0x0002d040,function,ObjectWithCopyFields::CopyFields,descriptive,PC-OBJECT-FIELD-COPY
 0x00025290,function,ObjectWithWordVector::WriteWordVector,descriptive,PC-OBJECT-WORD-VECTOR-WRITE
 0x00177600,function,ObjectWithLimitField::SetLimit,descriptive,PC-OBJECT-LIMIT-SETTER
+0x00177610,function,ObjectWithRegionFields::GetField38,descriptive,PC-OBJECT-REGION-ACCESSORS
+0x00177620,function,ObjectWithRegionFields::GetField34,descriptive,PC-OBJECT-REGION-ACCESSORS
+0x00177630,function,ObjectWithRegionFields::GetField3c,descriptive,PC-OBJECT-REGION-ACCESSORS
+0x00177640,function,ObjectWithRegionFields::GetField40,descriptive,PC-OBJECT-REGION-ACCESSORS
+0x00177650,function,ObjectWithRegionFields::GetField42,descriptive,PC-OBJECT-REGION-ACCESSORS
+0x00177660,function,ObjectWithRegionFields::GetField43,descriptive,PC-OBJECT-REGION-ACCESSORS
+0x00177670,function,ObjectWithRegionFields::SetField04,descriptive,PC-OBJECT-REGION-ACCESSORS
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE

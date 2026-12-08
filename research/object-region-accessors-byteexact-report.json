@@ -1,0 +1,94 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "e419f14b2e03513df15b1331b72cfea8e889b7ea4af250bdf34fb58e40b700b7",
+  "matched_bytes": 35,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ObjectWithRegionFields::GetField38",
+      "status": "exact",
+      "reference_rva": "0x177610",
+      "reference_bytes": 4,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 4,
+      "matched_bytes": 4,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithRegionFields::GetField34",
+      "status": "exact",
+      "reference_rva": "0x177620",
+      "reference_bytes": 4,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 4,
+      "matched_bytes": 4,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithRegionFields::GetField3c",
+      "status": "exact",
+      "reference_rva": "0x177630",
+      "reference_bytes": 4,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 4,
+      "matched_bytes": 4,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithRegionFields::GetField40",
+      "status": "exact",
+      "reference_rva": "0x177640",
+      "reference_bytes": 5,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 5,
+      "matched_bytes": 5,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithRegionFields::GetField42",
+      "status": "exact",
+      "reference_rva": "0x177650",
+      "reference_bytes": 4,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 4,
+      "matched_bytes": 4,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithRegionFields::GetField43",
+      "status": "exact",
+      "reference_rva": "0x177660",
+      "reference_bytes": 4,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 4,
+      "matched_bytes": 4,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ObjectWithRegionFields::SetField04",
+      "status": "exact",
+      "reference_rva": "0x177670",
+      "reference_bytes": 10,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 10,
+      "matched_bytes": 10,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

@@ -1771,8 +1771,8 @@
  {
   "id": "FUNC-00177610",
   "title": "Reconstruct the object lower-limit getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177610",
   "depends_on": [
    "PILOT-001"
@@ -1783,14 +1783,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, thiscall object form, observed access at +0x38 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithRegionFields::GetField38 is reconstructed in src/reconstructed/object_region_accessors.c as part of the adjacent accessor family. The MSVC 4.2 /TP candidate matches all 4 reference bytes at [0x00177610,0x00177613]; see research/object-region-accessors-byteexact-report.json and research/object-region-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00177620",
   "title": "Reconstruct the object upper-limit getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177620",
   "depends_on": [
    "PILOT-001"
@@ -1801,14 +1801,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, thiscall object form, observed access at +0x34 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithRegionFields::GetField34 is reconstructed in src/reconstructed/object_region_accessors.c as part of the adjacent accessor family. The MSVC 4.2 /TP candidate matches all 4 reference bytes at [0x00177620,0x00177623]; see research/object-region-accessors-byteexact-report.json and research/object-region-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00177630",
   "title": "Reconstruct the object stored-limit getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177630",
   "depends_on": [
    "PILOT-001"
@@ -1819,14 +1819,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, thiscall object form, observed access at +0x3c and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithRegionFields::GetField3c is reconstructed in src/reconstructed/object_region_accessors.c as part of the adjacent accessor family. The MSVC 4.2 /TP candidate matches all 4 reference bytes at [0x00177630,0x00177633]; see research/object-region-accessors-byteexact-report.json and research/object-region-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00177640",
   "title": "Reconstruct the object word getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177640",
   "depends_on": [
    "PILOT-001"
@@ -1837,14 +1837,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 5-byte reference range, thiscall object form, observed access at +0x40 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithRegionFields::GetField40 is reconstructed in src/reconstructed/object_region_accessors.c as part of the adjacent accessor family. The MSVC 4.2 /TP candidate matches all 5 reference bytes at [0x00177640,0x00177644]; see research/object-region-accessors-byteexact-report.json and research/object-region-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00177650",
   "title": "Reconstruct the first object byte getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177650",
   "depends_on": [
    "PILOT-001"
@@ -1855,14 +1855,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, thiscall object form, observed access at +0x42 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithRegionFields::GetField42 is reconstructed in src/reconstructed/object_region_accessors.c as part of the adjacent accessor family. The MSVC 4.2 /TP candidate matches all 4 reference bytes at [0x00177650,0x00177653]; see research/object-region-accessors-byteexact-report.json and research/object-region-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00177660",
   "title": "Reconstruct the second object byte getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177660",
   "depends_on": [
    "PILOT-001"
@@ -1873,14 +1873,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, thiscall object form, observed access at +0x43 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithRegionFields::GetField43 is reconstructed in src/reconstructed/object_region_accessors.c as part of the adjacent accessor family. The MSVC 4.2 /TP candidate matches all 4 reference bytes at [0x00177660,0x00177663]; see research/object-region-accessors-byteexact-report.json and research/object-region-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00177670",
   "title": "Reconstruct the object field 4 setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177670",
   "depends_on": [
    "PILOT-001"
@@ -1891,7 +1891,7 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, thiscall object form, observed access at +0x04 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "ObjectWithRegionFields::SetField04 is reconstructed in src/reconstructed/object_region_accessors.c as part of the adjacent accessor family. The MSVC 4.2 /TP candidate matches all 10 reference bytes at [0x00177670,0x00177679]; see research/object-region-accessors-byteexact-report.json and research/object-region-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
