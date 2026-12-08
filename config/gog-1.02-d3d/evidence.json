@@ -64,5 +64,6 @@
   "PC-OBJECT-CONDITIONAL-FLAG-CLEAR": "Pinned PE bytes for the conditional object flag clear at RVA 0x0000cbf0. See research/object-conditional-flag-clear.md.",
   "PC-OBJECT-BYTE-FLAG-PAIR": "Pinned PE bytes for the object byte and paired flag update at RVA 0x0000cb90. See research/object-byte-flag-pair.md.",
   "PC-OBJECT-MULTI-FIELD-WRITE": "Pinned PE bytes for the object multi-field write at RVA 0x0000cc30. See research/object-multi-field-write.md.",
-  "PC-OBJECT-GUARDED-WORD-RESULT": "Pinned PE bytes for the guarded object word result at RVA 0x000043f0. See research/object-guarded-word-result.md."
+  "PC-OBJECT-GUARDED-WORD-RESULT": "Pinned PE bytes for the guarded object word result at RVA 0x000043f0. See research/object-guarded-word-result.md.",
+  "PC-OBJECT-CONDITIONAL-WORD-UPDATE": "Pinned PE bytes for the conditional object word update at RVA 0x00001ae0. See research/object-conditional-word-update.md."
 }
