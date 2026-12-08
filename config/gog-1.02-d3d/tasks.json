@@ -5457,5 +5457,167 @@
   "acceptance": "Record the 7-byte reference range, ABI and compare_image_ranges exact result.",
   "result": "Reconstructed as Vtable58f690Object::Initialize with byte-exact raw comparison in research/tiny-object-methods-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00129FF0",
+  "title": "Reconstruct the tiny initializer or constant method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00129ff0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00129ff0 through 0x00129ff6",
+   "src/reconstructed/tiny_initializers_constants.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 7-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001484C0",
+  "title": "Reconstruct the tiny initializer or constant method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001484c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001484c0 through 0x001484c6",
+   "src/reconstructed/tiny_initializers_constants.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 7-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00158E40",
+  "title": "Reconstruct the tiny initializer or constant method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00158e40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00158e40 through 0x00158e46",
+   "src/reconstructed/tiny_initializers_constants.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 7-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00159610",
+  "title": "Reconstruct the tiny initializer or constant method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00159610",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00159610 through 0x00159616",
+   "src/reconstructed/tiny_initializers_constants.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 7-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0016D450",
+  "title": "Reconstruct the tiny initializer or constant method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016d450",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016d450 through 0x0016d456",
+   "src/reconstructed/tiny_initializers_constants.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 7-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00171140",
+  "title": "Reconstruct the tiny initializer or constant method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171140",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171140 through 0x00171146",
+   "src/reconstructed/tiny_initializers_constants.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 7-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0006C2E0",
+  "title": "Reconstruct the tiny initializer or constant method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0006c2e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0006c2e0 through 0x0006c2e5",
+   "src/reconstructed/tiny_initializers_constants.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 6-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000F5D20",
+  "title": "Reconstruct the tiny initializer or constant method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f5d20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f5d20 through 0x000f5d25",
+   "src/reconstructed/tiny_initializers_constants.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 6-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001276F0",
+  "title": "Reconstruct the tiny initializer or constant method",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001276f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001276f0 through 0x001276f5",
+   "src/reconstructed/tiny_initializers_constants.c",
+   "entry, ABI and raw comparison evidence"
+  ],
+  "acceptance": "Record the 6-byte reference range, ABI and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
