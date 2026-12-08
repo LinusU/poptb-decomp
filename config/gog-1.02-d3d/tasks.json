@@ -1699,8 +1699,8 @@
  {
   "id": "FUNC-00060890",
   "title": "Reconstruct the object state initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00060890",
   "depends_on": [
    "PILOT-001"
@@ -1711,7 +1711,7 @@
    "entry, ABI, constant field initialization and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, ecx object form, stores at +0x10/+0x04 and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object state initializer is reconstructed in src/reconstructed/object_state_initializer.c. The MSVC 4.2 /TP candidate matches all 15 reference bytes at [0x00060890,0x0006089f); see research/object-state-initializer-byteexact-report.json and research/object-state-initializer.md. The ecx object form and stores at +0x10/+0x04 are recorded; historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]

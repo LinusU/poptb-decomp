@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "07150fa4bccd18ff0275baf14a3c0b3ea0acca198cf4a1d80f7804d1675ee25e",
+  "matched_bytes": 15,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ObjectWithStateFields::InitializeState",
+      "status": "exact",
+      "reference_rva": "0x60890",
+      "reference_bytes": 15,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 15,
+      "matched_bytes": 15,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
