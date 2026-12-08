@@ -6879,5 +6879,23 @@
   "acceptance": "Record the 41-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as UpdateListFlagBits with byte-exact raw comparison in research/list-flag-update-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-00001000",
+  "title": "Reconstruct circular word delta",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00001000",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00001000 through 0x00001034",
+   "src/reconstructed/circular_word_delta.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 53-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
