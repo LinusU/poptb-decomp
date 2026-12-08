@@ -54,5 +54,6 @@
   "PC-LIST-KEY-SEARCH": "Pinned PE bytes and vtable evidence for the linked-list key search at RVA 0x00178600. See research/list-key-search.md.",
   "PC-LIST-PREVIOUS-SETTER": "Pinned PE bytes and vtable evidence for the previous-link setter at RVA 0x00178530. See research/list-previous-setter.md.",
   "PC-LIST-NEXT-SETTER": "Pinned PE bytes and vtable evidence for the next-link setter at RVA 0x00178540. See research/list-next-setter.md.",
-  "PC-LIST-VIRTUAL-CONSTANT8": "Pinned PE bytes and vtable evidence for the virtual slot eight constant result at RVA 0x00178680. See research/list-virtual-constant8.md."
+  "PC-LIST-VIRTUAL-CONSTANT8": "Pinned PE bytes and vtable evidence for the virtual slot eight constant result at RVA 0x00178680. See research/list-virtual-constant8.md.",
+  "PC-OBJECT-KEY-SETTER": "Pinned PE bytes and vtable evidence for the object key setter at RVA 0x00176960. See research/object-key-setter.md."
 }
