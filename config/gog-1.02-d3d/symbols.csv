@@ -169,6 +169,15 @@ rva,kind,label,identity,evidence
 0x00018d70,function,CountHighBitListBytes,descriptive,PC-LIST-OBJECT-OPERATIONS
 0x00001a90,function,ByteListTable::FindByteInObjectLists,descriptive,PC-LIST-OBJECT-OPERATIONS
 0x0000cbb0,function,SetObjectByteAndFlags,descriptive,PC-LIST-OBJECT-OPERATIONS
+0x001016f0,function,SetObjectByteAb,descriptive,PC-SMALL-FIELD-OPERATIONS
+0x00129400,function,InitializeFieldObject::InitializeObjectFields,descriptive,PC-SMALL-FIELD-OPERATIONS
+0x00109440,function,ResetFieldObject::ResetObjectFields,descriptive,PC-SMALL-FIELD-OPERATIONS
+0x000ff560,function,PairObject::InitializeObjectPair,descriptive,PC-SMALL-FIELD-OPERATIONS
+0x000e9700,function,ResetThreeObjectWords,descriptive,PC-SMALL-FIELD-OPERATIONS
+0x000e96f0,function,ResetTwoObjectWords,descriptive,PC-SMALL-FIELD-OPERATIONS
+0x001485f0,function,SetObjectFlag4000,descriptive,PC-SMALL-FIELD-OPERATIONS
+0x001485e0,function,SetObjectFlag1000,descriptive,PC-SMALL-FIELD-OPERATIONS
+0x001485d0,function,SetObjectFlag400,descriptive,PC-SMALL-FIELD-OPERATIONS
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE
