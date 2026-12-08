@@ -1155,5 +1155,23 @@
   "acceptance": "Record the 34-byte reference range, cdecl object argument, list chain at +0x881/+0x08, flag test at +0x10, result semantics and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
   "result": "The object list flag scan is reconstructed in src/reconstructed/object_list_flag_scan.c. The linked MSVC 4.2 candidate matches all 34 reference bytes at [0x000f5f40,0x000f5f62) with zero unmatched bytes; see research/object-list-flag-scan-byteexact-report.json and research/object-list-flag-scan.md. The node head at +0x881, link at +0x08, 0x40000 test at +0x10, pointer-or-null result and one direct caller are recorded. Historical names and complete layouts remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-001784F0",
+  "title": "Reconstruct the list node insert",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001784f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001784f0 through 0x0017850e",
+   "src/reconstructed/list_node_insert.c",
+   "entry, ABI, doubly linked insertion and raw comparison evidence"
+  ],
+  "acceptance": "Record the 30-byte reference range, register-first callee-pop ABI, +0x14/+0x18 links, insertion ordering and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
+  "result": "",
+  "status": ""
  }
 ]
