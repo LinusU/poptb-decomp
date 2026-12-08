@@ -3860,8 +3860,8 @@
  {
   "id": "FUNC-000F2430",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f2430",
   "depends_on": [
    "PILOT-001"
@@ -3872,14 +3872,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 13-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F2490",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f2490",
   "depends_on": [
    "PILOT-001"
@@ -3890,14 +3890,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 13-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F24C0",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f24c0",
   "depends_on": [
    "PILOT-001"
@@ -3908,14 +3908,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F25A0",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f25a0",
   "depends_on": [
    "PILOT-001"
@@ -3926,14 +3926,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 11-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F3AF0",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f3af0",
   "depends_on": [
    "PILOT-001"
@@ -3944,14 +3944,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F3B00",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f3b00",
   "depends_on": [
    "PILOT-001"
@@ -3962,14 +3962,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F3DB0",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f3db0",
   "depends_on": [
    "PILOT-001"
@@ -3980,14 +3980,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F5270",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f5270",
   "depends_on": [
    "PILOT-001"
@@ -3998,14 +3998,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 14-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F52B0",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f52b0",
   "depends_on": [
    "PILOT-001"
@@ -4016,14 +4016,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 14-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F52C0",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f52c0",
   "depends_on": [
    "PILOT-001"
@@ -4034,14 +4034,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 12-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F52D0",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f52d0",
   "depends_on": [
    "PILOT-001"
@@ -4052,14 +4052,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 22-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F52F0",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f52f0",
   "depends_on": [
    "PILOT-001"
@@ -4070,14 +4070,14 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 15-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F6720",
   "title": "Reconstruct the object accessor",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f6720",
   "depends_on": [
    "PILOT-001"
@@ -4088,7 +4088,7 @@
    "entry, ABI, accessor operation and raw comparison evidence"
   ],
   "acceptance": "Record the 11-byte reference range, ABI, field access ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The function is reconstructed in src/reconstructed/object_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-accessors-byteexact-report.json and research/object-accessors.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
