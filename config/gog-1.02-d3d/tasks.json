@@ -3280,5 +3280,59 @@
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
   "result": "The negative-result object stub is reconstructed in src/reconstructed/remaining_negative_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/remaining-negative-stubs-byteexact-report.json and research/remaining-negative-stubs.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0012D450",
+  "title": "Reconstruct the object conditional accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012d450",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012d450 through 0x0012d457",
+   "src/reconstructed/object_conditional_accessors.c",
+   "entry, ABI, conditional access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, thiscall object form, conditional access and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00174DC0",
+  "title": "Reconstruct the object conditional accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00174dc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00174dc0 through 0x00174dcd",
+   "src/reconstructed/object_conditional_accessors.c",
+   "entry, ABI, conditional access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 14-byte reference range, thiscall object form, conditional access and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00175420",
+  "title": "Reconstruct the object conditional accessor",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00175420",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00175420 through 0x00175430",
+   "src/reconstructed/object_conditional_accessors.c",
+   "entry, ABI, conditional access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 17-byte reference range, thiscall object form, conditional access and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
