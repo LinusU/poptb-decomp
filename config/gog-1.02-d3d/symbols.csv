@@ -149,6 +149,9 @@ rva,kind,label,identity,evidence
 0x00175420,function,ConditionalAccessObject::Method175420,descriptive,PC-OBJECT-CONDITIONAL-ACCESSORS
 0x00174dc0,function,ConditionalAccessObject::Method174dc0,descriptive,PC-OBJECT-CONDITIONAL-ACCESSORS
 0x0012d450,function,ConditionalAccessObject::Method12d450,descriptive,PC-OBJECT-CONDITIONAL-ACCESSORS
+0x0016e790,function,TripleObject::InitializeTripleAgain,descriptive,PC-OBJECT-TRIPLE-INITIALIZERS
+0x0016e780,function,TripleObject::ZeroTriple,descriptive,PC-OBJECT-TRIPLE-INITIALIZERS
+0x0016e710,function,TripleObject::InitializeTriple,descriptive,PC-OBJECT-TRIPLE-INITIALIZERS
 0x0009a2f0,function,BeginCellRing,descriptive,PC-ENGINE
 0x0009a3f0,function,NextCellInRing,descriptive,PC-ENGINE
 0x0009a5c0,global,CellRingModeJumpTable,descriptive,PC-PILOT-RING-TABLE

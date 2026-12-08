@@ -3338,8 +3338,8 @@
  {
   "id": "FUNC-0016E710",
   "title": "Reconstruct the object triple initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e710",
   "depends_on": [
    "PILOT-001"
@@ -3350,14 +3350,14 @@
    "entry, ABI, three-field initialization and raw comparison evidence"
   ],
   "acceptance": "Record the 25-byte reference range, thiscall object form, three-field initialization, object return and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object triple initializer is reconstructed in src/reconstructed/object_triple_initializers.c. The MSVC 4.2 candidate is byte-exact; see research/object-triple-initializers-byteexact-report.json and research/object-triple-initializers.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016E780",
   "title": "Reconstruct the object triple initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e780",
   "depends_on": [
    "PILOT-001"
@@ -3368,14 +3368,14 @@
    "entry, ABI, three-field initialization and raw comparison evidence"
   ],
   "acceptance": "Record the 13-byte reference range, thiscall object form, three-field initialization, object return and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object triple initializer is reconstructed in src/reconstructed/object_triple_initializers.c. The MSVC 4.2 candidate is byte-exact; see research/object-triple-initializers-byteexact-report.json and research/object-triple-initializers.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016E790",
   "title": "Reconstruct the object triple initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e790",
   "depends_on": [
    "PILOT-001"
@@ -3386,7 +3386,7 @@
    "entry, ABI, three-field initialization and raw comparison evidence"
   ],
   "acceptance": "Record the 25-byte reference range, thiscall object form, three-field initialization, object return and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object triple initializer is reconstructed in src/reconstructed/object_triple_initializers.c. The MSVC 4.2 candidate is byte-exact; see research/object-triple-initializers-byteexact-report.json and research/object-triple-initializers.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
