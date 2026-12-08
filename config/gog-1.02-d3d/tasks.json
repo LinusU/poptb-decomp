@@ -5853,5 +5853,41 @@
   "acceptance": "Record the 50-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as BoundedWordLengthInclusive with byte-exact raw comparison in research/bounded-length-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0015B3E0",
+  "title": "Reconstruct the append word string operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015b3e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015b3e0 through 0x0015b410",
+   "src/reconstructed/word_string_copy_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 49-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0015B420",
+  "title": "Reconstruct the copy word string operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015b420",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015b420 through 0x0015b441",
+   "src/reconstructed/word_string_copy_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 34-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
