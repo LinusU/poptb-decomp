@@ -5331,5 +5331,59 @@
   "acceptance": "Record the 36-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as FindSpecialByte with byte-exact raw comparison in research/byte-list-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000E9E50",
+  "title": "Reconstruct the guarded object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000e9e50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000e9e50 through 0x000e9e70",
+   "src/reconstructed/guarded_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 33-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-0014BD40",
+  "title": "Reconstruct the guarded object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014bd40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014bd40 through 0x0014bd59",
+   "src/reconstructed/guarded_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 26-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00158BB0",
+  "title": "Reconstruct the guarded object operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00158bb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00158bb0 through 0x00158bcd",
+   "src/reconstructed/guarded_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 30-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
