@@ -2348,8 +2348,8 @@
  {
   "id": "FUNC-0016E120",
   "title": "Reconstruct the object state initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e120",
   "depends_on": [
    "PILOT-001"
@@ -2360,7 +2360,7 @@
    "entry, ABI, zero stores, object return and raw comparison evidence"
   ],
   "acceptance": "Record the 23-byte reference range, thiscall object form, ordered zero stores, returned object pointer and compare_image_ranges exact result.",
-  "result": "",
-  "status": ""
+  "result": "The object state initializer is reconstructed in src/reconstructed/object_state_initialize.c. The MSVC 4.2 candidate matches all 23 reference bytes at [0x0016e120,0x0016e137); see research/object-state-initialize-byteexact-report.json and research/object-state-initialize.md. Historical names remain unclaimed.",
+  "status": "byteexact"
  }
 ]
