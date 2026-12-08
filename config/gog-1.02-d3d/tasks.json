@@ -6159,5 +6159,77 @@
   "acceptance": "Record the 35-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as SplitBitPosition with byte-exact raw comparison in research/packed-bit-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0012ECB0",
+  "title": "Reconstruct the big-endian byte-stream word write",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012ecb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012ecb0 through 0x0012ecd3",
+   "src/reconstructed/byte_stream_word_write.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 36-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-00158800",
+  "title": "Reconstruct the guarded ten-byte object copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00158800",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00158800 through 0x0015882e",
+   "src/reconstructed/guarded_object_copies.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 47-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-00158D80",
+  "title": "Reconstruct the guarded eight-byte object copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00158d80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00158d80 through 0x00158da9",
+   "src/reconstructed/guarded_object_copies.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 42-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-000F5280",
+  "title": "Reconstruct the object packed byte-pair write",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f5280",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f5280 through 0x000f52ad",
+   "src/reconstructed/object_packed_byte_pair.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 46-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
