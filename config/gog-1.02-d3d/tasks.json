@@ -3694,5 +3694,167 @@
   "acceptance": "Record the 35-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "The function is reconstructed in src/reconstructed/list_object_operations.c. The MSVC 4.2 candidate is byte-exact; see research/list-object-operations-byteexact-report.json and research/list-object-operations.md. Historical names remain unclaimed.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-001485D0",
+  "title": "Reconstruct the small field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001485d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001485d0 through 0x001485db",
+   "src/reconstructed/small_field_operations.c",
+   "entry, ABI, field operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, ABI, field operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001485E0",
+  "title": "Reconstruct the small field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001485e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001485e0 through 0x001485eb",
+   "src/reconstructed/small_field_operations.c",
+   "entry, ABI, field operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, ABI, field operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001485F0",
+  "title": "Reconstruct the small field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001485f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001485f0 through 0x001485fb",
+   "src/reconstructed/small_field_operations.c",
+   "entry, ABI, field operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, ABI, field operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000E96F0",
+  "title": "Reconstruct the small field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000e96f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000e96f0 through 0x000e96ff",
+   "src/reconstructed/small_field_operations.c",
+   "entry, ABI, field operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 16-byte reference range, ABI, field operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000E9700",
+  "title": "Reconstruct the small field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000e9700",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000e9700 through 0x000e9712",
+   "src/reconstructed/small_field_operations.c",
+   "entry, ABI, field operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 19-byte reference range, ABI, field operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-000FF560",
+  "title": "Reconstruct the small field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff560",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000ff560 through 0x000ff56f",
+   "src/reconstructed/small_field_operations.c",
+   "entry, ABI, field operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 16-byte reference range, ABI, field operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00109440",
+  "title": "Reconstruct the small field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00109440",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00109440 through 0x0010945a",
+   "src/reconstructed/small_field_operations.c",
+   "entry, ABI, field operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 27-byte reference range, ABI, field operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-00129400",
+  "title": "Reconstruct the small field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00129400",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00129400 through 0x00129415",
+   "src/reconstructed/small_field_operations.c",
+   "entry, ABI, field operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 22-byte reference range, ABI, field operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
+ },
+ {
+  "id": "FUNC-001016F0",
+  "title": "Reconstruct the small field operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001016f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001016f0 through 0x001016fb",
+   "src/reconstructed/small_field_operations.c",
+   "entry, ABI, field operation and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, ABI, field operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": ""
  }
 ]
