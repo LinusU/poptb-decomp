@@ -6757,8 +6757,8 @@
  {
   "id": "FUNC-0012A950",
   "title": "Reconstruct the object-node scan",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012a950",
   "depends_on": [
    "PILOT-001"
@@ -6769,7 +6769,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 46-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed as ScanOwner::FindNodeByKey with byte-exact raw comparison in research/object-node-scan-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

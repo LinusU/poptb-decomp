@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "e2b71d58535105cf87e4f3db43f055c0f6e203be5b5c4d36600ae46928ac2b27",
+  "matched_bytes": 46,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ScanOwner::FindNodeByKey",
+      "status": "exact",
+      "reference_rva": "0x12a950",
+      "reference_bytes": 46,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 46,
+      "matched_bytes": 46,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
