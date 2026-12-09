@@ -11772,8 +11772,8 @@
  {
   "id": "FUNC-0002C150",
   "title": "Reconstruct ascending strided byte fill",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0002c150",
   "depends_on": [
    "PILOT-001"
@@ -11783,13 +11783,15 @@
    "src/reconstructed/ascending_strided_fills.c",
    "direct-call evidence, ascending induction values, stride/end boundaries and raw comparison evidence"
   ],
-  "acceptance": "Record the 23-byte reference range, direct-call evidence, exact stride/end semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 23-byte reference range, direct-call evidence, exact stride/end semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "FillStridedBytesAscending is reconstructed in src/reconstructed/ascending_strided_fills.c. A direct call at 0x000a512f supports the entry. The MSVC 4.2 candidate is byte-exact over all 23 reference bytes; see research/ascending-strided-fills.md and research/ascending-strided-fills-byteexact-report.json."
  },
  {
   "id": "FUNC-000ED880",
   "title": "Reconstruct ascending strided word fill",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000ed880",
   "depends_on": [
    "PILOT-001"
@@ -11799,6 +11801,8 @@
    "src/reconstructed/ascending_strided_fills.c",
    "direct-call evidence, ascending induction values, stride/end boundaries and raw comparison evidence"
   ],
-  "acceptance": "Record the 26-byte reference range, direct-call evidence, exact stride/end semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 26-byte reference range, direct-call evidence, exact stride/end semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "FillStridedWordsAscending is reconstructed in src/reconstructed/ascending_strided_fills.c. A direct call at 0x000a512a supports the entry. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/ascending-strided-fills.md and research/ascending-strided-fills-byteexact-report.json."
  }
 ]

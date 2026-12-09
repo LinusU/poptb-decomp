@@ -1,0 +1,4 @@
+[
+{"symbol":"FillStridedBytesAscending","reference_rva":"0x0002c150","reference_size":23,"candidate_rva":"0x00001000","candidate_size":23},
+{"symbol":"FillStridedWordsAscending","reference_rva":"0x000ed880","reference_size":26,"candidate_rva":"0x00001020","candidate_size":26}
+]
