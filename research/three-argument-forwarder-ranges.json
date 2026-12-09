@@ -1,0 +1,4 @@
+[
+{"symbol":"ForwardThreeArguments","reference_rva":"0x001168c0","reference_size":24,"candidate_rva":"0x00001000","candidate_size":24},
+{"symbol":"ForwardThreeArgumentsDuplicate","reference_rva":"0x001169e0","reference_size":24,"candidate_rva":"0x00001000","candidate_size":24}
+]

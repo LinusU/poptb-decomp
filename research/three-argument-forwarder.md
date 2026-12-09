@@ -1,0 +1,9 @@
+# Three-argument forwarder thunks
+
+Status: **raw byte-exact**, 48/48 bytes across two duplicate implementations. Names are descriptive; no historical target ownership is claimed.
+
+Both functions are three-argument cdecl forwarding thunks. They reload the arguments in right-to-left order, pass all three unchanged to the immediately following padded implementation function, remove the three argument copies, and return. Direct `call rel32` evidence supports both entries: `0x001168c0` is called at `0x0001f8d8`, `0x0001f915`, and `0x0001fa20`; `0x001169e0` is called at `0x0001e71c`, `0x0001e856`, `0x0001f852`, `0x0001f890`, and `0x0001f9e2`.
+
+The byte sequences are identical because each target begins exactly `0x20` bytes after its thunk entry, producing the same `+0x0c` displacement from the end of the embedded call instruction. The targets themselves differ: `0x001168c0` forwards into `0x001168e0`, while `0x001169e0` forwards into `0x00116a00`.
+
+The reconstruction is [`three_argument_forwarder.c`](../src/reconstructed/three_argument_forwarder.c), ordinary C with no assembly. The diagnostic link places a dummy `ForwardTarget` at candidate RVA `0x00001020`, reproducing the required call displacement; the dummy is layout evidence only and is not represented as either historical target body. Build inputs were MSVC 4.2 `CL.EXE /nologo /c /O2 /MT` followed by `LINK.EXE /nologo /subsystem:console /incremental:no /nodefaultlib /entry:main`, linking the forwarder object first and the dummy target object second. The strict unmasked comparison in [the report](three-argument-forwarder-byteexact-report.json) maps the same byte-exact candidate body to both duplicate reference ranges and matches all 48 reference bytes with zero unmatched candidate bytes. Historical names, exact target semantics, translation-unit membership, and final link order remain unverified.
