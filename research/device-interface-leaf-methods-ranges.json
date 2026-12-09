@@ -30,23 +30,23 @@
  {
   "symbol": "Error8A",
   "reference_rva": "0x0016f250",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x1040",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "Error4A",
   "reference_rva": "0x0016f260",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x1050",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "Error8B",
   "reference_rva": "0x0016f270",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x1060",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "Zero0",
@@ -79,65 +79,65 @@
  {
   "symbol": "Error4B",
   "reference_rva": "0x0016f2c0",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x10b0",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "Error4C",
   "reference_rva": "0x0016f2d0",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x10c0",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "Error8C",
   "reference_rva": "0x0016f2e0",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x10d0",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "Error8D",
   "reference_rva": "0x0016f2f0",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x10e0",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "Error8E",
   "reference_rva": "0x0016f300",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x10f0",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "Error16",
   "reference_rva": "0x0016f310",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x1100",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "Error8F",
   "reference_rva": "0x0016f320",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x1110",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "Error12",
   "reference_rva": "0x0016f330",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x1120",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "Error8G",
   "reference_rva": "0x0016f340",
-  "reference_size": 9,
+  "reference_size": 8,
   "candidate_rva": "0x1130",
-  "candidate_size": 9
+  "candidate_size": 8
  },
  {
   "symbol": "GetField30",
