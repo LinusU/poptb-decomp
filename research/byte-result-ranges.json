@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "InvokeByteResult",
+  "reference_rva": "0x000f39d0",
+  "reference_size": 20,
+  "candidate_rva": "0x00015810",
+  "candidate_size": 20
+ }
+]

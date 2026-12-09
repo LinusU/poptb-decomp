@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "InvokeMode1AndSetFlag",
+  "reference_rva": "0x000998c0",
+  "reference_size": 21,
+  "candidate_rva": "0x0000ec30",
+  "candidate_size": 21
+ }
+]

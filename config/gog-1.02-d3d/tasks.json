@@ -16423,8 +16423,8 @@
  {
   "id": "FUNC-0007ED40",
   "title": "Reconstruct previous-index invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0007ed40",
   "depends_on": [
    "PILOT-001"
@@ -16435,14 +16435,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokePreviousIndex is reconstructed in src/reconstructed/previous_index_invocation.c. Direct-call evidence includes 14 callers beginning at 0x00012a02. The MSVC 4.2 candidate is byte-exact over all 15 reference bytes; see research/call-wrapper-operations.md and research/prev-index-byteexact-report.json."
  },
  {
   "id": "FUNC-000F39D0",
   "title": "Reconstruct byte-result invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f39d0",
   "depends_on": [
    "PILOT-001"
@@ -16453,14 +16453,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeByteResult is reconstructed in src/reconstructed/byte_result_invocation.c. Direct-call evidence includes 4 callers beginning at 0x00061818. The MSVC 4.2 candidate is byte-exact over all 20 reference bytes; see research/call-wrapper-operations.md and research/byte-result-byteexact-report.json."
  },
  {
   "id": "FUNC-000998C0",
   "title": "Reconstruct mode-one flag operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000998c0",
   "depends_on": [
    "PILOT-001"
@@ -16471,7 +16471,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeMode1AndSetFlag is reconstructed in src/reconstructed/mode_one_flag_operation.c. Direct-call evidence includes one caller at 0x000c5739. The MSVC 4.2 candidate is byte-exact over all 21 reference bytes; see research/call-wrapper-operations.md and research/mode-one-byteexact-report.json."
  }
 ]
