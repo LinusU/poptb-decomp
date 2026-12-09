@@ -14630,7 +14630,7 @@
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeSlot7d0Checked is reconstructed in src/reconstructed/checked_device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193fa0. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/checked-device-wrappers.md and research/checked-device-wrappers-byteexact-report.json."
+  "result": "InvokeGuardedScalar is reconstructed in src/reconstructed/guarded_scalar_device_invocation.c. Its entry VA is embedded at .rdata RVA 0x00193fa0. The MSVC 4.2 candidate is byte-exact over all 52 reference bytes; see research/guarded-scalar-device-invocation.md and research/guarded-scalar-device-invocation-byteexact-report.json."
  },
  {
   "id": "FUNC-00170070",
