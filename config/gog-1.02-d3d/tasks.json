@@ -15502,8 +15502,8 @@
  {
   "id": "FUNC-00177250",
   "title": "Reconstruct word equality predicate",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177250",
   "depends_on": [
    "PILOT-001"
@@ -15513,6 +15513,8 @@
    "src/reconstructed/word_equality_predicate.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 17-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 17-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The word equality predicate is reconstructed in src/reconstructed/word_equality_predicate.c. Its entry VA is embedded at .rdata RVAs 0x00194688 and 0x00194620. The MSVC 4.2 candidate is byte-exact over all 17 reference bytes; see research/word-equality-predicate.md and research/word-equality-predicate-byteexact-report.json."
  }
 ]

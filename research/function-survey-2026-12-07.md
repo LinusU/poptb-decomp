@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Eight hundred ninety-five functions totaling **20,805 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eight hundred ninety-six functions totaling **20,822 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -301,6 +301,7 @@ Eight hundred ninety-five functions totaling **20,805 reference bytes** are reco
 | `0x001783d0` | `InvokeInner` | 28 | [source](../src/reconstructed/guarded_inner_invocation.c) | [report](guarded-inner-invocation-byteexact-report.json) |
 | `0x0016fc10` | `InvokeIndexedDifference` | 106 | [source](../src/reconstructed/indexed_vector_difference_invocation.c) | [report](indexed-vector-difference-invocation-byteexact-report.json) |
 | `0x0016fb10` | `InvokeIndexedVector` | 245 | [source](../src/reconstructed/indexed_vector_device_operation.c) | [report](indexed-vector-device-operation-byteexact-report.json) |
+| `0x00177250` | word equality predicate | 17 | [source](../src/reconstructed/word_equality_predicate.c) | [report](word-equality-predicate-byteexact-report.json) |
 | `0x00177d80` | `SeekForward` | 20 | [source](../src/reconstructed/external_resource_operations.c) | [report](external-resource-operations-byteexact-report.json) |
 | `0x001781c0` | `SeekRelative` | 29 | [source](../src/reconstructed/external_resource_operations.c) | [report](external-resource-operations-byteexact-report.json) |
 | `0x001565b0` | `ReleaseHandle` | 27 | [source](../src/reconstructed/external_resource_operations.c) | [report](external-resource-operations-byteexact-report.json) |
