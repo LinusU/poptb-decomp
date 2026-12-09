@@ -15538,8 +15538,8 @@
  {
   "id": "FUNC-001755A0",
   "title": "Reconstruct indexed stream record fetch",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001755a0",
   "depends_on": [
    "PILOT-001"
@@ -15549,6 +15549,8 @@
    "src/reconstructed/indexed_stream_fetch.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 116-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 116-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "FetchRecord is reconstructed in src/reconstructed/indexed_stream_fetch.c. Its entry VA is embedded at .rdata RVA 0x00194368. The MSVC 4.2 candidate is byte-exact over all 116 reference bytes; see research/indexed-stream-fetch.md and research/indexed-stream-fetch-byteexact-report.json."
  }
 ]
