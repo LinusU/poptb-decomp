@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Six hundred twenty-eight functions totaling **13,984 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Six hundred twenty-nine functions totaling **14,051 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -644,6 +644,8 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 | `0x00184fd0` | `TC_Tag1_184fd0` | 16 | [source](../src/reconstructed/global_memory_operations.c) | [report](global-setters-byteexact-report.json) |
 
 | `0x0016c710` | `BoundedByteLengthDuplicate` | 44 | [source](../src/reconstructed/bounded_length_operations.c) | [report](bounded-byte-length-duplicate-byteexact-report.json) |
+
+| `0x00002e70` | `UpdateMaskedObjectState` | 67 | [source](../src/reconstructed/masked_object_state_update.c) | [report](masked-object-state-update-byteexact-report.json) |
 
 ## Preserved near misses
 

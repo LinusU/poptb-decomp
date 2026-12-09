@@ -170,5 +170,6 @@
   "PC-INDEXED-RECORD-WORD-PAIR": "Pinned PE bytes for the indexed record word-pair copy. See research/indexed-record-word-pair.md",
   "PC-BITSTREAM-CONSUME": "Pinned PE bytes for the bitstream consume operation. See research/bitstream-consume.md.",
   "PC-GLOBAL-MEMORY-OPERATIONS": "MSVC 4.2 diagnostic probe compared byte-exact against the pinned executable; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json.",
-  "PC-BOUNDED-BYTE-LENGTH-DUPLICATE": "Pinned PE bytes and MSVC 4.2 raw comparison for the duplicate bounded byte length scan at RVA 0x0016c710. See research/bounded-byte-length-duplicate.md."
+  "PC-BOUNDED-BYTE-LENGTH-DUPLICATE": "Pinned PE bytes and MSVC 4.2 raw comparison for the duplicate bounded byte length scan at RVA 0x0016c710. See research/bounded-byte-length-duplicate.md.",
+  "PC-MASKED-OBJECT-STATE-UPDATE": "Pinned PE bytes and MSVC 4.2 raw comparison for the masked object state update at RVA 0x00002e70. See research/masked-object-state-update.md."
 }

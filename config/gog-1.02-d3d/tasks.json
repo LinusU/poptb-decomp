@@ -11401,8 +11401,8 @@
  {
   "id": "FUNC-00002E70",
   "title": "Reconstruct the masked object state update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00002e70",
   "depends_on": [],
   "scope": [
@@ -11410,6 +11410,8 @@
    "src/reconstructed/masked_object_state_update.c",
    "masked object state update evidence"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 67 reference bytes with no unmatched candidate bytes."
+  "acceptance": "Require compare_image_ranges exact over all 67 reference bytes with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The masked object state update is reconstructed in src/reconstructed/masked_object_state_update.c. The pinned MSVC 4.2 /O2 /MT probe matches all 67 reference bytes at [0x00002e70,0x00002eb3) with zero unmatched bytes; see research/masked-object-state-update.md and research/masked-object-state-update-byteexact-report.json. Complete object layout, historical names, translation-unit boundary, and link order remain unclaimed."
  }
 ]
