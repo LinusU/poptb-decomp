@@ -13821,5 +13821,165 @@
   "acceptance": "Record the 9-byte reference range, embedded vtable pointer evidence, exact leaf operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "TailInner10 is reconstructed in src/reconstructed/vtable_leaf_operations.c. Its entry VA is embedded at .rdata RVA 0x00193108. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/vtable-leaf-operations.md and research/vtable-leaf-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0014E380",
+  "title": "Reconstruct guarded inner virtual10 forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e380",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e380 through 0x0014e39e",
+   "src/reconstructed/guarded_virtual_forwarders.c",
+   "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E3B0",
+  "title": "Reconstruct guarded inner virtual14 forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e3b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e3b0 through 0x0014e3d3",
+   "src/reconstructed/guarded_virtual_forwarders.c",
+   "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 36-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E3E0",
+  "title": "Reconstruct guarded inner virtual8 forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e3e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e3e0 through 0x0014e3fe",
+   "src/reconstructed/guarded_virtual_forwarders.c",
+   "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E410",
+  "title": "Reconstruct guarded inner virtualc forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e410",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e410 through 0x0014e429",
+   "src/reconstructed/guarded_virtual_forwarders.c",
+   "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 26-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E430",
+  "title": "Reconstruct guarded inner virtual4 forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e430",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e430 through 0x0014e458",
+   "src/reconstructed/guarded_virtual_forwarders.c",
+   "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 41-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E460",
+  "title": "Reconstruct guarded inner virtual18 tail forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e460",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e460 through 0x0014e46e",
+   "src/reconstructed/guarded_virtual_forwarders.c",
+   "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 15-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E4A0",
+  "title": "Reconstruct guarded inner virtual1c forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e4a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e4a0 through 0x0014e4be",
+   "src/reconstructed/guarded_virtual_forwarders.c",
+   "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E4D0",
+  "title": "Reconstruct guarded inner virtual20 forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e4d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e4d0 through 0x0014e4e9",
+   "src/reconstructed/guarded_virtual_forwarders.c",
+   "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 26-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E4F0",
+  "title": "Reconstruct guarded inner virtual24 forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e4f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e4f0 through 0x0014e509",
+   "src/reconstructed/guarded_virtual_forwarders.c",
+   "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 26-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E510",
+  "title": "Reconstruct guarded inner virtual28 forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e510",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e510 through 0x0014e52e",
+   "src/reconstructed/guarded_virtual_forwarders.c",
+   "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
