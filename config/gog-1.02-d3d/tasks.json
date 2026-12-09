@@ -13083,5 +13083,37 @@
   "acceptance": "Record the 27-byte reference range, entry-pointer evidence, exact indirect call sequence/field clear and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeVirtualPairDuplicate is byte-for-byte identical to InvokeVirtualPair and is covered by src/reconstructed/virtual_pair_invoke.c. The entry VA is embedded at four .rdata locations beginning with 0x0019413c. The same MSVC 4.2 candidate body is byte-exact over all 27 reference bytes; see research/virtual-pair-invoke.md and research/virtual-pair-invoke-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012BF90",
+  "title": "Reconstruct guarded indirect object release",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012bf90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0012bf90 through 0x0012bfa7",
+   "src/reconstructed/guarded_object_release.c",
+   "entry-pointer evidence, ecx object ABI, guarded indirect release semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 24-byte reference range, entry-pointer evidence, exact indirect release/nulling sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016F360",
+  "title": "Reconstruct guarded indirect object release",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f360",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f360 through 0x0016f377",
+   "src/reconstructed/guarded_object_release.c",
+   "entry-pointer evidence, ecx object ABI, guarded indirect release semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 24-byte reference range, entry-pointer evidence, exact indirect release/nulling sequence and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
