@@ -15755,8 +15755,8 @@
  {
   "id": "FUNC-000174B0",
   "title": "Reconstruct scaled mode byte calculation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000174b0",
   "depends_on": [
    "PILOT-001"
@@ -15766,6 +15766,8 @@
    "src/reconstructed/scaled_mode_byte.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 90-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 90-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "CalculateScaledModeByte is reconstructed in src/reconstructed/scaled_mode_byte.c. Direct-call evidence is one caller at 0x0007a454. The MSVC 4.2 candidate is byte-exact over all 90 reference bytes; see research/scaled-mode-byte.md and research/scaled-mode-byte-byteexact-report.json."
  }
 ]
