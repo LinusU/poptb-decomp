@@ -2379,7 +2379,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171240,0x171248); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8A is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193fd8. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2397,7 +2397,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 1 reference bytes at [0x00171250,0x171251); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Empty0 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193fdc. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2415,7 +2415,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171260,0x171268); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8B is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193fe8. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2433,7 +2433,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171270,0x171278); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error4A is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193fec. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2451,7 +2451,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171280,0x171288); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error0 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193ff8. The MSVC 4.2 candidate is byte-exact over all 6 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2469,7 +2469,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 3 reference bytes at [0x00171290,0x171293); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Empty8 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194004. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2487,7 +2487,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 6 reference bytes at [0x001712a0,0x1712a6); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Zero4 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x0019400c. The MSVC 4.2 candidate is byte-exact over all 5 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2505,7 +2505,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x001712b0,0x1712b8); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error4B is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194034. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2523,7 +2523,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x001712c0,0x1712c8); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error4C is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194038. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2541,7 +2541,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x001712d0,0x1712d8); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error24 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x0019403c. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2559,7 +2559,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x001712e0,0x1712e8); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8C is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194040. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2577,7 +2577,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x001712f0,0x1712f8); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8D is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194044. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2595,7 +2595,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171300,0x171308); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8E is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194048. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2613,7 +2613,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171310,0x171318); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error16 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x0019404c. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2631,7 +2631,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171320,0x171328); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8F is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194050. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2649,7 +2649,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171330,0x171338); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error12 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194054. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2667,7 +2667,7 @@
    "entry, ABI, constant/empty stub result and raw comparison evidence"
   ],
   "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "The object virtual stub is reconstructed in src/reconstructed/object_virtual_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes at [0x00171340,0x171348); see research/object-virtual-stubs-byteexact-report.json and research/object-virtual-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8G is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194058. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {

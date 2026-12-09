@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Eight hundred fifty-one functions totaling **18,898 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eight hundred sixty-eight functions totaling **19,030 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -290,6 +290,23 @@ Eight hundred fifty-one functions totaling **18,898 reference bytes** are recons
 | `0x0016f330` | `Error12` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
 | `0x0016f340` | `Error8G` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
 | `0x0016f350` | `GetField30` | 4 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x00171240` | `Error8A` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x00171250` | `Empty0` | 1 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x00171260` | `Error8B` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x00171270` | `Error4A` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x00171280` | `Error0` | 6 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x00171290` | `Empty8` | 3 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x001712a0` | `Zero4` | 5 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x001712b0` | `Error4B` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x001712c0` | `Error4C` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x001712d0` | `Error24` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x001712e0` | `Error8C` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x001712f0` | `Error8D` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x00171300` | `Error8E` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x00171310` | `Error16` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x00171320` | `Error8F` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x00171330` | `Error12` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x00171340` | `Error8G` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |
