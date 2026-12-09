@@ -2793,7 +2793,7 @@
    "entry, ABI, mask and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, stdcall-shaped argument mask, ret-4 ABI and compare_image_ranges exact result.",
-  "result": "The low-bit argument mask is reconstructed in src/reconstructed/low_bit_mask.c. The MSVC 4.2 candidate matches all 10 reference bytes; see research/low-bit-mask-byteexact-report.json and research/low-bit-mask.md. Historical names remain unclaimed.",
+  "result": "MaskLowBit is reconstructed in src/reconstructed/stream_leaf_operations.c. Its entry VA is embedded at .rdata RVAs 0x00194900 and 0x00194968 support the entry. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/stream-leaf-operations.md and research/stream-leaf-operations-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -13501,8 +13501,8 @@
  {
   "id": "FUNC-00177920",
   "title": "Reconstruct stream consume operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177920",
   "depends_on": [
    "PILOT-001"
@@ -13512,6 +13512,8 @@
    "src/reconstructed/stream_leaf_operations.c",
    "vtable entry evidence, stream/mask semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 37-byte reference range, embedded vtable pointer evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 37-byte reference range, embedded vtable pointer evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "StreamObject::Consume is reconstructed in src/reconstructed/stream_leaf_operations.c. Its entry VA is embedded at .rdata RVAs 0x001948f0 and 0x00194958 support the entry. The MSVC 4.2 candidate is byte-exact over all 37 reference bytes; see research/stream-leaf-operations.md and research/stream-leaf-operations-byteexact-report.json."
  }
 ]
