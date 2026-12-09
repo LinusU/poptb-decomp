@@ -15769,5 +15769,21 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 90-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "CalculateScaledModeByte is reconstructed in src/reconstructed/scaled_mode_byte.c. Direct-call evidence is one caller at 0x0007a454. The MSVC 4.2 candidate is byte-exact over all 90 reference bytes; see research/scaled-mode-byte.md and research/scaled-mode-byte-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00005050",
+  "title": "Reconstruct packed pair table lookup",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00005050",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "61-byte reference range at 0x00005050",
+   "src/reconstructed/packed_pair_table_lookup.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 61-byte reference range with no unmatched candidate bytes."
  }
 ]
