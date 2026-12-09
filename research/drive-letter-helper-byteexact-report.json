@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "49ffcb0b9f7b6fc9f3857efe80bc16693719f3c5ce09d7c0ea38aedc2d1adf64",
+  "matched_bytes": 18,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "GetDriveLetter",
+      "status": "exact",
+      "reference_rva": "0x12b490",
+      "reference_bytes": 18,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 18,
+      "matched_bytes": 18,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

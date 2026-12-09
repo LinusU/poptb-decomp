@@ -6104,7 +6104,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 21-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "Reconstructed as WordPackingObject::ResetFields with byte-exact raw comparison in research/small-object-operations-byteexact-report.json.",
+  "result": "StreamState::StreamState is reconstructed in src/reconstructed/stream_state_constructor.c. Direct-call evidence is one caller at 0x00016e9d0. The MSVC 4.2 candidate is byte-exact over all 21 reference bytes; see research/small-self-contained-helpers.md and research/stream-state-constructor-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -16063,8 +16063,8 @@
  {
   "id": "FUNC-0012B490",
   "title": "Reconstruct drive-letter extraction helper",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012b490",
   "depends_on": [
    "PILOT-001"
@@ -16074,6 +16074,8 @@
    "src/reconstructed/drive_letter_helper.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 18-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 18-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GetDriveLetter is reconstructed in src/reconstructed/drive_letter_helper.c. Direct-call evidence is one caller at 0x00012b469. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/small-self-contained-helpers.md and research/drive-letter-helper-byteexact-report.json."
  }
 ]
