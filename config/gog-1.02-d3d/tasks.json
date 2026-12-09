@@ -11480,5 +11480,19 @@
   "status": "blocked",
   "result": "The bump allocator is characterized in research/bump32-allocator-blocked.md. A volatile two-copy probe reproduces the operation structure but reverses eax/ecx and uses add rather than the final lea. Nonmatching source was not committed.",
   "blocker": "Find a readable source or verified translation-unit context that makes MSVC 4.2 keep the old counter in ecx, the incremented counter in eax, and form the return pointer with lea eax,[ecx+0x679348]."
+ },
+ {
+  "id": "FUNC-0001D410",
+  "title": "Reconstruct the division-ratio initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001d410",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0001d410 through 0x0001d448",
+   "src/reconstructed/division_ratio_initializer.c",
+   "division-ratio initializer evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 57 reference bytes with no unmatched candidate bytes."
  }
 ]
