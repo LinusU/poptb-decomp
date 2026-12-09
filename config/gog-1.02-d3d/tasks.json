@@ -12978,8 +12978,8 @@
  {
   "id": "FUNC-0015ABF0",
   "title": "Reconstruct linked byte-chain extraction",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x0015abf0",
   "depends_on": [
    "PILOT-001"
@@ -12989,6 +12989,9 @@
    "src/reconstructed/linked_byte_chain_extract.c",
    "direct-call evidence, dataflow semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 58-byte reference range, direct-call evidence, exact semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 58-byte reference range, direct-call evidence, exact semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "blocked",
+  "result": "The linked byte-chain extraction is characterized in research/linked-byte-chain-extract-blocked.md. Readable C reproduces the chain dataflow and original-count return, but MSVC 4.2 consistently uses an extra ebx register instead of the reference esi/edi/edx allocation; no nonmatching source was committed.",
+  "blocker": "MSVC 4.2 register allocation keeps the record pointer in edx or ecx and requires ebx for the copied byte; the reference uses esi for the record pointer and shares edx for the byte/next-record temporary. The source construct or translation-unit state producing that allocation is unknown."
  }
 ]
