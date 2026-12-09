@@ -14005,8 +14005,8 @@
  {
   "id": "FUNC-0012E150",
   "title": "Reconstruct small guarded virtual4 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012e150",
   "depends_on": [
    "PILOT-001"
@@ -14016,13 +14016,15 @@
    "src/reconstructed/small_guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedSmallInner4 is reconstructed in src/reconstructed/small_guarded_virtual_forwarders.c. Four embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/small-guarded-virtual-forwarders.md and research/small-guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0012E180",
   "title": "Reconstruct small guarded virtual8 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012e180",
   "depends_on": [
    "PILOT-001"
@@ -14032,13 +14034,15 @@
    "src/reconstructed/small_guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedSmallInner8 is reconstructed in src/reconstructed/small_guarded_virtual_forwarders.c. Four embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/small-guarded-virtual-forwarders.md and research/small-guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0012E1B0",
   "title": "Reconstruct small guarded virtualc forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012e1b0",
   "depends_on": [
    "PILOT-001"
@@ -14048,13 +14052,15 @@
    "src/reconstructed/small_guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedSmallInnerC is reconstructed in src/reconstructed/small_guarded_virtual_forwarders.c. Four embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/small-guarded-virtual-forwarders.md and research/small-guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0012E1E0",
   "title": "Reconstruct small guarded virtual10 tail forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012e1e0",
   "depends_on": [
    "PILOT-001"
@@ -14064,13 +14070,15 @@
    "src/reconstructed/small_guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedSmallInner10 is reconstructed in src/reconstructed/small_guarded_virtual_forwarders.c. Four embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/small-guarded-virtual-forwarders.md and research/small-guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0012E200",
   "title": "Reconstruct small guarded virtual14 tail forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012e200",
   "depends_on": [
    "PILOT-001"
@@ -14080,6 +14088,8 @@
    "src/reconstructed/small_guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedSmallInner14 is reconstructed in src/reconstructed/small_guarded_virtual_forwarders.c. Four embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/small-guarded-virtual-forwarders.md and research/small-guarded-virtual-forwarders-byteexact-report.json."
  }
 ]
