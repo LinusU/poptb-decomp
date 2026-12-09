@@ -11351,15 +11351,17 @@
  {
   "id": "FUNC-0016C710",
   "title": "Reconstruct the duplicate bounded byte length scan",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016c710",
   "depends_on": [],
   "scope": [
    "PC RVA 0x0016c710 through 0x0016c73b",
-   "src/reconstructed/bounded_byte_length_duplicate.c",
-   "duplicate CRT scanner evidence"
+   "src/reconstructed/bounded_length_operations.c",
+   "duplicate bounded byte scanner evidence"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 44 reference bytes with no unmatched candidate bytes."
+  "acceptance": "Require compare_image_ranges exact over all 44 reference bytes with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The duplicate byte-limit scan is represented by the same ordinary-C implementation as BoundedByteLength in src/reconstructed/bounded_length_operations.c. The pinned MSVC 4.2 probe matches all 44 reference bytes at [0x0016c710,0x0016c73c) with zero unmatched bytes; see research/bounded-byte-length-duplicate.md and research/bounded-byte-length-duplicate-byteexact-report.json. Original object-file and link-order placement remain unclaimed."
  }
 ]

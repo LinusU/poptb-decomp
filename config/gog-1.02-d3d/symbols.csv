@@ -652,3 +652,4 @@ rva,kind,label,identity,evidence
 0x001739e0,function,StoreArg0005739e0,descriptive,PC-GLOBAL-MEMORY-OPERATIONS
 0x001784d0,function,TC_ZeroTag1784d0,descriptive,PC-GLOBAL-MEMORY-OPERATIONS
 0x00184fd0,function,TC_Tag1_184fd0,descriptive,PC-GLOBAL-MEMORY-OPERATIONS
+0x0016c710,function,BoundedByteLengthDuplicate,descriptive,PC-BOUNDED-BYTE-LENGTH-DUPLICATE
