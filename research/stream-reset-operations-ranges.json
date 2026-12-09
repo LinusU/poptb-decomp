@@ -1,0 +1,4 @@
+[
+{"symbol":"ReadVirtualStream","reference_rva":"0x0015a290","reference_size":44,"candidate_rva":"0x00001000","candidate_size":44},
+{"symbol":"ResetInnerObject","reference_rva":"0x00176ff0","reference_size":48,"candidate_rva":"0x00001030","candidate_size":48}
+]
