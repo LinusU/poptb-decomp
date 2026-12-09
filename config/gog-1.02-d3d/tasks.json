@@ -15244,5 +15244,21 @@
   "status": "blocked",
   "result": "Blocked without committing nonmatching source. The release semantics and operation stream are reproduced, but MSVC 4.2 hoists the shared close-pointer load before the field +0x10 test unlike the reference; see research/external-resource-release-blocked.md.",
   "blocker": "The reference branch-local close-pointer load placement has not been reproduced by ordinary MSVC 4.2 C++."
+ },
+ {
+  "id": "FUNC-000E4ED0",
+  "title": "Reconstruct device information query",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000e4ed0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "106-byte reference range at 0x000e4ed0",
+   "src/reconstructed/device_info_query.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 106-byte reference range with no unmatched candidate bytes."
  }
 ]
