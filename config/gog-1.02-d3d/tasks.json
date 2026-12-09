@@ -15646,8 +15646,8 @@
  {
   "id": "FUNC-00016D70",
   "title": "Reconstruct object relation mask test",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00016d70",
   "depends_on": [
    "PILOT-001"
@@ -15657,6 +15657,8 @@
    "src/reconstructed/object_relation_mask.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TestObjectRelation is reconstructed in src/reconstructed/object_relation_mask.c. Direct-call evidence includes 6 callers beginning at 0x00009066. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/object-relation-mask.md and research/object-relation-mask-byteexact-report.json."
  }
 ]
