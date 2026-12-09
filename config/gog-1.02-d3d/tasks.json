@@ -11463,5 +11463,19 @@
   "acceptance": "Require compare_image_ranges exact over all 56 reference bytes with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "Byte-exact: 56/56 bytes over [0x00025200,0x00025238). Source: src/reconstructed/word_pair_object_initializer.c. Evidence: research/word-pair-object-initializer.md and research/word-pair-object-initializer-byteexact-report.json. The data operands use the documented spanning-array linker-layout model."
+ },
+ {
+  "id": "FUNC-000286E0",
+  "title": "Reconstruct the 32-byte bump allocator",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000286e0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000286e0 through 0x000286f6",
+   "src/reconstructed/bump32_allocator.c",
+   "bump allocator evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
  }
 ]
