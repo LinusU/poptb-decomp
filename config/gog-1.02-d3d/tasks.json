@@ -16297,8 +16297,8 @@
  {
   "id": "FUNC-0004BB30",
   "title": "Reconstruct mode-38 command operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0004bb30",
   "depends_on": [
    "PILOT-001"
@@ -16309,14 +16309,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "SetMode38 is reconstructed in src/reconstructed/mode_command_operations.c. Direct-call evidence includes 9 callers beginning at 0x0001c50f. The MSVC 4.2 candidate is byte-exact over all 22 reference bytes; see research/mode-command-operations.md and research/mode-command-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0004BB50",
   "title": "Reconstruct mode-39 command operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0004bb50",
   "depends_on": [
    "PILOT-001"
@@ -16327,14 +16327,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "SetMode39 is reconstructed in src/reconstructed/mode_command_operations.c. Direct-call evidence includes 4 callers beginning at 0x00081a6a. The MSVC 4.2 candidate is byte-exact over all 15 reference bytes; see research/mode-command-operations.md and research/mode-command-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0004BB60",
   "title": "Reconstruct mode-40 command operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0004bb60",
   "depends_on": [
    "PILOT-001"
@@ -16345,7 +16345,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "SetMode40 is reconstructed in src/reconstructed/mode_command_operations.c. Direct-call evidence includes 2 callers beginning at 0x00092e4f. The MSVC 4.2 candidate is byte-exact over all 15 reference bytes; see research/mode-command-operations.md and research/mode-command-operations-byteexact-report.json."
  }
 ]

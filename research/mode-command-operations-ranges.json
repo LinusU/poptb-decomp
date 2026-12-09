@@ -1,0 +1,5 @@
+[
+ {"symbol":"SetMode38","reference_rva":"0x0004bb30","reference_size":22,"candidate_rva":"0x00001a00","candidate_size":22},
+ {"symbol":"SetMode39","reference_rva":"0x0004bb50","reference_size":15,"candidate_rva":"0x00001a20","candidate_size":15},
+ {"symbol":"SetMode40","reference_rva":"0x0004bb60","reference_size":15,"candidate_rva":"0x00001a30","candidate_size":15}
+]
