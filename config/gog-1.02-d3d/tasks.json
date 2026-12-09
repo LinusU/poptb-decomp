@@ -15825,5 +15825,21 @@
   "status": "blocked-expressiveness",
   "blocker": "Reference uses one-operand imul followed directly by idiv (full 32x32 product semantics). Ordinary C emits truncated multiplication plus cdq, while __int64/__emul division emits the 64-bit division helper; no pure-C form matched.",
   "result": "Characterized in research/multiply-divide-blocked.md; no nonmatching source committed."
+ },
+ {
+  "id": "FUNC-00012ABF0",
+  "title": "Reconstruct two-field object initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00012abf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "16-byte reference range at 0x00012abf0",
+   "src/reconstructed/two_field_object_initializer.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 16-byte reference range with no unmatched candidate bytes."
  }
 ]
