@@ -1,0 +1,5 @@
+[
+{"symbol":"Initialize89cf06ByteSequence","reference_rva":"0x00032230","reference_size":22,"candidate_rva":"0x00001000","candidate_size":22},
+{"symbol":"Zero969bd2AndSetFlag","reference_rva":"0x00048ec0","reference_size":24,"candidate_rva":"0x00001020","candidate_size":24},
+{"symbol":"Countdown89bc1e","reference_rva":"0x000b0080","reference_size":37,"candidate_rva":"0x00001040","candidate_size":37}
+]
