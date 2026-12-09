@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "24b94ff918c2306dfafb8baed7ae8a5073422e65679203ad6dd42c9087105859",
+  "matched_bytes": 16,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "TwoFieldObject::TwoFieldObject",
+      "status": "exact",
+      "reference_rva": "0x12abf0",
+      "reference_bytes": 16,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 16,
+      "matched_bytes": 16,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
