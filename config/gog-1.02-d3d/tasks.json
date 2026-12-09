@@ -11367,8 +11367,8 @@
  {
   "id": "FUNC-0012ECE0",
   "title": "Reconstruct the buffered byte transfer update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x0012ece0",
   "depends_on": [],
   "scope": [
@@ -11376,6 +11376,9 @@
    "src/reconstructed/buffered_byte_transfer.c",
    "buffered byte transfer evidence"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 76 reference bytes with no unmatched candidate bytes."
+  "acceptance": "Require compare_image_ranges exact over all 76 reference bytes with no unmatched candidate bytes.",
+  "status": "blocked",
+  "result": "The buffered byte-transfer semantics are characterized in research/buffered-byte-transfer-blocked.md. MSVC 4.2 memcpy intrinsics consistently emit dword plus residual byte copies, while the reference uses a single rep movsb; manual byte loops also differ. Nonmatching source was not committed.",
+  "blocker": "Find a human-readable MSVC 4.2 construct that emits variable-count rep movsb without dword splitting, or evidence that the original used a distinct intrinsic/helper structure. Do not use assembly blocks or machine-code payloads."
  }
 ]
