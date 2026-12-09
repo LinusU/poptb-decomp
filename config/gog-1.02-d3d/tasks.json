@@ -7455,5 +7455,41 @@
   "acceptance": "Record the 8-byte reference range, fastcall-style ecx ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed with byte-exact raw comparison in research/small-ecx-object-operations-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F9360",
+  "title": "Reconstruct conditional object flag setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f9360",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f9360 through 0xf9374",
+   "src/reconstructed/conditional_object_calculations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 21-byte reference range, fastcall-style ecx object ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-0014D0F0",
+  "title": "Reconstruct aligned object word calculation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014d0f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014d0f0 through 0x14d107",
+   "src/reconstructed/conditional_object_calculations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 24-byte reference range, fastcall-style ecx object ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
