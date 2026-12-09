@@ -14863,5 +14863,37 @@
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "Empty8B is reconstructed in src/reconstructed/duplicate_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193e7c. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/duplicate-device-stubs.md and research/duplicate-device-stubs-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016FDB0",
+  "title": "Reconstruct swapped triple device invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016fdb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "90-byte reference range at 0x0016fdb0",
+   "src/reconstructed/device_triple_invocations.c",
+   "embedded vtable evidence, stack-copy semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 90-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016FE10",
+  "title": "Reconstruct copied triple device invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016fe10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "112-byte reference range at 0x0016fe10",
+   "src/reconstructed/device_triple_invocations.c",
+   "embedded vtable evidence, stack-copy semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 112-byte reference range with no unmatched candidate bytes."
  }
 ]
