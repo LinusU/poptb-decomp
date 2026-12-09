@@ -15810,8 +15810,8 @@
  {
   "id": "FUNC-0001734D0",
   "title": "Reconstruct integer multiply-divide operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x001734d0",
   "depends_on": [
    "PILOT-001"
@@ -15821,6 +15821,9 @@
    "src/reconstructed/multiply_divide.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 13-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 13-byte reference range with no unmatched candidate bytes.",
+  "status": "blocked-expressiveness",
+  "blocker": "Reference uses one-operand imul followed directly by idiv (full 32x32 product semantics). Ordinary C emits truncated multiplication plus cdq, while __int64/__emul division emits the 64-bit division helper; no pure-C form matched.",
+  "result": "Characterized in research/multiply-divide-blocked.md; no nonmatching source committed."
  }
 ]
