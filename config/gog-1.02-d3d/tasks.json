@@ -16023,5 +16023,37 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ReleaseSlotThirteen is reconstructed in src/reconstructed/constant_thirteen_forwarders.c. Direct-call evidence includes 3 callers beginning at 0x00015bb7c. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/constant-thirteen-forwarders.md and research/constant-thirteen-release-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015E880",
+  "title": "Reconstruct allocation plus-eight wrapper",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015e880",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "9-byte reference range at 0x0015e880",
+   "src/reconstructed/allocation_offset_wrappers.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 9-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0015E890",
+  "title": "Reconstruct allocation plus-twelve wrapper",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015e890",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "9-byte reference range at 0x0015e890",
+   "src/reconstructed/allocation_offset_wrappers.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 9-byte reference range with no unmatched candidate bytes."
  }
 ]
