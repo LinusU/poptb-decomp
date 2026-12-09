@@ -13159,8 +13159,8 @@
  {
   "id": "FUNC-0014E290",
   "title": "Reconstruct offset object release thunk",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e290",
   "depends_on": [
    "PILOT-001"
@@ -13170,13 +13170,15 @@
    "src/reconstructed/offset_object_release.c",
    "direct-call evidence, ecx object ABI, offset indirect release semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 11-byte reference range, direct-call evidence, exact offset/indirect release sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 11-byte reference range, direct-call evidence, exact offset/indirect release sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ReleaseObjectField12 is reconstructed in src/reconstructed/offset_object_release.c. A direct call at 0x0012e22a supports the entry. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/offset-object-release.md and research/offset-object-release-byteexact-report.json."
  },
  {
   "id": "FUNC-001561C0",
   "title": "Reconstruct offset object release thunk",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001561c0",
   "depends_on": [
    "PILOT-001"
@@ -13186,6 +13188,8 @@
    "src/reconstructed/offset_object_release.c",
    "direct-call evidence, ecx object ABI, offset indirect release semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 11-byte reference range, direct-call evidence, exact offset/indirect release sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 11-byte reference range, direct-call evidence, exact offset/indirect release sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ReleaseObjectField12Duplicate is byte-for-byte identical to ReleaseObjectField12 and is covered by src/reconstructed/offset_object_release.c. A direct call at 0x0014e47a supports the entry. The same MSVC 4.2 candidate body is byte-exact over all 11 reference bytes; see research/offset-object-release.md and research/offset-object-release-byteexact-report.json."
  }
 ]

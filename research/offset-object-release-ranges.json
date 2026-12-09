@@ -1,0 +1,4 @@
+[
+{"symbol":"ReleaseObjectField12","reference_rva":"0x0014e290","reference_size":11,"candidate_rva":"0x00001000","candidate_size":11},
+{"symbol":"ReleaseObjectField12Duplicate","reference_rva":"0x001561c0","reference_size":11,"candidate_rva":"0x00001000","candidate_size":11}
+]

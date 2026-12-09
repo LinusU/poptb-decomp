@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Seven hundred twenty-two functions totaling **15,707 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Seven hundred twenty-four functions totaling **15,729 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -162,6 +162,8 @@ Seven hundred twenty-two functions totaling **15,707 reference bytes** are recon
 | `0x0016f360` | `ReleaseObjectReferenceDuplicate` | 24 | [source](../src/reconstructed/guarded_object_release.c) | [report](guarded-object-release-byteexact-report.json) |
 | `0x001168c0` | `ForwardThreeArguments` | 24 | [source](../src/reconstructed/three_argument_forwarder.c) | [report](three-argument-forwarder-byteexact-report.json) |
 | `0x001169e0` | `ForwardThreeArgumentsDuplicate` | 24 | [source](../src/reconstructed/three_argument_forwarder.c) | [report](three-argument-forwarder-byteexact-report.json) |
+| `0x0014e290` | `ReleaseObjectField12` | 11 | [source](../src/reconstructed/offset_object_release.c) | [report](offset-object-release-byteexact-report.json) |
+| `0x001561c0` | `ReleaseObjectField12Duplicate` | 11 | [source](../src/reconstructed/offset_object_release.c) | [report](offset-object-release-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |
