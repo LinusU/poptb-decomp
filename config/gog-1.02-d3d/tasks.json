@@ -14109,5 +14109,53 @@
   "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "GuardedSmallInner10 is byte-for-byte duplicated at this entry and is reconstructed in src/reconstructed/small_guarded_virtual_forwarders.c. Its entry VA is embedded at .rdata RVA 0x00192d18. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/small-guarded-virtual-forwarders.md and research/small-guarded-virtual-forwarders-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00176B30",
+  "title": "Reconstruct store and virtual pair invoke",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00176b30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00176b30 through 0x00176b47",
+   "src/reconstructed/object_virtual_operations.c",
+   "embedded vtable evidence, object virtual operation semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 24-byte reference range, embedded vtable pointer evidence, exact virtual operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001735D0",
+  "title": "Reconstruct device word reset invoke",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001735d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001735d0 through 0x001735f8",
+   "src/reconstructed/object_virtual_operations.c",
+   "embedded vtable evidence, object virtual operation semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 41-byte reference range, embedded vtable pointer evidence, exact virtual operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00176F70",
+  "title": "Reconstruct guarded object cleanup",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00176f70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00176f70 through 0x00176f9d",
+   "src/reconstructed/object_virtual_operations.c",
+   "embedded vtable evidence, object virtual operation semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 46-byte reference range, embedded vtable pointer evidence, exact virtual operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
