@@ -15101,5 +15101,21 @@
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 146-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeVectorPair is reconstructed in src/reconstructed/vector_pair_device_invocation.c. Its entry VA is embedded at .rdata RVA 0x00193fd0. The MSVC 4.2 candidate is byte-exact over all 146 reference bytes; see research/vector-pair-device-invocation.md and research/vector-pair-device-invocation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016FEF0",
+  "title": "Reconstruct guarded vector device invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016fef0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "154-byte reference range at 0x0016fef0",
+   "src/reconstructed/guarded_vector_device_invocation.c",
+   "embedded vtable evidence, optional virtual dispatch semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 154-byte reference range with no unmatched candidate bytes."
  }
 ]
