@@ -11363,5 +11363,19 @@
   "acceptance": "Require compare_image_ranges exact over all 44 reference bytes with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "The duplicate byte-limit scan is represented by the same ordinary-C implementation as BoundedByteLength in src/reconstructed/bounded_length_operations.c. The pinned MSVC 4.2 probe matches all 44 reference bytes at [0x0016c710,0x0016c73c) with zero unmatched bytes; see research/bounded-byte-length-duplicate.md and research/bounded-byte-length-duplicate-byteexact-report.json. Original object-file and link-order placement remain unclaimed."
+ },
+ {
+  "id": "FUNC-0012ECE0",
+  "title": "Reconstruct the buffered byte transfer update",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012ece0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0012ece0 through 0x0012ed2b",
+   "src/reconstructed/buffered_byte_transfer.c",
+   "buffered byte transfer evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 76 reference bytes with no unmatched candidate bytes."
  }
 ]
