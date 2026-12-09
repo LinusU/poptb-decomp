@@ -7365,5 +7365,95 @@
   "acceptance": "Record the 5-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
   "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-0015A0C0",
+  "title": "Reconstruct object field difference getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015a0c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015a0c0 through 0x15a0c6",
+   "src/reconstructed/small_ecx_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 7-byte reference range, fastcall-style ecx ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-0016EF90",
+  "title": "Reconstruct indexed table bit getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016ef90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016ef90 through 0x16efa5",
+   "src/reconstructed/small_ecx_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 22-byte reference range, fastcall-style ecx ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-001735C0",
+  "title": "Reconstruct object high dword reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001735c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001735c0 through 0x1735ca",
+   "src/reconstructed/small_ecx_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 11-byte reference range, fastcall-style ecx ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-001743D0",
+  "title": "Reconstruct value store through pointer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001743d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001743d0 through 0x1743da",
+   "src/reconstructed/small_ecx_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 11-byte reference range, fastcall-style ecx ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-00176AA0",
+  "title": "Reconstruct object high byte setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00176aa0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00176aa0 through 0x176aa7",
+   "src/reconstructed/small_ecx_object_operations.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, fastcall-style ecx ABI, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
