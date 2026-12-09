@@ -15773,8 +15773,8 @@
  {
   "id": "FUNC-00005050",
   "title": "Reconstruct packed pair table lookup",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x00005050",
   "depends_on": [
    "PILOT-001"
@@ -15784,6 +15784,9 @@
    "src/reconstructed/packed_pair_table_lookup.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 61-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 61-byte reference range with no unmatched candidate bytes.",
+  "status": "blocked-codegen",
+  "blocker": "Only epilogue scheduling differs: MSVC emits add esp,4 after the final table calculation, but the reference emits it between the mask operations and final add/or sequence. See research/packed-pair-table-lookup-blocked.md.",
+  "result": "Readable packed-word/union C reproduces all instructions and all but four byte positions; blocked solely on add esp,4 scheduling. No nonmatching source committed."
  }
 ]
