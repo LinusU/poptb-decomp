@@ -16293,5 +16293,59 @@
   "acceptance": "Record entry evidence and require compare_image_ranges exact over the 10-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeObjectIndirect is reconstructed in src/reconstructed/object_indirect_operation.c. Entry evidence includes tail jumps beginning at 0x000fc8a2. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/object-indirect-operation.md and research/object-indirect-operation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0004BB30",
+  "title": "Reconstruct mode-38 command operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004bb30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "22-byte reference range at 0x0004bb30",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-0004BB50",
+  "title": "Reconstruct mode-39 command operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004bb50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "15-byte reference range at 0x0004bb50",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-0004BB60",
+  "title": "Reconstruct mode-40 command operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004bb60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "15-byte reference range at 0x0004bb60",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
