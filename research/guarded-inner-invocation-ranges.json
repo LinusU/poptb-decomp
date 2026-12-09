@@ -1,0 +1,4 @@
+[
+{"symbol":"InvokeInner","reference_rva":"0x001783d0","reference_size":28,"candidate_rva":"0x00001000","candidate_size":28},
+{"symbol":"ForwardVirtualSlot13","reference_rva":"0x001785a0","reference_size":13,"candidate_rva":"0x000011d0","candidate_size":13}
+]

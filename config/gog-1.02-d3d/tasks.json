@@ -15011,8 +15011,8 @@
  {
   "id": "FUNC-001783D0",
   "title": "Reconstruct guarded inner object invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001783d0",
   "depends_on": [
    "PILOT-001"
@@ -15022,6 +15022,8 @@
    "src/reconstructed/guarded_inner_invocation.c",
    "embedded vtable evidence, guarded virtual invocation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record repeated embedded vtable evidence and require compare_image_ranges exact over the 24-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record repeated embedded vtable evidence and require compare_image_ranges exact over the 24-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeInner is reconstructed in src/reconstructed/guarded_inner_invocation.c. Its entry VA is embedded repeatedly in .rdata, beginning at RVA 0x00194144. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes including the adjacent direct tail jump; see research/guarded-inner-invocation.md and research/guarded-inner-invocation-byteexact-report.json."
  }
 ]
