@@ -15697,5 +15697,21 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 24-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "LookupTypeWord is reconstructed in src/reconstructed/type_word_lookup.c. Direct-call evidence is one caller at 0x000da646. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/type-word-lookup.md and research/type-word-lookup-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00002E30",
+  "title": "Reconstruct type byte lookup",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00002e30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "64-byte reference range at 0x00002e30",
+   "src/reconstructed/type_byte_lookup.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 64-byte reference range with no unmatched candidate bytes."
  }
 ]
