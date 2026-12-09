@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "701894e5bc26519a5577a4674c38afbdbf4de860d313f0e9d21ecaba99177c3a",
+  "matched_bytes": 14,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "OuterVirtual::ForwardVirtual3c",
+      "status": "exact",
+      "reference_rva": "0x16d480",
+      "reference_bytes": 14,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

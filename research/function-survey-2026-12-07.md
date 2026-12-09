@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-931 functions totaling **21,963 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+934 functions totaling **22,005 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -975,3 +975,6 @@ The two near misses above are good probes for the third category because their r
 | `0x00016e050` | `InvokeVirtual28` | 12 | [source](../src/reconstructed/explicit_virtual_forwarders.c) | [report](explicit-virtual-forwarders-byteexact-report.json) |
 | `0x00016e060` | `InvokeVirtual2c` | 12 | [source](../src/reconstructed/explicit_virtual_forwarders.c) | [report](explicit-virtual-forwarders-byteexact-report.json) |
 | `0x000175620` | `StreamFieldObject::GetFieldC` | 4 | [source](../src/reconstructed/stream_field_getter.c) | [report](stream-field-getter-byteexact-report.json) |
+| `0x00016d480` | `OuterVirtual::ForwardVirtual3c` | 14 | [source](../src/reconstructed/nested_object_forwarders.c) | [report](nested-virtual-forwarder-byteexact-report.json) |
+| `0x00016d4c0` | `OuterDirect::ForwardUpper` | 14 | [source](../src/reconstructed/nested_object_forwarders.c) | [report](nested-upper-forwarder-byteexact-report.json) |
+| `0x00016d990` | `OuterLowerDirect::ForwardLower` | 14 | [source](../src/reconstructed/nested_object_forwarders.c) | [report](nested-lower-forwarder-byteexact-report.json) |

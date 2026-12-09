@@ -16135,8 +16135,8 @@
  {
   "id": "FUNC-0016D480",
   "title": "Reconstruct nested virtual slot-60 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016d480",
   "depends_on": [
    "PILOT-001"
@@ -16146,13 +16146,15 @@
    "src/reconstructed/nested_object_forwarders.c",
    "entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "OuterVirtual::ForwardVirtual3c is reconstructed in src/reconstructed/nested_object_forwarders.c. Direct-call evidence is one caller at 0x000170d55. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/nested-object-forwarders.md and research/nested-virtual-forwarder-byteexact-report.json."
  },
  {
   "id": "FUNC-0016D4C0",
   "title": "Reconstruct nested direct upper forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016d4c0",
   "depends_on": [
    "PILOT-001"
@@ -16162,13 +16164,15 @@
    "src/reconstructed/nested_object_forwarders.c",
    "entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "OuterDirect::ForwardUpper is reconstructed in src/reconstructed/nested_object_forwarders.c. Direct-call evidence is one caller at 0x00016f10d. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/nested-object-forwarders.md and research/nested-upper-forwarder-byteexact-report.json."
  },
  {
   "id": "FUNC-0016D990",
   "title": "Reconstruct nested direct lower forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016d990",
   "depends_on": [
    "PILOT-001"
@@ -16178,6 +16182,8 @@
    "src/reconstructed/nested_object_forwarders.c",
    "entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "OuterLowerDirect::ForwardLower is reconstructed in src/reconstructed/nested_object_forwarders.c. Direct-call evidence includes 2 callers beginning at 0x00016d4b2. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/nested-object-forwarders.md and research/nested-lower-forwarder-byteexact-report.json."
  }
 ]

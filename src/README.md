@@ -499,3 +499,4 @@ The adjacent diagnostic exact sources remain in `research/`; their synthetic dat
 `reconstructed/drive_letter_helper.c` and `reconstructed/stream_state_constructor.c` reconstruct two self-contained helpers totaling 39 bytes. Evidence is in `research/small-self-contained-helpers.md`.
 `reconstructed/explicit_virtual_forwarders.c` reconstructs three explicit-object virtual forwarders totaling 51 bytes. Evidence is in `research/explicit-virtual-forwarders.md`.
 `reconstructed/stream_field_getter.c` reconstructs the 4-byte stream object field getter. Evidence is in `research/stream-field-getter.md`.
+`reconstructed/nested_object_forwarders.c` reconstructs three nested-object forwarders totaling 42 bytes. Evidence is in `research/nested-object-forwarders.md`.
