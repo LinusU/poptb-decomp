@@ -489,3 +489,4 @@ The adjacent diagnostic exact sources remain in `research/`; their synthetic dat
 `reconstructed/mode_flag_translation.c` reconstructs the 50-byte mode flag translation. Evidence is in `research/mode-flag-translation.md`.
 `reconstructed/guarded_global_value.c` reconstructs the 18-byte guarded global value getter. Evidence is in `research/guarded-global-value.md`.
 `reconstructed/global_mode_dispatch.c` reconstructs the 27-byte global mode dispatch. Evidence is in `research/global-mode-dispatch.md`.
+`reconstructed/single_argument_forwarder.c` reconstructs the 14-byte single-argument forwarder. Evidence is in `research/single-argument-forwarder.md`.
