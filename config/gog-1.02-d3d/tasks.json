@@ -15087,8 +15087,8 @@
  {
   "id": "FUNC-0016FF90",
   "title": "Reconstruct vector pair device invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016ff90",
   "depends_on": [
    "PILOT-001"
@@ -15098,6 +15098,8 @@
    "src/reconstructed/vector_pair_device_invocation.c",
    "embedded vtable evidence, conditional-lane copy semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 146-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 146-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeVectorPair is reconstructed in src/reconstructed/vector_pair_device_invocation.c. Its entry VA is embedded at .rdata RVA 0x00193fd0. The MSVC 4.2 candidate is byte-exact over all 146 reference bytes; see research/vector-pair-device-invocation.md and research/vector-pair-device-invocation-byteexact-report.json."
  }
 ]
