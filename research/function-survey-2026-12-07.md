@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-907 functions totaling **21,362 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+908 functions totaling **21,426 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -951,3 +951,4 @@ The two near misses above are good probes for the third category because their r
 | `0x00007810` | `SetObjectMode` | 69 | [source](../src/reconstructed/indexed_mode_operations.c) | [report](indexed-mode-operations-byteexact-report.json) |
 | `0x00016d70` | `TestObjectRelation` | 50 | [source](../src/reconstructed/object_relation_mask.c) | [report](object-relation-mask-byteexact-report.json) |
 | `0x0000a0a0` | `LookupTypeWord` | 24 | [source](../src/reconstructed/type_word_lookup.c) | [report](type-word-lookup-byteexact-report.json) |
+| `0x00002e30` | `LookupTypeByte` | 64 | [source](../src/reconstructed/type_byte_lookup.c) | [report](type-byte-lookup-byteexact-report.json) |
