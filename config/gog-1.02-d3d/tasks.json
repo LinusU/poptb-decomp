@@ -12960,8 +12960,8 @@
  {
   "id": "FUNC-00176910",
   "title": "Reconstruct masked high-bit field merge",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00176910",
   "depends_on": [
    "PILOT-001"
@@ -12971,7 +12971,9 @@
    "src/reconstructed/masked_high_bit_merge.c",
    "direct-call evidence, dataflow semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 33-byte reference range, direct-call evidence, exact semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 33-byte reference range, direct-call evidence, exact semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "MergeMaskedHighBits is reconstructed in src/reconstructed/masked_high_bit_merge.c. One direct call supports the entry. The MSVC 4.2 /TP candidate is byte-exact over all 33 reference bytes; see research/masked-high-bit-merge.md and research/masked-high-bit-merge-byteexact-report.json."
  },
  {
   "id": "FUNC-0015ABF0",
