@@ -16221,5 +16221,21 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 9-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "TailVirtual1 is reconstructed in src/reconstructed/indirect_tail_operations.c. Direct-call evidence includes 16 callers beginning at 0x000112a4. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/indirect-tail-operations.md and research/indirect-tail-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00093210",
+  "title": "Reconstruct global mode range predicate",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00093210",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x00093210",
+   "src/reconstructed/indirect_tail_operations.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 24-byte reference range with no unmatched candidate bytes."
  }
 ]
