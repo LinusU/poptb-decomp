@@ -7459,8 +7459,8 @@
  {
   "id": "FUNC-000F9360",
   "title": "Reconstruct conditional object flag setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f9360",
   "depends_on": [
    "PILOT-001"
@@ -7471,14 +7471,14 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 21-byte reference range, fastcall-style ecx object ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/conditional-object-calculations-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0014D0F0",
   "title": "Reconstruct aligned object word calculation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014d0f0",
   "depends_on": [
    "PILOT-001"
@@ -7489,7 +7489,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 24-byte reference range, fastcall-style ecx object ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/conditional-object-calculations-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

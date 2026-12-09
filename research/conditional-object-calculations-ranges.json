@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "SetFlagWhenObjectFieldsNonzero",
+  "reference_rva": "0xf9360",
+  "reference_size": 21,
+  "candidate_rva": "0x1000",
+  "candidate_size": 21
+ },
+ {
+  "symbol": "GetAlignedObjectWord",
+  "reference_rva": "0x14d0f0",
+  "reference_size": 24,
+  "candidate_rva": "0x1020",
+  "candidate_size": 24
+ }
+]
