@@ -7600,5 +7600,23 @@
   "result": "The packed coordinate-byte operation is characterized in research/packed-coordinate-bytes-blocked.md. The closest readable probe reproduces the adjustment logic but is 62 rather than 64 bytes and still differs in edi/esi allocation and packing scheduling. Nonmatching source was not committed.",
   "status": "blocked",
   "blocker": "MSVC 4.2 isolated probes do not reproduce the reference register allocation: the first stack argument should occupy edi while the fourth occupies esi. Test richer original translation-unit context or a different high-level packing formulation before reclaiming."
+ },
+ {
+  "id": "FUNC-0017B3C0",
+  "title": "Reconstruct conditional record swaps",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0017b3c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0017b3c0 through 0x17b3f4",
+   "src/reconstructed/conditional_record_swaps.c",
+   "entry, ABI, operation ordering and raw comparison evidence"
+  ],
+  "acceptance": "Record the 53-byte reference range, ecx object ABI, two guarded field swaps, operation ordering and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
