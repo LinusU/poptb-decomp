@@ -296,7 +296,7 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/tiny_object_getters.c` reconstructs twelve tiny object dword getters totaling 54 bytes. Evidence is in `research/tiny-object-getters.md`.
 
-`reconstructed/scalar_constant_stubs.c` reconstructs twelve scalar constant-result stubs totaling 64 bytes. Evidence is in `research/scalar-constant-stubs.md`.
+`reconstructed/scalar_constant_stubs.c` reconstructs sixteen scalar constant-result stubs totaling 86 bytes. Evidence is in `research/scalar-constant-stubs.md`.
 
 `reconstructed/small_ecx_object_operations.c` reconstructs five small ecx object operations totaling 59 bytes. Evidence is in `research/small-ecx-object-operations.md`.
 

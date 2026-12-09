@@ -11501,8 +11501,8 @@
  {
   "id": "FUNC-0006C330",
   "title": "Reconstruct duplicate constant 0x18 result stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0006c330",
   "depends_on": [
    "PILOT-001"
@@ -11512,13 +11512,15 @@
    "src/reconstructed/scalar_constant_stubs.c",
    "entry boundary, pointer reference, constant result and raw comparison evidence"
   ],
-  "acceptance": "Record the 6-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result."
+  "acceptance": "Record the 6-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result.",
+  "status": "byteexact",
+  "result": "The duplicate return-0x18 stub is byte-exact over all 6 bytes in research/scalar-constant-stubs-byteexact-report.json. An embedded data pointer at RVA 0x0018f4ac references the entry. The identical independently compiled Return24 body is reused in the candidate mapping."
  },
  {
   "id": "FUNC-00159FC0",
   "title": "Reconstruct duplicate zero result stub with 8 bytes of stack arguments",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00159fc0",
   "depends_on": [
    "PILOT-001"
@@ -11528,13 +11530,15 @@
    "src/reconstructed/scalar_constant_stubs.c",
    "entry boundary, pointer reference, constant result and raw comparison evidence"
   ],
-  "acceptance": "Record the 5-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result."
+  "acceptance": "Record the 5-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result.",
+  "status": "byteexact",
+  "result": "The duplicate zero/ret-8 stub is byte-exact over all 5 bytes in research/scalar-constant-stubs-byteexact-report.json. An embedded data pointer at RVA 0x00193130 references the entry. The identical independently compiled ReturnZero8 body is reused in the candidate mapping."
  },
  {
   "id": "FUNC-00054AC2",
   "title": "Reconstruct duplicate zero result stub with 16 bytes of stack arguments",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00054ac2",
   "depends_on": [
    "PILOT-001"
@@ -11544,13 +11548,15 @@
    "src/reconstructed/scalar_constant_stubs.c",
    "entry boundary, pointer reference, constant result and raw comparison evidence"
   ],
-  "acceptance": "Record the 5-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result."
+  "acceptance": "Record the 5-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result.",
+  "status": "byteexact",
+  "result": "The duplicate zero/ret-16 stub is byte-exact over all 5 bytes in research/scalar-constant-stubs-byteexact-report.json. The entry begins immediately after the terminal ret-16 of the preceding leaf and is followed by padding. The identical independently compiled ReturnZero16 body is reused in the candidate mapping."
  },
  {
   "id": "FUNC-00174F40",
   "title": "Reconstruct duplicate constant one result stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00174f40",
   "depends_on": [
    "PILOT-001"
@@ -11560,6 +11566,8 @@
    "src/reconstructed/scalar_constant_stubs.c",
    "entry boundary, pointer reference, constant result and raw comparison evidence"
   ],
-  "acceptance": "Record the 6-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result."
+  "acceptance": "Record the 6-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result.",
+  "status": "byteexact",
+  "result": "The duplicate return-one stub is byte-exact over all 6 bytes in research/scalar-constant-stubs-byteexact-report.json. An embedded data pointer at RVA 0x0019430c references the entry. The identical independently compiled ReturnOne body is reused in the candidate mapping."
  }
 ]

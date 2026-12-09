@@ -82,5 +82,33 @@
   "reference_size": 5,
   "candidate_rva": "0x10b0",
   "candidate_size": 5
+ },
+ {
+  "symbol": "Return24 duplicate",
+  "reference_rva": "0x6c330",
+  "reference_size": 6,
+  "candidate_rva": "0x1010",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ReturnZero8 third duplicate",
+  "reference_rva": "0x159fc0",
+  "reference_size": 5,
+  "candidate_rva": "0x1020",
+  "candidate_size": 5
+ },
+ {
+  "symbol": "ReturnZero16 duplicate",
+  "reference_rva": "0x54ac2",
+  "reference_size": 5,
+  "candidate_rva": "0x1080",
+  "candidate_size": 5
+ },
+ {
+  "symbol": "ReturnOne duplicate",
+  "reference_rva": "0x174f40",
+  "reference_size": 6,
+  "candidate_rva": "0x1030",
+  "candidate_size": 6
  }
 ]
