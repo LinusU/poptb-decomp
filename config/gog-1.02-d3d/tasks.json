@@ -15955,8 +15955,8 @@
  {
   "id": "FUNC-00126630",
   "title": "Reconstruct guarded validation wrapper",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00126630",
   "depends_on": [
    "PILOT-001"
@@ -15966,6 +15966,8 @@
    "src/reconstructed/guarded_validation_wrapper.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 21-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 21-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ValidateObjectIfPresent is reconstructed in src/reconstructed/guarded_validation_wrapper.c. Direct-call evidence includes 91 callers beginning at 0x0000d059. The MSVC 4.2 candidate is byte-exact over all 21 reference bytes; see research/guarded-validation-wrapper.md and research/guarded-validation-wrapper-byteexact-report.json."
  }
 ]

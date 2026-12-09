@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-919 functions totaling **21,794 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+920 functions totaling **21,815 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -963,3 +963,4 @@ The two near misses above are good probes for the third category because their r
 | `0x00015ad50` | `ForwardSingleArgument` | 14 | [source](../src/reconstructed/single_argument_forwarder.c) | [report](single-argument-forwarder-byteexact-report.json) |
 | `0x000169140` | `ForwardModePair` | 16 | [source](../src/reconstructed/mode_pair_forwarder.c) | [report](mode-pair-forwarder-byteexact-report.json) |
 | `0x00015aca0` | `ValidateObjectMode` | 16 | [source](../src/reconstructed/high_call_mode_pair_wrapper.c) | [report](high-call-mode-pair-wrapper-byteexact-report.json) |
+| `0x000126630` | `ValidateObjectIfPresent` | 21 | [source](../src/reconstructed/guarded_validation_wrapper.c) | [report](guarded-validation-wrapper-byteexact-report.json) |
