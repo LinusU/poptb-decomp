@@ -11384,8 +11384,8 @@
  {
   "id": "FUNC-001824A8",
   "title": "Reconstruct the byte-pair expansion loop",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x001824a8",
   "depends_on": [],
   "scope": [
@@ -11393,6 +11393,9 @@
    "src/reconstructed/byte_pair_expansion.c",
    "byte-pair expansion evidence"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 68 reference bytes with no unmatched candidate bytes."
+  "acceptance": "Require compare_image_ranges exact over all 68 reference bytes with no unmatched candidate bytes.",
+  "status": "blocked",
+  "result": "The byte-pair expansion semantics are characterized in research/byte-pair-expansion-blocked.md. Readable shift/or, byte-store, and union forms do not reproduce the register byte-insertion sequence or unusual prologue. Nonmatching source was not committed.",
+  "blocker": "Determine whether this is a compiler artifact requiring original translation-unit context or a hand-optimized/custom-ABI helper. Do not use assembly blocks or machine-code payloads."
  }
 ]
