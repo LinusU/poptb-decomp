@@ -15051,8 +15051,8 @@
  {
   "id": "FUNC-0016FC80",
   "title": "Reconstruct vector difference device invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016fc80",
   "depends_on": [
    "PILOT-001"
@@ -15062,6 +15062,8 @@
    "src/reconstructed/vector_difference_invocation.c",
    "embedded vtable evidence, vector subtraction semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 99-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 99-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeDifference is reconstructed in src/reconstructed/vector_difference_invocation.c. Its entry VA is embedded at .rdata RVA 0x00193fb0. The MSVC 4.2 candidate is byte-exact over all 99 reference bytes; see research/vector-difference-invocation.md and research/vector-difference-invocation-byteexact-report.json."
  }
 ]
