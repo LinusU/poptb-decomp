@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Eight hundred sixty-three functions totaling **19,462 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eight hundred sixty-four functions totaling **19,616 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -302,6 +302,7 @@ Eight hundred sixty-three functions totaling **19,462 reference bytes** are reco
 | `0x0016fc80` | `InvokeDifference` | 99 | [source](../src/reconstructed/vector_difference_invocation.c) | [report](vector-difference-invocation-byteexact-report.json) |
 | `0x0016fe90` | `InvokeIndexedWord` | 83 | [source](../src/reconstructed/indexed_word_device_invocation.c) | [report](indexed-word-device-invocation-byteexact-report.json) |
 | `0x0016ff90` | `InvokeVectorPair` | 146 | [source](../src/reconstructed/vector_pair_device_invocation.c) | [report](vector-pair-device-invocation-byteexact-report.json) |
+| `0x0016fef0` | `InvokeGuardedVector` | 154 | [source](../src/reconstructed/guarded_vector_device_invocation.c) | [report](guarded-vector-device-invocation-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |
