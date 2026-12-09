@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Eight hundred thirty functions totaling **18,739 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eight hundred fifty-one functions totaling **18,898 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -269,6 +269,27 @@ Eight hundred thirty functions totaling **18,739 reference bytes** are reconstru
 | `0x0016f1c0` | `Error4A` | 8 | [source](../src/reconstructed/duplicate_device_stubs.c) | [report](duplicate-device-stubs-byteexact-report.json) |
 | `0x0016f1d0` | `Error4B` | 8 | [source](../src/reconstructed/duplicate_device_stubs.c) | [report](duplicate-device-stubs-byteexact-report.json) |
 | `0x0016f200` | `Error0` | 6 | [source](../src/reconstructed/duplicate_device_stubs.c) | [report](duplicate-device-stubs-byteexact-report.json) |
+| `0x0016f210` | `Error0A` | 6 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f220` | `GetField4` | 4 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f230` | `OrField8` | 10 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f240` | `ClearField8` | 12 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f250` | `Error8A` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f260` | `Error4A` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f270` | `Error8B` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f280` | `Zero0` | 3 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f290` | `Error0B` | 6 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f2a0` | `Empty8` | 3 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f2b0` | `Empty4` | 3 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f2c0` | `Error4B` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f2d0` | `Error4C` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f2e0` | `Error8C` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f2f0` | `Error8D` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f300` | `Error8E` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f310` | `Error16` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f320` | `Error8F` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f330` | `Error12` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f340` | `Error8G` | 9 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
+| `0x0016f350` | `GetField30` | 4 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |

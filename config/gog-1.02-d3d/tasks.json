@@ -1982,7 +1982,7 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, thiscall object form, field +0x04 load and compare_image_ranges exact result.",
-  "result": "ObjectWithFlagMethods::GetField04 is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 4 reference bytes at [0x0016f220,0x0016f223]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "result": "GetField4 is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193ee8. The MSVC 4.2 candidate is byte-exact over all 4 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2000,7 +2000,7 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 10-byte reference range, thiscall object form, inclusive-or at +0x08 and compare_image_ranges exact result.",
-  "result": "ObjectWithFlagMethods::SetFlagBits is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 10 reference bytes at [0x0016f230,0x0016f239]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "result": "OrField8 is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193ef0. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2018,7 +2018,7 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 12-byte reference range, thiscall object form, masked clear at +0x08 and compare_image_ranges exact result.",
-  "result": "ObjectWithFlagMethods::ClearFlagBits is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 12 reference bytes at [0x0016f240,0x0016f24b]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "result": "ClearField8 is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193ef4. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2036,7 +2036,7 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall object form, constant -1 result with ret 8 and compare_image_ranges exact result.",
-  "result": "ObjectWithFlagMethods::NegativeResultTwoArguments is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 8 reference bytes at [0x0016f250,0x0016f257]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "result": "Error8A is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f00. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2054,7 +2054,7 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall object form, constant -1 result with ret 4 and compare_image_ranges exact result.",
-  "result": "ObjectWithFlagMethods::NegativeResultOneArgument is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 8 reference bytes at [0x0016f260,0x0016f267]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "result": "Error4A is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f04. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2072,7 +2072,7 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall object form, constant -1 result with ret 8 and compare_image_ranges exact result.",
-  "result": "ObjectWithFlagMethods::NegativeResultTwoArgumentsAgain is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 8 reference bytes at [0x0016f270,0x0016f277]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "result": "Error8B is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f08. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2090,7 +2090,7 @@
    "entry, ABI, flag or result operation and raw comparison evidence"
   ],
   "acceptance": "Record the 3-byte reference range, thiscall object form, constant zero result and compare_image_ranges exact result.",
-  "result": "ObjectWithFlagMethods::ZeroResult is reconstructed in src/reconstructed/object_flag_methods.c as part of the adjacent method family. The MSVC 4.2 /TP candidate matches all 3 reference bytes at [0x0016f280,0x0016f282]; see research/object-flag-methods-byteexact-report.json and research/object-flag-methods.md. Historical names remain unclaimed.",
+  "result": "Zero0 is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193ea8. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2955,7 +2955,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
+  "result": "Error4B is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f0c. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2973,7 +2973,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
+  "result": "Error4C is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f10. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2991,7 +2991,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8C is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f18. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3009,7 +3009,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8D is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f1c. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3027,7 +3027,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8E is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f20. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3045,7 +3045,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
+  "result": "Error16 is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f24. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3063,7 +3063,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8F is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f28. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3081,7 +3081,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
+  "result": "Error12 is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f2c. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3099,7 +3099,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
+  "result": "Error8G is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193f30. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3153,7 +3153,7 @@
    "entry, ABI, leaf operation and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
-  "result": "The object vtable leaf is reconstructed in src/reconstructed/object_vtable_leaves.c. The MSVC 4.2 candidate is byte-exact; see research/object-vtable-leaves-byteexact-report.json and research/object-vtable-leaves.md. Historical names remain unclaimed.",
+  "result": "Error0A is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193ed8. The MSVC 4.2 candidate is byte-exact over all 6 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3171,7 +3171,7 @@
    "entry, ABI, leaf operation and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
-  "result": "The object vtable leaf is reconstructed in src/reconstructed/object_vtable_leaves.c. The MSVC 4.2 candidate is byte-exact; see research/object-vtable-leaves-byteexact-report.json and research/object-vtable-leaves.md. Historical names remain unclaimed.",
+  "result": "Error0B is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193ed0. The MSVC 4.2 candidate is byte-exact over all 6 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3189,7 +3189,7 @@
    "entry, ABI, leaf operation and raw comparison evidence"
   ],
   "acceptance": "Record the 3-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
-  "result": "The object vtable leaf is reconstructed in src/reconstructed/object_vtable_leaves.c. The MSVC 4.2 candidate is byte-exact; see research/object-vtable-leaves-byteexact-report.json and research/object-vtable-leaves.md. Historical names remain unclaimed.",
+  "result": "Empty8 is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193edc. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3207,7 +3207,7 @@
    "entry, ABI, leaf operation and raw comparison evidence"
   ],
   "acceptance": "Record the 3-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
-  "result": "The object vtable leaf is reconstructed in src/reconstructed/object_vtable_leaves.c. The MSVC 4.2 candidate is byte-exact; see research/object-vtable-leaves-byteexact-report.json and research/object-vtable-leaves.md. Historical names remain unclaimed.",
+  "result": "Empty4 is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193ee0. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3225,7 +3225,7 @@
    "entry, ABI, leaf operation and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
-  "result": "The object vtable leaf is reconstructed in src/reconstructed/object_vtable_leaves.c. The MSVC 4.2 candidate is byte-exact; see research/object-vtable-leaves-byteexact-report.json and research/object-vtable-leaves.md. Historical names remain unclaimed.",
+  "result": "GetField30 is reconstructed in src/reconstructed/device_interface_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00193eec. The MSVC 4.2 candidate is byte-exact over all 4 reference bytes; see research/device-interface-leaf-methods.md and research/device-interface-leaf-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
