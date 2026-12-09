@@ -410,7 +410,7 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/biased_word_mixer.c` reconstructs a 72-byte biased word mixing loop. Evidence is in `research/biased-word-mixer.md`.
 
-`reconstructed/image_info_builders.c` reconstructs a 99-byte image information builder. Evidence is in `research/image-info-builder.md`.
+`reconstructed/image_info_builders.c` reconstructs 99- and 109-byte image information builders. Evidence is in `research/image-info-builder.md`.
 
 `reconstructed/range_checksum.c` reconstructs the 48-byte checksum loop at PC RVA `0x0009afb0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0009afb0,0x0009afe0)`; evidence is in `research/range-checksum.md`. The original dword over-read and overlap-correction tail are preserved rather than replaced with a bounds-safe variant; the historical split remains unclaimed.
 

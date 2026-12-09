@@ -1,1 +1,4 @@
-[{"symbol":"BuildImageInfo","reference_rva":"0x00171150","reference_size":99,"candidate_rva":"0x00001000","candidate_size":99}]
+[
+{"symbol":"BuildImageInfo","reference_rva":"0x00171150","reference_size":99,"candidate_rva":"0x00001000","candidate_size":99},
+{"symbol":"BuildExtendedImageInfo","reference_rva":"0x001711c0","reference_size":109,"candidate_rva":"0x00001070","candidate_size":109}
+]
