@@ -13465,8 +13465,8 @@
  {
   "id": "FUNC-00019A60",
   "title": "Reconstruct command triple store",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00019a60",
   "depends_on": [
    "PILOT-001"
@@ -13476,13 +13476,15 @@
    "src/reconstructed/direct_record_operations.c",
    "direct-call evidence, global/record operation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 44-byte reference range, direct-call evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 44-byte reference range, direct-call evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "StoreCommandTriple is reconstructed in src/reconstructed/direct_record_operations.c. Eight direct calls beginning at 0x000424df support the entry. The MSVC 4.2 candidate is byte-exact over all 44 reference bytes; see research/direct-record-operations.md and research/direct-record-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000B1D60",
   "title": "Reconstruct indexed record address",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000b1d60",
   "depends_on": [
    "PILOT-001"
@@ -13492,6 +13494,8 @@
    "src/reconstructed/direct_record_operations.c",
    "direct-call evidence, global/record operation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 17-byte reference range, direct-call evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 17-byte reference range, direct-call evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "IndexedRecordAddress is reconstructed in src/reconstructed/direct_record_operations.c. Five direct calls beginning at 0x000b2212 support the entry. The MSVC 4.2 candidate is byte-exact over all 17 reference bytes; see research/direct-record-operations.md and research/direct-record-operations-byteexact-report.json."
  }
 ]

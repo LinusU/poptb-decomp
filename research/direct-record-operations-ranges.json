@@ -1,0 +1,4 @@
+[
+{"symbol":"StoreCommandTriple","reference_rva":"0x00019a60","reference_size":44,"candidate_rva":"0x00001000","candidate_size":44},
+{"symbol":"IndexedRecordAddress","reference_rva":"0x000b1d60","reference_size":17,"candidate_rva":"0x00001030","candidate_size":17}
+]
