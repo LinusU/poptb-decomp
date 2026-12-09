@@ -16275,5 +16275,23 @@
   "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeMode2 is reconstructed in src/reconstructed/mode2_forwarder.c. Embedded entry evidence includes six copies beginning at .data RVA 0x001a2b60. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/mode2-forwarder.md and research/mode2-forwarder-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012BD90",
+  "title": "Reconstruct object indirect operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012bd90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "10-byte reference range at 0x0012bd90",
+   "src/reconstructed/object_indirect_operation.c",
+   "entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record entry evidence and require compare_image_ranges exact over the 10-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeObjectIndirect is reconstructed in src/reconstructed/object_indirect_operation.c. Entry evidence includes tail jumps beginning at 0x000fc8a2. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/object-indirect-operation.md and research/object-indirect-operation-byteexact-report.json."
  }
 ]
