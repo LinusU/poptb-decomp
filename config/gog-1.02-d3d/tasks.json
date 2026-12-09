@@ -925,8 +925,8 @@
  {
   "id": "FUNC-0017BB00",
   "title": "Reconstruct the low-bit population count",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x0017bb00",
   "depends_on": [
    "PILOT-001"
@@ -937,8 +937,9 @@
    "entry, register argument, bit-count loop and raw comparison evidence"
   ],
   "acceptance": "Record the 27-byte reference range, register-based argument evidence, 31-bit scan, count result and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
-  "result": "",
-  "status": ""
+  "result": "The low-bit population count is characterized in research/low-bit-population-count-blocked.md. Natural fastcall C reproduces the full 27-byte loop and exact register allocation, but emits push esi before mov edx,ecx/xor eax,eax while the reference places those two instructions before the push. Extensive syntax, flag, ABI-shape, and translation-unit probes did not move the push. Nonmatching source was not committed.",
+  "status": "blocked",
+  "blocker": "Find a readable source form, compile-time structure, or verified translation-unit context that makes MSVC 4.2 schedule mov edx,ecx and xor eax,eax before push esi while preserving the otherwise exact bit-count loop."
  },
  {
   "id": "FUNC-0011FF40",
