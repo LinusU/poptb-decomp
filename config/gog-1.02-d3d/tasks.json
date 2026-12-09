@@ -11822,5 +11822,661 @@
   "acceptance": "Record the 30-byte reference range, direct-call evidence, exact countdown semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "CountdownEightWords is reconstructed in src/reconstructed/word_countdown_operation.c. A direct call at 0x000eca04 supports the entry. The MSVC 4.2 candidate is byte-exact over all 30 reference bytes; see research/word-countdown-operation.md and research/word-countdown-operation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00015990",
+  "title": "Reconstruct empty void leaf at 0x15990",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00015990",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00015990 through 0x00015990",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000199B0",
+  "title": "Reconstruct empty void leaf at 0x199b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000199b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000199b0 through 0x000199b0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0001B230",
+  "title": "Reconstruct empty void leaf at 0x1b230",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001b230",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0001b230 through 0x0001b230",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002B1A0",
+  "title": "Reconstruct empty void leaf at 0x2b1a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002b1a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0002b1a0 through 0x0002b1a0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002B930",
+  "title": "Reconstruct empty void leaf at 0x2b930",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002b930",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0002b930 through 0x0002b930",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002BF90",
+  "title": "Reconstruct empty void leaf at 0x2bf90",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002bf90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0002bf90 through 0x0002bf90",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002C6C0",
+  "title": "Reconstruct empty void leaf at 0x2c6c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002c6c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0002c6c0 through 0x0002c6c0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002CFC0",
+  "title": "Reconstruct empty void leaf at 0x2cfc0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002cfc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0002cfc0 through 0x0002cfc0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00032250",
+  "title": "Reconstruct empty void leaf at 0x32250",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00032250",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00032250 through 0x00032250",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00038720",
+  "title": "Reconstruct empty void leaf at 0x38720",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00038720",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00038720 through 0x00038720",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00038AE0",
+  "title": "Reconstruct empty void leaf at 0x38ae0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00038ae0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00038ae0 through 0x00038ae0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0004ABF0",
+  "title": "Reconstruct empty void leaf at 0x4abf0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004abf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0004abf0 through 0x0004abf0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000574C0",
+  "title": "Reconstruct empty void leaf at 0x574c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000574c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000574c0 through 0x000574c0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00063180",
+  "title": "Reconstruct empty void leaf at 0x63180",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00063180",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00063180 through 0x00063180",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00076550",
+  "title": "Reconstruct empty void leaf at 0x76550",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00076550",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00076550 through 0x00076550",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00079CE0",
+  "title": "Reconstruct empty void leaf at 0x79ce0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00079ce0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00079ce0 through 0x00079ce0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00079EF0",
+  "title": "Reconstruct empty void leaf at 0x79ef0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00079ef0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00079ef0 through 0x00079ef0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0007FFB0",
+  "title": "Reconstruct empty void leaf at 0x7ffb0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0007ffb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0007ffb0 through 0x0007ffb0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00086B60",
+  "title": "Reconstruct empty void leaf at 0x86b60",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00086b60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00086b60 through 0x00086b60",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099910",
+  "title": "Reconstruct empty void leaf at 0x99910",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099910",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00099910 through 0x00099910",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009B620",
+  "title": "Reconstruct empty void leaf at 0x9b620",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009b620",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0009b620 through 0x0009b620",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009B630",
+  "title": "Reconstruct empty void leaf at 0x9b630",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009b630",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0009b630 through 0x0009b630",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000A2950",
+  "title": "Reconstruct empty void leaf at 0xa2950",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a2950",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000a2950 through 0x000a2950",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B00B0",
+  "title": "Reconstruct empty void leaf at 0xb00b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b00b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000b00b0 through 0x000b00b0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B21F0",
+  "title": "Reconstruct empty void leaf at 0xb21f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b21f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000b21f0 through 0x000b21f0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B2280",
+  "title": "Reconstruct empty void leaf at 0xb2280",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b2280",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000b2280 through 0x000b2280",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B26A0",
+  "title": "Reconstruct empty void leaf at 0xb26a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b26a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000b26a0 through 0x000b26a0",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B4760",
+  "title": "Reconstruct empty void leaf at 0xb4760",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b4760",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000b4760 through 0x000b4760",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000BAE20",
+  "title": "Reconstruct empty void leaf at 0xbae20",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000bae20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bae20 through 0x000bae20",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000BCE20",
+  "title": "Reconstruct empty void leaf at 0xbce20",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000bce20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000bce20 through 0x000bce20",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000E9D60",
+  "title": "Reconstruct empty void leaf at 0xe9d60",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000e9d60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000e9d60 through 0x000e9d60",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000E9D70",
+  "title": "Reconstruct empty void leaf at 0xe9d70",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000e9d70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000e9d70 through 0x000e9d70",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000F1270",
+  "title": "Reconstruct empty void leaf at 0xf1270",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f1270",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f1270 through 0x000f1270",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0010A740",
+  "title": "Reconstruct empty void leaf at 0x10a740",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0010a740",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0010a740 through 0x0010a740",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00117740",
+  "title": "Reconstruct empty void leaf at 0x117740",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00117740",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00117740 through 0x00117740",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00117750",
+  "title": "Reconstruct empty void leaf at 0x117750",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00117750",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00117750 through 0x00117750",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E880",
+  "title": "Reconstruct empty void leaf at 0x14e880",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e880",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0014e880 through 0x0014e880",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00172710",
+  "title": "Reconstruct empty void leaf at 0x172710",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00172710",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00172710 through 0x00172710",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00172BC0",
+  "title": "Reconstruct zero-return leaf at 0x172bc0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00172bc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00172bc0 through 0x00172bc2",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 3-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0017ADE0",
+  "title": "Reconstruct zero-return leaf at 0x17ade0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0017ade0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0017ade0 through 0x0017ade2",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 3-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0017ADF0",
+  "title": "Reconstruct zero-return leaf at 0x17adf0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0017adf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0017adf0 through 0x0017adf2",
+   "src/reconstructed/simple_leaf_stubs.c",
+   "direct-call evidence, padding boundary and raw comparison evidence"
+  ],
+  "acceptance": "Record the 3-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
