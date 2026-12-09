@@ -11380,5 +11380,19 @@
   "status": "blocked",
   "result": "The buffered byte-transfer semantics are characterized in research/buffered-byte-transfer-blocked.md. MSVC 4.2 memcpy intrinsics consistently emit dword plus residual byte copies, while the reference uses a single rep movsb; manual byte loops also differ. Nonmatching source was not committed.",
   "blocker": "Find a human-readable MSVC 4.2 construct that emits variable-count rep movsb without dword splitting, or evidence that the original used a distinct intrinsic/helper structure. Do not use assembly blocks or machine-code payloads."
+ },
+ {
+  "id": "FUNC-001824A8",
+  "title": "Reconstruct the byte-pair expansion loop",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001824a8",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x001824a8 through 0x001824eb",
+   "src/reconstructed/byte_pair_expansion.c",
+   "byte-pair expansion evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 68 reference bytes with no unmatched candidate bytes."
  }
 ]
