@@ -15915,5 +15915,21 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ForwardSingleArgument is reconstructed in src/reconstructed/single_argument_forwarder.c. Direct-call evidence includes 287 callers beginning at 0x00001a24. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/single-argument-forwarder.md and research/single-argument-forwarder-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00169140",
+  "title": "Reconstruct adjacent mode-pair forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00169140",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "16-byte reference range at 0x00169140",
+   "src/reconstructed/mode_pair_forwarder.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 16-byte reference range with no unmatched candidate bytes."
  }
 ]
