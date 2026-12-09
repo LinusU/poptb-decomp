@@ -1,0 +1,5 @@
+[
+{"symbol":"Empty8","reference_rva":"0x0016f650","reference_size":3,"candidate_rva":"0x00001000","candidate_size":3},
+{"symbol":"Empty4","reference_rva":"0x0016fa10","reference_size":3,"candidate_rva":"0x00001010","candidate_size":3},
+{"symbol":"Empty0","reference_rva":"0x001723e0","reference_size":1,"candidate_rva":"0x00001020","candidate_size":1}
+]

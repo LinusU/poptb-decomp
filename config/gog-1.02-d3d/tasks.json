@@ -14725,8 +14725,8 @@
  {
   "id": "FUNC-0016F650",
   "title": "Reconstruct empty two-argument device stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f650",
   "depends_on": [
    "PILOT-001"
@@ -14736,13 +14736,15 @@
    "src/reconstructed/empty_device_stubs.c",
    "embedded vtable evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Empty8 is reconstructed in src/reconstructed/empty_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193f6c. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/empty-device-stubs.md and research/empty-device-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0016FA10",
   "title": "Reconstruct empty one-argument device stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016fa10",
   "depends_on": [
    "PILOT-001"
@@ -14752,13 +14754,15 @@
    "src/reconstructed/empty_device_stubs.c",
    "embedded vtable evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Empty4 is reconstructed in src/reconstructed/empty_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193f70. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/empty-device-stubs.md and research/empty-device-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-001723E0",
   "title": "Reconstruct empty device stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001723e0",
   "depends_on": [
    "PILOT-001"
@@ -14768,6 +14772,8 @@
    "src/reconstructed/empty_device_stubs.c",
    "embedded vtable evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Empty0 is reconstructed in src/reconstructed/empty_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x001940f4. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/empty-device-stubs.md and research/empty-device-stubs-byteexact-report.json."
  }
 ]
