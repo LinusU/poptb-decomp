@@ -15897,5 +15897,21 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 27-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "DispatchGlobalMode is reconstructed in src/reconstructed/global_mode_dispatch.c. Direct-call evidence is one caller at 0x00030e43. The MSVC 4.2 candidate is byte-exact over all 27 reference bytes; see research/global-mode-dispatch.md and research/global-mode-dispatch-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00015AD50",
+  "title": "Reconstruct single-argument forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015ad50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "14-byte reference range at 0x0015ad50",
+   "src/reconstructed/single_argument_forwarder.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes."
  }
 ]
