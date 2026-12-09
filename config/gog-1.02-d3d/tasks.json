@@ -14379,5 +14379,37 @@
   "acceptance": "Record the 30-byte reference range, embedded vtable pointer evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "CopyFlaggedFields is reconstructed in src/reconstructed/child_flag_operations.c. Its entry VA is embedded repeatedly beginning at .rdata RVA 0x001946e8 support the entry. The MSVC 4.2 candidate is byte-exact over all 30 reference bytes; see research/child-flag-operations.md and research/child-flag-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015A290",
+  "title": "Reconstruct virtual stream read",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015a290",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015a290 through 0x0015a2bb",
+   "src/reconstructed/stream_reset_operations.c",
+   "embedded vtable evidence, operation semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 44-byte reference range, embedded vtable pointer evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00176FF0",
+  "title": "Reconstruct inner object reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00176ff0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00176ff0 through 0x0017701f",
+   "src/reconstructed/stream_reset_operations.c",
+   "embedded vtable evidence, operation semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 48-byte reference range, embedded vtable pointer evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
