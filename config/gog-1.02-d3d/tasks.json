@@ -14113,8 +14113,8 @@
  {
   "id": "FUNC-00176B30",
   "title": "Reconstruct store and virtual pair invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00176b30",
   "depends_on": [
    "PILOT-001"
@@ -14124,13 +14124,15 @@
    "src/reconstructed/object_virtual_operations.c",
    "embedded vtable evidence, object virtual operation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 24-byte reference range, embedded vtable pointer evidence, exact virtual operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 24-byte reference range, embedded vtable pointer evidence, exact virtual operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "StoreAndInvokeVirtualPair is reconstructed in src/reconstructed/object_virtual_operations.c. Repeated embedded entry pointers beginning at .rdata RVA 0x0019445c support the entry. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/object-virtual-operations.md and research/object-virtual-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001735D0",
   "title": "Reconstruct device word reset invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001735d0",
   "depends_on": [
    "PILOT-001"
@@ -14140,13 +14142,15 @@
    "src/reconstructed/object_virtual_operations.c",
    "embedded vtable evidence, object virtual operation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 41-byte reference range, embedded vtable pointer evidence, exact virtual operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 41-byte reference range, embedded vtable pointer evidence, exact virtual operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ResetDeviceWords is reconstructed in src/reconstructed/object_virtual_operations.c. Its entry VA is embedded at .rdata RVA 0x00194b78 support the entry. The MSVC 4.2 candidate is byte-exact over all 41 reference bytes; see research/object-virtual-operations.md and research/object-virtual-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00176F70",
   "title": "Reconstruct guarded object cleanup",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00176f70",
   "depends_on": [
    "PILOT-001"
@@ -14156,6 +14160,8 @@
    "src/reconstructed/object_virtual_operations.c",
    "embedded vtable evidence, object virtual operation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 46-byte reference range, embedded vtable pointer evidence, exact virtual operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 46-byte reference range, embedded vtable pointer evidence, exact virtual operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "CleanupObject is reconstructed in src/reconstructed/object_virtual_operations.c. Its entry VA is embedded at .rdata RVAs 0x00194574 and 0x001945ec support the entry. The MSVC 4.2 candidate is byte-exact over all 46 reference bytes; see research/object-virtual-operations.md and research/object-virtual-operations-byteexact-report.json."
  }
 ]

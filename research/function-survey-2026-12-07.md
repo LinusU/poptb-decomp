@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Seven hundred eighty-five functions totaling **17,197 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Seven hundred eighty-eight functions totaling **17,308 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -225,6 +225,9 @@ Seven hundred eighty-five functions totaling **17,197 reference bytes** are reco
 | `0x0012e1e0` | `GuardedSmallInner10` | 18 | [source](../src/reconstructed/small_guarded_virtual_forwarders.c) | [report](small-guarded-virtual-forwarders-byteexact-report.json) |
 | `0x0012e200` | `GuardedSmallInner14` | 18 | [source](../src/reconstructed/small_guarded_virtual_forwarders.c) | [report](small-guarded-virtual-forwarders-byteexact-report.json) |
 | `0x00156040` | `GuardedSmallInner10` | 18 | [source](../src/reconstructed/small_guarded_virtual_forwarders.c) | [report](small-guarded-virtual-forwarders-byteexact-report.json) |
+| `0x00176b30` | `StoreAndInvokeVirtualPair` | 24 | [source](../src/reconstructed/object_virtual_operations.c) | [report](object-virtual-operations-byteexact-report.json) |
+| `0x001735d0` | `ResetDeviceWords` | 41 | [source](../src/reconstructed/object_virtual_operations.c) | [report](object-virtual-operations-byteexact-report.json) |
+| `0x00176f70` | `CleanupObject` | 46 | [source](../src/reconstructed/object_virtual_operations.c) | [report](object-virtual-operations-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |

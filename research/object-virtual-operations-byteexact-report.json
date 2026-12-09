@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "a3ec4aa2f9c7e544e0ed82a5c291fd18d92113312b643487664e5b639742af3e",
+  "matched_bytes": 111,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "StoreAndInvokeVirtualPair",
+      "status": "exact",
+      "reference_rva": "0x176b30",
+      "reference_bytes": 24,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 24,
+      "matched_bytes": 24,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ResetDeviceWords",
+      "status": "exact",
+      "reference_rva": "0x1735d0",
+      "reference_bytes": 41,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 41,
+      "matched_bytes": 41,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CleanupObject",
+      "status": "exact",
+      "reference_rva": "0x176f70",
+      "reference_bytes": 46,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 46,
+      "matched_bytes": 46,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
