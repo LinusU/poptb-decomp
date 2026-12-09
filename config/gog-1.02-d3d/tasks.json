@@ -15849,12 +15849,12 @@
   "title": "Reconstruct mode flag translation",
   "state": "claimed",
   "owner": "Devin",
-  "function_rva": "0x0001645f0",
+  "function_rva": "0x001645f0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
-   "50-byte reference range at 0x0001645f0",
+   "50-byte reference range at 0x001645f0",
    "src/reconstructed/mode_flag_translation.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
