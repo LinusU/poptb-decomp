@@ -12650,5 +12650,69 @@
   "acceptance": "Record the 32-byte reference range, direct-call evidence, exact global memory semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ScanStridedRecordBits is reconstructed in src/reconstructed/direct_global_leaf_operations.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 32 reference bytes; see research/direct-global-leaf-operations.md and research/direct-global-leaf-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00043980",
+  "title": "Reconstruct byte seed propagation initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00043980",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00043980 through 0x00043998",
+   "src/reconstructed/global_word_initializers.c",
+   "direct-call evidence, absolute data addressing and raw comparison evidence"
+  ],
+  "acceptance": "Record the 25-byte reference range, direct-call evidence, exact global memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00075530",
+  "title": "Reconstruct conditional paired word clear",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00075530",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00075530 through 0x00075547",
+   "src/reconstructed/global_word_initializers.c",
+   "direct-call evidence, absolute data addressing and raw comparison evidence"
+  ],
+  "acceptance": "Record the 24-byte reference range, direct-call evidence, exact global memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0007AA80",
+  "title": "Reconstruct flag clear and three-word zero initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0007aa80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0007aa80 through 0x0007aa9d",
+   "src/reconstructed/global_word_initializers.c",
+   "direct-call evidence, absolute data addressing and raw comparison evidence"
+  ],
+  "acceptance": "Record the 30-byte reference range, direct-call evidence, exact global memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0007AAA0",
+  "title": "Reconstruct flag clear and two-word zero initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0007aaa0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0007aaa0 through 0x0007aab7",
+   "src/reconstructed/global_word_initializers.c",
+   "direct-call evidence, absolute data addressing and raw comparison evidence"
+  ],
+  "acceptance": "Record the 24-byte reference range, direct-call evidence, exact global memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
