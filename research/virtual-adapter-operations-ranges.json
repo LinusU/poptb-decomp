@@ -1,0 +1,16 @@
+[
+{"symbol":"InvokeVirtualPair38","reference_rva":"0x00173b60","reference_size":18,"candidate_rva":"0x00001040","candidate_size":18},
+{"symbol":"TailVirtualPair3c","reference_rva":"0x00173b80","reference_size":12,"candidate_rva":"0x000010d0","candidate_size":12},
+{"symbol":"InvokeVirtualPair40","reference_rva":"0x00173b90","reference_size":18,"candidate_rva":"0x00001060","candidate_size":18},
+{"symbol":"TailVirtualPair44","reference_rva":"0x00173bb0","reference_size":12,"candidate_rva":"0x000010e0","candidate_size":12},
+{"symbol":"InvokeVirtualPair48","reference_rva":"0x00173bc0","reference_size":18,"candidate_rva":"0x00001080","candidate_size":18},
+{"symbol":"TailVirtualPair4c","reference_rva":"0x00173be0","reference_size":12,"candidate_rva":"0x000010f0","candidate_size":12},
+{"symbol":"InvokeVirtualPair50","reference_rva":"0x00173bf0","reference_size":21,"candidate_rva":"0x000010a0","candidate_size":21},
+{"symbol":"TailVirtualPair54","reference_rva":"0x00173c10","reference_size":12,"candidate_rva":"0x00001100","candidate_size":12},
+{"symbol":"TailVirtualPair58","reference_rva":"0x00173c20","reference_size":12,"candidate_rva":"0x00001110","candidate_size":12},
+{"symbol":"TailVirtualPair5c","reference_rva":"0x00173c30","reference_size":12,"candidate_rva":"0x00001120","candidate_size":12},
+{"symbol":"InvokeVirtualPair1c","reference_rva":"0x00173c40","reference_size":18,"candidate_rva":"0x00001000","candidate_size":18},
+{"symbol":"TailVirtualPair24","reference_rva":"0x00173c60","reference_size":12,"candidate_rva":"0x000010c0","candidate_size":12},
+{"symbol":"GetObjectField14","reference_rva":"0x00173c70","reference_size":4,"candidate_rva":"0x00001130","candidate_size":4},
+{"symbol":"InvokeVirtualPair28","reference_rva":"0x001786d0","reference_size":18,"candidate_rva":"0x00001020","candidate_size":18}
+]

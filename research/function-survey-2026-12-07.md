@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Seven hundred forty-eight functions totaling **16,445 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Seven hundred sixty-two functions totaling **16,644 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -188,6 +188,20 @@ Seven hundred forty-eight functions totaling **16,445 reference bytes** are reco
 | `0x000b1d60` | `IndexedRecordAddress` | 17 | [source](../src/reconstructed/direct_record_operations.c) | [report](direct-record-operations-byteexact-report.json) |
 | `0x00177920` | `StreamObject::Consume` | 37 | [source](../src/reconstructed/stream_leaf_operations.c) | [report](stream-leaf-operations-byteexact-report.json) |
 | `0x00177950` | `MaskLowBit` | 10 | [source](../src/reconstructed/stream_leaf_operations.c) | [report](stream-leaf-operations-byteexact-report.json) |
+| `0x00173b60` | `InvokeVirtualPair38` | 18 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173b80` | `TailVirtualPair3c` | 12 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173b90` | `InvokeVirtualPair40` | 18 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173bb0` | `TailVirtualPair44` | 12 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173bc0` | `InvokeVirtualPair48` | 18 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173be0` | `TailVirtualPair4c` | 12 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173bf0` | `InvokeVirtualPair50` | 21 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173c10` | `TailVirtualPair54` | 12 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173c20` | `TailVirtualPair58` | 12 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173c30` | `TailVirtualPair5c` | 12 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173c40` | `InvokeVirtualPair1c` | 18 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173c60` | `TailVirtualPair24` | 12 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x00173c70` | `GetObjectField14` | 4 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
+| `0x001786d0` | `InvokeVirtualPair28` | 18 | [source](../src/reconstructed/virtual_adapter_operations.c) | [report](virtual-adapter-operations-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |

@@ -1,0 +1,7 @@
+# Virtual adapter operations
+
+Status: **raw byte-exact**, 199/199 bytes across 14 entries. Names are descriptive; no historical class or method ownership is claimed.
+
+Thirteen entries form an adjacent virtual-adapter family. Each first invokes virtual slot `+0x60`, treats the returned object as the next receiver, and then dispatches to one downstream virtual slot. Five one-argument forms use slots `+0x1c`, `+0x28`, `+0x38`, `+0x40`, and `+0x48`; one word-argument form uses slot `+0x50`; seven tail forms use slots `+0x24`, `+0x3c`, `+0x44`, `+0x4c`, `+0x54`, `+0x58`, and `+0x5c`. The final entry returns object dword `+0x14`. Every entry has repeated exact entry-pointer evidence in `.rdata`, beginning in the vtable-like region around RVA `0x0019412c`; `0x001786d0` is separately embedded at `.rdata` RVAs `0x00194458`, `0x00194750`, and `0x00194cd0`.
+
+The reconstruction is [`virtual_adapter_operations.c`](../src/reconstructed/virtual_adapter_operations.c), ordinary C++ with no assembly. Unlike the raw function-pointer probe, direct C++ virtual dispatch naturally reproduces MSVC 4.2's receiver scheduling: the returned object is moved to `ecx` before its vtable is reloaded, avoiding the extra callee-save register produced by the equivalent function-pointer form. The strict unmasked comparison in [the report](virtual-adapter-operations-byteexact-report.json) has zero unmatched bytes. Historical names, class layouts, translation-unit membership, and final link order remain unverified.
