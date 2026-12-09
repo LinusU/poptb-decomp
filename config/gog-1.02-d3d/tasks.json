@@ -16491,5 +16491,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "DispatchIndexedHandler is reconstructed in src/reconstructed/indexed_handler_dispatch.c. Direct-call evidence includes 3 callers beginning at 0x00010708. The MSVC 4.2 candidate is byte-exact over all 21 reference bytes; see research/indexed-handler-dispatch.md and research/indexed-handler-dispatch-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00030E40",
+  "title": "Reconstruct stride-record field update",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00030e40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "29-byte reference range at 0x00030e40",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
