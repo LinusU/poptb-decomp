@@ -7619,5 +7619,3267 @@
   "result": "The conditional record-swap operation is characterized in research/conditional-record-swaps-blocked.md. /G5 reproduces the dword bit test but adds an unwanted ebx preload; /Os suppresses that preload but reverts to a byte-memory test. Nonmatching source was not committed.",
   "status": "blocked",
   "blocker": "MSVC 4.2 does not simultaneously produce the reference memory-mode comparison, dword-register bit test, prologue schedule, and final reload register. Test richer original translation-unit context or optimization-specific inline helper structure before reclaiming."
+ },
+ {
+  "id": "FUNC-00028110",
+  "title": "Reconstruct SetA000428110",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00028110",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00028110 through 0x2811a",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 10 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00029090",
+  "title": "Reconstruct CopyB000429090",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00029090",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00029090 through 0x2909b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000290A0",
+  "title": "Reconstruct SetB0004290a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000290a0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000290a0 through 0x290aa",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 10 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00010E00",
+  "title": "Reconstruct ZeroQuad000410e00",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00010e00",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00010e00 through 0x10e17",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000194F0",
+  "title": "Reconstruct ClearFlags0004194f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000194f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000194f0 through 0x19505",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 21 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0001CDF0",
+  "title": "Reconstruct Get00041cdf0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001cdf0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0001cdf0 through 0x1cdf6",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0001FFD0",
+  "title": "Reconstruct InitFlag00041ffd0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001ffd0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0001ffd0 through 0x1ffe7",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002C1A0",
+  "title": "Reconstruct InitWords00042c1a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002c1a0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0002c1a0 through 0x2c1bc",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 28 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002F4D0",
+  "title": "Reconstruct Get00042f4d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002f4d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0002f4d0 through 0x2f4d6",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0004B060",
+  "title": "Reconstruct Get00044b060",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004b060",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0004b060 through 0x4b066",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0004CF60",
+  "title": "Reconstruct ZeroPair00044cf60",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004cf60",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0004cf60 through 0x4cf6d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 13 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0004CF80",
+  "title": "Reconstruct ZeroOne00044cf80",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004cf80",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0004cf80 through 0x4cf8b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0005DB50",
+  "title": "Reconstruct InitTimer00045db50",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0005db50",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0005db50 through 0x5db5b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00054F40",
+  "title": "Reconstruct ZeroPair000454f40",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00054f40",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00054f40 through 0x54f4d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 13 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0004A1F0",
+  "title": "Reconstruct FixedMul00044a1f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004a1f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0004a1f0 through 0x4a209",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 25 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0004A240",
+  "title": "Reconstruct FixedDivX00044a240",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004a240",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0004a240 through 0x4a252",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 18 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0004A260",
+  "title": "Reconstruct FixedDivY00044a260",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004a260",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0004a260 through 0x4a272",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 18 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099920",
+  "title": "Reconstruct ClearFlag25000499920",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099920",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099920 through 0x9992b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099960",
+  "title": "Reconstruct TestZero000499960",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099960",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099960 through 0x9996b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000999A0",
+  "title": "Reconstruct TestBit210004999a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000999a0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000999a0 through 0x999ab",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000999B0",
+  "title": "Reconstruct SetBit210004999b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000999b0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000999b0 through 0x999bb",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000999C0",
+  "title": "Reconstruct ClearBit210004999c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000999c0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000999c0 through 0x999cb",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000999F0",
+  "title": "Reconstruct ClearBit200004999f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000999f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000999f0 through 0x999fb",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099A00",
+  "title": "Reconstruct SetBit20000499a00",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099a00",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099a00 through 0x99a0b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099A10",
+  "title": "Reconstruct TestBit19000499a10",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099a10",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099a10 through 0x99a1b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099A20",
+  "title": "Reconstruct SetBit19000499a20",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099a20",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099a20 through 0x99a2b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099A30",
+  "title": "Reconstruct ClearBit19000499a30",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099a30",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099a30 through 0x99a3b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099A40",
+  "title": "Reconstruct TestBit18000499a40",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099a40",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099a40 through 0x99a4b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099A50",
+  "title": "Reconstruct SetBit18000499a50",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099a50",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099a50 through 0x99a5b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099A60",
+  "title": "Reconstruct ClearBit18000499a60",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099a60",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099a60 through 0x99a6b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099A70",
+  "title": "Reconstruct TestBit17000499a70",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099a70",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099a70 through 0x99a7b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099A80",
+  "title": "Reconstruct SetBit17000499a80",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099a80",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099a80 through 0x99a8b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099A90",
+  "title": "Reconstruct ClearBit17000499a90",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099a90",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099a90 through 0x99a9b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0007E280",
+  "title": "Reconstruct ZeroOne00047e280",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0007e280",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0007e280 through 0x7e28b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0007E290",
+  "title": "Reconstruct ZeroOne00047e290",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0007e290",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0007e290 through 0x7e29b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002F4E0",
+  "title": "Reconstruct IndexedBase00042f4e0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002f4e0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0002f4e0 through 0x2f4ee",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 14 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009CF90",
+  "title": "Reconstruct OrByte00049cf90",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009cf90",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009cf90 through 0x9cf9b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000A5D20",
+  "title": "Reconstruct SaveArgs0004a5d20",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a5d20",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000a5d20 through 0xa5d3e",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 30 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000A5EE0",
+  "title": "Reconstruct AndFlags0004a5ee0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a5ee0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000a5ee0 through 0xa5ee8",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 8 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009D040",
+  "title": "Reconstruct InitBytes00049d040",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009d040",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009d040 through 0x9d054",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 20 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009DAD0",
+  "title": "Reconstruct ZeroQuad00049dad0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009dad0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009dad0 through 0x9dae7",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000A25E0",
+  "title": "Reconstruct MaskBytes0004a25e0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a25e0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000a25e0 through 0xa25f8",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 24 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000A2600",
+  "title": "Reconstruct OrByte300004a2600",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a2600",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000a2600 through 0xa2608",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 8 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000A2610",
+  "title": "Reconstruct OrByte290004a2610",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a2610",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000a2610 through 0xa2618",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 8 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000999D0",
+  "title": "Reconstruct TestBit200004999d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000999d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000999d0 through 0x999e2",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 18 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002F430",
+  "title": "Reconstruct IndexedBase00042f430",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002f430",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0002f430 through 0x2f43d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 13 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00028760",
+  "title": "Reconstruct StoreArg000428760",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00028760",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00028760 through 0x2876f",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 15 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000D620",
+  "title": "Reconstruct CopySlot00040d620",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000d620",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000d620 through 0xd633",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 19 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000D680",
+  "title": "Reconstruct CopySlot00040d680",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000d680",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000d680 through 0xd693",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 19 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000D7C0",
+  "title": "Reconstruct StoreMemberAddr00040d7c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000d7c0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000d7c0 through 0xd7cc",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 12 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000FA00",
+  "title": "Reconstruct XorPtr00040fa00",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000fa00",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000fa00 through 0xfa0f",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 15 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00031B90",
+  "title": "Reconstruct OrStride45000431b90",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00031b90",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00031b90 through 0x31ba1",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 17 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00051330",
+  "title": "Reconstruct OrStride12000451330",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00051330",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00051330 through 0x51342",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 18 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000A9C40",
+  "title": "Reconstruct ZeroByte0004a9c40",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a9c40",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000a9c40 through 0xa9c48",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 8 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000AF630",
+  "title": "Reconstruct StoreByte0004af630",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000af630",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000af630 through 0xaf63a",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 10 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B00C0",
+  "title": "Reconstruct ZeroByte0004b00c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b00c0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000b00c0 through 0xb00c8",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 8 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B1D50",
+  "title": "Reconstruct Get0004b1d50",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b1d50",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000b1d50 through 0xb1d56",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B2140",
+  "title": "Reconstruct Get0004b2140",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b2140",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000b2140 through 0xb2146",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B2650",
+  "title": "Reconstruct GetPlusC0004b2650",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b2650",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000b2650 through 0xb2659",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 9 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B2660",
+  "title": "Reconstruct GetPlus5c0004b2660",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b2660",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000b2660 through 0xb2669",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 9 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C2FB0",
+  "title": "Reconstruct SetOne0004c2fb0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c2fb0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c2fb0 through 0xc2fbb",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C30D0",
+  "title": "Reconstruct StoreByte0004c30d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c30d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c30d0 through 0xc30da",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 10 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C4D20",
+  "title": "Reconstruct ShiftMember0004c4d20",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c4d20",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c4d20 through 0xc4d33",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 19 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C5A00",
+  "title": "Reconstruct CopyMember0004c5a00",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c5a00",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c5a00 through 0xc5a0e",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 14 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000E3590",
+  "title": "Reconstruct StoreArgs0004e3590",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000e3590",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000e3590 through 0xe35ae",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 30 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000E4580",
+  "title": "Reconstruct CopyGlobal0004e4580",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000e4580",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000e4580 through 0xe458b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000F0DE0",
+  "title": "Reconstruct InitState0004f0de0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f0de0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000f0de0 through 0xf0dfc",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 28 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000F2A50",
+  "title": "Reconstruct OrFlag0004f2a50",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2a50",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000f2a50 through 0xf2a5b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FC980",
+  "title": "Reconstruct ZeroQuad0004fc980",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000fc980",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000fc980 through 0xfc997",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FD7B0",
+  "title": "Reconstruct ZeroPair0004fd7b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000fd7b0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000fd7b0 through 0xfd7bd",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 13 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FDBB0",
+  "title": "Reconstruct ZeroOne0004fdbb0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000fdbb0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000fdbb0 through 0xfdbbb",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FE260",
+  "title": "Reconstruct CopyGlobal0004fe260",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000fe260",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000fe260 through 0xfe26b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF3E0",
+  "title": "Reconstruct TestWord280004ff3e0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff3e0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff3e0 through 0xff3ec",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 12 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF3F0",
+  "title": "Reconstruct TestWord400004ff3f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff3f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff3f0 through 0xff3fc",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 12 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF420",
+  "title": "Reconstruct TestWord20004ff420",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff420",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff420 through 0xff42c",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 12 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF450",
+  "title": "Reconstruct TestHighBit0004ff450",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff450",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff450 through 0xff45b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FFA90",
+  "title": "Reconstruct CopyPair0004ffa90",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ffa90",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ffa90 through 0xffaa7",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00100A20",
+  "title": "Reconstruct OrByte000500a20",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00100a20",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00100a20 through 0x100a28",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 8 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00109460",
+  "title": "Reconstruct StoreArgRet000509460",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00109460",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00109460 through 0x10946c",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 12 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00127BA0",
+  "title": "Reconstruct ZeroQuad000527ba0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00127ba0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00127ba0 through 0x127bb7",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00127BD0",
+  "title": "Reconstruct ZeroQuad000527bd0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00127bd0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00127bd0 through 0x127be7",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00127C60",
+  "title": "Reconstruct StoreAddr000527c60",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00127c60",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00127c60 through 0x127c6b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00127C80",
+  "title": "Reconstruct StoreAddr000527c80",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00127c80",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00127c80 through 0x127c8b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00127CA0",
+  "title": "Reconstruct StoreAddr000527ca0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00127ca0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00127ca0 through 0x127cab",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00127CC0",
+  "title": "Reconstruct StoreAddr000527cc0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00127cc0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00127cc0 through 0x127ccb",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012A6E0",
+  "title": "Reconstruct Get00052a6e0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012a6e0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0012a6e0 through 0x12a6e6",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012A6F0",
+  "title": "Reconstruct Set00052a6f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012a6f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0012a6f0 through 0x12a6fa",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 10 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012A700",
+  "title": "Reconstruct Get00052a700",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012a700",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0012a700 through 0x12a706",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012A780",
+  "title": "Reconstruct Get00052a780",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012a780",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0012a780 through 0x12a786",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012A790",
+  "title": "Reconstruct Set00052a790",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012a790",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0012a790 through 0x12a79a",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 10 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012A7A0",
+  "title": "Reconstruct StoreWordRet00052a7a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012a7a0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0012a7a0 through 0x12a7ae",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 14 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00126A10",
+  "title": "Reconstruct GetByteIndexed000526a10",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00126a10",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00126a10 through 0x126a1d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 13 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00126D10",
+  "title": "Reconstruct Get000526d10",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00126d10",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00126d10 through 0x126d16",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012E0E0",
+  "title": "Reconstruct ConstAddr00052e0e0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012e0e0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0012e0e0 through 0x12e0e6",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E190",
+  "title": "Reconstruct ConstAddr00054e190",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e190",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0014e190 through 0x14e196",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00155CD0",
+  "title": "Reconstruct ConstAddr000555cd0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00155cd0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00155cd0 through 0x155cd6",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00156310",
+  "title": "Reconstruct ConstAddr000556310",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00156310",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00156310 through 0x156316",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001597A0",
+  "title": "Reconstruct ConstAddr0005597a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001597a0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x001597a0 through 0x1597a6",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00159D40",
+  "title": "Reconstruct ConstAddr000559d40",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00159d40",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00159d40 through 0x159d46",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00159EB0",
+  "title": "Reconstruct ConstAddr000559eb0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00159eb0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00159eb0 through 0x159eb6",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0015A170",
+  "title": "Reconstruct ConstAddr00055a170",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015a170",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0015a170 through 0x15a176",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000D6E0",
+  "title": "Reconstruct CopySlot00040d6e0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000d6e0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000d6e0 through 0xd6f3",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 19 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000D740",
+  "title": "Reconstruct CopySlot00040d740",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000d740",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000d740 through 0xd753",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 19 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000D7A0",
+  "title": "Reconstruct CopySlot00040d7a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000d7a0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000d7a0 through 0xd7b3",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 19 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FEE70",
+  "title": "Reconstruct TestHighBit0004fee70",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000fee70",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000fee70 through 0xfee82",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 18 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF400",
+  "title": "Reconstruct TestHighBit0004ff400",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff400",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff400 through 0xff412",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 18 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF4F0",
+  "title": "Reconstruct TestBits0004ff4f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff4f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff4f0 through 0xff501",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 17 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001739E0",
+  "title": "Reconstruct StoreArg0005739e0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001739e0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x001739e0 through 0x1739ea",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 10 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00010BD0",
+  "title": "Reconstruct ZeroSix000410bd0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00010bd0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00010bd0 through 0x10bf1",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 33 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00018DE0",
+  "title": "Reconstruct OrSix000418de0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00018de0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00018de0 through 0x18e29",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 73 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0004B100",
+  "title": "Reconstruct ZeroMulti00044b100",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004b100",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0004b100 through 0x4b12f",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 47 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0004DDC0",
+  "title": "Reconstruct MemsetPair00044ddc0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004ddc0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0004ddc0 through 0x4ddee",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 46 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000492F0",
+  "title": "Reconstruct StoreWords0004492f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000492f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000492f0 through 0x4931b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 43 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00025110",
+  "title": "Reconstruct TestIndexedBit000425110",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00025110",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00025110 through 0x25133",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 35 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002C1C0",
+  "title": "Reconstruct MemsetTriple00042c1c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002c1c0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0002c1c0 through 0x2c205",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 69 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0001CDC0",
+  "title": "Reconstruct ReadStrided00041cdc0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001cdc0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0001cdc0 through 0x1cde4",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 36 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009A130",
+  "title": "Reconstruct StridedOr20000000049a130",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009a130",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009a130 through 0x9a151",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 33 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009A160",
+  "title": "Reconstruct StridedAnd20000000049a160",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009a160",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009a160 through 0x9a181",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 33 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009A190",
+  "title": "Reconstruct StridedTest20000000049a190",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009a190",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009a190 through 0x9a1b2",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 34 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009A1C0",
+  "title": "Reconstruct StridedOr4000000049a1c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009a1c0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009a1c0 through 0x9a1e1",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 33 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009A1F0",
+  "title": "Reconstruct StridedOr2000000049a1f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009a1f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009a1f0 through 0x9a211",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 33 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000A16F0",
+  "title": "Reconstruct StridedMaskByte0004a16f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a16f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000a16f0 through 0xa1717",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 39 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009B640",
+  "title": "Reconstruct InitPtrs00049b640",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009b640",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009b640 through 0x9b661",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 33 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0008C620",
+  "title": "Reconstruct MemsetTriple00048c620",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0008c620",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0008c620 through 0x8c649",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 41 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0008C650",
+  "title": "Reconstruct IndexedStore00048c650",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0008c650",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0008c650 through 0x8c67f",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 47 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF080",
+  "title": "Reconstruct ByteEq0xd0004ff080",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff080",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff080 through 0xff08e",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 14 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF0E0",
+  "title": "Reconstruct ByteEq0x110004ff0e0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff0e0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff0e0 through 0xff0ee",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 14 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF3C0",
+  "title": "Reconstruct ByteEq70004ff3c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff3c0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff3c0 through 0xff3ce",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 14 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF4B0",
+  "title": "Reconstruct WordNe20004ff4b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff4b0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff4b0 through 0xff4c2",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 18 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF4D0",
+  "title": "Reconstruct WordEq20004ff4d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff4d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff4d0 through 0xff4e3",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 19 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B47B0",
+  "title": "Reconstruct StridedSnap0004b47b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b47b0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000b47b0 through 0xb480f",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 95 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00012920",
+  "title": "Reconstruct Store000412920",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00012920",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00012920 through 0x1292a",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 10 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00028770",
+  "title": "Reconstruct StoreRetAddr000428770",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00028770",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00028770 through 0x2877f",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 15 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002F420",
+  "title": "Reconstruct Get000442f420",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002f420",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0002f420 through 0x2f426",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0004BB70",
+  "title": "Reconstruct Get000444bb70",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004bb70",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0004bb70 through 0x4bb76",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0004CF70",
+  "title": "Reconstruct SetOne00044cf70",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0004cf70",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0004cf70 through 0x4cf7b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000527F0",
+  "title": "Reconstruct GetByte0004527f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000527f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000527f0 through 0x527f8",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 8 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00055160",
+  "title": "Reconstruct Const000455160",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00055160",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00055160 through 0x55166",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00072C10",
+  "title": "Reconstruct StorePair000472c10",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00072c10",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00072c10 through 0x72c26",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 22 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00076560",
+  "title": "Reconstruct Zero000476560",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00076560",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00076560 through 0x76563",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 3 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00080510",
+  "title": "Reconstruct Zero000480510",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00080510",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00080510 through 0x80513",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 3 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00099900",
+  "title": "Reconstruct Zero000499900",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00099900",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00099900 through 0x99903",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 3 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B25C0",
+  "title": "Reconstruct Zero0004b25c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b25c0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000b25c0 through 0xb25c3",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 3 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B2690",
+  "title": "Reconstruct Zero0004b2690",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b2690",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000b2690 through 0xb2693",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 3 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001209F0",
+  "title": "Reconstruct Zero0005209f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001209f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x001209f0 through 0x1209f3",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 3 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001648D0",
+  "title": "Reconstruct Zero0005648d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001648d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x001648d0 through 0x1648d3",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 3 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001690B0",
+  "title": "Reconstruct Zero0005690b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001690b0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x001690b0 through 0x1690b3",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 3 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0007E270",
+  "title": "Reconstruct ZeroStore00047e270",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0007e270",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0007e270 through 0x7e27b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000998B0",
+  "title": "Reconstruct FlagShift0004998b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000998b0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000998b0 through 0x998be",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 14 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009A060",
+  "title": "Reconstruct OrByte00049a060",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009a060",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009a060 through 0x9a068",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 8 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000E35B0",
+  "title": "Reconstruct Store0004e35b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000e35b0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000e35b0 through 0xe35ba",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 10 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00129730",
+  "title": "Reconstruct Store000529730",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00129730",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00129730 through 0x12973a",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 10 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000F2A40",
+  "title": "Reconstruct MemberTest2000004f2a40",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2a40",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000f2a40 through 0xf2a4b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000F65D0",
+  "title": "Reconstruct TestNonzero0004f65d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f65d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000f65d0 through 0xf65db",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 11 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00156080",
+  "title": "Reconstruct Addr000556080",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00156080",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00156080 through 0x156086",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00156A10",
+  "title": "Reconstruct Addr000556a10",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00156a10",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00156a10 through 0x156a16",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00159990",
+  "title": "Reconstruct Addr000559990",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00159990",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00159990 through 0x159996",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00115690",
+  "title": "Reconstruct MemberOrByte000515690",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00115690",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00115690 through 0x1156a8",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 24 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001156F0",
+  "title": "Reconstruct MemberOrByte0005156f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001156f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x001156f0 through 0x115708",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 24 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FFA60",
+  "title": "Reconstruct InitQuad0004ffa60",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ffa60",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ffa60 through 0xffa89",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 41 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FFAB0",
+  "title": "Reconstruct InitQuad0004ffab0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ffab0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ffab0 through 0xffad1",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 33 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00129610",
+  "title": "Reconstruct InitSix000529610",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00129610",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00129610 through 0x12963b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 43 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FF3D0",
+  "title": "Reconstruct GlobalTest10004ff3d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000ff3d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000ff3d0 through 0xff3dc",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 12 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00127C00",
+  "title": "Reconstruct ZeroTwelve000527c00",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00127c00",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00127c00 through 0x127c47",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 71 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00129650",
+  "title": "Reconstruct PixelFmt000529650",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00129650",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00129650 through 0x129685",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 53 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001296A0",
+  "title": "Reconstruct PixelFmt0005296a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001296a0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x001296a0 through 0x1296d5",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 53 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001296F0",
+  "title": "Reconstruct PixelFmt0005296f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001296f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x001296f0 through 0x12972d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 61 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012A850",
+  "title": "Reconstruct PixelFmt00052a850",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012a850",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0012a850 through 0x12a885",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 53 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012A8A0",
+  "title": "Reconstruct PixelFmt00052a8a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012a8a0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0012a8a0 through 0x12a8d5",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 53 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000FC60",
+  "title": "Reconstruct CondStore00040fc60",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000fc60",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000fc60 through 0xfc7d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000FCB0",
+  "title": "Reconstruct CondStore00040fcb0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000fcb0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000fcb0 through 0xfccd",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000FDF0",
+  "title": "Reconstruct CondStore00040fdf0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000fdf0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000fdf0 through 0xfe0d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000ABC0",
+  "title": "Reconstruct BitTestRet00040abc0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000abc0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000abc0 through 0xabdb",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 27 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00010B80",
+  "title": "Reconstruct CountdownInit000410b80",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00010b80",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00010b80 through 0x10bc7",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 71 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00042AE0",
+  "title": "Reconstruct CondBytePair000442ae0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00042ae0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00042ae0 through 0x42af5",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 21 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00049060",
+  "title": "Reconstruct CondOrAnd000449060",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00049060",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00049060 through 0x49077",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000F27A0",
+  "title": "Reconstruct ListWalkClear0004f27a0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f27a0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000f27a0 through 0xf27b5",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 21 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00163CC0",
+  "title": "Reconstruct ScanStrideC000563cc0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00163cc0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00163cc0 through 0x163cf1",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 49 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00164FD0",
+  "title": "Reconstruct ScanStrideC000564fd0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00164fd0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00164fd0 through 0x164fff",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 47 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002C130",
+  "title": "Reconstruct ZeroByteTable00042c130",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002c130",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0002c130 through 0x2c146",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 22 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0001B5E0",
+  "title": "Reconstruct CountDual00041b5e0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001b5e0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0001b5e0 through 0x1b60b",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 43 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009CC10",
+  "title": "Reconstruct CondStore00049cc10",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009cc10",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009cc10 through 0x9cc27",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009CFA0",
+  "title": "Reconstruct NotAndCopy00049cfa0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009cfa0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009cfa0 through 0x9cfb9",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 25 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009DA20",
+  "title": "Reconstruct CondByteCopy00049da20",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009da20",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009da20 through 0x9da33",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 19 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000D7D0",
+  "title": "Reconstruct CondClearPtr00040d7d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000d7d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000d7d0 through 0xd7fb",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 43 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000FD10",
+  "title": "Reconstruct ModeStore00040fd10",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000fd10",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000fd10 through 0xfd54",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 68 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00017470",
+  "title": "Reconstruct ClampSpeed000417470",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00017470",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00017470 through 0x174ab",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 59 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00017C00",
+  "title": "Reconstruct ModeReset000417c00",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00017c00",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00017c00 through 0x17c33",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 51 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000194B0",
+  "title": "Reconstruct TableProbe0004194b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000194b0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000194b0 through 0x194e5",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 53 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0001FAD0",
+  "title": "Reconstruct ModeFlag00041fad0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001fad0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0001fad0 through 0x1fb09",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 57 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0001B550",
+  "title": "Reconstruct Accum00041b550",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001b550",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0001b550 through 0x1b571",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 33 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00042480",
+  "title": "Reconstruct CondWordUpdate000442480",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00042480",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00042480 through 0x424ac",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 44 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000236D0",
+  "title": "Reconstruct WordTableStore0004236d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000236d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000236d0 through 0x236f5",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 37 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00042A60",
+  "title": "Reconstruct ModeCopy000442a60",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00042a60",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00042a60 through 0x42aa6",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 70 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00042AB0",
+  "title": "Reconstruct CondByteCopy000442ab0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00042ab0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00042ab0 through 0x42ad2",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 34 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00051B40",
+  "title": "Reconstruct ModeStore000451b40",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00051b40",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00051b40 through 0x51b79",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 57 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00051B80",
+  "title": "Reconstruct WordCmp000451b80",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00051b80",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00051b80 through 0x51b9d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00066F00",
+  "title": "Reconstruct CondSubWord000466f00",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00066f00",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00066f00 through 0x66f22",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 34 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0007AC30",
+  "title": "Reconstruct InitOrClear00047ac30",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0007ac30",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0007ac30 through 0x7ac56",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 38 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0008C680",
+  "title": "Reconstruct TableGet00048c680",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0008c680",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0008c680 through 0x8c6ab",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 43 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0009CC30",
+  "title": "Reconstruct CondStore00049cc30",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009cc30",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0009cc30 through 0x9cc47",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000A3E80",
+  "title": "Reconstruct CondStore0004a3e80",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a3e80",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000a3e80 through 0xa3e97",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000A5EC0",
+  "title": "Reconstruct FlagPairTest0004a5ec0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a5ec0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000a5ec0 through 0xa5edb",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 27 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000B36B0",
+  "title": "Reconstruct ModeBit0004b36b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b36b0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000b36b0 through 0xb36da",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 42 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000AFEB0",
+  "title": "Reconstruct SelectGlobal0004afeb0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000afeb0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000afeb0 through 0xafedc",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 44 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C50F0",
+  "title": "Reconstruct ModeMember0004c50f0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c50f0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c50f0 through 0xc510d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C5260",
+  "title": "Reconstruct ModeMember0004c5260",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c5260",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c5260 through 0xc527d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C4CB0",
+  "title": "Reconstruct ClampByte0004c4cb0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c4cb0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c4cb0 through 0xc4cd0",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 32 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C4CD0",
+  "title": "Reconstruct CondMember0004c4cd0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c4cd0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c4cd0 through 0xc4ced",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C5110",
+  "title": "Reconstruct OrAndMember0004c5110",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c5110",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c5110 through 0xc5130",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 32 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C5130",
+  "title": "Reconstruct CondMemberInv0004c5133",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c5130",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c5130 through 0xc514d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C59D0",
+  "title": "Reconstruct CondStore20004c59d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c59d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c59d0 through 0xc59f2",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 34 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000F25B0",
+  "title": "Reconstruct IndexedBitTest0004f25b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f25b0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000f25b0 through 0xf25d5",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 37 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FCF90",
+  "title": "Reconstruct LazyInit0004fcf90",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000fcf90",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000fcf90 through 0xfcfae",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 30 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FEED0",
+  "title": "Reconstruct FlagPairTest0004feed0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000feed0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000feed0 through 0xfeeeb",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 27 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FEEF0",
+  "title": "Reconstruct TripleCond0004feef0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000feef0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000feef0 through 0xfef1d",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 45 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00008E30",
+  "title": "Reconstruct BitSetStride70000408e30",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00008e30",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00008e30 through 0x8e50",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 32 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C2B40",
+  "title": "Reconstruct BitMask70000c2b40",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c2b40",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c2b40 through 0xc2b60",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 32 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C2BE0",
+  "title": "Reconstruct BitClear70000c2be0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c2be0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c2be0 through 0xc2c04",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 36 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C2C10",
+  "title": "Reconstruct BitOr70000c2c10",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c2c10",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c2c10 through 0xc2c32",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 34 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C2C40",
+  "title": "Reconstruct BitSet70000c2c40",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c2c40",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000c2c40 through 0xc2c60",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 32 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0000CDE0",
+  "title": "Reconstruct RectInit000040cde0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000cde0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0000cde0 through 0xce26",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 70 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0001B4C0",
+  "title": "Reconstruct StrideCompare000041b4c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001b4c0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0001b4c0 through 0x1b4ed",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 45 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00032210",
+  "title": "Reconstruct IndexChain0000432210",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00032210",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00032210 through 0x32230",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 32 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000F44B0",
+  "title": "Reconstruct WordFlagCopy00004f44b0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f44b0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000f44b0 through 0xf44cf",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 31 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000FDB80",
+  "title": "Reconstruct ZeroGlobals00004fdb80",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000fdb80",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000fdb80 through 0xfdba3",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 35 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0015B6D0",
+  "title": "Reconstruct FnTable000055b6d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015b6d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0015b6d0 through 0x15b708",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 56 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001723C0",
+  "title": "Reconstruct TC_TagZero_5723c0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001723c0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x001723c0 through 0x1723d4",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 20 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00171130",
+  "title": "Reconstruct TC_Tag2_171130",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171130",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00171130 through 0x171140",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 16 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00184FD0",
+  "title": "Reconstruct TC_Tag1_184fd0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00184fd0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00184fd0 through 0x184fe0",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 16 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016E730",
+  "title": "Reconstruct TC_InitStr16e730",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016e730",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0016e730 through 0x16e758",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 40 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000206D0",
+  "title": "Reconstruct OrGlobal206d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000206d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x000206d0 through 0x206d8",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 8 reference bytes with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001784D0",
+  "title": "Reconstruct TC_ZeroTag1784d0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001784d0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x001784d0 through 0x1784ea",
+   "src/reconstructed/global_memory_operations.c",
+   "global memory operation evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 26 reference bytes with no unmatched candidate bytes."
  }
 ]
