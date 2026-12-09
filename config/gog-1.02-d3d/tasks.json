@@ -15812,12 +15812,12 @@
   "title": "Reconstruct integer multiply-divide operation",
   "state": "claimed",
   "owner": "Devin",
-  "function_rva": "0x0001734d0",
+  "function_rva": "0x001734d0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
-   "13-byte reference range at 0x0001734d0",
+   "13-byte reference range at 0x001734d0",
    "src/reconstructed/multiply_divide.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
