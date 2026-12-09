@@ -15083,5 +15083,21 @@
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 83-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeIndexedWord is reconstructed in src/reconstructed/indexed_word_device_invocation.c. Its entry VA is embedded at .rdata RVA 0x00193fc0. The MSVC 4.2 candidate is byte-exact over all 83 reference bytes; see research/indexed-word-device-invocation.md and research/indexed-word-device-invocation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016FF90",
+  "title": "Reconstruct vector pair device invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016ff90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "146-byte reference range at 0x0016ff90",
+   "src/reconstructed/vector_pair_device_invocation.c",
+   "embedded vtable evidence, conditional-lane copy semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 146-byte reference range with no unmatched candidate bytes."
  }
 ]
