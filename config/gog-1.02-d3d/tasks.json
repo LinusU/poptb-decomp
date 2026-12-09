@@ -16387,8 +16387,8 @@
  {
   "id": "FUNC-00125D00",
   "title": "Reconstruct lazy global object getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00125d00",
   "depends_on": [
    "PILOT-001"
@@ -16399,14 +16399,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "GetGlobalObject is reconstructed in src/reconstructed/lazy_global_object.c. Direct-call evidence includes 3 callers beginning at 0x00125e0e. The MSVC 4.2 candidate is byte-exact over all 20 reference bytes; see research/object-initialization-operations.md and research/lazy-global-object-byteexact-report.json."
  },
  {
   "id": "FUNC-00126DD0",
   "title": "Reconstruct fixed object zero invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00126dd0",
   "depends_on": [
    "PILOT-001"
@@ -16417,7 +16417,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeFixedZero is reconstructed in src/reconstructed/fixed_zero_invocation.cpp. Direct-call evidence includes 4 callers beginning at 0x000111a3. The MSVC 4.2 candidate is byte-exact over all 13 reference bytes; see research/object-initialization-operations.md and research/fixed-zero-invocation-byteexact-report.json."
  }
 ]
