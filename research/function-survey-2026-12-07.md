@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Three hundred fifty-eight functions totaling **8,176 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Three hundred seventy functions totaling **8,230 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -34,6 +34,18 @@ Three hundred fifty-eight functions totaling **8,176 reference bytes** are recon
 | `0x00061d40` | `CircularByteDistance` | 35 | [source](../src/reconstructed/circular_byte_distance.c) | [report](circular-byte-distance-byteexact-report.json) |
 | `0x000f5f40` | `FindObjectListFlag` | 34 | [source](../src/reconstructed/object_list_flag_scan.c) | [report](object-list-flag-scan-byteexact-report.json) |
 | `0x000f5240` | `FindObjectListByte` | 45 | [source](../src/reconstructed/object_list_byte_search.c) | [report](object-list-byte-search-byteexact-report.json) |
+| `0x000f9df0` | `GetObjectDword24` | 4 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
+| `0x00122400` | `GetObjectDword62c` | 7 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
+| `0x00122410` | `GetObjectDword1214` | 7 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
+| `0x00156120` | `GetObjectDword18` | 4 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
+| `0x00159ea0` | `GetObjectDword10` | 4 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
+| `0x0015a0d0` | `GetObjectDword10Duplicate` | 4 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
+| `0x0015a360` | `GetObjectDword14` | 4 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
+| `0x0015a370` | `GetObjectDword10SecondDuplicate` | 4 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
+| `0x0016f3f0` | `GetObjectDwordC` | 4 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
+| `0x0016fa60` | `GetObjectDword8` | 4 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
+| `0x00173c70` | `GetObjectDword14Duplicate` | 4 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
+| `0x00175620` | `GetObjectDwordCDuplicate` | 4 | [source](../src/reconstructed/tiny_object_getters.c) | [report](tiny-object-getters-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |
@@ -375,7 +387,7 @@ Each row has zero unmatched reference and candidate bytes in its report. The ind
 
 ## Preserved near misses
 
-These candidates are **not** implementation matches and are not counted in the 8,176-byte total.
+These candidates are **not** implementation matches and are not counted in the 8,230-byte total.
 
 ### `0x000e7a10` — ring-distance limit predicate
 
