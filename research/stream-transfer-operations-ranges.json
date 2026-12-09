@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "AdjustedObjectWriter::WriteObject",
+  "reference_rva": "0x177d40",
+  "candidate_rva": "0x1000",
+  "reference_size": 63,
+  "candidate_size": 63
+ },
+ {
+  "symbol": "AdjustedStreamWriter::WriteBuffered",
+  "reference_rva": "0x178190",
+  "candidate_rva": "0x1040",
+  "reference_size": 48,
+  "candidate_size": 48
+ },
+ {
+  "symbol": "StreamResetObject::ResetStream",
+  "reference_rva": "0x178230",
+  "candidate_rva": "0x1070",
+  "reference_size": 35,
+  "candidate_size": 35
+ }
+]

@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "236a66987d466fc1f60ebf5efd53afc08ad8d4673ca23ad393186d755818e8f7",
+  "matched_bytes": 146,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "AdjustedObjectWriter::WriteObject",
+      "status": "exact",
+      "reference_rva": "0x177d40",
+      "reference_bytes": 63,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 63,
+      "matched_bytes": 63,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "AdjustedStreamWriter::WriteBuffered",
+      "status": "exact",
+      "reference_rva": "0x178190",
+      "reference_bytes": 48,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 48,
+      "matched_bytes": 48,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "StreamResetObject::ResetStream",
+      "status": "exact",
+      "reference_rva": "0x178230",
+      "reference_bytes": 35,
+      "candidate_rva": "0x1070",
+      "candidate_bytes": 35,
+      "matched_bytes": 35,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

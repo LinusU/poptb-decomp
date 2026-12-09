@@ -15556,8 +15556,8 @@
  {
   "id": "FUNC-00177D40",
   "title": "Reconstruct adjusted object write operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177d40",
   "depends_on": [
    "PILOT-001"
@@ -15567,13 +15567,15 @@
    "src/reconstructed/stream_transfer_operations.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "AdjustedObjectWriter::WriteObject is reconstructed in src/reconstructed/stream_transfer_operations.c. Its entry VA is embedded at .rdata RVA 0x00194a10. The MSVC 4.2 candidate is byte-exact over all 63 reference bytes; see research/stream-transfer-operations.md and research/stream-transfer-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00178190",
   "title": "Reconstruct adjusted stream write operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00178190",
   "depends_on": [
    "PILOT-001"
@@ -15583,13 +15585,15 @@
    "src/reconstructed/stream_transfer_operations.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "AdjustedStreamWriter::WriteBuffered is reconstructed in src/reconstructed/stream_transfer_operations.c. Its entry VA is embedded at .rdata RVA 0x00194b00. The MSVC 4.2 candidate is byte-exact over all 48 reference bytes; see research/stream-transfer-operations.md and research/stream-transfer-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00178230",
   "title": "Reconstruct stream reset operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00178230",
   "depends_on": [
    "PILOT-001"
@@ -15599,6 +15603,8 @@
    "src/reconstructed/stream_transfer_operations.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "StreamResetObject::ResetStream is reconstructed in src/reconstructed/stream_transfer_operations.c. Its entry VA is embedded at .rdata RVA 0x00194b2c. The MSVC 4.2 candidate is byte-exact over all 35 reference bytes; see research/stream-transfer-operations.md and research/stream-transfer-operations-byteexact-report.json."
  }
 ]

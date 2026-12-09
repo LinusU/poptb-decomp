@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Nine hundred functions totaling **21,037 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+903 functions totaling **21,183 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -943,3 +943,7 @@ Small unclaimed leaves still exist, as `0x00008d00` demonstrated after the first
 The two near misses above are good probes for the third category because their remaining differences are allocation/canonicalization issues rather than missing semantics.
 
 | `0x00174dc0` | linked node field getter | 14 | [source](../src/reconstructed/linked_node_field_getter.c) | [report](linked-node-field-getter-byteexact-report.json) |
+
+| `0x00177d40` | `AdjustedObjectWriter::WriteObject` | 63 | [source](../src/reconstructed/stream_transfer_operations.c) | [report](stream-transfer-operations-byteexact-report.json) |
+| `0x00178190` | `AdjustedStreamWriter::WriteBuffered` | 48 | [source](../src/reconstructed/stream_transfer_operations.c) | [report](stream-transfer-operations-byteexact-report.json) |
+| `0x00178230` | `StreamResetObject::ResetStream` | 35 | [source](../src/reconstructed/stream_transfer_operations.c) | [report](stream-transfer-operations-byteexact-report.json) |
