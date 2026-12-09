@@ -14671,8 +14671,8 @@
  {
   "id": "FUNC-0016F600",
   "title": "Reconstruct device handle query",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f600",
   "depends_on": [
    "PILOT-001"
@@ -14682,13 +14682,15 @@
    "src/reconstructed/device_handle_operations.c",
    "embedded vtable evidence, device-handle operation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 38-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 38-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "QueryDeviceHandle is reconstructed in src/reconstructed/device_handle_operations.c. Its entry VA is embedded at .rdata RVA 0x00193e38. The MSVC 4.2 candidate is byte-exact over all 38 reference bytes; see research/device-handle-operations.md and research/device-handle-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0016F630",
   "title": "Reconstruct device handle release",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f630",
   "depends_on": [
    "PILOT-001"
@@ -14698,13 +14700,15 @@
    "src/reconstructed/device_handle_operations.c",
    "embedded vtable evidence, device-handle operation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 26-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 26-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ReleaseDeviceHandle is reconstructed in src/reconstructed/device_handle_operations.c. Its entry VA is embedded at .rdata RVA 0x00193e3c. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/device-handle-operations.md and research/device-handle-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0016FD80",
   "title": "Reconstruct device slot 7e8 invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016fd80",
   "depends_on": [
    "PILOT-001"
@@ -14714,6 +14718,8 @@
    "src/reconstructed/device_handle_operations.c",
    "embedded vtable evidence, device-handle operation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 34-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 34-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeDeviceSlot7e8 is reconstructed in src/reconstructed/device_handle_operations.c. Its entry VA is embedded at .rdata RVA 0x00193fc0. The MSVC 4.2 candidate is byte-exact over all 34 reference bytes; see research/device-handle-operations.md and research/device-handle-operations-byteexact-report.json."
  }
 ]

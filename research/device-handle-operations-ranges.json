@@ -1,0 +1,5 @@
+[
+{"symbol":"QueryDeviceHandle","reference_rva":"0x0016f600","reference_size":38,"candidate_rva":"0x00001000","candidate_size":38},
+{"symbol":"ReleaseDeviceHandle","reference_rva":"0x0016f630","reference_size":26,"candidate_rva":"0x00001030","candidate_size":26},
+{"symbol":"InvokeDeviceSlot7e8","reference_rva":"0x0016fd80","reference_size":34,"candidate_rva":"0x00001050","candidate_size":34}
+]
