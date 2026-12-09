@@ -1,0 +1,93 @@
+[
+ {
+  "symbol": "EmptyVirtualA",
+  "reference_rva": "0x001744f0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001000",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyVirtualB",
+  "reference_rva": "0x00157000",
+  "reference_size": 1,
+  "candidate_rva": "0x00001010",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyVirtualC",
+  "reference_rva": "0x00156410",
+  "reference_size": 1,
+  "candidate_rva": "0x00001020",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyVirtualD",
+  "reference_rva": "0x0014e2a0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001030",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyVirtualE",
+  "reference_rva": "0x0012d670",
+  "reference_size": 1,
+  "candidate_rva": "0x00001040",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyVirtualF",
+  "reference_rva": "0x0012ccc0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001050",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyVirtualG",
+  "reference_rva": "0x0012cbd0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001060",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyVirtualH",
+  "reference_rva": "0x0012b600",
+  "reference_size": 1,
+  "candidate_rva": "0x00001070",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyVirtualI",
+  "reference_rva": "0x00120a00",
+  "reference_size": 1,
+  "candidate_rva": "0x00001080",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyVirtualJ",
+  "reference_rva": "0x001208f0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001090",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "OneVirtualA",
+  "reference_rva": "0x00167641",
+  "reference_size": 6,
+  "candidate_rva": "0x000010a0",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "OneVirtualB",
+  "reference_rva": "0x001675c9",
+  "reference_size": 6,
+  "candidate_rva": "0x000010b0",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "OneVirtualC",
+  "reference_rva": "0x00162719",
+  "reference_size": 6,
+  "candidate_rva": "0x000010c0",
+  "candidate_size": 6
+ }
+]
