@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Six hundred ninety-four functions totaling **14,577 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Six hundred ninety-eight functions totaling **14,680 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -134,6 +134,10 @@ Six hundred ninety-four functions totaling **14,577 reference bytes** are recons
 | `0x000a5eb0` | `ClearDword96a860Bit0` | 8 | [source](../src/reconstructed/direct_global_leaf_operations.c) | [report](direct-global-leaf-operations-byteexact-report.json) |
 | `0x001231e0` | `UpdateByteCountdownAndWord` | 32 | [source](../src/reconstructed/direct_global_leaf_operations.c) | [report](direct-global-leaf-operations-byteexact-report.json) |
 | `0x0002bea0` | `ScanStridedRecordBits` | 32 | [source](../src/reconstructed/direct_global_leaf_operations.c) | [report](direct-global-leaf-operations-byteexact-report.json) |
+| `0x00043980` | `Initialize895dceBytes` | 25 | [source](../src/reconstructed/global_word_initializers.c) | [report](global-word-initializers-byteexact-report.json) |
+| `0x00075530` | `ClearConditionalWordPair` | 24 | [source](../src/reconstructed/global_word_initializers.c) | [report](global-word-initializers-byteexact-report.json) |
+| `0x0007aa80` | `Clear8922FlagsAndThreeWords` | 30 | [source](../src/reconstructed/global_word_initializers.c) | [report](global-word-initializers-byteexact-report.json) |
+| `0x0007aaa0` | `Clear8922FlagsAndTwoWords` | 24 | [source](../src/reconstructed/global_word_initializers.c) | [report](global-word-initializers-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |
