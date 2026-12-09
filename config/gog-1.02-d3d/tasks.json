@@ -11397,5 +11397,19 @@
   "status": "blocked",
   "result": "The byte-pair expansion semantics are characterized in research/byte-pair-expansion-blocked.md. Readable shift/or, byte-store, and union forms do not reproduce the register byte-insertion sequence or unusual prologue. Nonmatching source was not committed.",
   "blocker": "Determine whether this is a compiler artifact requiring original translation-unit context or a hand-optimized/custom-ABI helper. Do not use assembly blocks or machine-code payloads."
+ },
+ {
+  "id": "FUNC-00002E70",
+  "title": "Reconstruct the masked object state update",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00002e70",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00002e70 through 0x00002eb2",
+   "src/reconstructed/masked_object_state_update.c",
+   "masked object state update evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 67 reference bytes with no unmatched candidate bytes."
  }
 ]
