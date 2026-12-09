@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Seven hundred twenty-five functions totaling **15,754 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Seven hundred twenty-six functions totaling **15,781 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -165,6 +165,7 @@ Seven hundred twenty-five functions totaling **15,754 reference bytes** are reco
 | `0x0014e290` | `ReleaseObjectField12` | 11 | [source](../src/reconstructed/offset_object_release.c) | [report](offset-object-release-byteexact-report.json) |
 | `0x001561c0` | `ReleaseObjectField12Duplicate` | 11 | [source](../src/reconstructed/offset_object_release.c) | [report](offset-object-release-byteexact-report.json) |
 | `0x00051370` | `TestIndexedRecordFlag` | 25 | [source](../src/reconstructed/indexed_record_bit_test.c) | [report](indexed-record-bit-test-byteexact-report.json) |
+| `0x000c31e0` | `TestIndexedMaskBit` | 27 | [source](../src/reconstructed/indexed_mask_bit_result.c) | [report](indexed-mask-bit-result-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |
