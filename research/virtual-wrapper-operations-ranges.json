@@ -1,0 +1,5 @@
+[
+{"symbol":"InvokeInner4","reference_rva":"0x00159e30","reference_size":29,"candidate_rva":"0x00001000","candidate_size":29},
+{"symbol":"InvokeOuter8","reference_rva":"0x00159e50","reference_size":29,"candidate_rva":"0x00001020","candidate_size":29},
+{"symbol":"InvokeInnerC","reference_rva":"0x00159e70","reference_size":29,"candidate_rva":"0x00001040","candidate_size":29}
+]
