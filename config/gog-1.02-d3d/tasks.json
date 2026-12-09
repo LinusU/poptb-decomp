@@ -16027,8 +16027,8 @@
  {
   "id": "FUNC-0015E880",
   "title": "Reconstruct allocation plus-eight wrapper",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015e880",
   "depends_on": [
    "PILOT-001"
@@ -16038,13 +16038,15 @@
    "src/reconstructed/allocation_offset_wrappers.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 9-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 9-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "AllocateObjectPlusEight is reconstructed in src/reconstructed/allocation_offset_wrappers.c. Direct-call evidence includes 46 callers beginning at 0x00015afb6. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/allocation-offset-wrappers.md and research/allocation-plus-eight-byteexact-report.json."
  },
  {
   "id": "FUNC-0015E890",
   "title": "Reconstruct allocation plus-twelve wrapper",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015e890",
   "depends_on": [
    "PILOT-001"
@@ -16054,6 +16056,8 @@
    "src/reconstructed/allocation_offset_wrappers.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 9-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 9-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "AllocateObjectPlusTwelve is reconstructed in src/reconstructed/allocation_offset_wrappers.c. Direct-call evidence includes 21 callers beginning at 0x00015e1db. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/allocation-offset-wrappers.md and research/allocation-plus-twelve-byteexact-report.json."
  }
 ]

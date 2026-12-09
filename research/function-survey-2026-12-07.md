@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-923 functions totaling **21,851 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+925 functions totaling **21,869 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -967,3 +967,5 @@ The two near misses above are good probes for the third category because their r
 | `0x000126650` | `ForwardSingleArgumentDuplicate` | 14 | [source](../src/reconstructed/alternate_single_argument_wrapper.c) | [report](alternate-single-argument-wrapper-byteexact-report.json) |
 | `0x00015d680` | `InitializeSlotThirteen` | 11 | [source](../src/reconstructed/constant_thirteen_forwarders.c) | [report](constant-thirteen-initialize-byteexact-report.json) |
 | `0x00015d690` | `ReleaseSlotThirteen` | 11 | [source](../src/reconstructed/constant_thirteen_forwarders.c) | [report](constant-thirteen-release-byteexact-report.json) |
+| `0x00015e880` | `AllocateObjectPlusEight` | 9 | [source](../src/reconstructed/allocation_offset_wrappers.c) | [report](allocation-plus-eight-byteexact-report.json) |
+| `0x00015e890` | `AllocateObjectPlusTwelve` | 9 | [source](../src/reconstructed/allocation_offset_wrappers.c) | [report](allocation-plus-twelve-byteexact-report.json) |
