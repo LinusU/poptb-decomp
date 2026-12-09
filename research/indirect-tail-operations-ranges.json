@@ -1,0 +1,4 @@
+[
+ {"symbol":"InvokeIndirectBoolean","reference_rva":"0x00126370","reference_size":17,"candidate_rva":"0x00001000","candidate_size":17},
+ {"symbol":"TailVirtual1","reference_rva":"0x001274f0","reference_size":9,"candidate_rva":"0x00001020","candidate_size":9}
+]
