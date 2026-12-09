@@ -1,0 +1,4 @@
+[
+{"symbol":"DecodeIndexedColor","reference_rva":"0x00015f70","reference_size":54,"candidate_rva":"0x00001000","candidate_size":54},
+{"symbol":"DecodeIndexedColorDuplicate","reference_rva":"0x000525d0","reference_size":54,"candidate_rva":"0x00001000","candidate_size":54}
+]

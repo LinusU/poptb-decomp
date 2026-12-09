@@ -13015,8 +13015,8 @@
  {
   "id": "FUNC-00015F70",
   "title": "Reconstruct indexed color record decode",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00015f70",
   "depends_on": [
    "PILOT-001"
@@ -13026,13 +13026,15 @@
    "src/reconstructed/indexed_color_decode.c",
    "direct-call evidence, ecx object ABI, indexed color-table semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 54-byte reference range, direct-call evidence, exact table indexing/field byte order and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 54-byte reference range, direct-call evidence, exact table indexing/field byte order and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "DecodeIndexedColor is reconstructed in src/reconstructed/indexed_color_decode.c. 199 direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 54 reference bytes; see research/indexed-color-decode.md and research/indexed-color-decode-byteexact-report.json."
  },
  {
   "id": "FUNC-000525D0",
   "title": "Reconstruct indexed color record decode",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000525d0",
   "depends_on": [
    "PILOT-001"
@@ -13042,6 +13044,8 @@
    "src/reconstructed/indexed_color_decode.c",
    "direct-call evidence, ecx object ABI, indexed color-table semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 54-byte reference range, direct-call evidence, exact table indexing/field byte order and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 54-byte reference range, direct-call evidence, exact table indexing/field byte order and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "DecodeIndexedColorDuplicate is byte-for-byte identical to DecodeIndexedColor and is covered by src/reconstructed/indexed_color_decode.c. 65 direct calls support the entry. The same MSVC 4.2 candidate body is byte-exact over all 54 reference bytes; see research/indexed-color-decode.md and research/indexed-color-decode-byteexact-report.json."
  }
 ]
