@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "ConsumeBits",
+  "reference_rva": "0x00178860",
+  "reference_size": 60,
+  "candidate_rva": "0x1000",
+  "candidate_size": 60
+ }
+]
