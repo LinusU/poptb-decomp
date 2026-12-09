@@ -15751,5 +15751,21 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 49-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "SetRecordBit is reconstructed in src/reconstructed/record_bit_operations.c. Direct-call evidence is one caller at 0x000fb0a4. The MSVC 4.2 candidate is byte-exact over all 49 reference bytes; see research/record-bit-operations.md and research/record-bit-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000174B0",
+  "title": "Reconstruct scaled mode byte calculation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000174b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "90-byte reference range at 0x000174b0",
+   "src/reconstructed/scaled_mode_byte.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 90-byte reference range with no unmatched candidate bytes."
  }
 ]
