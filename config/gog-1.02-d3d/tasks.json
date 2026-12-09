@@ -7130,7 +7130,7 @@
    "entry, ABI, field access and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
-  "result": "Reconstructed with byte-exact raw comparison in research/tiny-object-getters-byteexact-report.json.",
+  "result": "GetObjectField14 is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 4 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -13519,8 +13519,8 @@
  {
   "id": "FUNC-00173B60",
   "title": "Reconstruct virtual pair invoke38",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173b60",
   "depends_on": [
    "PILOT-001"
@@ -13530,13 +13530,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeVirtualPair38 is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00173B80",
   "title": "Reconstruct virtual tail invoke3c",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173b80",
   "depends_on": [
    "PILOT-001"
@@ -13546,13 +13548,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TailVirtualPair3c is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00173B90",
   "title": "Reconstruct virtual pair invoke40",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173b90",
   "depends_on": [
    "PILOT-001"
@@ -13562,13 +13566,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeVirtualPair40 is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00173BB0",
   "title": "Reconstruct virtual tail invoke44",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173bb0",
   "depends_on": [
    "PILOT-001"
@@ -13578,13 +13584,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TailVirtualPair44 is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00173BC0",
   "title": "Reconstruct virtual pair invoke48",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173bc0",
   "depends_on": [
    "PILOT-001"
@@ -13594,13 +13602,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeVirtualPair48 is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00173BE0",
   "title": "Reconstruct virtual tail invoke4c",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173be0",
   "depends_on": [
    "PILOT-001"
@@ -13610,13 +13620,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TailVirtualPair4c is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00173BF0",
   "title": "Reconstruct virtual word pair invoke50",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173bf0",
   "depends_on": [
    "PILOT-001"
@@ -13626,13 +13638,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 21-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 21-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeVirtualPair50 is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 21 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00173C10",
   "title": "Reconstruct virtual tail invoke54",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173c10",
   "depends_on": [
    "PILOT-001"
@@ -13642,13 +13656,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TailVirtualPair54 is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00173C20",
   "title": "Reconstruct virtual tail invoke58",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173c20",
   "depends_on": [
    "PILOT-001"
@@ -13658,13 +13674,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TailVirtualPair58 is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00173C30",
   "title": "Reconstruct virtual tail invoke5c",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173c30",
   "depends_on": [
    "PILOT-001"
@@ -13674,13 +13692,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TailVirtualPair5c is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00173C40",
   "title": "Reconstruct virtual pair invoke1c",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173c40",
   "depends_on": [
    "PILOT-001"
@@ -13690,13 +13710,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeVirtualPair1c is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00173C60",
   "title": "Reconstruct virtual tail invoke24",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00173c60",
   "depends_on": [
    "PILOT-001"
@@ -13706,13 +13728,15 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TailVirtualPair24 is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001786D0",
   "title": "Reconstruct virtual pair invoke28",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001786d0",
   "depends_on": [
    "PILOT-001"
@@ -13722,7 +13746,9 @@
    "src/reconstructed/virtual_adapter_operations.c",
    "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeVirtualPair28 is reconstructed in src/reconstructed/virtual_adapter_operations.c. Repeated exact entry pointers in the .rdata vtable-like region support the entry. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/virtual-adapter-operations.md and research/virtual-adapter-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00159E30",
