@@ -16495,8 +16495,8 @@
  {
   "id": "FUNC-00030E40",
   "title": "Reconstruct stride-record field update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00030e40",
   "depends_on": [
    "PILOT-001"
@@ -16507,7 +16507,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "SetRecord45Fields is reconstructed in src/reconstructed/stride_record_field_update.c. Direct-call evidence includes 6 callers beginning at 0x0008ea9f. The MSVC 4.2 candidate is byte-exact over all 29 reference bytes; see research/stride-record-field-update.md and research/stride-record-field-update-byteexact-report.json."
  }
 ]
