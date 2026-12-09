@@ -3315,7 +3315,7 @@
    "entry, ABI, conditional access and raw comparison evidence"
   ],
   "acceptance": "Record the 14-byte reference range, thiscall object form, conditional access and compare_image_ranges exact result.",
-  "result": "The object conditional accessor is reconstructed in src/reconstructed/object_conditional_accessors.c. The MSVC 4.2 candidate is byte-exact; see research/object-conditional-accessors-byteexact-report.json and research/object-conditional-accessors.md. Historical names remain unclaimed.",
+  "result": "Byte-exact over all 14 reference bytes; see research/linked-node-field-getter.md and research/linked-node-field-getter-byteexact-report.json.",
   "status": "byteexact"
  },
  {

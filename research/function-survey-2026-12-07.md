@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Eight hundred ninety-seven functions totaling **20,846 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eight hundred ninety-eight functions totaling **20,860 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -939,3 +939,5 @@ Small unclaimed leaves still exist, as `0x00008d00` demonstrated after the first
 3. a real adjacent translation-unit cluster, where predecessor context can be reconstructed from verified functions rather than added as filler.
 
 The two near misses above are good probes for the third category because their remaining differences are allocation/canonicalization issues rather than missing semantics.
+
+| `0x00174dc0` | linked node field getter | 14 | [source](../src/reconstructed/linked_node_field_getter.c) | [report](linked-node-field-getter-byteexact-report.json) |
