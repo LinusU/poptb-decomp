@@ -14415,5 +14415,21 @@
   "acceptance": "Record the 48-byte reference range, embedded vtable pointer evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ResetInnerObject is reconstructed in src/reconstructed/stream_reset_operations.c. Its entry VA is embedded at .rdata RVAs 0x0019456c and 0x001945e4 support the entry. The MSVC 4.2 candidate is byte-exact over all 48 reference bytes; see research/stream-reset-operations.md and research/stream-reset-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00175210",
+  "title": "Reconstruct direct table lookup",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00175210",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00175210 through 0x00175230",
+   "src/reconstructed/direct_table_lookup.c",
+   "embedded vtable evidence, table lookup semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 33-byte reference range, embedded vtable pointer evidence, exact lookup sequence and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
