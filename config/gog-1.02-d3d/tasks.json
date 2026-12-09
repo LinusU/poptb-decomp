@@ -11606,5 +11606,101 @@
   "acceptance": "Record the 16-byte reference range, direct-call evidence, ecx object ABI, store order and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeVtable591db8Object is reconstructed in src/reconstructed/vtable_pair_initializers.c. Direct calls reference the entry at three sites. The MSVC 4.2 candidate is byte-exact over all 16 reference bytes; see research/vtable-pair-initializers.md and research/vtable-pair-initializers-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00022FA0",
+  "title": "Reconstruct large zero fill",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00022fa0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00022fa0 through 0x00022fb2",
+   "src/reconstructed/fixed_memory_block_operations.c",
+   "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
+  ],
+  "acceptance": "Record the 19-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00030BB0",
+  "title": "Reconstruct dual zero fill",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00030bb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00030bb0 through 0x00030bce",
+   "src/reconstructed/fixed_memory_block_operations.c",
+   "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
+  ],
+  "acceptance": "Record the 31-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00048C80",
+  "title": "Reconstruct zero fill at 0x9556e0",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00048c80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00048c80 through 0x00048c90",
+   "src/reconstructed/fixed_memory_block_operations.c",
+   "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
+  ],
+  "acceptance": "Record the 17-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00048EA0",
+  "title": "Reconstruct zero fill at 0x969bd2",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00048ea0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00048ea0 through 0x00048eb0",
+   "src/reconstructed/fixed_memory_block_operations.c",
+   "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
+  ],
+  "acceptance": "Record the 17-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000F2760",
+  "title": "Reconstruct forward fixed block copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2760",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2760 through 0x000f2775",
+   "src/reconstructed/fixed_memory_block_operations.c",
+   "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
+  ],
+  "acceptance": "Record the 22-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000F2780",
+  "title": "Reconstruct reverse fixed block copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f2780",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f2780 through 0x000f2795",
+   "src/reconstructed/fixed_memory_block_operations.c",
+   "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
+  ],
+  "acceptance": "Record the 22-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
