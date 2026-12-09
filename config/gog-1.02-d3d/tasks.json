@@ -11468,17 +11468,16 @@
  {
   "id": "FUNC-000286E0",
   "title": "Reconstruct the 32-byte bump allocator",
-  "state": "blocked",
-  "owner": "",
+  "state": "claimed",
+  "owner": "Devin",
   "function_rva": "0x000286e0",
   "depends_on": [],
   "scope": [
    "PC RVA 0x000286e0 through 0x000286f6",
    "src/reconstructed/bump32_allocator.c",
-   "bump allocator evidence"
+   "direct-call evidence, global counter dataflow, allocation base relocation and raw comparison evidence"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes.",
-  "status": "blocked",
+  "acceptance": "Record the 23-byte reference range, direct-call evidence, exact counter increment and scaled allocation semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
   "result": "The bump allocator is characterized in research/bump32-allocator-blocked.md. A volatile two-copy probe reproduces the operation structure but reverses eax/ecx and uses add rather than the final lea. Nonmatching source was not committed.",
   "blocker": "Find a readable source or verified translation-unit context that makes MSVC 4.2 keep the old counter in ecx, the incremented counter in eax, and form the return pointer with lea eax,[ecx+0x679348]."
  },
