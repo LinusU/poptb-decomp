@@ -14903,8 +14903,8 @@
  {
   "id": "FUNC-0012B610",
   "title": "Reconstruct first miscellaneous empty method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012b610",
   "depends_on": [
    "PILOT-001"
@@ -14914,13 +14914,15 @@
    "src/reconstructed/miscellaneous_leaf_methods.c",
    "embedded vtable evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Empty4A is reconstructed in src/reconstructed/miscellaneous_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00191b3c. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/miscellaneous-leaf-methods.md and research/miscellaneous-leaf-methods-byteexact-report.json."
  },
  {
   "id": "FUNC-00155CC0",
   "title": "Reconstruct three-argument empty method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00155cc0",
   "depends_on": [
    "PILOT-001"
@@ -14930,13 +14932,15 @@
    "src/reconstructed/miscellaneous_leaf_methods.c",
    "embedded vtable evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Empty12 is reconstructed in src/reconstructed/miscellaneous_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00192cf8. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/miscellaneous-leaf-methods.md and research/miscellaneous-leaf-methods-byteexact-report.json."
  },
  {
   "id": "FUNC-00159820",
   "title": "Reconstruct second miscellaneous empty method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00159820",
   "depends_on": [
    "PILOT-001"
@@ -14946,13 +14950,15 @@
    "src/reconstructed/miscellaneous_leaf_methods.c",
    "embedded vtable evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Empty4B is reconstructed in src/reconstructed/miscellaneous_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x001930b0. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/miscellaneous-leaf-methods.md and research/miscellaneous-leaf-methods-byteexact-report.json."
  },
  {
   "id": "FUNC-00174330",
   "title": "Reconstruct first shared zero-result method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00174330",
   "depends_on": [
    "PILOT-001"
@@ -14962,13 +14968,15 @@
    "src/reconstructed/miscellaneous_leaf_methods.c",
    "embedded vtable evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Zero0A is reconstructed in src/reconstructed/miscellaneous_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00194210. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/miscellaneous-leaf-methods.md and research/miscellaneous-leaf-methods-byteexact-report.json."
  },
  {
   "id": "FUNC-001743C0",
   "title": "Reconstruct second shared zero-result method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001743c0",
   "depends_on": [
    "PILOT-001"
@@ -14978,13 +14986,15 @@
    "src/reconstructed/miscellaneous_leaf_methods.c",
    "embedded vtable evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Zero0B is reconstructed in src/reconstructed/miscellaneous_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x00194214. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/miscellaneous-leaf-methods.md and research/miscellaneous-leaf-methods-byteexact-report.json."
  },
  {
   "id": "FUNC-00174500",
   "title": "Reconstruct third shared zero-result method",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00174500",
   "depends_on": [
    "PILOT-001"
@@ -14994,6 +15004,8 @@
    "src/reconstructed/miscellaneous_leaf_methods.c",
    "embedded vtable evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Zero0C is reconstructed in src/reconstructed/miscellaneous_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x001942ac. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/miscellaneous-leaf-methods.md and research/miscellaneous-leaf-methods-byteexact-report.json."
  }
 ]

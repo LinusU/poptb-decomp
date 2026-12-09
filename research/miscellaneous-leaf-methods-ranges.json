@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "Empty4A",
+  "reference_rva": "0x0012b610",
+  "reference_size": 3,
+  "candidate_rva": "0x1000",
+  "candidate_size": 3
+ },
+ {
+  "symbol": "Empty12",
+  "reference_rva": "0x00155cc0",
+  "reference_size": 3,
+  "candidate_rva": "0x1010",
+  "candidate_size": 3
+ },
+ {
+  "symbol": "Empty4B",
+  "reference_rva": "0x00159820",
+  "reference_size": 3,
+  "candidate_rva": "0x1020",
+  "candidate_size": 3
+ },
+ {
+  "symbol": "Zero0A",
+  "reference_rva": "0x00174330",
+  "reference_size": 3,
+  "candidate_rva": "0x1030",
+  "candidate_size": 3
+ },
+ {
+  "symbol": "Zero0B",
+  "reference_rva": "0x001743c0",
+  "reference_size": 3,
+  "candidate_rva": "0x1040",
+  "candidate_size": 3
+ },
+ {
+  "symbol": "Zero0C",
+  "reference_rva": "0x00174500",
+  "reference_size": 3,
+  "candidate_rva": "0x1050",
+  "candidate_size": 3
+ }
+]
