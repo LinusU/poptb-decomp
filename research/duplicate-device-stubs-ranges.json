@@ -1,0 +1,37 @@
+[
+ {
+  "symbol": "Empty8A",
+  "reference_rva": "0x0016e6f0",
+  "reference_size": 3,
+  "candidate_rva": "0x1000",
+  "candidate_size": 3
+ },
+ {
+  "symbol": "Empty8B",
+  "reference_rva": "0x0016e700",
+  "reference_size": 3,
+  "candidate_rva": "0x1010",
+  "candidate_size": 3
+ },
+ {
+  "symbol": "Error4A",
+  "reference_rva": "0x0016f1c0",
+  "reference_size": 8,
+  "candidate_rva": "0x1020",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "Error4B",
+  "reference_rva": "0x0016f1d0",
+  "reference_size": 8,
+  "candidate_rva": "0x1030",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "Error0",
+  "reference_rva": "0x0016f200",
+  "reference_size": 6,
+  "candidate_rva": "0x1040",
+  "candidate_size": 6
+ }
+]

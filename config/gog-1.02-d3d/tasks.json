@@ -2919,7 +2919,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
+  "result": "Error4A is reconstructed in src/reconstructed/duplicate_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193ec8. The MSVC 4.2 candidate is byte-exact over all 8 reference bytes; see research/duplicate-device-stubs.md and research/duplicate-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -2937,7 +2937,7 @@
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped constant result, argument cleanup and compare_image_ranges exact result.",
-  "result": "The negative-result object stub is reconstructed in src/reconstructed/negative_result_stubs.c. The MSVC 4.2 candidate matches all 8 reference bytes; see research/negative-result-stubs-byteexact-report.json and research/negative-result-stubs.md. Historical names remain unclaimed.",
+  "result": "Error4B is reconstructed in src/reconstructed/duplicate_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193ecc. The MSVC 4.2 candidate is byte-exact over all 8 reference bytes; see research/duplicate-device-stubs.md and research/duplicate-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -3135,7 +3135,7 @@
    "entry, ABI, leaf operation and raw comparison evidence"
   ],
   "acceptance": "Record the 8-byte reference range, thiscall-shaped leaf operation and compare_image_ranges exact result.",
-  "result": "The object vtable leaf is reconstructed in src/reconstructed/object_vtable_leaves.c. The MSVC 4.2 candidate is byte-exact; see research/object-vtable-leaves-byteexact-report.json and research/object-vtable-leaves.md. Historical names remain unclaimed.",
+  "result": "Error0 is reconstructed in src/reconstructed/duplicate_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193ed4. The MSVC 4.2 candidate is byte-exact over all 6 reference bytes; see research/duplicate-device-stubs.md and research/duplicate-device-stubs-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -14831,8 +14831,8 @@
  {
   "id": "FUNC-0016E6F0",
   "title": "Reconstruct first duplicate empty device stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e6f0",
   "depends_on": [
    "PILOT-001"
@@ -14842,13 +14842,15 @@
    "src/reconstructed/duplicate_device_stubs.c",
    "embedded vtable evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Empty8A is reconstructed in src/reconstructed/duplicate_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193e78. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/duplicate-device-stubs.md and research/duplicate-device-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0016E700",
   "title": "Reconstruct second duplicate empty device stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e700",
   "depends_on": [
    "PILOT-001"
@@ -14858,6 +14860,8 @@
    "src/reconstructed/duplicate_device_stubs.c",
    "embedded vtable evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Empty8B is reconstructed in src/reconstructed/duplicate_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193e7c. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/duplicate-device-stubs.md and research/duplicate-device-stubs-byteexact-report.json."
  }
 ]
