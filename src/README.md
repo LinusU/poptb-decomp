@@ -326,6 +326,8 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/global_sequence_initializers.c` reconstructs three global sequence and countdown operations totaling 83 bytes. Evidence is in `research/global-sequence-initializers.md`.
 
+`reconstructed/bump32_allocator.c` reconstructs the 23-byte thirty-two-byte bump allocator. Evidence is in `research/bump32-allocator.md`.
+
 `reconstructed/range_checksum.c` reconstructs the 48-byte checksum loop at PC RVA `0x0009afb0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0009afb0,0x0009afe0)`; evidence is in `research/range-checksum.md`. The original dword over-read and overlap-correction tail are preserved rather than replaced with a bounds-safe variant; the historical split remains unclaimed.
 
 `reconstructed/object_byte_b0.c` reconstructs the 26-byte guarded byte setter at PC RVA `0x000da0d0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x000da0d0,0x000da0ea)`; evidence is in `research/object-byte-b0.md`. The `+0x2f` object guard, `0xff` value sentinel, and `+0xb0` store are recorded without claiming the complete object layout or historical split.
