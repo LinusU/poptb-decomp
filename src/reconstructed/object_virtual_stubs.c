@@ -1,5 +1,6 @@
 class VirtualStubObject {
 public:
+    long Method230();
     long Method240(unsigned long, unsigned long);
     void Method250();
     long Method260(unsigned long, unsigned long);
@@ -18,6 +19,11 @@ public:
     long Method330(unsigned long, unsigned long, unsigned long);
     long Method340(unsigned long, unsigned long);
 };
+
+long VirtualStubObject::Method230()
+{
+    return 0;
+}
 
 long VirtualStubObject::Method240(unsigned long, unsigned long)
 {
