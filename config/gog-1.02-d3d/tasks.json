@@ -15157,8 +15157,8 @@
  {
   "id": "FUNC-00177D80",
   "title": "Reconstruct seek-forward operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177d80",
   "depends_on": [
    "PILOT-001"
@@ -15168,13 +15168,15 @@
    "src/reconstructed/external_resource_operations.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 20-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 20-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "SeekForward is reconstructed in src/reconstructed/external_resource_operations.c. Its entry VA is embedded at .rdata RVA 0x00194a14. The MSVC 4.2 candidate is byte-exact over all 20 reference bytes; see research/external-resource-operations.md and research/external-resource-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001781C0",
   "title": "Reconstruct relative seek operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001781c0",
   "depends_on": [
    "PILOT-001"
@@ -15184,13 +15186,15 @@
    "src/reconstructed/external_resource_operations.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 29-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 29-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "SeekRelative is reconstructed in src/reconstructed/external_resource_operations.c. Its entry VA is embedded at .rdata RVA 0x00194b04. The MSVC 4.2 candidate is byte-exact over all 29 reference bytes; see research/external-resource-operations.md and research/external-resource-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001565B0",
   "title": "Reconstruct guarded handle release",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001565b0",
   "depends_on": [
    "PILOT-001"
@@ -15200,13 +15204,15 @@
    "src/reconstructed/external_resource_operations.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 27-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 27-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ReleaseHandle is reconstructed in src/reconstructed/external_resource_operations.c. Its entry VA is embedded at .rdata RVA 0x00192db0. The MSVC 4.2 candidate is byte-exact over all 27 reference bytes; see research/external-resource-operations.md and research/external-resource-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001752D0",
   "title": "Reconstruct external resource initialization",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001752d0",
   "depends_on": [
    "PILOT-001"
@@ -15216,7 +15222,9 @@
    "src/reconstructed/external_resource_operations.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 109-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 109-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeResources is reconstructed in src/reconstructed/external_resource_operations.c. Its entry VA is embedded at .rdata RVA 0x0019426c. The MSVC 4.2 candidate is byte-exact over all 109 reference bytes; see research/external-resource-operations.md and research/external-resource-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00175340",

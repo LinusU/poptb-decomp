@@ -1,0 +1,6 @@
+[
+ {"symbol":"SeekForward","reference_rva":"0x00177d80","reference_size":20,"candidate_rva":"0x00001000","candidate_size":20},
+ {"symbol":"SeekRelative","reference_rva":"0x001781c0","reference_size":29,"candidate_rva":"0x00001020","candidate_size":29},
+ {"symbol":"ReleaseHandle","reference_rva":"0x001565b0","reference_size":27,"candidate_rva":"0x00001040","candidate_size":27},
+ {"symbol":"InitializeResources","reference_rva":"0x001752d0","reference_size":109,"candidate_rva":"0x00001060","candidate_size":109}
+]
