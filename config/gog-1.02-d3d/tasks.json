@@ -14563,8 +14563,8 @@
  {
   "id": "FUNC-0016F9D0",
   "title": "Reconstruct checked device slot 804 invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f9d0",
   "depends_on": [
    "PILOT-001"
@@ -14574,13 +14574,15 @@
    "src/reconstructed/checked_device_wrapper_operations.c",
    "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeSlot804Checked is reconstructed in src/reconstructed/checked_device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f54. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/checked-device-wrappers.md and research/checked-device-wrappers-byteexact-report.json."
  },
  {
   "id": "FUNC-0016FA20",
   "title": "Reconstruct checked device slot 800 invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016fa20",
   "depends_on": [
    "PILOT-001"
@@ -14590,13 +14592,15 @@
    "src/reconstructed/checked_device_wrapper_operations.c",
    "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeSlot800Checked is reconstructed in src/reconstructed/checked_device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f58. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/checked-device-wrappers.md and research/checked-device-wrappers-byteexact-report.json."
  },
  {
   "id": "FUNC-0016FA70",
   "title": "Reconstruct checked device slot 7fc invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016fa70",
   "depends_on": [
    "PILOT-001"
@@ -14606,13 +14610,15 @@
    "src/reconstructed/checked_device_wrapper_operations.c",
    "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeSlot7fcChecked is reconstructed in src/reconstructed/checked_device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f5c. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/checked-device-wrappers.md and research/checked-device-wrappers-byteexact-report.json."
  },
  {
   "id": "FUNC-00170030",
   "title": "Reconstruct checked device slot 7d0 invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00170030",
   "depends_on": [
    "PILOT-001"
@@ -14622,13 +14628,15 @@
    "src/reconstructed/checked_device_wrapper_operations.c",
    "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeSlot7d0Checked is reconstructed in src/reconstructed/checked_device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193fa0. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/checked-device-wrappers.md and research/checked-device-wrappers-byteexact-report.json."
  },
  {
   "id": "FUNC-00170070",
   "title": "Reconstruct checked device slot 7cc invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00170070",
   "depends_on": [
    "PILOT-001"
@@ -14638,13 +14646,15 @@
    "src/reconstructed/checked_device_wrapper_operations.c",
    "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeSlot7ccChecked is reconstructed in src/reconstructed/checked_device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f9c. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/checked-device-wrappers.md and research/checked-device-wrappers-byteexact-report.json."
  },
  {
   "id": "FUNC-001700B0",
   "title": "Reconstruct checked device slot 7c8 invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001700b0",
   "depends_on": [
    "PILOT-001"
@@ -14654,6 +14664,8 @@
    "src/reconstructed/checked_device_wrapper_operations.c",
    "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeSlot7c8Checked is reconstructed in src/reconstructed/checked_device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f94. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/checked-device-wrappers.md and research/checked-device-wrappers-byteexact-report.json."
  }
 ]

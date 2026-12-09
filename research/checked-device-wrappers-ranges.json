@@ -1,0 +1,8 @@
+[
+{"symbol":"InvokeSlot804Checked","reference_rva":"0x0016f9d0","reference_size":50,"candidate_rva":"0x00001000","candidate_size":50},
+{"symbol":"InvokeSlot800Checked","reference_rva":"0x0016fa20","reference_size":50,"candidate_rva":"0x00001040","candidate_size":50},
+{"symbol":"InvokeSlot7fcChecked","reference_rva":"0x0016fa70","reference_size":50,"candidate_rva":"0x00001080","candidate_size":50},
+{"symbol":"InvokeSlot7d0Checked","reference_rva":"0x00170030","reference_size":50,"candidate_rva":"0x000010c0","candidate_size":50},
+{"symbol":"InvokeSlot7ccChecked","reference_rva":"0x00170070","reference_size":50,"candidate_rva":"0x00001100","candidate_size":50},
+{"symbol":"InvokeSlot7c8Checked","reference_rva":"0x001700b0","reference_size":50,"candidate_rva":"0x00001140","candidate_size":50}
+]

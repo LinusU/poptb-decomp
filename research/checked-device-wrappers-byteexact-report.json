@@ -1,0 +1,82 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "8f2d7477e22588d781d19420e5ef4f5de3ef572a3a79b807bcb5e80ed026d026",
+  "matched_bytes": 300,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "InvokeSlot804Checked",
+      "status": "exact",
+      "reference_rva": "0x16f9d0",
+      "reference_bytes": 50,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 50,
+      "matched_bytes": 50,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeSlot800Checked",
+      "status": "exact",
+      "reference_rva": "0x16fa20",
+      "reference_bytes": 50,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 50,
+      "matched_bytes": 50,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeSlot7fcChecked",
+      "status": "exact",
+      "reference_rva": "0x16fa70",
+      "reference_bytes": 50,
+      "candidate_rva": "0x1080",
+      "candidate_bytes": 50,
+      "matched_bytes": 50,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeSlot7d0Checked",
+      "status": "exact",
+      "reference_rva": "0x170030",
+      "reference_bytes": 50,
+      "candidate_rva": "0x10c0",
+      "candidate_bytes": 50,
+      "matched_bytes": 50,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeSlot7ccChecked",
+      "status": "exact",
+      "reference_rva": "0x170070",
+      "reference_bytes": 50,
+      "candidate_rva": "0x1100",
+      "candidate_bytes": 50,
+      "matched_bytes": 50,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeSlot7c8Checked",
+      "status": "exact",
+      "reference_rva": "0x1700b0",
+      "reference_bytes": 50,
+      "candidate_rva": "0x1140",
+      "candidate_bytes": 50,
+      "matched_bytes": 50,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
