@@ -11718,8 +11718,8 @@
  {
   "id": "FUNC-0001C120",
   "title": "Reconstruct six-byte countdown",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0001c120",
   "depends_on": [
    "PILOT-001"
@@ -11729,13 +11729,15 @@
    "src/reconstructed/global_countdown_operations.c",
    "direct-call evidence, global addresses, loop/register shape and raw comparison evidence"
   ],
-  "acceptance": "Record the 27-byte reference range, direct-call evidence, exact memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 27-byte reference range, direct-call evidence, exact memory semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Reconstructed in src/reconstructed/global_countdown_operations.c. A direct call independently references the entry. The MSVC 4.2 /O2 /MT candidate is byte-exact over all 27 reference bytes; see research/global-countdown-operations.md and research/global-countdown-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0004FA30",
   "title": "Reconstruct strided flag clearing loop",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0004fa30",
   "depends_on": [
    "PILOT-001"
@@ -11745,13 +11747,15 @@
    "src/reconstructed/global_countdown_operations.c",
    "direct-call evidence, global addresses, loop/register shape and raw comparison evidence"
   ],
-  "acceptance": "Record the 30-byte reference range, direct-call evidence, exact memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 30-byte reference range, direct-call evidence, exact memory semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Reconstructed in src/reconstructed/global_countdown_operations.c. A direct call independently references the entry. The MSVC 4.2 /O2 /MT candidate is byte-exact over all 30 reference bytes; see research/global-countdown-operations.md and research/global-countdown-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0007AC10",
   "title": "Reconstruct ten-byte zero fill",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0007ac10",
   "depends_on": [
    "PILOT-001"
@@ -11761,6 +11765,8 @@
    "src/reconstructed/global_countdown_operations.c",
    "direct-call evidence, global addresses, loop/register shape and raw comparison evidence"
   ],
-  "acceptance": "Record the 17-byte reference range, direct-call evidence, exact memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 17-byte reference range, direct-call evidence, exact memory semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Reconstructed in src/reconstructed/global_countdown_operations.c. A direct call independently references the entry. The MSVC 4.2 /O2 /MT candidate is byte-exact over all 17 reference bytes; see research/global-countdown-operations.md and research/global-countdown-operations-byteexact-report.json."
  }
 ]
