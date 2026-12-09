@@ -14163,5 +14163,21 @@
   "acceptance": "Record the 46-byte reference range, embedded vtable pointer evidence, exact virtual operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "CleanupObject is reconstructed in src/reconstructed/object_virtual_operations.c. Its entry VA is embedded at .rdata RVAs 0x00194574 and 0x001945ec support the entry. The MSVC 4.2 candidate is byte-exact over all 46 reference bytes; see research/object-virtual-operations.md and research/object-virtual-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00177EB0",
+  "title": "Reconstruct virtual stream consume",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00177eb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00177eb0 through 0x00177ee7",
+   "src/reconstructed/virtual_stream_consume.c",
+   "embedded vtable evidence, stream consume semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 56-byte reference range, embedded vtable pointer evidence, exact consume sequence and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
