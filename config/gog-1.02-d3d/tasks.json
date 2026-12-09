@@ -15987,5 +15987,37 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ForwardSingleArgumentDuplicate is reconstructed in src/reconstructed/alternate_single_argument_wrapper.c. Direct-call evidence includes 116 callers beginning at 0x0000cf98. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/alternate-single-argument-wrapper.md and research/alternate-single-argument-wrapper-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015D680",
+  "title": "Reconstruct first constant-13 slot forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015d680",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x0015d680",
+   "src/reconstructed/constant_thirteen_forwarders.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0015D690",
+  "title": "Reconstruct second constant-13 slot forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015d690",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x0015d690",
+   "src/reconstructed/constant_thirteen_forwarders.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes."
  }
 ]
