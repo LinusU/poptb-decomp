@@ -11497,5 +11497,69 @@
   "status": "blocked",
   "result": "The division-ratio initializer is characterized in research/division-ratio-initializer-blocked.md. MSVC 4.2 probes reproduce the store order and signed division tail, but natural allocation uses eax for zero and ecx for 0x100 while the reference swaps those registers. Declaration/base forms, fastcall dummy arguments, derived constants, optimization modes, C++ compilation, and one hundred predecessor contexts did not change the permutation. Nonmatching source was not committed.",
   "blocker": "Find a readable source form or verified translation-unit context that makes MSVC 4.2 materialize zero in ecx and 0x100 in eax while preserving the exact store order and signed division tail."
+ },
+ {
+  "id": "FUNC-0006C330",
+  "title": "Reconstruct duplicate constant 0x18 result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0006c330",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0006c330 through 0x0006c335",
+   "src/reconstructed/scalar_constant_stubs.c",
+   "entry boundary, pointer reference, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 6-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result."
+ },
+ {
+  "id": "FUNC-00159FC0",
+  "title": "Reconstruct duplicate zero result stub with 8 bytes of stack arguments",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00159fc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00159fc0 through 0x00159fc4",
+   "src/reconstructed/scalar_constant_stubs.c",
+   "entry boundary, pointer reference, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 5-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result."
+ },
+ {
+  "id": "FUNC-00054AC2",
+  "title": "Reconstruct duplicate zero result stub with 16 bytes of stack arguments",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00054ac2",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00054ac2 through 0x00054ac6",
+   "src/reconstructed/scalar_constant_stubs.c",
+   "entry boundary, pointer reference, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 5-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result."
+ },
+ {
+  "id": "FUNC-00174F40",
+  "title": "Reconstruct duplicate constant one result stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00174f40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00174f40 through 0x00174f45",
+   "src/reconstructed/scalar_constant_stubs.c",
+   "entry boundary, pointer reference, constant result and raw comparison evidence"
+  ],
+  "acceptance": "Record the 6-byte reference range, boundary evidence, constant result, observed return cleanup and compare_image_ranges exact result."
  }
 ]
