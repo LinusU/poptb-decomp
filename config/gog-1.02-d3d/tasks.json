@@ -11574,8 +11574,8 @@
  {
   "id": "FUNC-0012E0F0",
   "title": "Reconstruct vtable 0x591b80 object initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012e0f0",
   "depends_on": [
    "PILOT-001"
@@ -11585,13 +11585,15 @@
    "src/reconstructed/vtable_pair_initializers.c",
    "direct-call evidence, ecx object ABI, store order and raw comparison evidence"
   ],
-  "acceptance": "Record the 16-byte reference range, direct-call evidence, ecx object ABI, store order and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 16-byte reference range, direct-call evidence, ecx object ABI, store order and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeVtable591b80Object is reconstructed in src/reconstructed/vtable_pair_initializers.c. Direct calls reference the entry at six sites. The MSVC 4.2 candidate is byte-exact over all 16 reference bytes; see research/vtable-pair-initializers.md and research/vtable-pair-initializers-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E320",
   "title": "Reconstruct vtable 0x591db8 object initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e320",
   "depends_on": [
    "PILOT-001"
@@ -11601,6 +11603,8 @@
    "src/reconstructed/vtable_pair_initializers.c",
    "direct-call evidence, ecx object ABI, store order and raw comparison evidence"
   ],
-  "acceptance": "Record the 16-byte reference range, direct-call evidence, ecx object ABI, store order and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 16-byte reference range, direct-call evidence, ecx object ABI, store order and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeVtable591db8Object is reconstructed in src/reconstructed/vtable_pair_initializers.c. Direct calls reference the entry at three sites. The MSVC 4.2 candidate is byte-exact over all 16 reference bytes; see research/vtable-pair-initializers.md and research/vtable-pair-initializers-byteexact-report.json."
  }
 ]

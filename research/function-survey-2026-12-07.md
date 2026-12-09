@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Six hundred thirty-four functions totaling **14,129 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Six hundred thirty-six functions totaling **14,161 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -74,6 +74,8 @@ Six hundred thirty-four functions totaling **14,129 reference bytes** are recons
 | `0x00127a30` | `CopyIndexedWordPairSecondDuplicate` | 39 | [source](../src/reconstructed/indexed_word_pair_copy_second_duplicate.c) | [report](indexed-word-pair-copies-byteexact-report.json) |
 | `0x000296b0` | `CopyIndexedRecordWords` | 50 | [source](../src/reconstructed/indexed_record_word_pair.c) | [report](indexed-record-word-pair-byteexact-report.json) |
 | `0x00178860` | `ConsumeBits` | 60 | [source](../src/reconstructed/bitstream_consume.c) | [report](bitstream-consume-byteexact-report.json) |
+| `0x0012e0f0` | `InitializeVtable591b80Object` | 16 | [source](../src/reconstructed/vtable_pair_initializers.c) | [report](vtable-pair-initializers-byteexact-report.json) |
+| `0x0014e320` | `InitializeVtable591db8Object` | 16 | [source](../src/reconstructed/vtable_pair_initializers.c) | [report](vtable-pair-initializers-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |
