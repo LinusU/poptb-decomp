@@ -484,3 +484,4 @@ The adjacent diagnostic exact sources remain in `research/`; their synthetic dat
 `reconstructed/type_byte_lookup.c` reconstructs the 64-byte mode-dependent type byte lookup. Evidence is in `research/type-byte-lookup.md`.
 `reconstructed/record_bit_operations.c` reconstructs two record bit operations totaling 101 bytes. Evidence is in `research/record-bit-operations.md`.
 `reconstructed/scaled_mode_byte.c` reconstructs the 90-byte scaled mode byte calculation. Evidence is in `research/scaled-mode-byte.md`.
+`reconstructed/mode_normalization_wrapper.c` reconstructs the 20-byte mode normalization wrapper. Evidence is in `research/mode-normalization-wrapper.md`.

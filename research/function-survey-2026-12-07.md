@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-911 functions totaling **21,617 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+912 functions totaling **21,637 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -955,3 +955,4 @@ The two near misses above are good probes for the third category because their r
 | `0x00008e50` | `ClearRecordBits` | 52 | [source](../src/reconstructed/record_bit_operations.c) | [report](record-bit-operations-byteexact-report.json) |
 | `0x00008e90` | `SetRecordBit` | 49 | [source](../src/reconstructed/record_bit_operations.c) | [report](record-bit-operations-byteexact-report.json) |
 | `0x000174b0` | `CalculateScaledModeByte` | 90 | [source](../src/reconstructed/scaled_mode_byte.c) | [report](scaled-mode-byte-byteexact-report.json) |
+| `0x0000c670` | `NormalizeMode` | 20 | [source](../src/reconstructed/mode_normalization_wrapper.c) | [report](mode-normalization-wrapper-byteexact-report.json) |

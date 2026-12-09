@@ -15792,8 +15792,8 @@
  {
   "id": "FUNC-0000C670",
   "title": "Reconstruct mode normalization wrapper",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0000c670",
   "depends_on": [
    "PILOT-001"
@@ -15803,6 +15803,8 @@
    "src/reconstructed/mode_normalization_wrapper.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 20-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 20-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "NormalizeMode is reconstructed in src/reconstructed/mode_normalization_wrapper.c. Direct-call evidence includes 4 callers beginning at 0x00026f21. The MSVC 4.2 candidate is byte-exact over all 20 reference bytes; see research/mode-normalization-wrapper.md and research/mode-normalization-wrapper-byteexact-report.json."
  }
 ]
