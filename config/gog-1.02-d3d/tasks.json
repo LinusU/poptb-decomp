@@ -15677,6 +15677,7 @@
   ],
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 67-byte reference range with no unmatched candidate bytes.",
   "status": "blocked-codegen",
-  "result": "Semantics, frame, control flow, terminal blocks, node allocation, and 62/67 bytes are reproduced, but MSVC 4.2 persists in hoisting the mask into cl and rotating the masked-byte registers; the reference reloads the mask into dl and uses bl/cl for type/masked. See research/masked-list-lookup-blocked.md. No nonmatching source was committed."
+  "result": "Semantics, frame, control flow, terminal blocks, node allocation, and 62/67 bytes are reproduced, but MSVC 4.2 persists in hoisting the mask into cl and rotating the masked-byte registers; the reference reloads the mask into dl and uses bl/cl for type/masked. See research/masked-list-lookup-blocked.md. No nonmatching source was committed.",
+  "blocker": "MSVC 4.2 register allocation: closest readable C++ differs only by hoisting the mask into cl and rotating bl/cl/dl in the loop; see research/masked-list-lookup-blocked.md."
  }
 ]
