@@ -14720,7 +14720,7 @@
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 34-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeDeviceSlot7e8 is reconstructed in src/reconstructed/device_handle_operations.c. Its entry VA is embedded at .rdata RVA 0x00193fc0. The MSVC 4.2 candidate is byte-exact over all 34 reference bytes; see research/device-handle-operations.md and research/device-handle-operations-byteexact-report.json."
+  "result": "InvokePairedScalar is reconstructed in src/reconstructed/paired_scalar_device_invocation.c. Its entry VA is embedded at .rdata RVA 0x00193fc0. The MSVC 4.2 candidate is byte-exact over all 34 reference bytes; see research/paired-scalar-device-invocation.md and research/paired-scalar-device-invocation-byteexact-report.json."
  },
  {
   "id": "FUNC-0016F650",
