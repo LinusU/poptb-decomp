@@ -15664,8 +15664,8 @@
  {
   "id": "FUNC-00001A40",
   "title": "Reconstruct masked list byte lookup",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x00001a40",
   "depends_on": [
    "PILOT-001"
@@ -15675,6 +15675,8 @@
    "src/reconstructed/masked_list_lookup.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 67-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 67-byte reference range with no unmatched candidate bytes.",
+  "status": "blocked-codegen",
+  "result": "Semantics, frame, control flow, terminal blocks, node allocation, and 62/67 bytes are reproduced, but MSVC 4.2 persists in hoisting the mask into cl and rotating the masked-byte registers; the reference reloads the mask into dl and uses bl/cl for type/masked. See research/masked-list-lookup-blocked.md. No nonmatching source was committed."
  }
 ]
