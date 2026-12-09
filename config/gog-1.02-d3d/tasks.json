@@ -11451,8 +11451,8 @@
  {
   "id": "FUNC-00025200",
   "title": "Reconstruct the word-pair object initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00025200",
   "depends_on": [],
   "scope": [
@@ -11460,6 +11460,8 @@
    "src/reconstructed/word_pair_object_initializer.c",
    "word-pair object initializer evidence"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 56 reference bytes with no unmatched candidate bytes."
+  "acceptance": "Require compare_image_ranges exact over all 56 reference bytes with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Byte-exact: 56/56 bytes over [0x00025200,0x00025238). Source: src/reconstructed/word_pair_object_initializer.c. Evidence: research/word-pair-object-initializer.md and research/word-pair-object-initializer-byteexact-report.json. The data operands use the documented spanning-array linker-layout model."
  }
 ]
