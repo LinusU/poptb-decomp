@@ -1,0 +1,5 @@
+[
+ {"symbol":"InvokeGuardedVirtual14","reference_rva":"0x0016e030","reference_size":27,"candidate_rva":"0x00001000","candidate_size":27},
+ {"symbol":"InvokeVirtual28","reference_rva":"0x0016e050","reference_size":12,"candidate_rva":"0x00001020","candidate_size":12},
+ {"symbol":"InvokeVirtual2c","reference_rva":"0x0016e060","reference_size":12,"candidate_rva":"0x00001030","candidate_size":12}
+]

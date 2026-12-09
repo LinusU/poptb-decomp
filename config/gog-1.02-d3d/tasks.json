@@ -16081,8 +16081,8 @@
  {
   "id": "FUNC-0016E030",
   "title": "Reconstruct guarded explicit virtual dispatch",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e030",
   "depends_on": [
    "PILOT-001"
@@ -16092,13 +16092,15 @@
    "src/reconstructed/explicit_virtual_forwarders.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 27-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 27-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeGuardedVirtual14 is reconstructed in src/reconstructed/explicit_virtual_forwarders.c. Direct-call evidence is one caller at 0x0008c371. The MSVC 4.2 candidate is byte-exact over all 27 reference bytes; see research/explicit-virtual-forwarders.md and research/explicit-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0016E050",
   "title": "Reconstruct explicit virtual slot-40 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e050",
   "depends_on": [
    "PILOT-001"
@@ -16108,13 +16110,15 @@
    "src/reconstructed/explicit_virtual_forwarders.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 12-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 12-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeVirtual28 is reconstructed in src/reconstructed/explicit_virtual_forwarders.c. Direct-call evidence includes 3 callers beginning at 0x0001706b2. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/explicit-virtual-forwarders.md and research/explicit-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0016E060",
   "title": "Reconstruct explicit virtual slot-44 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e060",
   "depends_on": [
    "PILOT-001"
@@ -16124,6 +16128,8 @@
    "src/reconstructed/explicit_virtual_forwarders.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 12-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 12-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeVirtual2c is reconstructed in src/reconstructed/explicit_virtual_forwarders.c. Direct-call evidence includes 2 callers beginning at 0x000170f81. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/explicit-virtual-forwarders.md and research/explicit-virtual-forwarders-byteexact-report.json."
  }
 ]

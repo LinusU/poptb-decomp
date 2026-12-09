@@ -497,3 +497,4 @@ The adjacent diagnostic exact sources remain in `research/`; their synthetic dat
 `reconstructed/constant_thirteen_forwarders.c` reconstructs the two adjacent 11-byte constant-13 slot forwarders. Evidence is in `research/constant-thirteen-forwarders.md`.
 `reconstructed/allocation_offset_wrappers.c` reconstructs the two adjacent 9-byte allocation-offset wrappers. Evidence is in `research/allocation-offset-wrappers.md`.
 `reconstructed/drive_letter_helper.c` and `reconstructed/stream_state_constructor.c` reconstruct two self-contained helpers totaling 39 bytes. Evidence is in `research/small-self-contained-helpers.md`.
+`reconstructed/explicit_virtual_forwarders.c` reconstructs three explicit-object virtual forwarders totaling 51 bytes. Evidence is in `research/explicit-virtual-forwarders.md`.
