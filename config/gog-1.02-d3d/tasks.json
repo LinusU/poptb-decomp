@@ -7549,8 +7549,8 @@
  {
   "id": "FUNC-000296B0",
   "title": "Reconstruct indexed record word-pair copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000296b0",
   "depends_on": [
    "PILOT-001"
@@ -7561,7 +7561,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 50-byte reference range, three-argument stack ABI, biased indexed table access, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/indexed-record-word-pair-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

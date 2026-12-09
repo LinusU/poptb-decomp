@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "352a7f4f4318e2c9130a70ad6ff2023c79acdbee2a916b7e6ed10ebb7663ebc3",
+  "matched_bytes": 50,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "CopyIndexedRecordWords",
+      "status": "exact",
+      "reference_rva": "0x296b0",
+      "reference_bytes": 50,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 50,
+      "matched_bytes": 50,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
