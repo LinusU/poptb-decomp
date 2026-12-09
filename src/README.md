@@ -330,4 +330,6 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/terrain_object_area.c` contains the two-scan-loop reconstruction of `UpdateTerrainObjectArea` at PC RVA `0x000bdd40`, including the final terrain-flush call. Its isolated probe is 184 instructions versus 186 reference instructions; the linked raw comparison and unresolved spans are in `research/update-terrain-object-area.md`. Neither file counts as final implementation coverage.
 
+`reconstructed/global_memory_operations.c` preserves the byte-exact MSVC 4.2 diagnostic translation unit for 233 newly represented global-memory and small leaf operations totaling 5,315 reference bytes. Evidence is in `research/global-memory-operations.md` and the strict comparison report `research/global-setters-byteexact-report.json`. The spanning byte array is a probe-layout model, not a final source-layout claim; final data decomposition remains open.
+
 The adjacent diagnostic exact sources remain in `research/`; their synthetic data and predecessors are not final source-layout evidence.

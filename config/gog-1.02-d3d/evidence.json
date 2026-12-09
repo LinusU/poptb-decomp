@@ -168,5 +168,6 @@
   "PC-CONDITIONAL-OBJECT-CALCULATIONS": "Pinned PE bytes for two conditional object calculations. See research/conditional-object-calculations.md",
   "PC-INDEXED-WORD-PAIR-COPIES": "Pinned PE bytes for three indexed word-pair copies. See research/indexed-word-pair-copies.md",
   "PC-INDEXED-RECORD-WORD-PAIR": "Pinned PE bytes for the indexed record word-pair copy. See research/indexed-record-word-pair.md",
-  "PC-BITSTREAM-CONSUME": "Pinned PE bytes for the bitstream consume operation. See research/bitstream-consume.md."
+  "PC-BITSTREAM-CONSUME": "Pinned PE bytes for the bitstream consume operation. See research/bitstream-consume.md.",
+  "PC-GLOBAL-MEMORY-OPERATIONS": "MSVC 4.2 diagnostic probe compared byte-exact against the pinned executable; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json."
 }
