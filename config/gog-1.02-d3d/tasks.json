@@ -15065,5 +15065,21 @@
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 99-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeDifference is reconstructed in src/reconstructed/vector_difference_invocation.c. Its entry VA is embedded at .rdata RVA 0x00193fb0. The MSVC 4.2 candidate is byte-exact over all 99 reference bytes; see research/vector-difference-invocation.md and research/vector-difference-invocation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016FE90",
+  "title": "Reconstruct indexed word device invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016fe90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "83-byte reference range at 0x0016fe90",
+   "src/reconstructed/indexed_word_device_invocation.c",
+   "embedded vtable evidence, validation semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 83-byte reference range with no unmatched candidate bytes."
  }
 ]
