@@ -11430,5 +11430,19 @@
   "status": "blocked",
   "result": "The object-list byte count is characterized in research/object-list-byte-count-blocked.md. The exact loop body and control flow are reproduced; only the masked-value/constant register assignment differs. Nonmatching source was not committed.",
   "blocker": "Find source or verified translation-unit context that makes MSVC 4.2 assign the masked value to esi and the 0x80 constant to edx while preserving the otherwise exact loop."
+ },
+ {
+  "id": "FUNC-00182B80",
+  "title": "Reconstruct the strided byte-addition loop",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00182b80",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00182b80 through 0x00182c29",
+   "src/reconstructed/strided_byte_addition.c",
+   "strided byte-addition evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 110 reference bytes with no unmatched candidate bytes."
  }
 ]
