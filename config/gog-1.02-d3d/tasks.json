@@ -13011,5 +13011,37 @@
   "acceptance": "Record the 113-byte reference range, embedded entry-pointer evidence, exact field store order/widths and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeObjectDwords is reconstructed in src/reconstructed/object_dword_initializer.c. The entry VA is embedded at .rdata RVA 0x0018f6cc. The MSVC 4.2 candidate is byte-exact over all 113 reference bytes; see research/object-dword-initializer.md and research/object-dword-initializer-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00015F70",
+  "title": "Reconstruct indexed color record decode",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00015f70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00015f70 through 0x00015fa5",
+   "src/reconstructed/indexed_color_decode.c",
+   "direct-call evidence, ecx object ABI, indexed color-table semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 54-byte reference range, direct-call evidence, exact table indexing/field byte order and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000525D0",
+  "title": "Reconstruct indexed color record decode",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000525d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000525d0 through 0x00052605",
+   "src/reconstructed/indexed_color_decode.c",
+   "direct-call evidence, ecx object ABI, indexed color-table semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 54-byte reference range, direct-call evidence, exact table indexing/field byte order and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
