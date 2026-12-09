@@ -13425,5 +13425,37 @@
   "acceptance": "Record the 14-byte reference range, entry evidence, exact copy operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "StoreField30IntoGlobal is reconstructed in src/reconstructed/small_object_copy_operations.c. Its entry VA is embedded at .data RVA 0x001d9114 support the entry. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/small-object-copy-operations.md and research/small-object-copy-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00122BB0",
+  "title": "Reconstruct mode command notify",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00122bb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00122bb0 through 0x00122bd9",
+   "src/reconstructed/command_notify_operations.c",
+   "embedded entry-pointer evidence, command flag semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 42-byte reference range, entry-pointer evidence, exact command conditional/store sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00122BE0",
+  "title": "Reconstruct command flag notify",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00122be0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00122be0 through 0x00122bf6",
+   "src/reconstructed/command_notify_operations.c",
+   "embedded entry-pointer evidence, command flag semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 23-byte reference range, entry-pointer evidence, exact command conditional/store sequence and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
