@@ -16257,5 +16257,23 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 18-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ReleaseIfNonNull is reconstructed in src/reconstructed/guarded_release_operation.c. Direct-call evidence includes 5 callers beginning at 0x00146ff1. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/guarded-release-operation.md and research/guarded-release-operation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00166DD0",
+  "title": "Reconstruct mode-2 forwarder",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00166dd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x00166dd0",
+   "src/reconstructed/mode2_forwarder.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeMode2 is reconstructed in src/reconstructed/mode2_forwarder.c. Embedded entry evidence includes six copies beginning at .data RVA 0x001a2b60. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/mode2-forwarder.md and research/mode2-forwarder-byteexact-report.json."
  }
 ]
