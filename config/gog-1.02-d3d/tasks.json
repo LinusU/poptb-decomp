@@ -11484,8 +11484,8 @@
  {
   "id": "FUNC-0001D410",
   "title": "Reconstruct the division-ratio initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x0001d410",
   "depends_on": [],
   "scope": [
@@ -11493,6 +11493,9 @@
    "src/reconstructed/division_ratio_initializer.c",
    "division-ratio initializer evidence"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 57 reference bytes with no unmatched candidate bytes."
+  "acceptance": "Require compare_image_ranges exact over all 57 reference bytes with no unmatched candidate bytes.",
+  "status": "blocked",
+  "result": "The division-ratio initializer is characterized in research/division-ratio-initializer-blocked.md. MSVC 4.2 probes reproduce the store order and signed division tail, but natural allocation uses eax for zero and ecx for 0x100 while the reference swaps those registers. Declaration/base forms, fastcall dummy arguments, derived constants, optimization modes, C++ compilation, and one hundred predecessor contexts did not change the permutation. Nonmatching source was not committed.",
+  "blocker": "Find a readable source form or verified translation-unit context that makes MSVC 4.2 materialize zero in ecx and 0x100 in eax while preserving the exact store order and signed division tail."
  }
 ]
