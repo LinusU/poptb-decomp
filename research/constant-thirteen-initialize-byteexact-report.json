@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "212809eab7bb22e173c465a4d5a68648386c515033db746d3958264d1c8a6145",
+  "matched_bytes": 11,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "InitializeSlotThirteen",
+      "status": "exact",
+      "reference_rva": "0x15d680",
+      "reference_bytes": 11,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

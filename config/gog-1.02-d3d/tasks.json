@@ -15991,8 +15991,8 @@
  {
   "id": "FUNC-0015D680",
   "title": "Reconstruct first constant-13 slot forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015d680",
   "depends_on": [
    "PILOT-001"
@@ -16002,13 +16002,15 @@
    "src/reconstructed/constant_thirteen_forwarders.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeSlotThirteen is reconstructed in src/reconstructed/constant_thirteen_forwarders.c. Direct-call evidence includes 2 callers beginning at 0x00015bb31. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/constant-thirteen-forwarders.md and research/constant-thirteen-initialize-byteexact-report.json."
  },
  {
   "id": "FUNC-0015D690",
   "title": "Reconstruct second constant-13 slot forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015d690",
   "depends_on": [
    "PILOT-001"
@@ -16018,6 +16020,8 @@
    "src/reconstructed/constant_thirteen_forwarders.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ReleaseSlotThirteen is reconstructed in src/reconstructed/constant_thirteen_forwarders.c. Direct-call evidence includes 3 callers beginning at 0x00015bb7c. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/constant-thirteen-forwarders.md and research/constant-thirteen-release-byteexact-report.json."
  }
 ]

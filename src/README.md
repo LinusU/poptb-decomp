@@ -494,3 +494,4 @@ The adjacent diagnostic exact sources remain in `research/`; their synthetic dat
 `reconstructed/high_call_mode_pair_wrapper.c` reconstructs the 16-byte high-call mode-pair wrapper. Evidence is in `research/high-call-mode-pair-wrapper.md`.
 `reconstructed/guarded_validation_wrapper.c` reconstructs the 21-byte guarded validation wrapper. Evidence is in `research/guarded-validation-wrapper.md`.
 `reconstructed/alternate_single_argument_wrapper.c` reconstructs the 14-byte alternate single-argument wrapper. Evidence is in `research/alternate-single-argument-wrapper.md`.
+`reconstructed/constant_thirteen_forwarders.c` reconstructs the two adjacent 11-byte constant-13 slot forwarders. Evidence is in `research/constant-thirteen-forwarders.md`.
