@@ -14779,8 +14779,8 @@
  {
   "id": "FUNC-00184FE0",
   "title": "Reconstruct reference increment operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00184fe0",
   "depends_on": [
    "PILOT-001"
@@ -14790,13 +14790,15 @@
    "src/reconstructed/reference_count_operations.c",
    "embedded vtable evidence, reference-count semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "AddReference is reconstructed in src/reconstructed/reference_count_operations.c. Its entry VA is embedded at .rdata RVA 0x00193e3c. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/reference-count-operations.md and research/reference-count-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00184FF0",
   "title": "Reconstruct reference release operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00184ff0",
   "depends_on": [
    "PILOT-001"
@@ -14806,6 +14808,8 @@
    "src/reconstructed/reference_count_operations.c",
    "embedded vtable evidence, reference-count semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 41-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 41-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ReleaseReference is reconstructed in src/reconstructed/reference_count_operations.c. Its entry VA is embedded at .rdata RVA 0x00193e38. The MSVC 4.2 candidate is byte-exact over all 41 reference bytes; see research/reference-count-operations.md and research/reference-count-operations-byteexact-report.json."
  }
 ]

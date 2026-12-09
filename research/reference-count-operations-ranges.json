@@ -1,0 +1,4 @@
+[
+{"symbol":"AddReference","reference_rva":"0x00184fe0","reference_size":11,"candidate_rva":"0x00001000","candidate_size":11},
+{"symbol":"ReleaseReference","reference_rva":"0x00184ff0","reference_size":41,"candidate_rva":"0x00001010","candidate_size":41}
+]
