@@ -1,0 +1,289 @@
+[
+ {
+  "symbol": "EmptyLeaf00015990",
+  "reference_rva": "0x00015990",
+  "reference_size": 1,
+  "candidate_rva": "0x00001000",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000199B0",
+  "reference_rva": "0x000199b0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001010",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0001B230",
+  "reference_rva": "0x0001b230",
+  "reference_size": 1,
+  "candidate_rva": "0x00001020",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0002B1A0",
+  "reference_rva": "0x0002b1a0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001030",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0002B930",
+  "reference_rva": "0x0002b930",
+  "reference_size": 1,
+  "candidate_rva": "0x00001040",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0002BF90",
+  "reference_rva": "0x0002bf90",
+  "reference_size": 1,
+  "candidate_rva": "0x00001050",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0002C6C0",
+  "reference_rva": "0x0002c6c0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001060",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0002CFC0",
+  "reference_rva": "0x0002cfc0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001070",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00032250",
+  "reference_rva": "0x00032250",
+  "reference_size": 1,
+  "candidate_rva": "0x00001080",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00038720",
+  "reference_rva": "0x00038720",
+  "reference_size": 1,
+  "candidate_rva": "0x00001090",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00038AE0",
+  "reference_rva": "0x00038ae0",
+  "reference_size": 1,
+  "candidate_rva": "0x000010a0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0004ABF0",
+  "reference_rva": "0x0004abf0",
+  "reference_size": 1,
+  "candidate_rva": "0x000010b0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000574C0",
+  "reference_rva": "0x000574c0",
+  "reference_size": 1,
+  "candidate_rva": "0x000010c0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00063180",
+  "reference_rva": "0x00063180",
+  "reference_size": 1,
+  "candidate_rva": "0x000010d0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00076550",
+  "reference_rva": "0x00076550",
+  "reference_size": 1,
+  "candidate_rva": "0x000010e0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00079CE0",
+  "reference_rva": "0x00079ce0",
+  "reference_size": 1,
+  "candidate_rva": "0x000010f0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00079EF0",
+  "reference_rva": "0x00079ef0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001100",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0007FFB0",
+  "reference_rva": "0x0007ffb0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001110",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00086B60",
+  "reference_rva": "0x00086b60",
+  "reference_size": 1,
+  "candidate_rva": "0x00001120",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00099910",
+  "reference_rva": "0x00099910",
+  "reference_size": 1,
+  "candidate_rva": "0x00001130",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0009B620",
+  "reference_rva": "0x0009b620",
+  "reference_size": 1,
+  "candidate_rva": "0x00001140",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0009B630",
+  "reference_rva": "0x0009b630",
+  "reference_size": 1,
+  "candidate_rva": "0x00001150",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000A2950",
+  "reference_rva": "0x000a2950",
+  "reference_size": 1,
+  "candidate_rva": "0x00001160",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000B00B0",
+  "reference_rva": "0x000b00b0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001170",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000B21F0",
+  "reference_rva": "0x000b21f0",
+  "reference_size": 1,
+  "candidate_rva": "0x00001180",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000B2280",
+  "reference_rva": "0x000b2280",
+  "reference_size": 1,
+  "candidate_rva": "0x00001190",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000B26A0",
+  "reference_rva": "0x000b26a0",
+  "reference_size": 1,
+  "candidate_rva": "0x000011a0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000B4760",
+  "reference_rva": "0x000b4760",
+  "reference_size": 1,
+  "candidate_rva": "0x000011b0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000BAE20",
+  "reference_rva": "0x000bae20",
+  "reference_size": 1,
+  "candidate_rva": "0x000011c0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000BCE20",
+  "reference_rva": "0x000bce20",
+  "reference_size": 1,
+  "candidate_rva": "0x000011d0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000E9D60",
+  "reference_rva": "0x000e9d60",
+  "reference_size": 1,
+  "candidate_rva": "0x000011e0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000E9D70",
+  "reference_rva": "0x000e9d70",
+  "reference_size": 1,
+  "candidate_rva": "0x000011f0",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf000F1270",
+  "reference_rva": "0x000f1270",
+  "reference_size": 1,
+  "candidate_rva": "0x00001200",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0010A740",
+  "reference_rva": "0x0010a740",
+  "reference_size": 1,
+  "candidate_rva": "0x00001210",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00117740",
+  "reference_rva": "0x00117740",
+  "reference_size": 1,
+  "candidate_rva": "0x00001220",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00117750",
+  "reference_rva": "0x00117750",
+  "reference_size": 1,
+  "candidate_rva": "0x00001230",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf0014E880",
+  "reference_rva": "0x0014e880",
+  "reference_size": 1,
+  "candidate_rva": "0x00001240",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "EmptyLeaf00172710",
+  "reference_rva": "0x00172710",
+  "reference_size": 1,
+  "candidate_rva": "0x00001250",
+  "candidate_size": 1
+ },
+ {
+  "symbol": "ZeroLeaf00172BC0",
+  "reference_rva": "0x00172bc0",
+  "reference_size": 3,
+  "candidate_rva": "0x00001260",
+  "candidate_size": 3
+ },
+ {
+  "symbol": "ZeroLeaf0017ADE0",
+  "reference_rva": "0x0017ade0",
+  "reference_size": 3,
+  "candidate_rva": "0x00001270",
+  "candidate_size": 3
+ },
+ {
+  "symbol": "ZeroLeaf0017ADF0",
+  "reference_rva": "0x0017adf0",
+  "reference_size": 3,
+  "candidate_rva": "0x00001280",
+  "candidate_size": 3
+ }
+]
