@@ -1,0 +1,5 @@
+[
+{"symbol":"SelectObjectField","reference_rva":"0x00177020","reference_size":11,"candidate_rva":"0x00001000","candidate_size":11},
+{"symbol":"GetSelectedField18","reference_rva":"0x00156030","reference_size":16,"candidate_rva":"0x00001010","candidate_size":16},
+{"symbol":"GetTableCountChecked","reference_rva":"0x00175240","reference_size":16,"candidate_rva":"0x00001020","candidate_size":16}
+]

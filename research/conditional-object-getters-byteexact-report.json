@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "4d240934a304ae32751de0d9382088dae95ceff466f168d110be4c22a009bbb2",
+  "matched_bytes": 43,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "SelectObjectField",
+      "status": "exact",
+      "reference_rva": "0x177020",
+      "reference_bytes": 11,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GetSelectedField18",
+      "status": "exact",
+      "reference_rva": "0x156030",
+      "reference_bytes": 16,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 16,
+      "matched_bytes": 16,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "GetTableCountChecked",
+      "status": "exact",
+      "reference_rva": "0x175240",
+      "reference_bytes": 16,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 16,
+      "matched_bytes": 16,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
