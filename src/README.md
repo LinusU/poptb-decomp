@@ -487,3 +487,4 @@ The adjacent diagnostic exact sources remain in `research/`; their synthetic dat
 `reconstructed/mode_normalization_wrapper.c` reconstructs the 20-byte mode normalization wrapper. Evidence is in `research/mode-normalization-wrapper.md`.
 `reconstructed/two_field_object_initializer.c` reconstructs the 16-byte two-field object constructor. Evidence is in `research/two-field-object-initializer.md`.
 `reconstructed/mode_flag_translation.c` reconstructs the 50-byte mode flag translation. Evidence is in `research/mode-flag-translation.md`.
+`reconstructed/guarded_global_value.c` reconstructs the 18-byte guarded global value getter. Evidence is in `research/guarded-global-value.md`.

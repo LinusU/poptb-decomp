@@ -15865,8 +15865,8 @@
  {
   "id": "FUNC-000B2670",
   "title": "Reconstruct guarded global value getter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000b2670",
   "depends_on": [
    "PILOT-001"
@@ -15876,6 +15876,8 @@
    "src/reconstructed/guarded_global_value.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 18-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 18-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GetGuardedGlobalValue is reconstructed in src/reconstructed/guarded_global_value.c. Direct-call evidence includes 23 callers beginning at 0x0004c793. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/guarded-global-value.md and research/guarded-global-value-byteexact-report.json."
  }
 ]
