@@ -7112,7 +7112,7 @@
    "entry, ABI, field access and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
-  "result": "Reconstructed with byte-exact raw comparison in research/tiny-object-getters-byteexact-report.json.",
+  "result": "GetFlags is reconstructed in src/reconstructed/device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f7c. The MSVC 4.2 candidate is byte-exact over all 4 reference bytes; see research/device-wrapper-operations.md and research/device-wrapper-operations-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -14522,7 +14522,7 @@
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 26-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeDeviceSlot804 is reconstructed in src/reconstructed/device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f60. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/device-wrapper-operations.md and research/device-wrapper-operations-byteexact-report.json."
+  "result": "InvokeSlot804 is reconstructed in src/reconstructed/device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f60. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/device-wrapper-operations.md and research/device-wrapper-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0016FAD0",
@@ -14594,7 +14594,7 @@
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeSlot800Checked is reconstructed in src/reconstructed/checked_device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f58. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/checked-device-wrappers.md and research/checked-device-wrappers-byteexact-report.json."
+  "result": "InvokeSlot800 is reconstructed in src/reconstructed/device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f58. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/device-wrapper-operations.md and research/device-wrapper-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0016FA70",
@@ -14612,7 +14612,7 @@
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeSlot7fcChecked is reconstructed in src/reconstructed/checked_device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f5c. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/checked-device-wrappers.md and research/checked-device-wrappers-byteexact-report.json."
+  "result": "InvokeSlot7fc is reconstructed in src/reconstructed/device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f5c. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/device-wrapper-operations.md and research/device-wrapper-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00170030",
@@ -14648,7 +14648,7 @@
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeSlot7ccChecked is reconstructed in src/reconstructed/checked_device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f9c. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/checked-device-wrappers.md and research/checked-device-wrappers-byteexact-report.json."
+  "result": "InvokeSlot7cc is reconstructed in src/reconstructed/device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f9c. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/device-wrapper-operations.md and research/device-wrapper-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001700B0",
@@ -14666,7 +14666,7 @@
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeSlot7c8Checked is reconstructed in src/reconstructed/checked_device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f94. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/checked-device-wrappers.md and research/checked-device-wrappers-byteexact-report.json."
+  "result": "InvokeSlot7c8 is reconstructed in src/reconstructed/device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f94. The MSVC 4.2 candidate is byte-exact over all 48 reference bytes; see research/device-wrapper-operations.md and research/device-wrapper-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0016F600",
@@ -14756,7 +14756,7 @@
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "Empty4 is reconstructed in src/reconstructed/empty_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193f70. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/empty-device-stubs.md and research/empty-device-stubs-byteexact-report.json."
+  "result": "EmptyScalar is reconstructed in src/reconstructed/device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f70. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/device-wrapper-operations.md and research/device-wrapper-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001723E0",
