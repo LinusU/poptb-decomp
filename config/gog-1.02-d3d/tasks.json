@@ -12906,8 +12906,8 @@
  {
   "id": "FUNC-0015AC30",
   "title": "Reconstruct eight-byte record initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015ac30",
   "depends_on": [
    "PILOT-001"
@@ -12917,13 +12917,15 @@
    "src/reconstructed/bit_width_initializers.c",
    "direct-call evidence, global bit/record initialization semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 42-byte reference range, direct-call evidence, exact global initialization semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 42-byte reference range, direct-call evidence, exact global initialization semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeD077Records is reconstructed in src/reconstructed/bit_width_initializers.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 42 reference bytes; see research/bit-width-initializers.md and research/bit-width-initializers-byteexact-report.json."
  },
  {
   "id": "FUNC-0015AC60",
   "title": "Reconstruct bit-width mask initializer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015ac60",
   "depends_on": [
    "PILOT-001"
@@ -12933,6 +12935,8 @@
    "src/reconstructed/bit_width_initializers.c",
    "direct-call evidence, global bit/record initialization semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 52-byte reference range, direct-call evidence, exact global initialization semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 52-byte reference range, direct-call evidence, exact global initialization semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ConfigureD077Bits is reconstructed in src/reconstructed/bit_width_initializers.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 52 reference bytes; see research/bit-width-initializers.md and research/bit-width-initializers-byteexact-report.json."
  }
 ]
