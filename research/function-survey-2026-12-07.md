@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Seven hundred six functions totaling **14,971 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Seven hundred seven functions totaling **15,021 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -146,6 +146,7 @@ Seven hundred six functions totaling **14,971 reference bytes** are reconstructe
 | `0x000a5d40` | `UpdateSaturatingCounter96a85c` | 48 | [source](../src/reconstructed/global_flag_operations.c) | [report](global-flag-operations-byteexact-report.json) |
 | `0x0002c170` | `Scan5a8ab8RecordBits` | 44 | [source](../src/reconstructed/global_list_scans.c) | [report](global-list-scans-byteexact-report.json) |
 | `0x000eca90` | `ClearTwoListsWord35Bit0` | 45 | [source](../src/reconstructed/global_list_scans.c) | [report](global-list-scans-byteexact-report.json) |
+| `0x00109680` | `UnlinkLinkedNode` | 50 | [source](../src/reconstructed/linked_node_unlink.c) | [report](linked-node-unlink-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |
