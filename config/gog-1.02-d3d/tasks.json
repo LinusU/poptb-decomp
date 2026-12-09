@@ -6933,5 +6933,221 @@
   "acceptance": "Record the 67-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
   "result": "Reconstructed as NormalizeDigitString with byte-exact raw comparison in research/digit-string-normalization-byteexact-report.json.",
   "status": "byteexact"
+ },
+ {
+  "id": "FUNC-000F9DF0",
+  "title": "Reconstruct object dword +0x24 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f9df0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000f9df0 through 0xf9df3",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-00122400",
+  "title": "Reconstruct object dword +0x62c getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00122400",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00122400 through 0x122406",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 7-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-00122410",
+  "title": "Reconstruct object dword +0x1214 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00122410",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00122410 through 0x122416",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 7-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-00156120",
+  "title": "Reconstruct object dword +0x18 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00156120",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00156120 through 0x156123",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-00159EA0",
+  "title": "Reconstruct object dword +0x10 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00159ea0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00159ea0 through 0x159ea3",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-0015A0D0",
+  "title": "Reconstruct object dword +0x10 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015a0d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015a0d0 through 0x15a0d3",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-0015A360",
+  "title": "Reconstruct object dword +0x14 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015a360",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015a360 through 0x15a363",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-0015A370",
+  "title": "Reconstruct object dword +0x10 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015a370",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015a370 through 0x15a373",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-0016F3F0",
+  "title": "Reconstruct object dword +0x0c getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f3f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016f3f0 through 0x16f3f3",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-0016FA60",
+  "title": "Reconstruct object dword +0x08 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016fa60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0016fa60 through 0x16fa63",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-00173C70",
+  "title": "Reconstruct object dword +0x14 getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173c70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173c70 through 0x173c73",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
+ },
+ {
+  "id": "FUNC-00175620",
+  "title": "Reconstruct object dword +0x0c getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00175620",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00175620 through 0x175623",
+   "src/reconstructed/tiny_object_getters.c",
+   "entry, ABI, field access and raw comparison evidence"
+  ],
+  "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
+  "result": "",
+  "status": "claimed"
  }
 ]
