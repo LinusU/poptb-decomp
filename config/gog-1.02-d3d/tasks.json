@@ -15266,8 +15266,8 @@
  {
   "id": "FUNC-001744F0",
   "title": "Reconstruct empty virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001744f0",
   "depends_on": [
    "PILOT-001"
@@ -15277,13 +15277,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes at 0x001744f0; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00157000",
   "title": "Reconstruct empty virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00157000",
   "depends_on": [
    "PILOT-001"
@@ -15293,13 +15295,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes at 0x00157000; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00156410",
   "title": "Reconstruct empty virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00156410",
   "depends_on": [
    "PILOT-001"
@@ -15309,13 +15313,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes at 0x00156410; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E2A0",
   "title": "Reconstruct empty virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e2a0",
   "depends_on": [
    "PILOT-001"
@@ -15325,13 +15331,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes at 0x0014e2a0; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0012D670",
   "title": "Reconstruct empty virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012d670",
   "depends_on": [
    "PILOT-001"
@@ -15341,13 +15349,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes at 0x0012d670; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0012CCC0",
   "title": "Reconstruct empty virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012ccc0",
   "depends_on": [
    "PILOT-001"
@@ -15357,13 +15367,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes at 0x0012ccc0; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0012CBD0",
   "title": "Reconstruct empty virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012cbd0",
   "depends_on": [
    "PILOT-001"
@@ -15373,13 +15385,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes at 0x0012cbd0; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0012B600",
   "title": "Reconstruct empty virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012b600",
   "depends_on": [
    "PILOT-001"
@@ -15389,13 +15403,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes at 0x0012b600; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00120A00",
   "title": "Reconstruct empty virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00120a00",
   "depends_on": [
    "PILOT-001"
@@ -15405,13 +15421,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes at 0x00120a00; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-001208F0",
   "title": "Reconstruct empty virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001208f0",
   "depends_on": [
    "PILOT-001"
@@ -15421,13 +15439,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes at 0x001208f0; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00167641",
   "title": "Reconstruct return-one virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00167641",
   "depends_on": [
    "PILOT-001"
@@ -15437,13 +15457,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 6-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 6-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 6 reference bytes at 0x00167641; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-001675C9",
   "title": "Reconstruct return-one virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001675c9",
   "depends_on": [
    "PILOT-001"
@@ -15453,13 +15475,15 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 6-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 6-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 6 reference bytes at 0x001675c9; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00162719",
   "title": "Reconstruct return-one virtual operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00162719",
   "depends_on": [
    "PILOT-001"
@@ -15469,6 +15493,8 @@
    "src/reconstructed/tiny_virtual_result_stubs.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 6-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 6-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 6 reference bytes at 0x00162719; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
  }
 ]

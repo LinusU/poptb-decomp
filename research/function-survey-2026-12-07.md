@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Eight hundred eighty-one functions totaling **20,530 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eight hundred ninety-four functions totaling **20,558 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -305,6 +305,19 @@ Eight hundred eighty-one functions totaling **20,530 reference bytes** are recon
 | `0x001565b0` | `ReleaseHandle` | 27 | [source](../src/reconstructed/external_resource_operations.c) | [report](external-resource-operations-byteexact-report.json) |
 | `0x001752d0` | `InitializeResources` | 109 | [source](../src/reconstructed/external_resource_operations.c) | [report](external-resource-operations-byteexact-report.json) |
 | `0x000e4ed0` | `GetDeviceInfo` | 106 | [source](../src/reconstructed/device_info_query.c) | [report](device-info-query-byteexact-report.json) |
+| `0x001744f0` | tiny virtual stub `FUNC-001744F0` | 1 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x00157000` | tiny virtual stub `FUNC-00157000` | 1 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x00156410` | tiny virtual stub `FUNC-00156410` | 1 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x0014e2a0` | tiny virtual stub `FUNC-0014E2A0` | 1 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x0012d670` | tiny virtual stub `FUNC-0012D670` | 1 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x0012ccc0` | tiny virtual stub `FUNC-0012CCC0` | 1 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x0012cbd0` | tiny virtual stub `FUNC-0012CBD0` | 1 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x0012b600` | tiny virtual stub `FUNC-0012B600` | 1 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x00120a00` | tiny virtual stub `FUNC-00120A00` | 1 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x001208f0` | tiny virtual stub `FUNC-001208F0` | 1 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x00167641` | tiny virtual stub `FUNC-00167641` | 6 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x001675c9` | tiny virtual stub `FUNC-001675C9` | 6 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
+| `0x00162719` | tiny virtual stub `FUNC-00162719` | 6 | [source](../src/reconstructed/tiny_virtual_result_stubs.c) | [report](tiny-virtual-result-stubs-byteexact-report.json) |
 | `0x0016fc80` | `InvokeDifference` | 99 | [source](../src/reconstructed/vector_difference_invocation.c) | [report](vector-difference-invocation-byteexact-report.json) |
 | `0x0016fe90` | `InvokeIndexedWord` | 83 | [source](../src/reconstructed/indexed_word_device_invocation.c) | [report](indexed-word-device-invocation-byteexact-report.json) |
 | `0x0016ff90` | `InvokeVectorPair` | 146 | [source](../src/reconstructed/vector_pair_device_invocation.c) | [report](vector-pair-device-invocation-byteexact-report.json) |
