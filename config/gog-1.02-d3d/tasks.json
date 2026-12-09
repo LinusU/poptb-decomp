@@ -14559,5 +14559,101 @@
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 26-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeDeviceSlot7fc is reconstructed in src/reconstructed/device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f68. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/device-wrapper-operations.md and research/device-wrapper-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016F9D0",
+  "title": "Reconstruct checked device slot 804 invoke",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f9d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "50-byte reference range at 0x0016f9d0",
+   "src/reconstructed/checked_device_wrapper_operations.c",
+   "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016FA20",
+  "title": "Reconstruct checked device slot 800 invoke",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016fa20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "50-byte reference range at 0x0016fa20",
+   "src/reconstructed/checked_device_wrapper_operations.c",
+   "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016FA70",
+  "title": "Reconstruct checked device slot 7fc invoke",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016fa70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "50-byte reference range at 0x0016fa70",
+   "src/reconstructed/checked_device_wrapper_operations.c",
+   "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00170030",
+  "title": "Reconstruct checked device slot 7d0 invoke",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00170030",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "50-byte reference range at 0x00170030",
+   "src/reconstructed/checked_device_wrapper_operations.c",
+   "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00170070",
+  "title": "Reconstruct checked device slot 7cc invoke",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00170070",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "50-byte reference range at 0x00170070",
+   "src/reconstructed/checked_device_wrapper_operations.c",
+   "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001700B0",
+  "title": "Reconstruct checked device slot 7c8 invoke",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001700b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "50-byte reference range at 0x001700b0",
+   "src/reconstructed/checked_device_wrapper_operations.c",
+   "embedded vtable evidence, checked device-interface invoke semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
  }
 ]
