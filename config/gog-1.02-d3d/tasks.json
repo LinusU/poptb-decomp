@@ -11434,8 +11434,8 @@
  {
   "id": "FUNC-00182B80",
   "title": "Reconstruct the strided byte-addition loop",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x00182b80",
   "depends_on": [],
   "scope": [
@@ -11443,6 +11443,9 @@
    "src/reconstructed/strided_byte_addition.c",
    "strided byte-addition evidence"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 110 reference bytes with no unmatched candidate bytes."
+  "acceptance": "Require compare_image_ranges exact over all 110 reference bytes with no unmatched candidate bytes.",
+  "status": "blocked",
+  "result": "The strided byte-addition loop is characterized in research/strided-byte-addition-blocked.md. Readable C reproduces the dataflow and most scheduling, but MSVC 4.2 uses a different six-register allocation than the reference. Nonmatching source was not committed.",
+  "blocker": "Find a source form or verified translation-unit context that makes MSVC 4.2 use cl for the delta, dl as the byte temporary, ebp for the scaled input stride, esi for the output cursor, and edi for the row count."
  }
 ]
