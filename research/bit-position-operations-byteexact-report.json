@@ -1,0 +1,34 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "181fb52279ba109c80495ea33c05765559465e672cb85f3fa9ceeacac3be8622",
+  "matched_bytes": 50,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "SetBitPosition",
+      "status": "exact",
+      "reference_rva": "0x1724b0",
+      "reference_bytes": 20,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 20,
+      "matched_bytes": 20,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeBitTarget4",
+      "status": "exact",
+      "reference_rva": "0x1724c0",
+      "reference_bytes": 30,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

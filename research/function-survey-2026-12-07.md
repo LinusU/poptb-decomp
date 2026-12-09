@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Seven hundred ninety-five functions totaling **17,556 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Seven hundred ninety-seven functions totaling **17,606 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -235,6 +235,8 @@ Seven hundred ninety-five functions totaling **17,556 reference bytes** are reco
 | `0x00177020` | `SelectObjectField` | 11 | [source](../src/reconstructed/conditional_object_getters.c) | [report](conditional-object-getters-byteexact-report.json) |
 | `0x00156030` | `GetSelectedField18` | 16 | [source](../src/reconstructed/conditional_object_getters.c) | [report](conditional-object-getters-byteexact-report.json) |
 | `0x00175240` | `GetTableCountChecked` | 16 | [source](../src/reconstructed/conditional_object_getters.c) | [report](conditional-object-getters-byteexact-report.json) |
+| `0x001724b0` | `SetBitPosition` | 20 | [source](../src/reconstructed/bit_position_operations.c) | [report](bit-position-operations-byteexact-report.json) |
+| `0x001724c0` | `InvokeBitTarget4` | 30 | [source](../src/reconstructed/bit_position_operations.c) | [report](bit-position-operations-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |

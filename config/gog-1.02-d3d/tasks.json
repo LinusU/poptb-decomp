@@ -14275,8 +14275,8 @@
  {
   "id": "FUNC-001724B0",
   "title": "Reconstruct bit position setter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001724b0",
   "depends_on": [
    "PILOT-001"
@@ -14286,13 +14286,15 @@
    "src/reconstructed/bit_position_operations.c",
    "embedded vtable evidence, bit position operation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 20-byte reference range, embedded vtable pointer evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 20-byte reference range, embedded vtable pointer evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "SetBitPosition is reconstructed in src/reconstructed/bit_position_operations.c. Its entry VA is embedded at .rdata RVA 0x001940f8 support the entry. The MSVC 4.2 candidate is byte-exact over all 20 reference bytes; see research/bit-position-operations.md and research/bit-position-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001724C0",
   "title": "Reconstruct bit target invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001724c0",
   "depends_on": [
    "PILOT-001"
@@ -14302,6 +14304,8 @@
    "src/reconstructed/bit_position_operations.c",
    "embedded vtable evidence, bit position operation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 30-byte reference range, embedded vtable pointer evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 30-byte reference range, embedded vtable pointer evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeBitTarget4 is reconstructed in src/reconstructed/bit_position_operations.c. Its entry VA is embedded at .rdata RVA 0x00194b80 support the entry. The MSVC 4.2 candidate is byte-exact over all 30 reference bytes; see research/bit-position-operations.md and research/bit-position-operations-byteexact-report.json."
  }
 ]
