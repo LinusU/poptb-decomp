@@ -7148,7 +7148,7 @@
    "entry, ABI, field access and raw comparison evidence"
   ],
   "acceptance": "Record the 4-byte reference range, fastcall-style ecx object ABI, field offset and compare_image_ranges exact result.",
-  "result": "Reconstructed with byte-exact raw comparison in research/tiny-object-getters-byteexact-report.json.",
+  "result": "StreamFieldObject::GetFieldC is reconstructed in src/reconstructed/stream_field_getter.c. Entry evidence is an embedded pointer at file offset 0x00192b78. The MSVC 4.2 candidate is byte-exact over all 4 reference bytes; see research/stream-field-getter.md and research/stream-field-getter-byteexact-report.json.",
   "status": "byteexact"
  },
  {
