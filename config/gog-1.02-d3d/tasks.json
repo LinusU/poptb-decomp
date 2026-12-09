@@ -6271,8 +6271,8 @@
  {
   "id": "FUNC-000F5240",
   "title": "Reconstruct the object-list byte search",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f5240",
   "depends_on": [
    "PILOT-001"
@@ -6283,8 +6283,8 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 45-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/object-list-byte-search-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000FCC90",

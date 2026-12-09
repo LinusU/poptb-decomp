@@ -28,6 +28,7 @@ rva,kind,label,identity,evidence
 0x00150120,function,ReverseBits,descriptive,PC-BIT-REVERSAL
 0x00158b50,function,SetGuardedObjectValues,descriptive,PC-OBJECT-GUARDED-VALUES
 0x00061d40,function,CircularByteDistance,descriptive,PC-CIRCULAR-BYTE-DISTANCE
+0x000f5240,function,FindObjectListByte,descriptive,PC-OBJECT-LIST-BYTE-SEARCH
 0x000f5f40,function,FindObjectListFlag,descriptive,PC-OBJECT-LIST-FLAG-SCAN
 0x001784f0,function,DoublyLinkedListNode::Insert,descriptive,PC-LIST-NODE-INSERT
 0x00178510,function,DoublyLinkedListNode::Replace,descriptive,PC-LIST-LINK-REPLACE
