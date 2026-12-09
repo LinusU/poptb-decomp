@@ -1,0 +1,5 @@
+[
+{"symbol":"IsGroupBitClear","reference_rva":"0x000c2ba0","reference_size":50,"candidate_rva":"0x00001000","candidate_size":50},
+{"symbol":"ClearGroupBit","reference_rva":"0x000c2be0","reference_size":36,"candidate_rva":"0x00001040","candidate_size":36},
+{"symbol":"SetGroupBit","reference_rva":"0x000c2c10","reference_size":34,"candidate_rva":"0x00001070","candidate_size":34}
+]

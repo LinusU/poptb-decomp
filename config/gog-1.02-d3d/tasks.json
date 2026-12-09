@@ -11123,7 +11123,7 @@
   ],
   "acceptance": "Require compare_image_ranges exact over all 36 reference bytes with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "The BitClear70000c2be0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 36 reference bytes at [0x000c2be0,0x000c2c04) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ClearGroupBit is reconstructed in src/reconstructed/group_bit_operations.c. Six direct calls beginning at 0x0002b550 support the entry. The MSVC 4.2 candidate is byte-exact over all 36 reference bytes; see research/group-bit-operations.md and research/group-bit-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000C2C10",
@@ -11139,7 +11139,7 @@
   ],
   "acceptance": "Require compare_image_ranges exact over all 34 reference bytes with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "The BitOr70000c2c10 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 34 reference bytes at [0x000c2c10,0x000c2c32) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "SetGroupBit is reconstructed in src/reconstructed/group_bit_operations.c. Five direct calls beginning at 0x0002b53a support the entry. The MSVC 4.2 candidate is byte-exact over all 34 reference bytes; see research/group-bit-operations.md and research/group-bit-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000C2C40",
@@ -13303,8 +13303,8 @@
  {
   "id": "FUNC-000C2BA0",
   "title": "Reconstruct group bit clear predicate",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000c2ba0",
   "depends_on": [
    "PILOT-001"
@@ -13314,6 +13314,8 @@
    "src/reconstructed/group_bit_operations.c",
    "direct-call evidence, indexed bit-group semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 50-byte reference range, direct-call evidence, exact group/bit scaling sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 50-byte reference range, direct-call evidence, exact group/bit scaling sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "IsGroupBitClear is reconstructed in src/reconstructed/group_bit_operations.c. Eight direct calls beginning at 0x0001a9b3 support the entry. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/group-bit-operations.md and research/group-bit-operations-byteexact-report.json."
  }
 ]
