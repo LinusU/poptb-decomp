@@ -426,8 +426,6 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/device_interface_leaf_methods.c` reconstructs small device-interface field, empty, zero-result, and error-result methods. Evidence is in `research/device-interface-leaf-methods.md`.
 
-`reconstructed/secondary_device_stubs.c` reconstructs secondary device-interface empty, zero-result, and error-result methods. Evidence is in `research/secondary-device-stubs.md`.
-
 `reconstructed/device_triple_invocations.c` reconstructs device invocations that copy or conditionally swap three-dword input records. Evidence is in `research/device-triple-invocations.md`.
 
 `reconstructed/miscellaneous_leaf_methods.c` reconstructs miscellaneous empty and zero-result leaf methods. Evidence is in `research/miscellaneous-leaf-methods.md`.

@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Eight hundred seventy-six functions totaling **19,238 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eight hundred fifty-nine functions totaling **19,106 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -290,23 +290,6 @@ Eight hundred seventy-six functions totaling **19,238 reference bytes** are reco
 | `0x0016f330` | `Error12` | 8 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
 | `0x0016f340` | `Error8G` | 8 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
 | `0x0016f350` | `GetField30` | 4 | [source](../src/reconstructed/device_interface_leaf_methods.c) | [report](device-interface-leaf-methods-byteexact-report.json) |
-| `0x00171240` | `Error8A` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x00171250` | `Empty0` | 1 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x00171260` | `Error8B` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x00171270` | `Error4A` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x00171280` | `Error0` | 6 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x00171290` | `Empty8` | 3 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x001712a0` | `Zero4` | 5 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x001712b0` | `Error4B` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x001712c0` | `Error4C` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x001712d0` | `Error24` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x001712e0` | `Error8C` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x001712f0` | `Error8D` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x00171300` | `Error8E` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x00171310` | `Error16` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x00171320` | `Error8F` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x00171330` | `Error12` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
-| `0x00171340` | `Error8G` | 8 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
 | `0x0016fdb0` | `InvokeSwapped` | 90 | [source](../src/reconstructed/device_triple_invocations.c) | [report](device-triple-invocations-byteexact-report.json) |
 | `0x0016fe10` | `InvokeCopied` | 112 | [source](../src/reconstructed/device_triple_invocations.c) | [report](device-triple-invocations-byteexact-report.json) |
 | `0x0012b610` | `Empty4A` | 3 | [source](../src/reconstructed/miscellaneous_leaf_methods.c) | [report](miscellaneous-leaf-methods-byteexact-report.json) |
