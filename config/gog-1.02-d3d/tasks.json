@@ -7495,55 +7495,55 @@
  {
   "id": "FUNC-00116B80",
   "title": "Reconstruct indexed word-pair copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00116b80",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x00116b80 through 0x116ba6",
-   "src/reconstructed/indexed_word_pair_copies.c",
+   "src/reconstructed/indexed_word_pair_copy_duplicate.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 39-byte reference range, three-argument cdecl ABI, indexed word-pair operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/indexed-word-pair-copies-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-001279D0",
   "title": "Reconstruct indexed word-pair copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001279d0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x001279d0 through 0x1279f6",
-   "src/reconstructed/indexed_word_pair_copies.c",
+   "src/reconstructed/indexed_word_pair_copy.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 39-byte reference range, three-argument cdecl ABI, indexed word-pair operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/indexed-word-pair-copies-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00127A30",
   "title": "Reconstruct indexed word-pair copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00127a30",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x00127a30 through 0x127a56",
-   "src/reconstructed/indexed_word_pair_copies.c",
+   "src/reconstructed/indexed_word_pair_copy_second_duplicate.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 39-byte reference range, three-argument cdecl ABI, indexed word-pair operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/indexed-word-pair-copies-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]

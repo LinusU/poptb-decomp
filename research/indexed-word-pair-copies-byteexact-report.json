@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "5919ab1048c210ce96cf9c92931b63f96618d74e892934f52ceef9aa5f465eef",
+  "matched_bytes": 117,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "CopyIndexedWordPair",
+      "status": "exact",
+      "reference_rva": "0x1279d0",
+      "reference_bytes": 39,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 39,
+      "matched_bytes": 39,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CopyIndexedWordPairDuplicate",
+      "status": "exact",
+      "reference_rva": "0x116b80",
+      "reference_bytes": 39,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 39,
+      "matched_bytes": 39,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CopyIndexedWordPairSecondDuplicate",
+      "status": "exact",
+      "reference_rva": "0x127a30",
+      "reference_bytes": 39,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 39,
+      "matched_bytes": 39,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

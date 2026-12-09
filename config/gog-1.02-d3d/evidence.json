@@ -165,5 +165,6 @@
   "PC-TINY-OBJECT-GETTERS": "Pinned PE bytes for twelve tiny object dword getters. See research/tiny-object-getters.md",
   "PC-SCALAR-CONSTANT-STUBS": "Pinned PE bytes for twelve scalar constant-result stubs. See research/scalar-constant-stubs.md",
   "PC-SMALL-ECX-OBJECT-OPERATIONS": "Pinned PE bytes for five small ecx object operations. See research/small-ecx-object-operations.md",
-  "PC-CONDITIONAL-OBJECT-CALCULATIONS": "Pinned PE bytes for two conditional object calculations. See research/conditional-object-calculations.md."
+  "PC-CONDITIONAL-OBJECT-CALCULATIONS": "Pinned PE bytes for two conditional object calculations. See research/conditional-object-calculations.md",
+  "PC-INDEXED-WORD-PAIR-COPIES": "Pinned PE bytes for three indexed word-pair copies. See research/indexed-word-pair-copies.md."
 }

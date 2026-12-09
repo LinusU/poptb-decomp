@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "CopyIndexedWordPair",
+  "reference_rva": "0x1279d0",
+  "reference_size": 39,
+  "candidate_rva": "0x1000",
+  "candidate_size": 39
+ },
+ {
+  "symbol": "CopyIndexedWordPairDuplicate",
+  "reference_rva": "0x116b80",
+  "reference_size": 39,
+  "candidate_rva": "0x1030",
+  "candidate_size": 39
+ },
+ {
+  "symbol": "CopyIndexedWordPairSecondDuplicate",
+  "reference_rva": "0x127a30",
+  "reference_size": 39,
+  "candidate_rva": "0x1060",
+  "candidate_size": 39
+ }
+]

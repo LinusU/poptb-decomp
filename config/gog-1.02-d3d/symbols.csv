@@ -29,6 +29,9 @@ rva,kind,label,identity,evidence
 0x00158b50,function,SetGuardedObjectValues,descriptive,PC-OBJECT-GUARDED-VALUES
 0x00061d40,function,CircularByteDistance,descriptive,PC-CIRCULAR-BYTE-DISTANCE
 0x000f5240,function,FindObjectListByte,descriptive,PC-OBJECT-LIST-BYTE-SEARCH
+0x001279d0,function,CopyIndexedWordPair,descriptive,PC-INDEXED-WORD-PAIR-COPIES
+0x00116b80,function,CopyIndexedWordPairDuplicate,descriptive,PC-INDEXED-WORD-PAIR-COPIES
+0x00127a30,function,CopyIndexedWordPairSecondDuplicate,descriptive,PC-INDEXED-WORD-PAIR-COPIES
 0x000f9360,function,SetFlagWhenObjectFieldsNonzero,descriptive,PC-CONDITIONAL-OBJECT-CALCULATIONS
 0x0014d0f0,function,GetAlignedObjectWord,descriptive,PC-CONDITIONAL-OBJECT-CALCULATIONS
 0x0015a0c0,function,GetObjectField18Minus14,descriptive,PC-SMALL-ECX-OBJECT-OPERATIONS
