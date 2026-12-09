@@ -15141,18 +15141,20 @@
  {
   "id": "FUNC-0016FB10",
   "title": "Reconstruct indexed vector device operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016fb10",
   "depends_on": [
    "FUNC-0016FC10"
   ],
   "scope": [
-   "243-byte reference range at 0x0016fb10",
+   "245-byte reference range at 0x0016fb10",
    "src/reconstructed/indexed_vector_device_operation.c",
    "embedded vtable evidence, validation semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 243-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 245-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeIndexedVector is reconstructed in src/reconstructed/indexed_vector_device_operation.c. Its entry VA is embedded at .rdata RVA 0x00193fa4. Linked before the corrected InvokeIndexedDifference helper exactly as in the reference layout, the MSVC 4.2 candidate is byte-exact over all 245 reference bytes; see research/indexed-vector-device-operation.md and research/indexed-vector-device-operation-byteexact-report.json. The range includes the complete terminal ret instruction."
  },
  {
   "id": "FUNC-00177D80",

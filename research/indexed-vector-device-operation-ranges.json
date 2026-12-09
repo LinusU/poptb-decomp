@@ -1,0 +1,4 @@
+[
+ {"symbol":"InvokeIndexedVector","reference_rva":"0x0016fb10","reference_size":245,"candidate_rva":"0x00001000","candidate_size":245},
+ {"symbol":"InvokeIndexedDifference","reference_rva":"0x0016fc10","reference_size":106,"candidate_rva":"0x00001100","candidate_size":106}
+]
