@@ -15262,5 +15262,213 @@
   "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 106-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "GetDeviceInfo is reconstructed in src/reconstructed/device_info_query.c. Its entry VA is embedded at .rdata RVA 0x0018f860. The MSVC 4.2 candidate is byte-exact over all 106 reference bytes; see research/device-info-query.md and research/device-info-query-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-001744F0",
+  "title": "Reconstruct empty virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001744f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x001744f0",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00157000",
+  "title": "Reconstruct empty virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00157000",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x00157000",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00156410",
+  "title": "Reconstruct empty virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00156410",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x00156410",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0014E2A0",
+  "title": "Reconstruct empty virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0014e2a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0014e2a0",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012D670",
+  "title": "Reconstruct empty virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012d670",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0012d670",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012CCC0",
+  "title": "Reconstruct empty virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012ccc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0012ccc0",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012CBD0",
+  "title": "Reconstruct empty virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012cbd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0012cbd0",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0012B600",
+  "title": "Reconstruct empty virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012b600",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0012b600",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00120A00",
+  "title": "Reconstruct empty virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00120a00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x00120a00",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001208F0",
+  "title": "Reconstruct empty virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001208f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x001208f0",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00167641",
+  "title": "Reconstruct return-one virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00167641",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "6-byte reference range at 0x00167641",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 6-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001675C9",
+  "title": "Reconstruct return-one virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001675c9",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "6-byte reference range at 0x001675c9",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 6-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00162719",
+  "title": "Reconstruct return-one virtual operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00162719",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "6-byte reference range at 0x00162719",
+   "src/reconstructed/tiny_virtual_result_stubs.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 6-byte reference range with no unmatched candidate bytes."
  }
 ]
