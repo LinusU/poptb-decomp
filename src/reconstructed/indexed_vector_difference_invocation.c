@@ -3,8 +3,9 @@ extern BYTE dta_58f150[];
 #define FP3P(address) (*(long (__stdcall **)(long,void *,long))(dta_58f150+((address)-0x58f150)))
 struct FloatTriple {float x;float y;float z;};
 class IndexedVectorDeviceObject {
- unsigned char gap[8];
+ unsigned char gap[4];
 public:
+ long field4;
  unsigned long flags;
  long handle;
  long InvokeIndexedDifference(long index,FloatTriple *first,FloatTriple *second);

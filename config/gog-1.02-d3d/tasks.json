@@ -15130,13 +15130,13 @@
    "PILOT-001"
   ],
   "scope": [
-   "104-byte reference range at 0x0016fc10",
+   "106-byte reference range at 0x0016fc10",
    "src/reconstructed/indexed_vector_difference_invocation.c",
    "embedded vtable evidence, vector subtraction semantics and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 104-byte reference range with no unmatched candidate bytes.",
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 106-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeIndexedDifference is reconstructed in src/reconstructed/indexed_vector_difference_invocation.c. Its entry is anchored by the direct call at RVA 0x0016fb4d. The MSVC 4.2 candidate is byte-exact over all 104 reference bytes; see research/indexed-vector-difference-invocation.md and research/indexed-vector-difference-invocation-byteexact-report.json."
+  "result": "InvokeIndexedDifference is reconstructed in src/reconstructed/indexed_vector_difference_invocation.c. Its entry is anchored by the direct call at RVA 0x0016fb4d. The MSVC 4.2 candidate is byte-exact over all 106 reference bytes; see research/indexed-vector-difference-invocation.md and research/indexed-vector-difference-invocation-byteexact-report.json. The range was corrected to include the complete terminal ret instruction."
  },
  {
   "id": "FUNC-0016FB10",

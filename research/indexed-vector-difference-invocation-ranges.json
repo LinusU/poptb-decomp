@@ -1,1 +1,3 @@
-[{"symbol":"InvokeIndexedDifference","reference_rva":"0x0016fc10","reference_size":104,"candidate_rva":"0x00001000","candidate_size":104}]
+[
+ {"symbol":"InvokeIndexedDifference","reference_rva":"0x0016fc10","reference_size":106,"candidate_rva":"0x00001000","candidate_size":106}
+]
