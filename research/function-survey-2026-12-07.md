@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Eight hundred seventy-five functions totaling **20,135 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eight hundred seventy-six functions totaling **20,239 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -299,6 +299,7 @@ Eight hundred seventy-five functions totaling **20,135 reference bytes** are rec
 | `0x001743c0` | `Zero0B` | 3 | [source](../src/reconstructed/miscellaneous_leaf_methods.c) | [report](miscellaneous-leaf-methods-byteexact-report.json) |
 | `0x00174500` | `Zero0C` | 3 | [source](../src/reconstructed/miscellaneous_leaf_methods.c) | [report](miscellaneous-leaf-methods-byteexact-report.json) |
 | `0x001783d0` | `InvokeInner` | 28 | [source](../src/reconstructed/guarded_inner_invocation.c) | [report](guarded-inner-invocation-byteexact-report.json) |
+| `0x0016fc10` | `InvokeIndexedDifference` | 104 | [source](../src/reconstructed/indexed_vector_difference_invocation.c) | [report](indexed-vector-difference-invocation-byteexact-report.json) |
 | `0x0016fc80` | `InvokeDifference` | 99 | [source](../src/reconstructed/vector_difference_invocation.c) | [report](vector-difference-invocation-byteexact-report.json) |
 | `0x0016fe90` | `InvokeIndexedWord` | 83 | [source](../src/reconstructed/indexed_word_device_invocation.c) | [report](indexed-word-device-invocation-byteexact-report.json) |
 | `0x0016ff90` | `InvokeVectorPair` | 146 | [source](../src/reconstructed/vector_pair_device_invocation.c) | [report](vector-pair-device-invocation-byteexact-report.json) |
