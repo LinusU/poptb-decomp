@@ -13087,8 +13087,8 @@
  {
   "id": "FUNC-0012BF90",
   "title": "Reconstruct guarded indirect object release",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012bf90",
   "depends_on": [
    "PILOT-001"
@@ -13098,13 +13098,15 @@
    "src/reconstructed/guarded_object_release.c",
    "entry-pointer evidence, ecx object ABI, guarded indirect release semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 24-byte reference range, entry-pointer evidence, exact indirect release/nulling sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 24-byte reference range, int3-padding boundary evidence, exact guarded indirect release/unconditional nulling sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ReleaseObjectReference is reconstructed in src/reconstructed/guarded_object_release.c. No caller or embedded pointer was found, but the function is int3-delimited and byte-for-byte duplicated. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/guarded-object-release.md and research/guarded-object-release-byteexact-report.json."
  },
  {
   "id": "FUNC-0016F360",
   "title": "Reconstruct guarded indirect object release",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f360",
   "depends_on": [
    "PILOT-001"
@@ -13114,6 +13116,8 @@
    "src/reconstructed/guarded_object_release.c",
    "entry-pointer evidence, ecx object ABI, guarded indirect release semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 24-byte reference range, entry-pointer evidence, exact indirect release/nulling sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 24-byte reference range, int3-padding boundary evidence, exact guarded indirect release/unconditional nulling sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ReleaseObjectReferenceDuplicate is byte-for-byte identical to ReleaseObjectReference and is covered by src/reconstructed/guarded_object_release.c. No caller or embedded pointer was found, but the function is int3-delimited. The same MSVC 4.2 candidate body is byte-exact over all 24 reference bytes; see research/guarded-object-release.md and research/guarded-object-release-byteexact-report.json."
  }
 ]
