@@ -15861,5 +15861,21 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "TranslateModeFlags is reconstructed in src/reconstructed/mode_flag_translation.c. Direct-call evidence is one caller at 0x00163e41. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/mode-flag-translation.md and research/mode-flag-translation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000B2670",
+  "title": "Reconstruct guarded global value getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b2670",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "18-byte reference range at 0x000b2670",
+   "src/reconstructed/guarded_global_value.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 18-byte reference range with no unmatched candidate bytes."
  }
 ]
