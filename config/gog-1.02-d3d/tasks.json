@@ -14469,5 +14469,21 @@
   "acceptance": "Record the 2-byte reference range, embedded entry pointer evidence, and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "Method230 is reconstructed in src/reconstructed/object_virtual_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193fd0. The MSVC 4.2 candidate is byte-exact over all 2 reference bytes; see research/object-virtual-stubs.md and research/object-virtual-stubs-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00171150",
+  "title": "Reconstruct image information builder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00171150",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00171150 through 0x001711b0",
+   "src/reconstructed/image_info_builders.c",
+   "embedded vtable evidence, image field semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 99-byte reference range, embedded entry pointer evidence, exact field calculations and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
