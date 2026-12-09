@@ -14721,5 +14721,53 @@
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 34-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeDeviceSlot7e8 is reconstructed in src/reconstructed/device_handle_operations.c. Its entry VA is embedded at .rdata RVA 0x00193fc0. The MSVC 4.2 candidate is byte-exact over all 34 reference bytes; see research/device-handle-operations.md and research/device-handle-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016F650",
+  "title": "Reconstruct empty two-argument device stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016f650",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "3-byte reference range at 0x0016f650",
+   "src/reconstructed/empty_device_stubs.c",
+   "embedded vtable evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016FA10",
+  "title": "Reconstruct empty one-argument device stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016fa10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "3-byte reference range at 0x0016fa10",
+   "src/reconstructed/empty_device_stubs.c",
+   "embedded vtable evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001723E0",
+  "title": "Reconstruct empty device stub",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001723e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x001723e0",
+   "src/reconstructed/empty_device_stubs.c",
+   "embedded vtable evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes."
  }
 ]
