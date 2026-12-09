@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "58f15254034254e5296fa90cac8d2a4f80796efe9e4013e5150dc080bef1e793",
+  "matched_bytes": 33,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "AdjustPointer",
+      "status": "exact",
+      "reference_rva": "0x1627c0",
+      "reference_bytes": 33,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 33,
+      "matched_bytes": 33,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

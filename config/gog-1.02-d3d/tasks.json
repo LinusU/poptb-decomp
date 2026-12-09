@@ -1069,8 +1069,8 @@
  {
   "id": "FUNC-001627C0",
   "title": "Reconstruct AdjustPointer",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001627c0",
   "depends_on": [
    "PILOT-001"
@@ -1081,8 +1081,8 @@
    "entry, ABI, pointer adjustment and raw comparison evidence"
   ],
   "acceptance": "Record the 33-byte reference range, two cdecl arguments, signed offset guard, byte-address arithmetic, five direct callers and raw comparison evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
-  "result": "",
-  "status": ""
+  "result": "Reconstructed with byte-exact raw comparison in research/adjust-pointer-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00150120",
