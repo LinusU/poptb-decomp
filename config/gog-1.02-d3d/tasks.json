@@ -15919,8 +15919,8 @@
  {
   "id": "FUNC-00169140",
   "title": "Reconstruct adjacent mode-pair forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00169140",
   "depends_on": [
    "PILOT-001"
@@ -15930,6 +15930,8 @@
    "src/reconstructed/mode_pair_forwarder.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 16-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 16-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ForwardModePair is reconstructed in src/reconstructed/mode_pair_forwarder.c. Direct-call evidence is one caller at 0x00164e1d. The MSVC 4.2 candidate is byte-exact over all 16 reference bytes; see research/mode-pair-forwarder.md and research/mode-pair-forwarder-byteexact-report.json."
  }
 ]
