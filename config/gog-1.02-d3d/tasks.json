@@ -11347,5 +11347,19 @@
   "acceptance": "Require compare_image_ranges exact over all 26 reference bytes with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "The TC_ZeroTag1784d0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 26 reference bytes at [0x001784d0,0x001784ea) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+ },
+ {
+  "id": "FUNC-0016C710",
+  "title": "Reconstruct the duplicate bounded byte length scan",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016c710",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x0016c710 through 0x0016c73b",
+   "src/reconstructed/bounded_byte_length_duplicate.c",
+   "duplicate CRT scanner evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 44 reference bytes with no unmatched candidate bytes."
  }
 ]
