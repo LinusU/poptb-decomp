@@ -13209,5 +13209,21 @@
   "acceptance": "Record the 25-byte reference range, direct-call evidence, exact index scaling/word bit mask and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "TestIndexedRecordFlag is reconstructed in src/reconstructed/indexed_record_bit_test.c. Twenty-five direct calls beginning at 0x0003114e support the entry. The MSVC 4.2 candidate is byte-exact over all 25 reference bytes; see research/indexed-record-bit-test.md and research/indexed-record-bit-test-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000C31E0",
+  "title": "Reconstruct indexed mask bit result",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c31e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000c31e0 through 0x000c31fa",
+   "src/reconstructed/indexed_mask_bit_result.c",
+   "direct-call evidence, indexed bit-mask semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 27-byte reference range, direct-call evidence, exact shift/mask/result sequence and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
