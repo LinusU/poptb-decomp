@@ -1,0 +1,86 @@
+[
+ {
+  "symbol": "Return36",
+  "reference_rva": "0x29150",
+  "reference_size": 6,
+  "candidate_rva": "0x1000",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "Return24",
+  "reference_rva": "0x527c0",
+  "reference_size": 6,
+  "candidate_rva": "0x1010",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ReturnZero8",
+  "reference_rva": "0x8b000",
+  "reference_size": 5,
+  "candidate_rva": "0x1020",
+  "candidate_size": 5
+ },
+ {
+  "symbol": "ReturnOne",
+  "reference_rva": "0xa9c30",
+  "reference_size": 6,
+  "candidate_rva": "0x1030",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "Return160",
+  "reference_rva": "0xf9460",
+  "reference_size": 6,
+  "candidate_rva": "0x1040",
+  "candidate_size": 6
+ },
+ {
+  "symbol": "ReturnZero4",
+  "reference_rva": "0x156b60",
+  "reference_size": 5,
+  "candidate_rva": "0x1050",
+  "candidate_size": 5
+ },
+ {
+  "symbol": "ReturnZero8Duplicate",
+  "reference_rva": "0x15a280",
+  "reference_size": 5,
+  "candidate_rva": "0x1060",
+  "candidate_size": 5
+ },
+ {
+  "symbol": "ReturnZero4Duplicate",
+  "reference_rva": "0x16f660",
+  "reference_size": 5,
+  "candidate_rva": "0x1070",
+  "candidate_size": 5
+ },
+ {
+  "symbol": "ReturnZero16",
+  "reference_rva": "0x174320",
+  "reference_size": 5,
+  "candidate_rva": "0x1080",
+  "candidate_size": 5
+ },
+ {
+  "symbol": "ReturnZero4SecondDuplicate",
+  "reference_rva": "0x174520",
+  "reference_size": 5,
+  "candidate_rva": "0x1090",
+  "candidate_size": 5
+ },
+ {
+  "symbol": "ReturnZero8SecondDuplicate",
+  "reference_rva": "0x177dd0",
+  "reference_size": 5,
+  "candidate_rva": "0x10a0",
+  "candidate_size": 5
+ },
+ {
+  "symbol": "ReturnZero4ThirdDuplicate",
+  "reference_rva": "0x177de0",
+  "reference_size": 5,
+  "candidate_rva": "0x10b0",
+  "candidate_size": 5
+ }
+]

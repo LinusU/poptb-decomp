@@ -7153,217 +7153,217 @@
  {
   "id": "FUNC-00029150",
   "title": "Reconstruct constant 0x24 result stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00029150",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x00029150 through 0x29155",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 6-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000527C0",
   "title": "Reconstruct constant 0x18 result stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000527c0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x000527c0 through 0x527c5",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 6-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0008B000",
   "title": "Reconstruct zero result stub with 8 bytes of stack arguments",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0008b000",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x0008b000 through 0x8b004",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 5-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000A9C30",
   "title": "Reconstruct constant 1 result stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000a9c30",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x000a9c30 through 0xa9c35",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 6-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-000F9460",
   "title": "Reconstruct constant 0xa0 result stub",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f9460",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x000f9460 through 0xf9465",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 6-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00156B60",
   "title": "Reconstruct zero result stub with 4 bytes of stack arguments",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00156b60",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x00156b60 through 0x156b64",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 5-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0015A280",
   "title": "Reconstruct zero result stub with 8 bytes of stack arguments",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015a280",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x0015a280 through 0x15a284",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 5-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-0016F660",
   "title": "Reconstruct zero result stub with 4 bytes of stack arguments",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016f660",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x0016f660 through 0x16f664",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 5-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00174320",
   "title": "Reconstruct zero result stub with 16 bytes of stack arguments",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00174320",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x00174320 through 0x174324",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 5-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00174520",
   "title": "Reconstruct zero result stub with 4 bytes of stack arguments",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00174520",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x00174520 through 0x174524",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 5-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00177DD0",
   "title": "Reconstruct zero result stub with 8 bytes of stack arguments",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177dd0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x00177dd0 through 0x177dd4",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 5-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  },
  {
   "id": "FUNC-00177DE0",
   "title": "Reconstruct zero result stub with 4 bytes of stack arguments",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00177de0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
    "PC RVA 0x00177de0 through 0x177de4",
-   "src/reconstructed/constant_result_stubs.c",
+   "src/reconstructed/scalar_constant_stubs.c",
    "entry, ABI, constant result and raw comparison evidence"
   ],
   "acceptance": "Record the 5-byte reference range, constant result, observed return cleanup and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "Reconstructed with byte-exact raw comparison in research/scalar-constant-stubs-byteexact-report.json.",
+  "status": "byteexact"
  }
 ]
