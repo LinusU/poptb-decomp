@@ -14505,5 +14505,53 @@
   "acceptance": "Record the 109-byte reference range, embedded entry pointer evidence, exact field calculations and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "BuildExtendedImageInfo is reconstructed in src/reconstructed/image_info_builders.c. Its entry VA is embedded at .rdata RVAs 0x00193ef8, 0x00193f88, and 0x00194020. The MSVC 4.2 candidate is byte-exact over all 109 reference bytes; see research/image-info-builder.md and research/image-info-builder-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016FAB0",
+  "title": "Reconstruct device slot 804 invoke",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016fab0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "26-byte reference range at 0x0016fab0",
+   "src/reconstructed/device_wrapper_operations.c",
+   "embedded vtable evidence, device-handle invoke semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 26-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016FAD0",
+  "title": "Reconstruct device slot 800 invoke",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016fad0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "26-byte reference range at 0x0016fad0",
+   "src/reconstructed/device_wrapper_operations.c",
+   "embedded vtable evidence, device-handle invoke semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 26-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016FAF0",
+  "title": "Reconstruct device slot 7fc invoke",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016faf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "26-byte reference range at 0x0016faf0",
+   "src/reconstructed/device_wrapper_operations.c",
+   "embedded vtable evidence, device-handle invoke semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 26-byte reference range with no unmatched candidate bytes."
  }
 ]
