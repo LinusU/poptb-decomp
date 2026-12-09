@@ -14867,8 +14867,8 @@
  {
   "id": "FUNC-0016FDB0",
   "title": "Reconstruct swapped triple device invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016fdb0",
   "depends_on": [
    "PILOT-001"
@@ -14878,13 +14878,15 @@
    "src/reconstructed/device_triple_invocations.c",
    "embedded vtable evidence, stack-copy semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 90-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 90-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeSwapped is reconstructed in src/reconstructed/device_triple_invocations.c. Its entry VA is embedded at .rdata RVA 0x00193fa8. The MSVC 4.2 candidate is byte-exact over all 90 reference bytes; see research/device-triple-invocations.md and research/device-triple-invocations-byteexact-report.json."
  },
  {
   "id": "FUNC-0016FE10",
   "title": "Reconstruct copied triple device invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016fe10",
   "depends_on": [
    "PILOT-001"
@@ -14894,6 +14896,8 @@
    "src/reconstructed/device_triple_invocations.c",
    "embedded vtable evidence, stack-copy semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 112-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 112-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeCopied is reconstructed in src/reconstructed/device_triple_invocations.c. Its entry VA is embedded at .rdata RVA 0x00193f90. The MSVC 4.2 candidate is byte-exact over all 112 reference bytes; see research/device-triple-invocations.md and research/device-triple-invocations-byteexact-report.json."
  }
 ]

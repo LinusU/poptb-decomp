@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Eight hundred sixty-eight functions totaling **19,030 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eight hundred seventy functions totaling **19,232 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -307,6 +307,8 @@ Eight hundred sixty-eight functions totaling **19,030 reference bytes** are reco
 | `0x00171320` | `Error8F` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
 | `0x00171330` | `Error12` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
 | `0x00171340` | `Error8G` | 9 | [source](../src/reconstructed/secondary_device_stubs.c) | [report](secondary-device-stubs-byteexact-report.json) |
+| `0x0016fdb0` | `InvokeSwapped` | 90 | [source](../src/reconstructed/device_triple_invocations.c) | [report](device-triple-invocations-byteexact-report.json) |
+| `0x0016fe10` | `InvokeCopied` | 112 | [source](../src/reconstructed/device_triple_invocations.c) | [report](device-triple-invocations-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |

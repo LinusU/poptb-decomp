@@ -1,0 +1,4 @@
+[
+{"symbol":"InvokeSwapped","reference_rva":"0x0016fdb0","reference_size":90,"candidate_rva":"0x00001000","candidate_size":90},
+{"symbol":"InvokeCopied","reference_rva":"0x0016fe10","reference_size":112,"candidate_rva":"0x00001060","candidate_size":112}
+]
