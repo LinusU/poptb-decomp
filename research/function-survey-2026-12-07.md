@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-915 functions totaling **21,721 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+916 functions totaling **21,748 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -959,3 +959,4 @@ The two near misses above are good probes for the third category because their r
 | `0x00012abf0` | `TwoFieldObject::TwoFieldObject` | 16 | [source](../src/reconstructed/two_field_object_initializer.c) | [report](two-field-object-initializer-byteexact-report.json) |
 | `0x0001645f0` | `TranslateModeFlags` | 50 | [source](../src/reconstructed/mode_flag_translation.c) | [report](mode-flag-translation-byteexact-report.json) |
 | `0x000b2670` | `GetGuardedGlobalValue` | 18 | [source](../src/reconstructed/guarded_global_value.c) | [report](guarded-global-value-byteexact-report.json) |
+| `0x00086b40` | `DispatchGlobalMode` | 27 | [source](../src/reconstructed/global_mode_dispatch.c) | [report](global-mode-dispatch-byteexact-report.json) |
