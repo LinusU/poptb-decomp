@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Seven hundred sixty-nine functions totaling **16,756 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Seven hundred seventy-nine functions totaling **17,050 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -209,6 +209,16 @@ Seven hundred sixty-nine functions totaling **16,756 reference bytes** are recon
 | `0x00159ea0` | `GetObjectField10` | 4 | [source](../src/reconstructed/vtable_leaf_operations.c) | [report](vtable-leaf-operations-byteexact-report.json) |
 | `0x00159eb0` | `GetConstantObjectAddress` | 6 | [source](../src/reconstructed/vtable_leaf_operations.c) | [report](vtable-leaf-operations-byteexact-report.json) |
 | `0x00159fc0` | `ReturnZero8` | 6 | [source](../src/reconstructed/vtable_leaf_operations.c) | [report](vtable-leaf-operations-byteexact-report.json) |
+| `0x0014e380` | `GuardedInner10` | 31 | [source](../src/reconstructed/guarded_virtual_forwarders.c) | [report](guarded-virtual-forwarders-byteexact-report.json) |
+| `0x0014e3b0` | `GuardedInner14` | 36 | [source](../src/reconstructed/guarded_virtual_forwarders.c) | [report](guarded-virtual-forwarders-byteexact-report.json) |
+| `0x0014e3e0` | `GuardedInner8` | 31 | [source](../src/reconstructed/guarded_virtual_forwarders.c) | [report](guarded-virtual-forwarders-byteexact-report.json) |
+| `0x0014e410` | `GuardedInnerC` | 26 | [source](../src/reconstructed/guarded_virtual_forwarders.c) | [report](guarded-virtual-forwarders-byteexact-report.json) |
+| `0x0014e430` | `GuardedInner4` | 41 | [source](../src/reconstructed/guarded_virtual_forwarders.c) | [report](guarded-virtual-forwarders-byteexact-report.json) |
+| `0x0014e460` | `GuardedInner18` | 15 | [source](../src/reconstructed/guarded_virtual_forwarders.c) | [report](guarded-virtual-forwarders-byteexact-report.json) |
+| `0x0014e4a0` | `GuardedInner1c` | 31 | [source](../src/reconstructed/guarded_virtual_forwarders.c) | [report](guarded-virtual-forwarders-byteexact-report.json) |
+| `0x0014e4d0` | `GuardedInner20` | 26 | [source](../src/reconstructed/guarded_virtual_forwarders.c) | [report](guarded-virtual-forwarders-byteexact-report.json) |
+| `0x0014e4f0` | `GuardedInner24` | 26 | [source](../src/reconstructed/guarded_virtual_forwarders.c) | [report](guarded-virtual-forwarders-byteexact-report.json) |
+| `0x0014e510` | `GuardedInner28` | 31 | [source](../src/reconstructed/guarded_virtual_forwarders.c) | [report](guarded-virtual-forwarders-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |

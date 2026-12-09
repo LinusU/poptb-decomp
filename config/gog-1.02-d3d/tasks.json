@@ -13825,8 +13825,8 @@
  {
   "id": "FUNC-0014E380",
   "title": "Reconstruct guarded inner virtual10 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e380",
   "depends_on": [
    "PILOT-001"
@@ -13836,13 +13836,15 @@
    "src/reconstructed/guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedInner10 is reconstructed in src/reconstructed/guarded_virtual_forwarders.c. Three embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/guarded-virtual-forwarders.md and research/guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E3B0",
   "title": "Reconstruct guarded inner virtual14 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e3b0",
   "depends_on": [
    "PILOT-001"
@@ -13852,13 +13854,15 @@
    "src/reconstructed/guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 36-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 36-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedInner14 is reconstructed in src/reconstructed/guarded_virtual_forwarders.c. Three embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 36 reference bytes; see research/guarded-virtual-forwarders.md and research/guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E3E0",
   "title": "Reconstruct guarded inner virtual8 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e3e0",
   "depends_on": [
    "PILOT-001"
@@ -13868,13 +13872,15 @@
    "src/reconstructed/guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedInner8 is reconstructed in src/reconstructed/guarded_virtual_forwarders.c. Three embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/guarded-virtual-forwarders.md and research/guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E410",
   "title": "Reconstruct guarded inner virtualc forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e410",
   "depends_on": [
    "PILOT-001"
@@ -13884,13 +13890,15 @@
    "src/reconstructed/guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 26-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 26-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedInnerC is reconstructed in src/reconstructed/guarded_virtual_forwarders.c. Three embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/guarded-virtual-forwarders.md and research/guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E430",
   "title": "Reconstruct guarded inner virtual4 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e430",
   "depends_on": [
    "PILOT-001"
@@ -13900,13 +13908,15 @@
    "src/reconstructed/guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 41-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 41-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedInner4 is reconstructed in src/reconstructed/guarded_virtual_forwarders.c. Three embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 41 reference bytes; see research/guarded-virtual-forwarders.md and research/guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E460",
   "title": "Reconstruct guarded inner virtual18 tail forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e460",
   "depends_on": [
    "PILOT-001"
@@ -13916,13 +13926,15 @@
    "src/reconstructed/guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 15-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 15-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedInner18 is reconstructed in src/reconstructed/guarded_virtual_forwarders.c. Three embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 15 reference bytes; see research/guarded-virtual-forwarders.md and research/guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E4A0",
   "title": "Reconstruct guarded inner virtual1c forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e4a0",
   "depends_on": [
    "PILOT-001"
@@ -13932,13 +13944,15 @@
    "src/reconstructed/guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedInner1c is reconstructed in src/reconstructed/guarded_virtual_forwarders.c. Three embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/guarded-virtual-forwarders.md and research/guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E4D0",
   "title": "Reconstruct guarded inner virtual20 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e4d0",
   "depends_on": [
    "PILOT-001"
@@ -13948,13 +13962,15 @@
    "src/reconstructed/guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 26-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 26-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedInner20 is reconstructed in src/reconstructed/guarded_virtual_forwarders.c. Three embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/guarded-virtual-forwarders.md and research/guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E4F0",
   "title": "Reconstruct guarded inner virtual24 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e4f0",
   "depends_on": [
    "PILOT-001"
@@ -13964,13 +13980,15 @@
    "src/reconstructed/guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 26-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 26-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedInner24 is reconstructed in src/reconstructed/guarded_virtual_forwarders.c. Three embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/guarded-virtual-forwarders.md and research/guarded-virtual-forwarders-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E510",
   "title": "Reconstruct guarded inner virtual28 forwarder",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e510",
   "depends_on": [
    "PILOT-001"
@@ -13980,6 +13998,8 @@
    "src/reconstructed/guarded_virtual_forwarders.c",
    "embedded vtable evidence, guarded virtual forwarding semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 31-byte reference range, embedded vtable pointer evidence, exact guarded virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GuardedInner28 is reconstructed in src/reconstructed/guarded_virtual_forwarders.c. Three embedded entry pointers in vtable-like .rdata tables support the entry. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/guarded-virtual-forwarders.md and research/guarded-virtual-forwarders-byteexact-report.json."
  }
 ]
