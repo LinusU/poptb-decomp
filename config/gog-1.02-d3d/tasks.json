@@ -11826,8 +11826,8 @@
  {
   "id": "FUNC-00015990",
   "title": "Reconstruct empty void leaf at 0x15990",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00015990",
   "depends_on": [
    "PILOT-001"
@@ -11837,13 +11837,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00015990 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000199B0",
   "title": "Reconstruct empty void leaf at 0x199b0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000199b0",
   "depends_on": [
    "PILOT-001"
@@ -11853,13 +11855,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000199B0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0001B230",
   "title": "Reconstruct empty void leaf at 0x1b230",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0001b230",
   "depends_on": [
    "PILOT-001"
@@ -11869,13 +11873,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0001B230 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0002B1A0",
   "title": "Reconstruct empty void leaf at 0x2b1a0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0002b1a0",
   "depends_on": [
    "PILOT-001"
@@ -11885,13 +11891,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0002B1A0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0002B930",
   "title": "Reconstruct empty void leaf at 0x2b930",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0002b930",
   "depends_on": [
    "PILOT-001"
@@ -11901,13 +11909,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0002B930 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0002BF90",
   "title": "Reconstruct empty void leaf at 0x2bf90",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0002bf90",
   "depends_on": [
    "PILOT-001"
@@ -11917,13 +11927,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0002BF90 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0002C6C0",
   "title": "Reconstruct empty void leaf at 0x2c6c0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0002c6c0",
   "depends_on": [
    "PILOT-001"
@@ -11933,13 +11945,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0002C6C0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0002CFC0",
   "title": "Reconstruct empty void leaf at 0x2cfc0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0002cfc0",
   "depends_on": [
    "PILOT-001"
@@ -11949,13 +11963,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0002CFC0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00032250",
   "title": "Reconstruct empty void leaf at 0x32250",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00032250",
   "depends_on": [
    "PILOT-001"
@@ -11965,13 +11981,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00032250 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00038720",
   "title": "Reconstruct empty void leaf at 0x38720",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00038720",
   "depends_on": [
    "PILOT-001"
@@ -11981,13 +11999,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00038720 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00038AE0",
   "title": "Reconstruct empty void leaf at 0x38ae0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00038ae0",
   "depends_on": [
    "PILOT-001"
@@ -11997,13 +12017,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00038AE0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0004ABF0",
   "title": "Reconstruct empty void leaf at 0x4abf0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0004abf0",
   "depends_on": [
    "PILOT-001"
@@ -12013,13 +12035,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0004ABF0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000574C0",
   "title": "Reconstruct empty void leaf at 0x574c0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000574c0",
   "depends_on": [
    "PILOT-001"
@@ -12029,13 +12053,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000574C0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00063180",
   "title": "Reconstruct empty void leaf at 0x63180",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00063180",
   "depends_on": [
    "PILOT-001"
@@ -12045,13 +12071,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00063180 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00076550",
   "title": "Reconstruct empty void leaf at 0x76550",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00076550",
   "depends_on": [
    "PILOT-001"
@@ -12061,13 +12089,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00076550 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00079CE0",
   "title": "Reconstruct empty void leaf at 0x79ce0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00079ce0",
   "depends_on": [
    "PILOT-001"
@@ -12077,13 +12107,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00079CE0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00079EF0",
   "title": "Reconstruct empty void leaf at 0x79ef0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00079ef0",
   "depends_on": [
    "PILOT-001"
@@ -12093,13 +12125,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00079EF0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0007FFB0",
   "title": "Reconstruct empty void leaf at 0x7ffb0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0007ffb0",
   "depends_on": [
    "PILOT-001"
@@ -12109,13 +12143,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0007FFB0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00086B60",
   "title": "Reconstruct empty void leaf at 0x86b60",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00086b60",
   "depends_on": [
    "PILOT-001"
@@ -12125,13 +12161,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00086B60 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00099910",
   "title": "Reconstruct empty void leaf at 0x99910",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00099910",
   "depends_on": [
    "PILOT-001"
@@ -12141,13 +12179,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00099910 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0009B620",
   "title": "Reconstruct empty void leaf at 0x9b620",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0009b620",
   "depends_on": [
    "PILOT-001"
@@ -12157,13 +12197,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0009B620 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0009B630",
   "title": "Reconstruct empty void leaf at 0x9b630",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0009b630",
   "depends_on": [
    "PILOT-001"
@@ -12173,13 +12215,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0009B630 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000A2950",
   "title": "Reconstruct empty void leaf at 0xa2950",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000a2950",
   "depends_on": [
    "PILOT-001"
@@ -12189,13 +12233,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000A2950 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000B00B0",
   "title": "Reconstruct empty void leaf at 0xb00b0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000b00b0",
   "depends_on": [
    "PILOT-001"
@@ -12205,13 +12251,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000B00B0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000B21F0",
   "title": "Reconstruct empty void leaf at 0xb21f0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000b21f0",
   "depends_on": [
    "PILOT-001"
@@ -12221,13 +12269,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000B21F0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000B2280",
   "title": "Reconstruct empty void leaf at 0xb2280",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000b2280",
   "depends_on": [
    "PILOT-001"
@@ -12237,13 +12287,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000B2280 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000B26A0",
   "title": "Reconstruct empty void leaf at 0xb26a0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000b26a0",
   "depends_on": [
    "PILOT-001"
@@ -12253,13 +12305,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000B26A0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000B4760",
   "title": "Reconstruct empty void leaf at 0xb4760",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000b4760",
   "depends_on": [
    "PILOT-001"
@@ -12269,13 +12323,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000B4760 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000BAE20",
   "title": "Reconstruct empty void leaf at 0xbae20",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000bae20",
   "depends_on": [
    "PILOT-001"
@@ -12285,13 +12341,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000BAE20 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000BCE20",
   "title": "Reconstruct empty void leaf at 0xbce20",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000bce20",
   "depends_on": [
    "PILOT-001"
@@ -12301,13 +12359,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000BCE20 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000E9D60",
   "title": "Reconstruct empty void leaf at 0xe9d60",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000e9d60",
   "depends_on": [
    "PILOT-001"
@@ -12317,13 +12377,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000E9D60 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000E9D70",
   "title": "Reconstruct empty void leaf at 0xe9d70",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000e9d70",
   "depends_on": [
    "PILOT-001"
@@ -12333,13 +12395,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000E9D70 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-000F1270",
   "title": "Reconstruct empty void leaf at 0xf1270",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f1270",
   "depends_on": [
    "PILOT-001"
@@ -12349,13 +12413,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf000F1270 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0010A740",
   "title": "Reconstruct empty void leaf at 0x10a740",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0010a740",
   "depends_on": [
    "PILOT-001"
@@ -12365,13 +12431,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0010A740 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00117740",
   "title": "Reconstruct empty void leaf at 0x117740",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00117740",
   "depends_on": [
    "PILOT-001"
@@ -12381,13 +12449,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00117740 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00117750",
   "title": "Reconstruct empty void leaf at 0x117750",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00117750",
   "depends_on": [
    "PILOT-001"
@@ -12397,13 +12467,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00117750 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0014E880",
   "title": "Reconstruct empty void leaf at 0x14e880",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0014e880",
   "depends_on": [
    "PILOT-001"
@@ -12413,13 +12485,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf0014E880 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00172710",
   "title": "Reconstruct empty void leaf at 0x172710",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00172710",
   "depends_on": [
    "PILOT-001"
@@ -12429,13 +12503,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 1-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyLeaf00172710 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-00172BC0",
   "title": "Reconstruct zero-return leaf at 0x172bc0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00172bc0",
   "depends_on": [
    "PILOT-001"
@@ -12445,13 +12521,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 3-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 3-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ZeroLeaf00172BC0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0017ADE0",
   "title": "Reconstruct zero-return leaf at 0x17ade0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0017ade0",
   "depends_on": [
    "PILOT-001"
@@ -12461,13 +12539,15 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 3-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 3-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ZeroLeaf0017ADE0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  },
  {
   "id": "FUNC-0017ADF0",
   "title": "Reconstruct zero-return leaf at 0x17adf0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0017adf0",
   "depends_on": [
    "PILOT-001"
@@ -12477,6 +12557,8 @@
    "src/reconstructed/simple_leaf_stubs.c",
    "direct-call evidence, padding boundary and raw comparison evidence"
   ],
-  "acceptance": "Record the 3-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 3-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ZeroLeaf0017ADF0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
  }
 ]

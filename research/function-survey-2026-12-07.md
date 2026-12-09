@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Six hundred forty-eight functions totaling **14,442 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Six hundred eighty-nine functions totaling **14,489 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -88,6 +88,47 @@ Six hundred forty-eight functions totaling **14,442 reference bytes** are recons
 | `0x0002c150` | `FillStridedBytesAscending` | 23 | [source](../src/reconstructed/ascending_strided_fills.c) | [report](ascending-strided-fills-byteexact-report.json) |
 | `0x000ed880` | `FillStridedWordsAscending` | 26 | [source](../src/reconstructed/ascending_strided_fills.c) | [report](ascending-strided-fills-byteexact-report.json) |
 | `0x000ec390` | `CountdownEightWords` | 30 | [source](../src/reconstructed/word_countdown_operation.c) | [report](word-countdown-operation-byteexact-report.json) |
+| `0x00015990` | `EmptyLeaf00015990` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000199b0` | `EmptyLeaf000199B0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0001b230` | `EmptyLeaf0001B230` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0002b1a0` | `EmptyLeaf0002B1A0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0002b930` | `EmptyLeaf0002B930` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0002bf90` | `EmptyLeaf0002BF90` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0002c6c0` | `EmptyLeaf0002C6C0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0002cfc0` | `EmptyLeaf0002CFC0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00032250` | `EmptyLeaf00032250` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00038720` | `EmptyLeaf00038720` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00038ae0` | `EmptyLeaf00038AE0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0004abf0` | `EmptyLeaf0004ABF0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000574c0` | `EmptyLeaf000574C0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00063180` | `EmptyLeaf00063180` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00076550` | `EmptyLeaf00076550` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00079ce0` | `EmptyLeaf00079CE0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00079ef0` | `EmptyLeaf00079EF0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0007ffb0` | `EmptyLeaf0007FFB0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00086b60` | `EmptyLeaf00086B60` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00099910` | `EmptyLeaf00099910` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0009b620` | `EmptyLeaf0009B620` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0009b630` | `EmptyLeaf0009B630` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000a2950` | `EmptyLeaf000A2950` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000b00b0` | `EmptyLeaf000B00B0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000b21f0` | `EmptyLeaf000B21F0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000b2280` | `EmptyLeaf000B2280` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000b26a0` | `EmptyLeaf000B26A0` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000b4760` | `EmptyLeaf000B4760` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000bae20` | `EmptyLeaf000BAE20` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000bce20` | `EmptyLeaf000BCE20` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000e9d60` | `EmptyLeaf000E9D60` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000e9d70` | `EmptyLeaf000E9D70` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000f1270` | `EmptyLeaf000F1270` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0010a740` | `EmptyLeaf0010A740` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00117740` | `EmptyLeaf00117740` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00117750` | `EmptyLeaf00117750` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0014e880` | `EmptyLeaf0014E880` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00172710` | `EmptyLeaf00172710` | 1 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x00172bc0` | `ZeroLeaf00172BC0` | 3 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0017ade0` | `ZeroLeaf0017ADE0` | 3 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x0017adf0` | `ZeroLeaf0017ADF0` | 3 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |
