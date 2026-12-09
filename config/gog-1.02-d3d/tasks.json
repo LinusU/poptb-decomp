@@ -13231,8 +13231,8 @@
  {
   "id": "FUNC-00085E40",
   "title": "Reconstruct object record bit test",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00085e40",
   "depends_on": [
    "PILOT-001"
@@ -13242,13 +13242,15 @@
    "src/reconstructed/simple_global_leaf_operations.c",
    "direct-call evidence, small leaf semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 28-byte reference range, direct-call evidence, exact leaf operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 28-byte reference range, direct-call evidence, exact leaf operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TestObjectRecordBit is reconstructed in src/reconstructed/simple_global_leaf_operations.c. Three direct calls beginning at 0x0007e5c4 support the entry. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/simple-global-leaf-operations.md and research/simple-global-leaf-byteexact-report.json."
  },
  {
   "id": "FUNC-000C4C90",
   "title": "Reconstruct scaled mode byte store",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000c4c90",
   "depends_on": [
    "PILOT-001"
@@ -13258,6 +13260,8 @@
    "src/reconstructed/simple_global_leaf_operations.c",
    "embedded entry-pointer evidence, small leaf semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 19-byte reference range, embedded entry-pointer evidence, exact leaf operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 19-byte reference range, embedded entry-pointer evidence, exact leaf operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "StoreScaledModeByte is reconstructed in src/reconstructed/simple_global_leaf_operations.c. Its entry VA is embedded at .rdata RVA 0x001d95ac. The MSVC 4.2 candidate is byte-exact over all 19 reference bytes; see research/simple-global-leaf-operations.md and research/simple-global-leaf-byteexact-report.json."
  }
 ]
