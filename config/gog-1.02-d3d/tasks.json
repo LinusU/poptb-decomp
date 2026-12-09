@@ -15028,5 +15028,21 @@
   "acceptance": "Record repeated embedded vtable evidence and require compare_image_ranges exact over the 24-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeInner is reconstructed in src/reconstructed/guarded_inner_invocation.c. Its entry VA is embedded repeatedly in .rdata, beginning at RVA 0x00194144. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes including the adjacent direct tail jump; see research/guarded-inner-invocation.md and research/guarded-inner-invocation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00178790",
+  "title": "Reconstruct masked bit consumption",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00178790",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "69-byte reference range at 0x00178790",
+   "src/reconstructed/masked_bit_consumption.c",
+   "embedded vtable evidence, bit-buffer semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 69-byte reference range with no unmatched candidate bytes."
  }
 ]
