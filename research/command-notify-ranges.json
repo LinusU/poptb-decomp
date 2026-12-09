@@ -1,0 +1,4 @@
+[
+{"symbol":"NotifyModeCommand","reference_rva":"0x00122bb0","reference_size":42,"candidate_rva":"0x00001000","candidate_size":42},
+{"symbol":"NotifyCommandFlag","reference_rva":"0x00122be0","reference_size":23,"candidate_rva":"0x00001030","candidate_size":23}
+]

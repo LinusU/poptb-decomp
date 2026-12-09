@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Seven hundred forty-two functions totaling **16,272 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Seven hundred forty-four functions totaling **16,337 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -182,6 +182,8 @@ Seven hundred forty-two functions totaling **16,272 reference bytes** are recons
 | `0x000ba5b0` | `StoreByteA0IfValid` | 20 | [source](../src/reconstructed/small_object_copy_operations.c) | [report](small-object-copy-byteexact-report.json) |
 | `0x000c5a00` | `LoadGlobalIntoField30` | 14 | [source](../src/reconstructed/small_object_copy_operations.c) | [report](small-object-copy-byteexact-report.json) |
 | `0x000c5a10` | `StoreField30IntoGlobal` | 14 | [source](../src/reconstructed/small_object_copy_operations.c) | [report](small-object-copy-byteexact-report.json) |
+| `0x00122bb0` | `NotifyModeCommand` | 42 | [source](../src/reconstructed/command_notify_operations.c) | [report](command-notify-byteexact-report.json) |
+| `0x00122be0` | `NotifyCommandFlag` | 23 | [source](../src/reconstructed/command_notify_operations.c) | [report](command-notify-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |

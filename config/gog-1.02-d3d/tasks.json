@@ -13429,8 +13429,8 @@
  {
   "id": "FUNC-00122BB0",
   "title": "Reconstruct mode command notify",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00122bb0",
   "depends_on": [
    "PILOT-001"
@@ -13440,13 +13440,15 @@
    "src/reconstructed/command_notify_operations.c",
    "embedded entry-pointer evidence, command flag semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 42-byte reference range, entry-pointer evidence, exact command conditional/store sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 42-byte reference range, entry-pointer evidence, exact command conditional/store sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "NotifyModeCommand is reconstructed in src/reconstructed/command_notify_operations.c. Its entry VA is embedded at .data RVA 0x001ddc88 support the entry. The MSVC 4.2 candidate is byte-exact over all 42 reference bytes; see research/command-notify-operations.md and research/command-notify-byteexact-report.json."
  },
  {
   "id": "FUNC-00122BE0",
   "title": "Reconstruct command flag notify",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00122be0",
   "depends_on": [
    "PILOT-001"
@@ -13456,6 +13458,8 @@
    "src/reconstructed/command_notify_operations.c",
    "embedded entry-pointer evidence, command flag semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 23-byte reference range, entry-pointer evidence, exact command conditional/store sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 23-byte reference range, entry-pointer evidence, exact command conditional/store sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "NotifyCommandFlag is reconstructed in src/reconstructed/command_notify_operations.c. Its entry VA is embedded at .data RVA 0x001ddc8c support the entry. The MSVC 4.2 candidate is byte-exact over all 23 reference bytes; see research/command-notify-operations.md and research/command-notify-byteexact-report.json."
  }
 ]
