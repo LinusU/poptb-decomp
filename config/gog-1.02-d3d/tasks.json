@@ -16509,5 +16509,113 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "SetRecord45Fields is reconstructed in src/reconstructed/stride_record_field_update.c. Direct-call evidence includes 6 callers beginning at 0x0008ea9f. The MSVC 4.2 candidate is byte-exact over all 29 reference bytes; see research/stride-record-field-update.md and research/stride-record-field-update-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00174BF0",
+  "title": "Reconstruct object field indirect operation A",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00174bf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x00174bf0",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00174C00",
+  "title": "Reconstruct object field indirect operation B",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00174c00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x00174c00",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00127B80",
+  "title": "Reconstruct single-argument indirect operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00127b80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x00127b80",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-000C5990",
+  "title": "Reconstruct global-to-field copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c5990",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "14-byte reference range at 0x000c5990",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-000C59A0",
+  "title": "Reconstruct field-to-global copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c59a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "14-byte reference range at 0x000c59a0",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00030FC0",
+  "title": "Reconstruct stride-record byte increment store",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00030fc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "22-byte reference range at 0x00030fc0",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
