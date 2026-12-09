@@ -12956,5 +12956,37 @@
   "acceptance": "Record the 74-byte reference range, direct-call evidence, exact argument widths/field writes and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeObject76Fields is reconstructed in src/reconstructed/object76_initializer.c. Six direct calls support the entry. The MSVC 4.2 /TP candidate is byte-exact over all 74 reference bytes; see research/object76-initializer.md and research/object76-initializer-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00176910",
+  "title": "Reconstruct masked high-bit field merge",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00176910",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00176910 through 0x00176930",
+   "src/reconstructed/masked_high_bit_merge.c",
+   "direct-call evidence, dataflow semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 33-byte reference range, direct-call evidence, exact semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0015ABF0",
+  "title": "Reconstruct linked byte-chain extraction",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015abf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0015abf0 through 0x0015ac29",
+   "src/reconstructed/linked_byte_chain_extract.c",
+   "direct-call evidence, dataflow semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 58-byte reference range, direct-call evidence, exact semantics and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
