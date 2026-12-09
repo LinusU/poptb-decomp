@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Six hundred eighty-nine functions totaling **14,489 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Six hundred ninety-four functions totaling **14,577 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -129,6 +129,11 @@ Six hundred eighty-nine functions totaling **14,489 reference bytes** are recons
 | `0x00172bc0` | `ZeroLeaf00172BC0` | 3 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
 | `0x0017ade0` | `ZeroLeaf0017ADE0` | 3 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
 | `0x0017adf0` | `ZeroLeaf0017ADF0` | 3 | [source](../src/reconstructed/simple_leaf_stubs.c) | [report](simple-leaf-stubs-byteexact-report.json) |
+| `0x000513d0` | `ReadSignedWord89ce7a` | 8 | [source](../src/reconstructed/direct_global_leaf_operations.c) | [report](direct-global-leaf-operations-byteexact-report.json) |
+| `0x000c24e0` | `SetByte89ce81MinusOne` | 8 | [source](../src/reconstructed/direct_global_leaf_operations.c) | [report](direct-global-leaf-operations-byteexact-report.json) |
+| `0x000a5eb0` | `ClearDword96a860Bit0` | 8 | [source](../src/reconstructed/direct_global_leaf_operations.c) | [report](direct-global-leaf-operations-byteexact-report.json) |
+| `0x001231e0` | `UpdateByteCountdownAndWord` | 32 | [source](../src/reconstructed/direct_global_leaf_operations.c) | [report](direct-global-leaf-operations-byteexact-report.json) |
+| `0x0002bea0` | `ScanStridedRecordBits` | 32 | [source](../src/reconstructed/direct_global_leaf_operations.c) | [report](direct-global-leaf-operations-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |

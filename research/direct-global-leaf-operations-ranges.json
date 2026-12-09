@@ -1,0 +1,7 @@
+[
+{"symbol":"ReadSignedWord89ce7a","reference_rva":"0x000513d0","reference_size":8,"candidate_rva":"0x00001000","candidate_size":8},
+{"symbol":"SetByte89ce81MinusOne","reference_rva":"0x000c24e0","reference_size":8,"candidate_rva":"0x00001010","candidate_size":8},
+{"symbol":"ClearDword96a860Bit0","reference_rva":"0x000a5eb0","reference_size":8,"candidate_rva":"0x00001020","candidate_size":8},
+{"symbol":"UpdateByteCountdownAndWord","reference_rva":"0x001231e0","reference_size":32,"candidate_rva":"0x00001030","candidate_size":32},
+{"symbol":"ScanStridedRecordBits","reference_rva":"0x0002bea0","reference_size":32,"candidate_rva":"0x00001050","candidate_size":32}
+]
