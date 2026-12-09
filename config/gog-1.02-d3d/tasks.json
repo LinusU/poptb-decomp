@@ -16077,5 +16077,53 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 18-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "GetDriveLetter is reconstructed in src/reconstructed/drive_letter_helper.c. Direct-call evidence is one caller at 0x00012b469. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/small-self-contained-helpers.md and research/drive-letter-helper-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016E030",
+  "title": "Reconstruct guarded explicit virtual dispatch",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016e030",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "27-byte reference range at 0x0016e030",
+   "src/reconstructed/explicit_virtual_forwarders.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 27-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016E050",
+  "title": "Reconstruct explicit virtual slot-40 forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016e050",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0016e050",
+   "src/reconstructed/explicit_virtual_forwarders.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 12-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016E060",
+  "title": "Reconstruct explicit virtual slot-44 forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016e060",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0016e060",
+   "src/reconstructed/explicit_virtual_forwarders.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 12-byte reference range with no unmatched candidate bytes."
  }
 ]
