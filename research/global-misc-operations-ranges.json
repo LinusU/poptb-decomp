@@ -1,0 +1,5 @@
+[
+{"symbol":"CopyGlobalWord94","reference_rva":"0x000ba590","reference_size":18,"candidate_rva":"0x00001000","candidate_size":18},
+{"symbol":"StoreModePresence","reference_rva":"0x000c59b0","reference_size":18,"candidate_rva":"0x00001020","candidate_size":18},
+{"symbol":"UpdateGlobalCounter","reference_rva":"0x000a2530","reference_size":41,"candidate_rva":"0x00001040","candidate_size":41}
+]

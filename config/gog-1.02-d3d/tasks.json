@@ -13357,8 +13357,8 @@
  {
   "id": "FUNC-000BA590",
   "title": "Reconstruct global word copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000ba590",
   "depends_on": [
    "PILOT-001"
@@ -13368,13 +13368,15 @@
    "src/reconstructed/global_misc_operations.c",
    "entry evidence, global/object leaf semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 18-byte reference range, entry evidence, exact global operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 18-byte reference range, entry evidence, exact global operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "CopyGlobalWord94 is reconstructed in src/reconstructed/global_misc_operations.c. Three direct calls beginning at 0x00008c20 support the entry. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/global-misc-operations.md and research/global-misc-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000C59B0",
   "title": "Reconstruct mode presence store",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000c59b0",
   "depends_on": [
    "PILOT-001"
@@ -13384,13 +13386,15 @@
    "src/reconstructed/global_misc_operations.c",
    "entry evidence, global/object leaf semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 18-byte reference range, entry evidence, exact global operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 18-byte reference range, entry evidence, exact global operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "StoreModePresence is reconstructed in src/reconstructed/global_misc_operations.c. Its entry VA is embedded at .data RVA 0x001d94d0 support the entry. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/global-misc-operations.md and research/global-misc-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000A2530",
   "title": "Reconstruct global counter update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000a2530",
   "depends_on": [
    "PILOT-001"
@@ -13400,6 +13404,8 @@
    "src/reconstructed/global_misc_operations.c",
    "entry evidence, global/object leaf semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 41-byte reference range, entry evidence, exact global operation sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 41-byte reference range, entry evidence, exact global operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "UpdateGlobalCounter is reconstructed in src/reconstructed/global_misc_operations.c. Two direct calls beginning at 0x001042f7 support the entry. The MSVC 4.2 candidate is byte-exact over all 41 reference bytes; see research/global-misc-operations.md and research/global-misc-operations-byteexact-report.json."
  }
 ]
