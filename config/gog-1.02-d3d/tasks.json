@@ -15498,5 +15498,21 @@
   "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 6-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "The tiny virtual operation is reconstructed in src/reconstructed/tiny_virtual_result_stubs.c with embedded .rdata entry evidence. The MSVC 4.2 candidate is byte-exact over all 6 reference bytes at 0x00162719; see research/tiny-virtual-result-stubs.md and research/tiny-virtual-result-stubs-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00177250",
+  "title": "Reconstruct word equality predicate",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00177250",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "17-byte reference range at 0x00177250",
+   "src/reconstructed/word_equality_predicate.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 17-byte reference range with no unmatched candidate bytes."
  }
 ]
