@@ -14775,5 +14775,37 @@
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "Empty0 is reconstructed in src/reconstructed/empty_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x001940f4. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/empty-device-stubs.md and research/empty-device-stubs-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00184FE0",
+  "title": "Reconstruct reference increment operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00184fe0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x00184fe0",
+   "src/reconstructed/reference_count_operations.c",
+   "embedded vtable evidence, reference-count semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 11-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00184FF0",
+  "title": "Reconstruct reference release operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00184ff0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "41-byte reference range at 0x00184ff0",
+   "src/reconstructed/reference_count_operations.c",
+   "embedded vtable evidence, reference-count semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 41-byte reference range with no unmatched candidate bytes."
  }
 ]
