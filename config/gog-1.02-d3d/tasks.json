@@ -15847,8 +15847,8 @@
  {
   "id": "FUNC-0001645F0",
   "title": "Reconstruct mode flag translation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001645f0",
   "depends_on": [
    "PILOT-001"
@@ -15858,6 +15858,8 @@
    "src/reconstructed/mode_flag_translation.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 50-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TranslateModeFlags is reconstructed in src/reconstructed/mode_flag_translation.c. Direct-call evidence is one caller at 0x00163e41. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/mode-flag-translation.md and research/mode-flag-translation-byteexact-report.json."
  }
 ]
