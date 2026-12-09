@@ -480,3 +480,4 @@ The adjacent diagnostic exact sources remain in `research/`; their synthetic dat
 `reconstructed/stream_transfer_operations.c` reconstructs two adjusted stream/object transfer operations and a stream reset operation totaling 146 bytes. Evidence is in `research/stream-transfer-operations.md`.
 `reconstructed/indexed_mode_operations.c` reconstructs an indexed object predicate and object mode update totaling 105 bytes. Evidence is in `research/indexed-mode-operations.md`.
 `reconstructed/object_relation_mask.c` reconstructs the 50-byte object relation mask test. Evidence is in `research/object-relation-mask.md`.
+`reconstructed/type_word_lookup.c` reconstructs the 24-byte signed type word lookup. Evidence is in `research/type-word-lookup.md`.
