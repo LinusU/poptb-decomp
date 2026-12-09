@@ -15248,8 +15248,8 @@
  {
   "id": "FUNC-000E4ED0",
   "title": "Reconstruct device information query",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000e4ed0",
   "depends_on": [
    "PILOT-001"
@@ -15259,6 +15259,8 @@
    "src/reconstructed/device_info_query.c",
    "embedded entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 106-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 106-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GetDeviceInfo is reconstructed in src/reconstructed/device_info_query.c. Its entry VA is embedded at .rdata RVA 0x0018f860. The MSVC 4.2 candidate is byte-exact over all 106 reference bytes; see research/device-info-query.md and research/device-info-query-byteexact-report.json."
  }
 ]

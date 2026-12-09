@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Eight hundred eighty functions totaling **20,424 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eight hundred eighty-one functions totaling **20,530 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -304,6 +304,7 @@ Eight hundred eighty functions totaling **20,424 reference bytes** are reconstru
 | `0x001781c0` | `SeekRelative` | 29 | [source](../src/reconstructed/external_resource_operations.c) | [report](external-resource-operations-byteexact-report.json) |
 | `0x001565b0` | `ReleaseHandle` | 27 | [source](../src/reconstructed/external_resource_operations.c) | [report](external-resource-operations-byteexact-report.json) |
 | `0x001752d0` | `InitializeResources` | 109 | [source](../src/reconstructed/external_resource_operations.c) | [report](external-resource-operations-byteexact-report.json) |
+| `0x000e4ed0` | `GetDeviceInfo` | 106 | [source](../src/reconstructed/device_info_query.c) | [report](device-info-query-byteexact-report.json) |
 | `0x0016fc80` | `InvokeDifference` | 99 | [source](../src/reconstructed/vector_difference_invocation.c) | [report](vector-difference-invocation-byteexact-report.json) |
 | `0x0016fe90` | `InvokeIndexedWord` | 83 | [source](../src/reconstructed/indexed_word_device_invocation.c) | [report](indexed-word-device-invocation-byteexact-report.json) |
 | `0x0016ff90` | `InvokeVectorPair` | 146 | [source](../src/reconstructed/vector_pair_device_invocation.c) | [report](vector-pair-device-invocation-byteexact-report.json) |
