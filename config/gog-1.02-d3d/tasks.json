@@ -15119,5 +15119,21 @@
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 154-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeGuardedVector is reconstructed in src/reconstructed/guarded_vector_device_invocation.c. Its entry VA is embedded at .rdata RVA 0x00193fb4. The MSVC 4.2 candidate is byte-exact over all 154 reference bytes; see research/guarded-vector-device-invocation.md and research/guarded-vector-device-invocation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016FC10",
+  "title": "Reconstruct indexed vector difference invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016fc10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "104-byte reference range at 0x0016fc10",
+   "src/reconstructed/indexed_vector_difference_invocation.c",
+   "embedded vtable evidence, vector subtraction semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 104-byte reference range with no unmatched candidate bytes."
  }
 ]
