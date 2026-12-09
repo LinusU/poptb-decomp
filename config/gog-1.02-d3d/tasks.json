@@ -15153,5 +15153,85 @@
    "embedded vtable evidence, validation semantics and raw comparison evidence"
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 243-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00177D80",
+  "title": "Reconstruct seek-forward operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00177d80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "20-byte reference range at 0x00177d80",
+   "src/reconstructed/external_resource_operations.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 20-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001781C0",
+  "title": "Reconstruct relative seek operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001781c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "29-byte reference range at 0x001781c0",
+   "src/reconstructed/external_resource_operations.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 29-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001565B0",
+  "title": "Reconstruct guarded handle release",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001565b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "27-byte reference range at 0x001565b0",
+   "src/reconstructed/external_resource_operations.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 27-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001752D0",
+  "title": "Reconstruct external resource initialization",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001752d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "109-byte reference range at 0x001752d0",
+   "src/reconstructed/external_resource_operations.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 109-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00175340",
+  "title": "Reconstruct external resource release",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00175340",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "76-byte reference range at 0x00175340",
+   "src/reconstructed/external_resource_operations.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 76-byte reference range with no unmatched candidate bytes."
  }
 ]
