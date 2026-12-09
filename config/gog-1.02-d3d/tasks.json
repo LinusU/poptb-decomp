@@ -15715,5 +15715,37 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 64-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "LookupTypeByte is reconstructed in src/reconstructed/type_byte_lookup.c. Direct-call evidence includes 9 callers beginning at 0x000d349c. The MSVC 4.2 candidate is byte-exact over all 64 reference bytes; see research/type-byte-lookup.md and research/type-byte-lookup-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00008E50",
+  "title": "Reconstruct triple record bit clear",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00008e50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "52-byte reference range at 0x00008e50",
+   "src/reconstructed/record_bit_operations.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 52-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00008E90",
+  "title": "Reconstruct conditional record bit set",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00008e90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "49-byte reference range at 0x00008e90",
+   "src/reconstructed/record_bit_operations.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 49-byte reference range with no unmatched candidate bytes."
  }
 ]
