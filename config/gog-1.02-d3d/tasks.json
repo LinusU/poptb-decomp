@@ -15719,8 +15719,8 @@
  {
   "id": "FUNC-00008E50",
   "title": "Reconstruct triple record bit clear",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00008e50",
   "depends_on": [
    "PILOT-001"
@@ -15730,13 +15730,15 @@
    "src/reconstructed/record_bit_operations.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 52-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 52-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ClearRecordBits is reconstructed in src/reconstructed/record_bit_operations.c. Direct-call evidence is one caller at 0x0009161f. The MSVC 4.2 candidate is byte-exact over all 52 reference bytes; see research/record-bit-operations.md and research/record-bit-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00008E90",
   "title": "Reconstruct conditional record bit set",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00008e90",
   "depends_on": [
    "PILOT-001"
@@ -15746,6 +15748,8 @@
    "src/reconstructed/record_bit_operations.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 49-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 49-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "SetRecordBit is reconstructed in src/reconstructed/record_bit_operations.c. Direct-call evidence is one caller at 0x000fb0a4. The MSVC 4.2 candidate is byte-exact over all 49 reference bytes; see research/record-bit-operations.md and research/record-bit-operations-byteexact-report.json."
  }
 ]
