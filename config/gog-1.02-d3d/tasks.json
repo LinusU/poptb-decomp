@@ -15831,12 +15831,12 @@
   "title": "Reconstruct two-field object initializer",
   "state": "claimed",
   "owner": "Devin",
-  "function_rva": "0x00012abf0",
+  "function_rva": "0x0012abf0",
   "depends_on": [
    "PILOT-001"
   ],
   "scope": [
-   "16-byte reference range at 0x00012abf0",
+   "16-byte reference range at 0x0012abf0",
    "src/reconstructed/two_field_object_initializer.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
