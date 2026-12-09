@@ -16131,5 +16131,53 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 12-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeVirtual2c is reconstructed in src/reconstructed/explicit_virtual_forwarders.c. Direct-call evidence includes 2 callers beginning at 0x000170f81. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/explicit-virtual-forwarders.md and research/explicit-virtual-forwarders-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016D480",
+  "title": "Reconstruct nested virtual slot-60 forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016d480",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "14-byte reference range at 0x0016d480",
+   "src/reconstructed/nested_object_forwarders.c",
+   "entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016D4C0",
+  "title": "Reconstruct nested direct upper forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016d4c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "14-byte reference range at 0x0016d4c0",
+   "src/reconstructed/nested_object_forwarders.c",
+   "entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0016D990",
+  "title": "Reconstruct nested direct lower forwarder",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016d990",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "14-byte reference range at 0x0016d990",
+   "src/reconstructed/nested_object_forwarders.c",
+   "entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes."
  }
 ]
