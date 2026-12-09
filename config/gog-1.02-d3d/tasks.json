@@ -14815,8 +14815,8 @@
  {
   "id": "FUNC-001724E0",
   "title": "Reconstruct bitstream field reader",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x001724e0",
   "depends_on": [
    "PILOT-001"
@@ -14826,7 +14826,10 @@
    "src/reconstructed/bitstream_field_reader.c",
    "embedded vtable evidence, bitstream field semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 75-byte reference range, embedded vtable evidence, exact bit extraction sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 75-byte reference range, embedded vtable evidence, exact bit extraction sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "blocked",
+  "result": "Blocked without committing nonmatching source. The bit extraction semantics are clear, but the reference contains a single bswap instruction and MSVC 4.2 did not lower any tested pure-C endian reversal or intrinsic declaration to bswap; see research/bitstream-field-reader-blocked.md.",
+  "blocker": "The reference requires a single bswap instruction; no tested pure-C MSVC 4.2 formulation or intrinsic declaration produces that instruction."
  },
  {
   "id": "FUNC-0016E6F0",
