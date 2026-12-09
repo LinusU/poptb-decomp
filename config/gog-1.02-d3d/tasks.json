@@ -7604,8 +7604,8 @@
  {
   "id": "FUNC-0017B3C0",
   "title": "Reconstruct conditional record swaps",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x0017b3c0",
   "depends_on": [
    "PILOT-001"
@@ -7616,7 +7616,8 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 53-byte reference range, ecx object ABI, two guarded field swaps, operation ordering and compare_image_ranges exact result.",
-  "result": "",
-  "status": "claimed"
+  "result": "The conditional record-swap operation is characterized in research/conditional-record-swaps-blocked.md. /G5 reproduces the dword bit test but adds an unwanted ebx preload; /Os suppresses that preload but reverts to a byte-memory test. Nonmatching source was not committed.",
+  "status": "blocked",
+  "blocker": "MSVC 4.2 does not simultaneously produce the reference memory-mode comparison, dword-register bit test, prologue schedule, and final reload register. Test richer original translation-unit context or optimization-specific inline helper structure before reclaiming."
  }
 ]
