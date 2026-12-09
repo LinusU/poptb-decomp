@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "5b142b247cd7017028f129bd3be62c7034c2cadfbde52a8151dd7009e76024ec",
+  "matched_bytes": 90,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "InvokeObjectVector",
+      "status": "exact",
+      "reference_rva": "0x16fdb0",
+      "reference_bytes": 90,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 90,
+      "matched_bytes": 90,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
