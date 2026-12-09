@@ -11447,5 +11447,19 @@
   "status": "blocked",
   "result": "The strided byte-addition loop is characterized in research/strided-byte-addition-blocked.md. Readable C reproduces the dataflow and most scheduling, but MSVC 4.2 uses a different six-register allocation than the reference. Nonmatching source was not committed.",
   "blocker": "Find a source form or verified translation-unit context that makes MSVC 4.2 use cl for the delta, dl as the byte temporary, ebp for the scaled input stride, esi for the output cursor, and edi for the row count."
+ },
+ {
+  "id": "FUNC-00025200",
+  "title": "Reconstruct the word-pair object initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00025200",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00025200 through 0x00025237",
+   "src/reconstructed/word_pair_object_initializer.c",
+   "word-pair object initializer evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 56 reference bytes with no unmatched candidate bytes."
  }
 ]
