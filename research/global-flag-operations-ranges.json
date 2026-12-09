@@ -1,0 +1,4 @@
+[
+{"symbol":"SelectFlagValue96ead4","reference_rva":"0x0009cfe0","reference_size":48,"candidate_rva":"0x00001000","candidate_size":48},
+{"symbol":"UpdateSaturatingCounter96a85c","reference_rva":"0x000a5d40","reference_size":48,"candidate_rva":"0x00001030","candidate_size":48}
+]
