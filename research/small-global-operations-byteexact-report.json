@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "349947ac3765f7ae0c77cc9e36ffdc6bde4ab8cdb81ffe7a30cec6cb87ffe72d",
+  "matched_bytes": 40,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "GetGlobalDword",
+      "status": "exact",
+      "reference_rva": "0x4bb70",
+      "reference_bytes": 6,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 6,
+      "matched_bytes": 6,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ClearRecordBit",
+      "status": "exact",
+      "reference_rva": "0x51350",
+      "reference_bytes": 20,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 20,
+      "matched_bytes": 20,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeIndirectPair",
+      "status": "exact",
+      "reference_rva": "0x126410",
+      "reference_bytes": 14,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

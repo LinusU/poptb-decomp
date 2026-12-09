@@ -1,0 +1,5 @@
+[
+ {"symbol":"GetGlobalDword","reference_rva":"0x0004bb70","reference_size":6,"candidate_rva":"0x00001000","candidate_size":6},
+ {"symbol":"ClearRecordBit","reference_rva":"0x00051350","reference_size":20,"candidate_rva":"0x00001010","candidate_size":20},
+ {"symbol":"InvokeIndirectPair","reference_rva":"0x00126410","reference_size":14,"candidate_rva":"0x00001030","candidate_size":14}
+]

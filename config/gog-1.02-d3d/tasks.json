@@ -9779,7 +9779,7 @@
   ],
   "acceptance": "Require compare_image_ranges exact over all 6 reference bytes with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "The Get000444bb70 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 6 reference bytes at [0x0004bb70,0x0004bb76) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "GetGlobalDword is reconstructed in src/reconstructed/small_global_operations.c. Direct-call evidence includes 6 callers beginning at 0x0001d08e. The MSVC 4.2 candidate is byte-exact over all 6 reference bytes; see research/small-global-operations.md and research/small-global-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0004CF70",
@@ -16351,8 +16351,8 @@
  {
   "id": "FUNC-00051350",
   "title": "Reconstruct indexed record bit clear",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00051350",
   "depends_on": [
    "PILOT-001"
@@ -16363,14 +16363,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "ClearRecordBit is reconstructed in src/reconstructed/small_global_operations.c. Direct-call evidence includes 4 callers beginning at 0x0005dc34. The MSVC 4.2 candidate is byte-exact over all 20 reference bytes; see research/small-global-operations.md and research/small-global-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00126410",
   "title": "Reconstruct two-argument indirect operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00126410",
   "depends_on": [
    "PILOT-001"
@@ -16381,7 +16381,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeIndirectPair is reconstructed in src/reconstructed/small_global_operations.c. Direct-call evidence includes 3 callers beginning at 0x00092f32. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/small-global-operations.md and research/small-global-operations-byteexact-report.json."
  }
 ]
