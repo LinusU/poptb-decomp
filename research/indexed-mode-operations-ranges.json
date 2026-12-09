@@ -1,0 +1,4 @@
+[
+ {"symbol":"GetIndexedObject","reference_rva":"0x000077e0","reference_size":36,"candidate_rva":"0x00001000","candidate_size":36},
+ {"symbol":"SetObjectMode","reference_rva":"0x00007810","reference_size":69,"candidate_rva":"0x00001030","candidate_size":69}
+]

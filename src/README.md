@@ -478,3 +478,4 @@ The adjacent diagnostic exact sources remain in `research/`; their synthetic dat
 
 `reconstructed/linked_node_field_getter.c` reconstructs a linked node field getter. Evidence is in `research/linked-node-field-getter.md`.
 `reconstructed/stream_transfer_operations.c` reconstructs two adjusted stream/object transfer operations and a stream reset operation totaling 146 bytes. Evidence is in `research/stream-transfer-operations.md`.
+`reconstructed/indexed_mode_operations.c` reconstructs an indexed object predicate and object mode update totaling 105 bytes. Evidence is in `research/indexed-mode-operations.md`.

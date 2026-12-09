@@ -15610,8 +15610,8 @@
  {
   "id": "FUNC-000077E0",
   "title": "Reconstruct indexed object predicate",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000077e0",
   "depends_on": [
    "PILOT-001"
@@ -15621,13 +15621,15 @@
    "src/reconstructed/indexed_mode_operations.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "GetIndexedObject is reconstructed in src/reconstructed/indexed_mode_operations.c. Direct-call evidence includes 11 direct callers beginning at 0x000075af. The MSVC 4.2 candidate is byte-exact over all 36 reference bytes; see research/indexed-mode-operations.md and research/indexed-mode-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00007810",
   "title": "Reconstruct object mode update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00007810",
   "depends_on": [
    "PILOT-001"
@@ -15637,6 +15639,8 @@
    "src/reconstructed/indexed_mode_operations.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "SetObjectMode is reconstructed in src/reconstructed/indexed_mode_operations.c. Direct-call evidence includes 3 direct callers beginning at 0x0011b302. The MSVC 4.2 candidate is byte-exact over all 69 reference bytes; see research/indexed-mode-operations.md and research/indexed-mode-operations-byteexact-report.json."
  }
 ]
