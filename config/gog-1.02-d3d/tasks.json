@@ -12560,5 +12560,85 @@
   "acceptance": "Record the 3-byte reference range, direct-call evidence, padding boundary and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ZeroLeaf0017ADF0 is reconstructed in src/reconstructed/simple_leaf_stubs.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/simple-leaf-stubs.md and research/simple-leaf-stubs-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000513D0",
+  "title": "Reconstruct signed word global getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000513d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000513d0 through 0x000513d7",
+   "src/reconstructed/direct_global_leaf_operations.c",
+   "direct-call evidence, absolute data addressing and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, direct-call evidence, exact global memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000C24E0",
+  "title": "Reconstruct byte global minus-one setter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c24e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000c24e0 through 0x000c24e7",
+   "src/reconstructed/direct_global_leaf_operations.c",
+   "direct-call evidence, absolute data addressing and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, direct-call evidence, exact global memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-000A5EB0",
+  "title": "Reconstruct dword global bit clear",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a5eb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x000a5eb0 through 0x000a5eb7",
+   "src/reconstructed/direct_global_leaf_operations.c",
+   "direct-call evidence, absolute data addressing and raw comparison evidence"
+  ],
+  "acceptance": "Record the 8-byte reference range, direct-call evidence, exact global memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001231E0",
+  "title": "Reconstruct conditional byte countdown and word clear",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001231e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001231e0 through 0x001231ff",
+   "src/reconstructed/direct_global_leaf_operations.c",
+   "direct-call evidence, absolute data addressing and raw comparison evidence"
+  ],
+  "acceptance": "Record the 32-byte reference range, direct-call evidence, exact global memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-0002BEA0",
+  "title": "Reconstruct strided record bit scan",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0002bea0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0002bea0 through 0x0002bebf",
+   "src/reconstructed/direct_global_leaf_operations.c",
+   "direct-call evidence, absolute data addressing and raw comparison evidence"
+  ],
+  "acceptance": "Record the 32-byte reference range, direct-call evidence, exact global memory semantics and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
