@@ -16383,5 +16383,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeIndirectPair is reconstructed in src/reconstructed/small_global_operations.c. Direct-call evidence includes 3 callers beginning at 0x00092f32. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/small-global-operations.md and research/small-global-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00125D00",
+  "title": "Reconstruct lazy global object getter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00125d00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "20-byte reference range at 0x00125d00",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00126DD0",
+  "title": "Reconstruct fixed object zero invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00126dd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "13-byte reference range at 0x00126dd0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
