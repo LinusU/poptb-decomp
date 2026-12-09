@@ -8,7 +8,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 
 ## Raw byte-exact reconstructions
 
-Eight hundred four functions totaling **17,894 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
+Eight hundred five functions totaling **17,966 reference bytes** are reconstructed in `src/reconstructed/`. Descriptive names remain provisional, and `splits.csv` is unchanged because historical translation-unit boundaries are not established.
 
 | Reference RVA | Function | Bytes | Source | Raw report |
 |---|---|---:|---|---|
@@ -244,6 +244,7 @@ Eight hundred four functions totaling **17,894 reference bytes** are reconstruct
 | `0x0015a290` | `ReadVirtualStream` | 44 | [source](../src/reconstructed/stream_reset_operations.c) | [report](stream-reset-operations-byteexact-report.json) |
 | `0x00176ff0` | `ResetInnerObject` | 48 | [source](../src/reconstructed/stream_reset_operations.c) | [report](stream-reset-operations-byteexact-report.json) |
 | `0x00175210` | `LookupTableOnly` | 33 | [source](../src/reconstructed/direct_table_lookup.c) | [report](direct-table-lookup-byteexact-report.json) |
+| `0x00176fa0` | `MixBiasedWords` | 72 | [source](../src/reconstructed/biased_word_mixer.c) | [report](biased-word-mixer-byteexact-report.json) |
 | `0x001784f0` | `DoublyLinkedListNode::Insert` | 30 | [source](../src/reconstructed/list_node_insert.c) | [report](list-node-insert-byteexact-report.json) |
 | `0x00178510` | `DoublyLinkedListNode::Replace` | 30 | [source](../src/reconstructed/list_link_replace.c) | [report](list-link-replace-byteexact-report.json) |
 | `0x00178550` | `DoublyLinkedListNode::ForwardVirtualSlot12` | 25 | [source](../src/reconstructed/list_virtual_forward12.c) | [report](list-virtual-forward12-byteexact-report.json) |
