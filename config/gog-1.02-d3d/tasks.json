@@ -16477,8 +16477,8 @@
  {
   "id": "FUNC-000C3970",
   "title": "Reconstruct indexed handler dispatch",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000c3970",
   "depends_on": [
    "PILOT-001"
@@ -16489,7 +16489,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "DispatchIndexedHandler is reconstructed in src/reconstructed/indexed_handler_dispatch.c. Direct-call evidence includes 3 callers beginning at 0x00010708. The MSVC 4.2 candidate is byte-exact over all 21 reference bytes; see research/indexed-handler-dispatch.md and research/indexed-handler-dispatch-byteexact-report.json."
  }
 ]
