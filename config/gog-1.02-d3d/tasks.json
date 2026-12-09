@@ -15007,5 +15007,21 @@
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 3-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "Zero0C is reconstructed in src/reconstructed/miscellaneous_leaf_methods.c. Its entry VA is embedded at .rdata RVA 0x001942ac. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/miscellaneous-leaf-methods.md and research/miscellaneous-leaf-methods-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-001783D0",
+  "title": "Reconstruct guarded inner object invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001783d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x001783d0",
+   "src/reconstructed/guarded_inner_invocation.c",
+   "embedded vtable evidence, guarded virtual invocation semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record repeated embedded vtable evidence and require compare_image_ranges exact over the 24-byte reference range with no unmatched candidate bytes."
  }
 ]
