@@ -15973,8 +15973,8 @@
  {
   "id": "FUNC-00126650",
   "title": "Reconstruct alternate single-argument wrapper",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00126650",
   "depends_on": [
    "PILOT-001"
@@ -15984,6 +15984,8 @@
    "src/reconstructed/alternate_single_argument_wrapper.c",
    "direct-call entry evidence and raw comparison evidence"
   ],
-  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 14-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ForwardSingleArgumentDuplicate is reconstructed in src/reconstructed/alternate_single_argument_wrapper.c. Direct-call evidence includes 116 callers beginning at 0x0000cf98. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/alternate-single-argument-wrapper.md and research/alternate-single-argument-wrapper-byteexact-report.json."
  }
 ]
