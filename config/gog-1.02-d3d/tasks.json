@@ -12848,5 +12848,21 @@
   "acceptance": "Record the 45-byte reference range, direct-call evidence, exact memory semantics and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ClearTwoListsWord35Bit0 is reconstructed in src/reconstructed/global_list_scans.c. Direct calls support the entry. The MSVC 4.2 candidate is byte-exact over all 45 reference bytes; see research/global-list-scans.md and research/global-list-scans-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00109680",
+  "title": "Reconstruct linked node unlink",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00109680",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00109680 through 0x001096b1",
+   "src/reconstructed/linked_node_unlink.c",
+   "direct-call evidence, ecx object ABI, doubly-linked node semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 50-byte reference range, direct-call evidence, exact unlink semantics and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
