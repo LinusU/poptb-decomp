@@ -29,6 +29,11 @@ rva,kind,label,identity,evidence
 0x00158b50,function,SetGuardedObjectValues,descriptive,PC-OBJECT-GUARDED-VALUES
 0x00061d40,function,CircularByteDistance,descriptive,PC-CIRCULAR-BYTE-DISTANCE
 0x000f5240,function,FindObjectListByte,descriptive,PC-OBJECT-LIST-BYTE-SEARCH
+0x0015a0c0,function,GetObjectField18Minus14,descriptive,PC-SMALL-ECX-OBJECT-OPERATIONS
+0x0016ef90,function,GetIndexedTableBit1,descriptive,PC-SMALL-ECX-OBJECT-OPERATIONS
+0x001735c0,function,ZeroObjectDword11c4,descriptive,PC-SMALL-ECX-OBJECT-OPERATIONS
+0x001743d0,function,StoreValueAndReturnZero,descriptive,PC-SMALL-ECX-OBJECT-OPERATIONS
+0x00176aa0,function,SetObjectByte782c,descriptive,PC-SMALL-ECX-OBJECT-OPERATIONS
 0x00029150,function,Return36,descriptive,PC-SCALAR-CONSTANT-STUBS
 0x000527c0,function,Return24,descriptive,PC-SCALAR-CONSTANT-STUBS
 0x0008b000,function,ReturnZero8,descriptive,PC-SCALAR-CONSTANT-STUBS

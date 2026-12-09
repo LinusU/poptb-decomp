@@ -1,0 +1,37 @@
+[
+ {
+  "symbol": "GetObjectField18Minus14",
+  "reference_rva": "0x15a0c0",
+  "reference_size": 7,
+  "candidate_rva": "0x1000",
+  "candidate_size": 7
+ },
+ {
+  "symbol": "ZeroObjectDword11c4",
+  "reference_rva": "0x1735c0",
+  "reference_size": 11,
+  "candidate_rva": "0x1010",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "StoreValueAndReturnZero",
+  "reference_rva": "0x1743d0",
+  "reference_size": 11,
+  "candidate_rva": "0x1020",
+  "candidate_size": 11
+ },
+ {
+  "symbol": "SetObjectByte782c",
+  "reference_rva": "0x176aa0",
+  "reference_size": 8,
+  "candidate_rva": "0x1030",
+  "candidate_size": 8
+ },
+ {
+  "symbol": "GetIndexedTableBit1",
+  "reference_rva": "0x16ef90",
+  "reference_size": 22,
+  "candidate_rva": "0x1040",
+  "candidate_size": 22
+ }
+]

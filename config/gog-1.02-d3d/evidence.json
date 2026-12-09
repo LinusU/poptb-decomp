@@ -163,5 +163,6 @@
   "PC-GUARDED-OBJECT-COPIES": "Pinned PE bytes for guarded object copies at RVAs 0x00158800 and 0x00158d80. See research/guarded-object-copies.md",
   "PC-ADJUST-POINTER": "Pinned PE bytes for AdjustPointer at RVA 0x001627c0. See research/adjust-pointer.md",
   "PC-TINY-OBJECT-GETTERS": "Pinned PE bytes for twelve tiny object dword getters. See research/tiny-object-getters.md",
-  "PC-SCALAR-CONSTANT-STUBS": "Pinned PE bytes for twelve scalar constant-result stubs. See research/scalar-constant-stubs.md."
+  "PC-SCALAR-CONSTANT-STUBS": "Pinned PE bytes for twelve scalar constant-result stubs. See research/scalar-constant-stubs.md",
+  "PC-SMALL-ECX-OBJECT-OPERATIONS": "Pinned PE bytes for five small ecx object operations. See research/small-ecx-object-operations.md."
 }
