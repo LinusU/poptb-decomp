@@ -13191,5 +13191,21 @@
   "acceptance": "Record the 11-byte reference range, direct-call evidence, exact offset/indirect release sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ReleaseObjectField12Duplicate is byte-for-byte identical to ReleaseObjectField12 and is covered by src/reconstructed/offset_object_release.c. A direct call at 0x0014e47a supports the entry. The same MSVC 4.2 candidate body is byte-exact over all 11 reference bytes; see research/offset-object-release.md and research/offset-object-release-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00051370",
+  "title": "Reconstruct indexed record bit test",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00051370",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00051370 through 0x00051388",
+   "src/reconstructed/indexed_record_bit_test.c",
+   "direct-call evidence, indexed record stride semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 25-byte reference range, direct-call evidence, exact index scaling/word bit mask and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
