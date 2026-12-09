@@ -16059,5 +16059,21 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 9-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "AllocateObjectPlusTwelve is reconstructed in src/reconstructed/allocation_offset_wrappers.c. Direct-call evidence includes 21 callers beginning at 0x00015e1db. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/allocation-offset-wrappers.md and research/allocation-plus-twelve-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012B490",
+  "title": "Reconstruct drive-letter extraction helper",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012b490",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "18-byte reference range at 0x0012b490",
+   "src/reconstructed/drive_letter_helper.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 18-byte reference range with no unmatched candidate bytes."
  }
 ]
