@@ -15806,5 +15806,21 @@
   "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 20-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "NormalizeMode is reconstructed in src/reconstructed/mode_normalization_wrapper.c. Direct-call evidence includes 4 callers beginning at 0x00026f21. The MSVC 4.2 candidate is byte-exact over all 20 reference bytes; see research/mode-normalization-wrapper.md and research/mode-normalization-wrapper-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0001734D0",
+  "title": "Reconstruct integer multiply-divide operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001734d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "13-byte reference range at 0x0001734d0",
+   "src/reconstructed/multiply_divide.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 13-byte reference range with no unmatched candidate bytes."
  }
 ]
