@@ -13515,5 +13515,213 @@
   "acceptance": "Record the 37-byte reference range, embedded vtable pointer evidence, exact operation sequence and require compare_image_ranges exact with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "StreamObject::Consume is reconstructed in src/reconstructed/stream_leaf_operations.c. Its entry VA is embedded at .rdata RVAs 0x001948f0 and 0x00194958 support the entry. The MSVC 4.2 candidate is byte-exact over all 37 reference bytes; see research/stream-leaf-operations.md and research/stream-leaf-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00173B60",
+  "title": "Reconstruct virtual pair invoke38",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173b60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173b60 through 0x00173b71",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00173B80",
+  "title": "Reconstruct virtual tail invoke3c",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173b80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173b80 through 0x00173b8b",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00173B90",
+  "title": "Reconstruct virtual pair invoke40",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173b90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173b90 through 0x00173ba1",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00173BB0",
+  "title": "Reconstruct virtual tail invoke44",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173bb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173bb0 through 0x00173bbb",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00173BC0",
+  "title": "Reconstruct virtual pair invoke48",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173bc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173bc0 through 0x00173bd1",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00173BE0",
+  "title": "Reconstruct virtual tail invoke4c",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173be0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173be0 through 0x00173beb",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00173BF0",
+  "title": "Reconstruct virtual word pair invoke50",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173bf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173bf0 through 0x00173c04",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 21-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00173C10",
+  "title": "Reconstruct virtual tail invoke54",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173c10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173c10 through 0x00173c1b",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00173C20",
+  "title": "Reconstruct virtual tail invoke58",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173c20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173c20 through 0x00173c2b",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00173C30",
+  "title": "Reconstruct virtual tail invoke5c",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173c30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173c30 through 0x00173c3b",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00173C40",
+  "title": "Reconstruct virtual pair invoke1c",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173c40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173c40 through 0x00173c51",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00173C60",
+  "title": "Reconstruct virtual tail invoke24",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00173c60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00173c60 through 0x00173c6b",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 12-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-001786D0",
+  "title": "Reconstruct virtual pair invoke28",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001786d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x001786d0 through 0x001786e1",
+   "src/reconstructed/virtual_adapter_operations.c",
+   "embedded vtable evidence, virtual adapter semantics and raw comparison evidence"
+  ],
+  "acceptance": "Record the 18-byte reference range, embedded vtable pointer evidence, exact virtual dispatch sequence and require compare_image_ranges exact with no unmatched candidate bytes."
  }
 ]
