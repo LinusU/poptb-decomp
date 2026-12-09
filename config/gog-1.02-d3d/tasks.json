@@ -11610,8 +11610,8 @@
  {
   "id": "FUNC-00022FA0",
   "title": "Reconstruct large zero fill",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00022fa0",
   "depends_on": [
    "PILOT-001"
@@ -11621,13 +11621,15 @@
    "src/reconstructed/fixed_memory_block_operations.c",
    "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
   ],
-  "acceptance": "Record the 19-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 19-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Reconstructed in src/reconstructed/fixed_memory_block_operations.c. Direct calls independently reference the entry. The MSVC 4.2 /O2 /MT intrinsic candidate is byte-exact over all 19 reference bytes; see research/fixed-memory-block-operations.md and research/fixed-memory-block-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00030BB0",
   "title": "Reconstruct dual zero fill",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00030bb0",
   "depends_on": [
    "PILOT-001"
@@ -11637,13 +11639,15 @@
    "src/reconstructed/fixed_memory_block_operations.c",
    "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
   ],
-  "acceptance": "Record the 31-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 31-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Reconstructed in src/reconstructed/fixed_memory_block_operations.c. Direct calls independently reference the entry. The MSVC 4.2 /O2 /MT intrinsic candidate is byte-exact over all 31 reference bytes; see research/fixed-memory-block-operations.md and research/fixed-memory-block-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00048C80",
   "title": "Reconstruct zero fill at 0x9556e0",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00048c80",
   "depends_on": [
    "PILOT-001"
@@ -11653,13 +11657,15 @@
    "src/reconstructed/fixed_memory_block_operations.c",
    "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
   ],
-  "acceptance": "Record the 17-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 17-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Reconstructed in src/reconstructed/fixed_memory_block_operations.c. Direct calls independently reference the entry. The MSVC 4.2 /O2 /MT intrinsic candidate is byte-exact over all 17 reference bytes; see research/fixed-memory-block-operations.md and research/fixed-memory-block-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00048EA0",
   "title": "Reconstruct zero fill at 0x969bd2",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00048ea0",
   "depends_on": [
    "PILOT-001"
@@ -11669,13 +11675,15 @@
    "src/reconstructed/fixed_memory_block_operations.c",
    "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
   ],
-  "acceptance": "Record the 17-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 17-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Reconstructed in src/reconstructed/fixed_memory_block_operations.c. Direct calls independently reference the entry. The MSVC 4.2 /O2 /MT intrinsic candidate is byte-exact over all 17 reference bytes; see research/fixed-memory-block-operations.md and research/fixed-memory-block-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000F2760",
   "title": "Reconstruct forward fixed block copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f2760",
   "depends_on": [
    "PILOT-001"
@@ -11685,13 +11693,15 @@
    "src/reconstructed/fixed_memory_block_operations.c",
    "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
   ],
-  "acceptance": "Record the 22-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 22-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Reconstructed in src/reconstructed/fixed_memory_block_operations.c. Direct calls independently reference the entry. The MSVC 4.2 /O2 /MT intrinsic candidate is byte-exact over all 22 reference bytes; see research/fixed-memory-block-operations.md and research/fixed-memory-block-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000F2780",
   "title": "Reconstruct reverse fixed block copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f2780",
   "depends_on": [
    "PILOT-001"
@@ -11701,6 +11711,8 @@
    "src/reconstructed/fixed_memory_block_operations.c",
    "direct-call evidence, memory operands, rep-string operation shape and raw comparison evidence"
   ],
-  "acceptance": "Record the 22-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 22-byte reference range, direct-call evidence, exact memory addresses/counts and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Reconstructed in src/reconstructed/fixed_memory_block_operations.c. Direct calls independently reference the entry. The MSVC 4.2 /O2 /MT intrinsic candidate is byte-exact over all 22 reference bytes; see research/fixed-memory-block-operations.md and research/fixed-memory-block-operations-byteexact-report.json."
  }
 ]
