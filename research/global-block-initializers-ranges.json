@@ -1,0 +1,4 @@
+[
+{"symbol":"Initialize98f650Blocks","reference_rva":"0x000b26c0","reference_size":50,"candidate_rva":"0x00001000","candidate_size":50},
+{"symbol":"Initialize897681Blocks","reference_rva":"0x00108e40","reference_size":64,"candidate_rva":"0x00001040","candidate_size":64}
+]
