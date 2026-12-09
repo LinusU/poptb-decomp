@@ -13051,8 +13051,8 @@
  {
   "id": "FUNC-00176B50",
   "title": "Reconstruct virtual method pair invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00176b50",
   "depends_on": [
    "PILOT-001"
@@ -13062,13 +13062,15 @@
    "src/reconstructed/virtual_pair_invoke.c",
    "entry-pointer evidence, ecx object ABI, indirect method-call semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 27-byte reference range, entry-pointer evidence, exact indirect call sequence/field clear and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 27-byte reference range, entry-pointer evidence, exact indirect call sequence/field clear and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeVirtualPair is reconstructed in src/reconstructed/virtual_pair_invoke.c. The entry VA is embedded at .rdata RVA 0x001943f4. The MSVC 4.2 candidate is byte-exact over all 27 reference bytes; see research/virtual-pair-invoke.md and research/virtual-pair-invoke-byteexact-report.json."
  },
  {
   "id": "FUNC-001786B0",
   "title": "Reconstruct virtual method pair invoke",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001786b0",
   "depends_on": [
    "PILOT-001"
@@ -13078,6 +13080,8 @@
    "src/reconstructed/virtual_pair_invoke.c",
    "entry-pointer evidence, ecx object ABI, indirect method-call semantics and raw comparison evidence"
   ],
-  "acceptance": "Record the 27-byte reference range, entry-pointer evidence, exact indirect call sequence/field clear and require compare_image_ranges exact with no unmatched candidate bytes."
+  "acceptance": "Record the 27-byte reference range, entry-pointer evidence, exact indirect call sequence/field clear and require compare_image_ranges exact with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeVirtualPairDuplicate is byte-for-byte identical to InvokeVirtualPair and is covered by src/reconstructed/virtual_pair_invoke.c. The entry VA is embedded at four .rdata locations beginning with 0x0019413c. The same MSVC 4.2 candidate body is byte-exact over all 27 reference bytes; see research/virtual-pair-invoke.md and research/virtual-pair-invoke-byteexact-report.json."
  }
 ]

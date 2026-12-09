@@ -1,0 +1,7 @@
+# Virtual method pair invoke
+
+Status: **raw byte-exact**, 54/54 bytes across two duplicate implementations. Names are descriptive; no historical class or method ownership is claimed.
+
+Both functions receive an object in `ecx` and one used stack argument. They clear object dword `+0x04`, invoke the object-vtable slot at `+0x60` with the object already in `ecx`, treat the returned object as the next receiver, then invoke vtable slot `+0x2c` with the stack argument and return that call's result. Neither entry has a direct `call rel32` site in the scan, but exact entry VAs are embedded in `.rdata`: `0x001943f4` for `0x00176b50`, and `0x0019413c`, `0x001941ac`, `0x001944cc`, and `0x00194cd4` for `0x001786b0`.
+
+The reconstruction is [`virtual_pair_invoke.c`](../src/reconstructed/virtual_pair_invoke.c), ordinary C with no assembly. The `Method1` fastcall type includes an explicit unused register-argument slot so MSVC reproduces the original thiscall-style receiver setup through a plain function pointer; this is an ABI model, not a claim that the historical method had two copies of the same semantic argument. The strict unmasked comparison in [the report](virtual-pair-invoke-byteexact-report.json) maps the same byte-exact candidate body to both duplicate reference ranges and matches all 54 reference bytes with zero unmatched candidate bytes. Historical names, class layouts, translation-unit membership, and final link order remain unverified.
