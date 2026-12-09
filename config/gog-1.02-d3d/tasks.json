@@ -14901,7 +14901,7 @@
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 112-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeCopied is reconstructed in src/reconstructed/device_triple_invocations.c. Its entry VA is embedded at .rdata RVA 0x00193f90. The MSVC 4.2 candidate is byte-exact over all 112 reference bytes; see research/device-triple-invocations.md and research/device-triple-invocations-byteexact-report.json."
+  "result": "InvokeVectorBlock is reconstructed in src/reconstructed/vector_block_device_invocation.c. Its entry VA is embedded at .rdata RVA 0x00193f90. The MSVC 4.2 candidate is byte-exact over all 112 reference bytes; see research/vector-block-device-invocation.md and research/vector-block-device-invocation-byteexact-report.json."
  },
  {
   "id": "FUNC-0012B610",
