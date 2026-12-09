@@ -15534,5 +15534,21 @@
   "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 24-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "CalculateStride is reconstructed in src/reconstructed/pixel_stride_calculation.c. Its entry VA is embedded at .rdata RVA 0x00191af8. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/pixel-stride-calculation.md and research/pixel-stride-calculation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-001755A0",
+  "title": "Reconstruct indexed stream record fetch",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001755a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "116-byte reference range at 0x001755a0",
+   "src/reconstructed/indexed_stream_fetch.c",
+   "embedded entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the 116-byte reference range with no unmatched candidate bytes."
  }
 ]
