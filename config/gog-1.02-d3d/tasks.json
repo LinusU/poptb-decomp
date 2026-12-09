@@ -15606,5 +15606,37 @@
   "acceptance": "Record embedded entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "StreamResetObject::ResetStream is reconstructed in src/reconstructed/stream_transfer_operations.c. Its entry VA is embedded at .rdata RVA 0x00194b2c. The MSVC 4.2 candidate is byte-exact over all 35 reference bytes; see research/stream-transfer-operations.md and research/stream-transfer-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000077E0",
+  "title": "Reconstruct indexed object predicate",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000077e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "36-byte reference range at 0x000077e0",
+   "src/reconstructed/indexed_mode_operations.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes."
+ },
+ {
+  "id": "FUNC-00007810",
+  "title": "Reconstruct object mode update",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00007810",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "69-byte reference range at 0x00007810",
+   "src/reconstructed/indexed_mode_operations.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the reference range with no unmatched candidate bytes."
  }
 ]
