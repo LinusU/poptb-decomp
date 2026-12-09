@@ -15032,8 +15032,8 @@
  {
   "id": "FUNC-00178790",
   "title": "Reconstruct masked bit consumption",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x00178790",
   "depends_on": [
    "PILOT-001"
@@ -15043,6 +15043,9 @@
    "src/reconstructed/masked_bit_consumption.c",
    "embedded vtable evidence, bit-buffer semantics and raw comparison evidence"
   ],
-  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 69-byte reference range with no unmatched candidate bytes."
+  "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 69-byte reference range with no unmatched candidate bytes.",
+  "status": "blocked",
+  "result": "Blocked without committing nonmatching source. The bit-buffer semantics and operation stream are reproduced, but MSVC 4.2 allocates count/state/available registers differently from the reference; see research/masked-bit-consumption-blocked.md.",
+  "blocker": "The reference count-in-ebx/state-in-edx/available-in-ecx allocation has not been reproduced by ordinary MSVC 4.2 C++."
  }
 ]
