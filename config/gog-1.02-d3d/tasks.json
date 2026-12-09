@@ -11413,5 +11413,19 @@
   "acceptance": "Require compare_image_ranges exact over all 67 reference bytes with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "The masked object state update is reconstructed in src/reconstructed/masked_object_state_update.c. The pinned MSVC 4.2 /O2 /MT probe matches all 67 reference bytes at [0x00002e70,0x00002eb3) with zero unmatched bytes; see research/masked-object-state-update.md and research/masked-object-state-update-byteexact-report.json. Complete object layout, historical names, translation-unit boundary, and link order remain unclaimed."
+ },
+ {
+  "id": "FUNC-00018DA0",
+  "title": "Reconstruct the object-list byte count",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00018da0",
+  "depends_on": [],
+  "scope": [
+   "PC RVA 0x00018da0 through 0x00018dd9",
+   "src/reconstructed/object_list_byte_count.c",
+   "object-list byte count evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over all 58 reference bytes with no unmatched candidate bytes."
  }
 ]
