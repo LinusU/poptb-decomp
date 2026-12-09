@@ -15788,5 +15788,21 @@
   "status": "blocked-codegen",
   "blocker": "Only epilogue scheduling differs: MSVC emits add esp,4 after the final table calculation, but the reference emits it between the mask operations and final add/or sequence. See research/packed-pair-table-lookup-blocked.md.",
   "result": "Readable packed-word/union C reproduces all instructions and all but four byte positions; blocked solely on add esp,4 scheduling. No nonmatching source committed."
+ },
+ {
+  "id": "FUNC-0000C670",
+  "title": "Reconstruct mode normalization wrapper",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0000c670",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "20-byte reference range at 0x0000c670",
+   "src/reconstructed/mode_normalization_wrapper.c",
+   "direct-call entry evidence and raw comparison evidence"
+  ],
+  "acceptance": "Record direct-call entry evidence and require compare_image_ranges exact over the 20-byte reference range with no unmatched candidate bytes."
  }
 ]
