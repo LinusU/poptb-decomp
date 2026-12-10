@@ -20630,5 +20630,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "forward tail call is reconstructed in src/reconstructed/far_tail_calls_2.cpp and is byte-exact; see research/far-tail-calls-2.md."
+ },
+ {
+  "id": "FUNC-0009D680",
+  "title": "Reconstruct backward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009d680",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0009d680",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "backward tail call is reconstructed in src/reconstructed/backward_tail_calls.cpp and is byte-exact; see research/backward-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0009D140",
+  "title": "Reconstruct backward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009d140",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0009d140",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "backward tail call is reconstructed in src/reconstructed/backward_tail_calls.cpp and is byte-exact; see research/backward-tail-calls.md."
  }
 ]

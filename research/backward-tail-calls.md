@@ -1,0 +1,3 @@
+# Backward tail-call batch
+
+Status: **raw byte-exact**, 10/10 bytes across two backward tail calls at `0x0009d680` and `0x0009d140`. Names are descriptive. Each is ordinary C++ in [`backward_tail_calls.cpp`](../src/reconstructed/backward_tail_calls.cpp), with no assembly. Harness-only filler placed before each wrapper reproduces the backward jump displacements; filler and downstream stubs are layout scaffolding. Entry evidence is the aligned padding-surrounded function shape; no direct callers were found, so these entries may be indirect or unreferenced. See [the range manifest](backward-tail-calls-ranges.json) and [the strict report](backward-tail-calls-byteexact-report.json). Historical naming and ownership remain unverified.
