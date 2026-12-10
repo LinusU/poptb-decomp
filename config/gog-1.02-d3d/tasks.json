@@ -17930,5 +17930,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 86-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializePointerArray is reconstructed in src/reconstructed/pointer_array_initialization.cpp. Entry evidence includes one caller at 0x000a5125. The MSVC 4.2 candidate is byte-exact over all 86 reference bytes; see research/pointer-array-initialization.md and research/pointer-array-initialization-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-001628A0",
+  "title": "Reconstruct small object initializer",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001628a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "19-byte reference range at 0x001628a0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 19-byte reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
