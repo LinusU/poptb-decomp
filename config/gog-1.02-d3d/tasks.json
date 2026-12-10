@@ -23114,5 +23114,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/forwarding_wrappers.cpp is byte-exact; see research/forwarding-wrappers.md."
+ },
+ {
+  "id": "FUNC-0001FBC0",
+  "title": "Reconstruct deleting destructor A",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001fbc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x0001fbc0",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors.cpp is byte-exact; see research/deleting-destructors.md."
+ },
+ {
+  "id": "FUNC-001484D0",
+  "title": "Reconstruct deleting destructor B",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001484d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x001484d0",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors.cpp is byte-exact; see research/deleting-destructors.md."
+ },
+ {
+  "id": "FUNC-00159510",
+  "title": "Reconstruct deleting destructor C",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00159510",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x00159510",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors.cpp is byte-exact; see research/deleting-destructors.md."
+ },
+ {
+  "id": "FUNC-0016D460",
+  "title": "Reconstruct deleting destructor D",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016d460",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x0016d460",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors.cpp is byte-exact; see research/deleting-destructors.md."
  }
 ]

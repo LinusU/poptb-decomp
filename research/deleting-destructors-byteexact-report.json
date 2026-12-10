@@ -1,0 +1,58 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "476ccf5bfca368f438d8c6373b4f63aeadf4dfbb54b3390435f2c8888cc478c9",
+  "matched_bytes": 124,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "DeletableD1::DeleteSelf",
+      "status": "exact",
+      "reference_rva": "0x1fbc0",
+      "reference_bytes": 31,
+      "candidate_rva": "0x1473f",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeletableD2::DeleteSelf",
+      "status": "exact",
+      "reference_rva": "0x1484d0",
+      "reference_bytes": 31,
+      "candidate_rva": "0x14f8da",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeletableD3::DeleteSelf",
+      "status": "exact",
+      "reference_rva": "0x159510",
+      "reference_bytes": 31,
+      "candidate_rva": "0x162165",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeletableD4::DeleteSelf",
+      "status": "exact",
+      "reference_rva": "0x16d460",
+      "reference_bytes": 31,
+      "candidate_rva": "0x14720",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
