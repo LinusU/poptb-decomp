@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "c11dc41c4458cca3ceb87a161523b1fca5677847209c047acaf986c32f64efe9",
+  "matched_bytes": 31,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "InvokeGlobalOperation",
+      "status": "exact",
+      "reference_rva": "0xb25a0",
+      "reference_bytes": 31,
+      "candidate_rva": "0x1d50",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
