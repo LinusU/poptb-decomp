@@ -18488,5 +18488,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 19-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeRegistration is reconstructed in src/reconstructed/registration_result.cpp. Entry evidence includes 16 callers beginning at 0x000115ec. The MSVC 4.2 candidate is byte-exact over all 19 reference bytes; see research/registration-result.md and research/registration-result-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015B1F0",
+  "title": "Reconstruct buffer operation forwarder",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015b1f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "21-byte reference range at 0x0015b1f0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 21-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeBufferOperation64 is reconstructed in src/reconstructed/buffer_operation_forwarder.cpp. Entry evidence includes 14 callers beginning at 0x0000f878. The MSVC 4.2 candidate is byte-exact over all 21 reference bytes; see research/buffer-operation-forwarder.md and research/buffer-operation-forwarder-byteexact-report.json."
  }
 ]
