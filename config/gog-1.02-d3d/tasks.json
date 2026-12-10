@@ -17449,5 +17449,41 @@
   "status": "blocked-codegen",
   "result": "CopyShortRecord reproduces the guarded copy body but MSVC 4.2 schedules the destination lea before the third-argument reload unlike the reference. See research/record-copy-operations.md.",
   "blocker": "MSVC 4.2 instruction scheduling places the destination lea before the third-argument reload unlike the reference."
+ },
+ {
+  "id": "FUNC-000998A0",
+  "title": "Reconstruct external object zero invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000998a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "15-byte reference range at 0x000998a0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-0012B4B0",
+  "title": "Reconstruct external octuple boolean invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012b4b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "39-byte reference range at 0x0012b4b0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
