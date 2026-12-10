@@ -1,0 +1,94 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "3178807fad853023cb12ef756d748414490ee29bef156d2a6f29c92e9688363f",
+  "matched_bytes": 208,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ClearFlagAndForward",
+      "status": "exact",
+      "reference_rva": "0xf1b90",
+      "reference_bytes": 24,
+      "candidate_rva": "0xda320",
+      "candidate_bytes": 24,
+      "matched_bytes": 24,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CallAndDecrement",
+      "status": "exact",
+      "reference_rva": "0x1594f0",
+      "reference_bytes": 31,
+      "candidate_rva": "0x117c89",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CloseAndClear",
+      "status": "exact",
+      "reference_rva": "0x174f20",
+      "reference_bytes": 31,
+      "candidate_rva": "0x1189ab",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ForwardWordPair6e",
+      "status": "exact",
+      "reference_rva": "0x6e910",
+      "reference_bytes": 29,
+      "candidate_rva": "0x119b8c",
+      "candidate_bytes": 29,
+      "matched_bytes": 29,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ReleaseForward",
+      "status": "exact",
+      "reference_rva": "0x176db0",
+      "reference_bytes": 31,
+      "candidate_rva": "0x1c249d",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConditionalConfigure151",
+      "status": "exact",
+      "reference_rva": "0x151390",
+      "reference_bytes": 31,
+      "candidate_rva": "0xda338",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "StoreForward",
+      "status": "exact",
+      "reference_rva": "0x159fa0",
+      "reference_bytes": 31,
+      "candidate_rva": "0x117ca8",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

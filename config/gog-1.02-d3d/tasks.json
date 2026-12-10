@@ -25292,5 +25292,131 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/scaled_index_operations.cpp is byte-exact; see research/scaled-index-operations.md."
+ },
+ {
+  "id": "FUNC-000F1B90",
+  "title": "Reconstruct ClearFlagAndForward",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f1b90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000f1b90",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/conditional_object_operations.cpp is byte-exact; see research/conditional-object-operations.md."
+ },
+ {
+  "id": "FUNC-00151390",
+  "title": "Reconstruct ConditionalConfigure151",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00151390",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00151390",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/conditional_object_operations.cpp is byte-exact; see research/conditional-object-operations.md."
+ },
+ {
+  "id": "FUNC-001594F0",
+  "title": "Reconstruct CallAndDecrement",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001594f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001594f0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/conditional_object_operations.cpp is byte-exact; see research/conditional-object-operations.md."
+ },
+ {
+  "id": "FUNC-00159FA0",
+  "title": "Reconstruct Obj159::StoreForward",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00159fa0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00159fa0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/conditional_object_operations.cpp is byte-exact; see research/conditional-object-operations.md."
+ },
+ {
+  "id": "FUNC-00174F20",
+  "title": "Reconstruct Obj174f::CloseAndClear",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00174f20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00174f20",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/conditional_object_operations.cpp is byte-exact; see research/conditional-object-operations.md."
+ },
+ {
+  "id": "FUNC-0006E910",
+  "title": "Reconstruct ForwardWordPair6e",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0006e910",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0006e910",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/conditional_object_operations.cpp is byte-exact; see research/conditional-object-operations.md."
+ },
+ {
+  "id": "FUNC-00176DB0",
+  "title": "Reconstruct Obj176d::ReleaseForward",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00176db0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00176db0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/conditional_object_operations.cpp is byte-exact; see research/conditional-object-operations.md."
  }
 ]
