@@ -22682,5 +22682,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/scale_store_invoke.cpp is byte-exact; see research/object-accessors-2.md."
+ },
+ {
+  "id": "FUNC-000C4C10",
+  "title": "Reconstruct SetSubMode0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4c10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "16-byte reference range at 0x000c4c10",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/leaf_operations_batch.cpp is byte-exact; see research/leaf-batch.md."
+ },
+ {
+  "id": "FUNC-000B0BF0",
+  "title": "Reconstruct ClearTableF440",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b0bf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "17-byte reference range at 0x000b0bf0",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/leaf_operations_batch.cpp is byte-exact; see research/leaf-batch.md."
+ },
+ {
+  "id": "FUNC-000B1DF0",
+  "title": "Reconstruct ClearTableF140",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b1df0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "17-byte reference range at 0x000b1df0",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/leaf_operations_batch.cpp is byte-exact; see research/leaf-batch.md."
+ },
+ {
+  "id": "FUNC-000FEFA0",
+  "title": "Reconstruct TestByte9orF",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fefa0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "27-byte reference range at 0x000fefa0",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/leaf_operations_batch.cpp is byte-exact; see research/leaf-batch.md."
  }
 ]
