@@ -23474,5 +23474,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/static_init_thunks.cpp is byte-exact; see research/static-init-thunks.md."
+ },
+ {
+  "id": "FUNC-0012B7A0",
+  "title": "Reconstruct byte invoker",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012b7a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "48-byte reference range at 0x0012b7a0",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/byte_invoker.cpp is byte-exact; see research/byte-invoker.md."
  }
 ]
