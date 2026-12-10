@@ -18326,5 +18326,41 @@
   "acceptance": "Require compare_image_ranges exact over the full 20-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "Allocate is reconstructed in src/reconstructed/allocation_wrapper.cpp. Entry evidence includes 60 callers beginning at 0x0001fd4d. The MSVC 4.2 candidate is byte-exact over all 20 reference bytes; see research/allocation-wrapper.md and research/allocation-wrapper-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015D580",
+  "title": "Reconstruct mode operation forwarder 0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015d580",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "18-byte reference range at 0x0015d580",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 18-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeModeOperation0 is reconstructed in src/reconstructed/mode_operation_forwarders.cpp. Entry evidence includes four callers beginning at 0x00100331. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/mode-operation-forwarders.md and research/mode-operation-forwarders-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015D5A0",
+  "title": "Reconstruct mode operation forwarder 1",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015d5a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "18-byte reference range at 0x0015d5a0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 18-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeModeOperation1 is reconstructed in src/reconstructed/mode_operation_forwarders.cpp. Entry evidence includes three callers beginning at 0x0015d848. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/mode-operation-forwarders.md and research/mode-operation-forwarders-byteexact-report.json."
  }
 ]
