@@ -19064,5 +19064,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 30-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "LookupTableByte is reconstructed in src/reconstructed/table_byte_lookup.cpp. Entry evidence includes 3 callers beginning at 0x00027c4e. The MSVC 4.2 candidate is byte-exact over all 30 reference bytes; see research/table-byte-lookup.md and research/table-byte-lookup-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000A59E0",
+  "title": "Reconstruct zero result operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a59e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "3-byte reference range at 0x000a59e0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 3-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ReturnZero is reconstructed in src/reconstructed/zero_result.cpp. Entry evidence includes 3 callers beginning at 0x000a3d37. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/zero-result.md and research/zero-result-byteexact-report.json."
  }
 ]
