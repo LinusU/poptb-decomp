@@ -20522,5 +20522,113 @@
   "acceptance": "Require compare_image_ranges exact over the full 90-byte reference range.",
   "status": "byteexact",
   "result": "PushSizedFreeListNode is reconstructed in src/reconstructed/free_list_push_sized.cpp. Entry evidence includes one caller at 0x000ec96d. The MSVC 4.2 candidate is byte-exact; see research/free-list-push-sized.md."
+ },
+ {
+  "id": "FUNC-00128CF0",
+  "title": "Reconstruct forward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00128cf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00128cf0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "forward tail call is reconstructed in src/reconstructed/far_tail_calls_2.cpp and is byte-exact; see research/far-tail-calls-2.md."
+ },
+ {
+  "id": "FUNC-000C45C0",
+  "title": "Reconstruct forward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c45c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000c45c0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "forward tail call is reconstructed in src/reconstructed/far_tail_calls_2.cpp and is byte-exact; see research/far-tail-calls-2.md."
+ },
+ {
+  "id": "FUNC-000C45D0",
+  "title": "Reconstruct forward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c45d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000c45d0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "forward tail call is reconstructed in src/reconstructed/far_tail_calls_2.cpp and is byte-exact; see research/far-tail-calls-2.md."
+ },
+ {
+  "id": "FUNC-00058700",
+  "title": "Reconstruct forward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00058700",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00058700",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "forward tail call is reconstructed in src/reconstructed/far_tail_calls_2.cpp and is byte-exact; see research/far-tail-calls-2.md."
+ },
+ {
+  "id": "FUNC-00042B40",
+  "title": "Reconstruct forward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00042b40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00042b40",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "forward tail call is reconstructed in src/reconstructed/far_tail_calls_2.cpp and is byte-exact; see research/far-tail-calls-2.md."
+ },
+ {
+  "id": "FUNC-0001FBE0",
+  "title": "Reconstruct forward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001fbe0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0001fbe0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "forward tail call is reconstructed in src/reconstructed/far_tail_calls_2.cpp and is byte-exact; see research/far-tail-calls-2.md."
  }
 ]
