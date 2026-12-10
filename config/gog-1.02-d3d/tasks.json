@@ -23924,5 +23924,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/dispatch_notify.cpp is byte-exact; see research/dispatch-notify.md."
+ },
+ {
+  "id": "FUNC-000439A0",
+  "title": "Reconstruct init mode flags operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000439a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000439a0",
+   "aligned entry",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/init_sequence_operations.cpp is byte-exact; see research/init-sequence-operations.md."
+ },
+ {
+  "id": "FUNC-0005D870",
+  "title": "Reconstruct init resources operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0005d870",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0005d870",
+   "aligned entry",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/init_sequence_operations.cpp is byte-exact; see research/init-sequence-operations.md."
  }
 ]
