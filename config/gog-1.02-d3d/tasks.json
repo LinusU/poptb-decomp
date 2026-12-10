@@ -11418,7 +11418,7 @@
  {
   "id": "FUNC-00018DA0",
   "title": "Reconstruct the object-list byte count",
-  "state": "blocked",
+  "state": "done",
   "owner": "",
   "function_rva": "0x00018da0",
   "depends_on": [],
@@ -11428,9 +11428,8 @@
    "object-list byte count evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over all 58 reference bytes with no unmatched candidate bytes.",
-  "status": "blocked",
-  "result": "The object-list byte count is characterized in research/object-list-byte-count-blocked.md. The exact loop body and control flow are reproduced; only the masked-value/constant register assignment differs. Nonmatching source was not committed.",
-  "blocker": "Find source or verified translation-unit context that makes MSVC 4.2 assign the masked value to esi and the 0x80 constant to edx while preserving the otherwise exact loop."
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/list_scan_operations.cpp is byte-exact; see research/list-scan-operations.md."
  },
  {
   "id": "FUNC-00182B80",
