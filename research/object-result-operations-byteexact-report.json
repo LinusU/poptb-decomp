@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "727a6d66b0f0c7370bf465633acc9bd79bfaf789ee756bacce7bc69bd3ceff86",
+  "matched_bytes": 88,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ReleaseExternalHandle",
+      "status": "exact",
+      "reference_rva": "0x175740",
+      "reference_bytes": 29,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 29,
+      "matched_bytes": 29,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "NotifyInnerObject",
+      "status": "exact",
+      "reference_rva": "0x129e60",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeTableResult",
+      "status": "exact",
+      "reference_rva": "0x30b90",
+      "reference_bytes": 31,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

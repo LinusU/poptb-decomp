@@ -16945,8 +16945,8 @@
  {
   "id": "FUNC-00175740",
   "title": "Reconstruct guarded external handle release",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00175740",
   "depends_on": [
    "PILOT-001"
@@ -16957,14 +16957,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "ReleaseExternalHandle is reconstructed in src/reconstructed/object_result_operations.cpp. Entry evidence includes one caller at 0x0016e2d6. The MSVC 4.2 candidate is byte-exact over all 29 reference bytes; see research/object-result-operations.md and research/object-result-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00129E60",
   "title": "Reconstruct inner table notification",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00129e60",
   "depends_on": [
    "PILOT-001"
@@ -16975,14 +16975,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "NotifyInnerObject is reconstructed in src/reconstructed/object_result_operations.cpp. Entry evidence includes 17 callers beginning at 0x0002abb5. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/object-result-operations.md and research/object-result-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00030B90",
   "title": "Reconstruct table result passthrough",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00030b90",
   "depends_on": [
    "PILOT-001"
@@ -16993,7 +16993,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeTableResult is reconstructed in src/reconstructed/object_result_operations.cpp. Entry evidence includes 5 callers beginning at 0x00028e13. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-result-operations.md and research/object-result-operations-byteexact-report.json."
  }
 ]

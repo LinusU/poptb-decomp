@@ -1,0 +1,5 @@
+[
+ {"symbol":"ReleaseExternalHandle","reference_rva":"0x00175740","reference_size":29,"candidate_rva":"0x00001000","candidate_size":29},
+ {"symbol":"NotifyInnerObject","reference_rva":"0x00129e60","reference_size":28,"candidate_rva":"0x00001020","candidate_size":28},
+ {"symbol":"InvokeTableResult","reference_rva":"0x00030b90","reference_size":31,"candidate_rva":"0x00001040","candidate_size":31}
+]
