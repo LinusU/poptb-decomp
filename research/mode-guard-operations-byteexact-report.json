@@ -1,0 +1,34 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "4270d962514db50cefba4015e370e80a0ce355c225da4404a3fef2152dbc6e0b",
+  "matched_bytes": 53,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "GuardedFieldTail",
+      "status": "exact",
+      "reference_rva": "0x43800",
+      "reference_bytes": 25,
+      "candidate_rva": "0x2010",
+      "candidate_bytes": 25,
+      "matched_bytes": 25,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SignExtendedBoolCall",
+      "status": "exact",
+      "reference_rva": "0x250f0",
+      "reference_bytes": 28,
+      "candidate_rva": "0x49b61",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

@@ -23636,5 +23636,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/mode_tail_dispatch.cpp is byte-exact; see research/mode-tail-dispatch.md."
+ },
+ {
+  "id": "FUNC-00043800",
+  "title": "Reconstruct guarded field tail dispatch",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00043800",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00043800",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/mode_guard_operations.cpp is byte-exact; see research/mode-guard-operations.md."
+ },
+ {
+  "id": "FUNC-000250F0",
+  "title": "Reconstruct sign-extended boolean call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000250f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000250f0",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/mode_guard_operations.cpp is byte-exact; see research/mode-guard-operations.md."
  }
 ]

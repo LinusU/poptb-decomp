@@ -1,0 +1,1 @@
+[{"symbol": "GuardedFieldTail", "reference_rva": "0x43800", "reference_size": 25, "candidate_rva": "0x2010", "candidate_size": 25}, {"symbol": "SignExtendedBoolCall", "reference_rva": "0x250f0", "reference_size": 28, "candidate_rva": "0x49b61", "candidate_size": 28}]
