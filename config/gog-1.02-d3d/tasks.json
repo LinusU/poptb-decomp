@@ -16707,5 +16707,59 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ReleaseField14 is reconstructed in src/reconstructed/indirect_object_operations.cpp. Entry evidence includes 4 callers beginning at 0x0016e2b0. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/indirect-object-operations.md and research/indirect-object-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0005D7F0",
+  "title": "Reconstruct stride-24 handler dispatch",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0005d7f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "22-byte reference range at 0x0005d7f0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-001764B0",
+  "title": "Reconstruct object base initialization",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001764b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "17-byte reference range at 0x001764b0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00157E40",
+  "title": "Reconstruct dispatch pair invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00157e40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "20-byte reference range at 0x00157e40",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
