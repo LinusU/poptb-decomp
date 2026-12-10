@@ -1,0 +1,4 @@
+[
+ {"symbol":"InvokeGlobalMethod0","reference_rva":"0x00127d10","reference_size":31,"candidate_rva":"0x00001000","candidate_size":31},
+ {"symbol":"InvokeExternalPairInverted","reference_rva":"0x00167680","reference_size":32,"candidate_rva":"0x00001020","candidate_size":32}
+]
