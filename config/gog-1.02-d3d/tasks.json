@@ -19388,5 +19388,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 10-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeStaticObject3 is reconstructed in src/reconstructed/static_object_tail_3.cpp. No direct callers were found, consistent with indirect static-object bookkeeping. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/static-object-tail-3.md and research/static-object-tail-3-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000935A0",
+  "title": "Reconstruct indexed word reset",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000935a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "25-byte reference range at 0x000935a0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 25-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ResetIndexedWord is reconstructed in src/reconstructed/indexed_word_reset.cpp. Entry evidence includes one caller at 0x00005482. The MSVC 4.2 candidate is byte-exact over all 25 reference bytes; see research/indexed-word-reset.md and research/indexed-word-reset-byteexact-report.json."
  }
 ]
