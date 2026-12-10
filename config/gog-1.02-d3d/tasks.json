@@ -17835,5 +17835,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 48-byte reference range with no unmatched candidate bytes.",
   "status": "claimed",
   "result": ""
+ },
+ {
+  "id": "FUNC-000F76E0",
+  "title": "Reconstruct strided record predicate",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f76e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "63-byte reference range at 0x000f76e0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 63-byte reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
