@@ -18830,5 +18830,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 14-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeStaticDataForward is reconstructed in src/reconstructed/static_data_forwarder.cpp. Entry evidence includes 1 callers beginning at 0x00a4b51. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/static-data-forwarder.md and research/static-data-forwarder-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00127500",
+  "title": "Reconstruct object state reset",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00127500",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "21-byte reference range at 0x00127500",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 21-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ResetState is reconstructed in src/reconstructed/object_state_reset.cpp. Entry evidence includes 2 callers beginning at 0x001168b. The MSVC 4.2 candidate is byte-exact over all 21 reference bytes; see research/object-state-reset.md and research/object-state-reset-byteexact-report.json."
  }
 ]

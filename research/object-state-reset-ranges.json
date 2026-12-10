@@ -1,1 +1,1 @@
-[{"symbol":"ResetObjectState","reference_rva":"0x0000fdd0","reference_size":12,"candidate_rva":"0x00001000","candidate_size":12}]
+[{"symbol":"ResetState","reference_rva":"0x00127500","reference_size":21,"candidate_rva":"0x000011e0","candidate_size":21}]
