@@ -17984,5 +17984,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 52-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ResetModeFlags is reconstructed in src/reconstructed/mode_flags_reset.cpp. Entry evidence includes 6 callers beginning at 0x00091b48. The MSVC 4.2 candidate is byte-exact over all 52 reference bytes; see research/mode-flags-reset.md and research/mode-flags-reset-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00001090",
+  "title": "Reconstruct triple word initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00001090",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x00001090",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 28-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeTripleWords is reconstructed in src/reconstructed/triple_word_initialization.cpp. Entry evidence includes 5 callers beginning at 0x00084e8d. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/triple-word-initialization.md and research/triple-word-initialization-byteexact-report.json."
  }
 ]
