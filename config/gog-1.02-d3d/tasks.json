@@ -23762,5 +23762,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/mode_dispatch_family.cpp is byte-exact; see research/mode-dispatch-family.md."
+ },
+ {
+  "id": "FUNC-00011630",
+  "title": "Reconstruct deleting destructor",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00011630",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "36-byte reference range at 0x00011630",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructor_11630.cpp is byte-exact; see research/deleting-destructor-11630.md."
  }
 ]
