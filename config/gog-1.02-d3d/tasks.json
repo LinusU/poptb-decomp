@@ -18704,5 +18704,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 32-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeWithFields is reconstructed in src/reconstructed/object_field_init.cpp. Entry evidence includes 1 callers beginning at 0x0170929. The MSVC 4.2 candidate is byte-exact over all 32 reference bytes; see research/object-field-init.md and research/object-field-init-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00177330",
+  "title": "Reconstruct object copy initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00177330",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "36-byte reference range at 0x00177330",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 36-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeFromFields is reconstructed in src/reconstructed/object_copy_init.cpp. Entry evidence includes 1 callers beginning at 0x017033b. The MSVC 4.2 candidate is byte-exact over all 36 reference bytes; see research/object-copy-init.md and research/object-copy-init-byteexact-report.json."
  }
 ]
