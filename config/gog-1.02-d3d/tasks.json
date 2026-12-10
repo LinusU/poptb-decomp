@@ -23780,5 +23780,59 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/deleting_destructor_11630.cpp is byte-exact; see research/deleting-destructor-11630.md."
+ },
+ {
+  "id": "FUNC-000C4E00",
+  "title": "Reconstruct init-or-clear field operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4e00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000c4e00",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_forward_operations.cpp is byte-exact; see research/small-forward-operations.md."
+ },
+ {
+  "id": "FUNC-0004A050",
+  "title": "Reconstruct forward word pair",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0004a050",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0004a050",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_forward_operations.cpp is byte-exact; see research/small-forward-operations.md."
+ },
+ {
+  "id": "FUNC-000C4480",
+  "title": "Reconstruct reset-when-active operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4480",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000c4480",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_forward_operations.cpp is byte-exact; see research/small-forward-operations.md."
  }
 ]
