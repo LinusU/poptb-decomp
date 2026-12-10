@@ -22916,5 +22916,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/virtual_forwarders.cpp is byte-exact; see research/virtual-forwarders.md."
+ },
+ {
+  "id": "FUNC-00131660",
+  "title": "Reconstruct 5-arg virtual forwarder copy A",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00131660",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "48-byte reference range at 0x00131660",
+   "aligned entry, int3 padding, vtable pointer in .data",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_forwarders5.cpp is byte-exact; see research/virtual-forwarders5.md."
+ },
+ {
+  "id": "FUNC-00134E90",
+  "title": "Reconstruct 5-arg virtual forwarder copy B",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00134e90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "48-byte reference range at 0x00134e90",
+   "aligned entry, int3 padding, vtable pointer in .data",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_forwarders5.cpp is byte-exact; see research/virtual-forwarders5.md."
+ },
+ {
+  "id": "FUNC-0013A5B0",
+  "title": "Reconstruct 5-arg virtual forwarder copy C",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0013a5b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "48-byte reference range at 0x0013a5b0",
+   "aligned entry, int3 padding, vtable pointer in .data",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_forwarders5.cpp is byte-exact; see research/virtual-forwarders5.md."
+ },
+ {
+  "id": "FUNC-0013FD00",
+  "title": "Reconstruct 5-arg virtual forwarder copy D",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0013fd00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "48-byte reference range at 0x0013fd00",
+   "aligned entry, int3 padding, vtable pointer in .data",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_forwarders5.cpp is byte-exact; see research/virtual-forwarders5.md."
  }
 ]
