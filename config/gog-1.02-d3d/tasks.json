@@ -16837,8 +16837,8 @@
  {
   "id": "FUNC-0015E080",
   "title": "Reconstruct framed indexed indirect operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015e080",
   "depends_on": [
    "PILOT-001"
@@ -16849,7 +16849,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeFramedIndexed is reconstructed in src/reconstructed/framed_indexed_invocation.c. Direct-call evidence includes 48 callers beginning at 0x0015be12. The MSVC 4.2 /Oy- candidate is byte-exact over all 23 reference bytes; see research/framed-indexed-invocation.md and research/framed-indexed-invocation-byteexact-report.json."
  }
 ]
