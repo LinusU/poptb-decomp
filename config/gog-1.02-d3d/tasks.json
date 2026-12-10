@@ -19136,5 +19136,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 44-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "MapErrorMode is reconstructed in src/reconstructed/error_mode_map.cpp. Entry evidence includes 4 callers beginning at 0x00163e84. The MSVC 4.2 candidate is byte-exact over all 44 reference bytes; see research/error-mode-map.md and research/error-mode-map-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00011620",
+  "title": "Reconstruct vtable tail initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00011620",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x00011620",
+   "aligned inventory entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 11-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "VtableTailObject::Initialize is reconstructed in src/reconstructed/vtable_tail_initialization.cpp. The entry is an aligned inventory lead with no direct callers found, consistent with indirect or virtual use. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/vtable-tail-initialization.md and research/vtable-tail-initialization-byteexact-report.json."
  }
 ]
