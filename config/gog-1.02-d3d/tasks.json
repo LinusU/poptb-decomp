@@ -23528,5 +23528,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/copy_object_members.cpp is byte-exact; see research/copy-object-members.md."
+ },
+ {
+  "id": "FUNC-00159620",
+  "title": "Reconstruct guard invoker",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00159620",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "56-byte reference range at 0x00159620",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/guard_invoker.cpp is byte-exact; see research/guard-invoker.md."
  }
 ]

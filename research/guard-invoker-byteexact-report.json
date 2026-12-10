@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "fb1048e12706a2a830d00add29c0a9f09e55e7223594fcb7fcf4f2cf9c0b6043",
+  "matched_bytes": 56,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "GuardInvoker::Invoke",
+      "status": "exact",
+      "reference_rva": "0x159620",
+      "reference_bytes": 56,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 56,
+      "matched_bytes": 56,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
