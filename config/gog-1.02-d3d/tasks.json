@@ -19010,5 +19010,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 65-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeIndexedFlagsTable is reconstructed in src/reconstructed/indexed_flags_table.cpp. Entry evidence includes 3 callers beginning at 0x00170962. The MSVC 4.2 candidate is byte-exact over all 65 reference bytes; see research/indexed-flags-table.md and research/indexed-flags-table-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000803F0",
+  "title": "Reconstruct conditional entry operation 2",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000803f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "15-byte reference range at 0x000803f0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 15-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeConditionalEntry2 is reconstructed in src/reconstructed/conditional_entry2.cpp. Entry evidence includes 1 callers beginning at 0x000a4bc4. The MSVC 4.2 candidate is byte-exact over all 15 reference bytes; see research/conditional-entry2.md and research/conditional-entry2-byteexact-report.json."
  }
 ]
