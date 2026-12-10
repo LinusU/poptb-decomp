@@ -19442,5 +19442,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 28-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeTwoVtableArray is reconstructed in src/reconstructed/two_vtable_array_init.cpp. No direct callers were found, consistent with indirect static-array construction. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/two-vtable-array-init.md and research/two-vtable-array-init-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0000D120",
+  "title": "Reconstruct mode store and conditional invoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000d120",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "29-byte reference range at 0x0000d120",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 29-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "StoreModeAndInvoke is reconstructed in src/reconstructed/store_mode_invoke.cpp. No direct callers were found; aligned entry and padding provide location evidence. The MSVC 4.2 candidate is byte-exact over all 29 reference bytes; see research/store-mode-invoke.md and research/store-mode-invoke-byteexact-report.json."
  }
 ]
