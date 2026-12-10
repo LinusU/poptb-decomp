@@ -18866,5 +18866,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 43-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "CopyVectorAndInitialize is reconstructed in src/reconstructed/copy_vector_init.cpp. Entry evidence includes 2 callers beginning at 0x0127072. The MSVC 4.2 candidate is byte-exact over all 43 reference bytes; see research/copy-vector-init.md and research/copy-vector-init-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012A2B0",
+  "title": "Reconstruct string operation wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a2b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "43-byte reference range at 0x0012a2b0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 43-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "MeasureAndInvokeString is reconstructed in src/reconstructed/string_operation_wrapper.cpp. Entry evidence includes 2 callers beginning at 0x0120e12. The MSVC 4.2 candidate is byte-exact over all 43 reference bytes; see research/string-operation-wrapper.md and research/string-operation-wrapper-byteexact-report.json."
  }
 ]
