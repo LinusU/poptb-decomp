@@ -21170,5 +21170,95 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-0000EBB0",
+  "title": "Reconstruct push-constant call wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000ebb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x0000ebb0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/push_call_wrappers.cpp is byte-exact; see research/push-call-wrappers.md."
+ },
+ {
+  "id": "FUNC-0002CD80",
+  "title": "Reconstruct push-constant call wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002cd80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x0002cd80",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/push_call_wrappers.cpp is byte-exact; see research/push-call-wrappers.md."
+ },
+ {
+  "id": "FUNC-00058620",
+  "title": "Reconstruct push-constant call wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00058620",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x00058620",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/push_call_wrappers.cpp is byte-exact; see research/push-call-wrappers.md."
+ },
+ {
+  "id": "FUNC-000C3750",
+  "title": "Reconstruct push-constant call wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c3750",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x000c3750",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/push_call_wrappers.cpp is byte-exact; see research/push-call-wrappers.md."
+ },
+ {
+  "id": "FUNC-0015B710",
+  "title": "Reconstruct push-constant call wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015b710",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x0015b710",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/push_call_wrappers.cpp is byte-exact; see research/push-call-wrappers.md."
  }
 ]

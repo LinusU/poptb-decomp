@@ -1,0 +1,70 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "5de49459808518e45737f98a41fccb1b0934bd294bfe656cddfcd6715ddc3062",
+  "matched_bytes": 55,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "PushCallEBB0",
+      "status": "exact",
+      "reference_rva": "0xebb0",
+      "reference_bytes": 11,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "PushCall2CD80",
+      "status": "exact",
+      "reference_rva": "0x2cd80",
+      "reference_bytes": 11,
+      "candidate_rva": "0x4c820",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "PushCall58620",
+      "status": "exact",
+      "reference_rva": "0x58620",
+      "reference_bytes": 11,
+      "candidate_rva": "0xa9080",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "PushCallC3750",
+      "status": "exact",
+      "reference_rva": "0xc3750",
+      "reference_bytes": 11,
+      "candidate_rva": "0x129d80",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "PushCall15B710",
+      "status": "exact",
+      "reference_rva": "0x15b710",
+      "reference_bytes": 11,
+      "candidate_rva": "0x129d90",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
