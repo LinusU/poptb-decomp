@@ -17620,8 +17620,8 @@
  {
   "id": "FUNC-00012930",
   "title": "Reconstruct stride52 key lookup",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x00012930",
   "depends_on": [
    "PILOT-001"
@@ -17632,14 +17632,15 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 42-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "The stride-52 key lookup is understood and closely reproduced, but the loop-latch comparison is the inverse equivalent form. See research/table-lookup-codegen-blocked.md.",
+  "blocker": "MSVC 4.2 canonicalizes the loop-latch comparison to the inverse operand order."
  },
  {
   "id": "FUNC-000C3200",
   "title": "Reconstruct strided word initialization",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x000c3200",
   "depends_on": [
    "PILOT-001"
@@ -17650,8 +17651,9 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 48-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "The strided word initialization loop is understood and closely reproduced, but MSVC rewrites the reference mask-first bit extraction into shift-first form. See research/table-lookup-codegen-blocked.md.",
+  "blocker": "MSVC 4.2 algebraic optimization reorders the bit extraction mask and shift."
  },
  {
   "id": "FUNC-000C2B60",
@@ -17728,8 +17730,8 @@
  {
   "id": "FUNC-0004C620",
   "title": "Reconstruct constant-table key lookup",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x0004c620",
   "depends_on": [
    "PILOT-001"
@@ -17740,7 +17742,8 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 42-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "The constant-table key lookup is understood and closely reproduced, including the word failure result, but the loop-latch comparison is the inverse equivalent form. See research/table-lookup-codegen-blocked.md.",
+  "blocker": "MSVC 4.2 canonicalizes the loop-latch comparison to the inverse operand order."
  }
 ]
