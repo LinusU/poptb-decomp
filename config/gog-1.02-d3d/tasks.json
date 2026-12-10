@@ -18056,5 +18056,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 24-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "Forwarder::Forward is reconstructed in src/reconstructed/two_argument_forwarder.cpp. Entry evidence includes one caller at 0x00088188. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/two-argument-forwarder.md and research/two-argument-forwarder-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000527D0",
+  "title": "Reconstruct mode byte select",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000527d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x000527d0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 31-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "SelectModeByte is reconstructed in src/reconstructed/mode_byte_select.cpp. Entry evidence includes 43 callers beginning at 0x00015b2b. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/mode-byte-select.md and research/mode-byte-select-byteexact-report.json."
  }
 ]
