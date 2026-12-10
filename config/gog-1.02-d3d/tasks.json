@@ -18848,5 +18848,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 21-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ResetState is reconstructed in src/reconstructed/object_state_reset.cpp. Entry evidence includes 2 callers beginning at 0x001168b. The MSVC 4.2 candidate is byte-exact over all 21 reference bytes; see research/object-state-reset.md and research/object-state-reset-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012D400",
+  "title": "Reconstruct copy vector initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012d400",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "43-byte reference range at 0x0012d400",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 43-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "CopyVectorAndInitialize is reconstructed in src/reconstructed/copy_vector_init.cpp. Entry evidence includes 2 callers beginning at 0x0127072. The MSVC 4.2 candidate is byte-exact over all 43 reference bytes; see research/copy-vector-init.md and research/copy-vector-init-byteexact-report.json."
  }
 ]

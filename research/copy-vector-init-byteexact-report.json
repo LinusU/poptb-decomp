@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "8c01f1ccfda8c4d80a096e87e07a5f45a63eb59a80e046786ef214eafb7fc678",
+  "matched_bytes": 43,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "CopyVectorAndInitialize",
+      "status": "exact",
+      "reference_rva": "0x12d400",
+      "reference_bytes": 43,
+      "candidate_rva": "0x11d0",
+      "candidate_bytes": 43,
+      "matched_bytes": 43,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
