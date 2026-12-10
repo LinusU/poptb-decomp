@@ -22448,5 +22448,59 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/mode_flags_configure.cpp is byte-exact; see research/mode-flags-configure.md."
+ },
+ {
+  "id": "FUNC-000C5CD0",
+  "title": "Reconstruct StoreAndInvokePair",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c5cd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x000c5cd0",
+   "entry evidence documented in research/store-invoke-pair.md",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/store_invoke_pair.cpp is byte-exact; see research/store-invoke-pair.md."
+ },
+ {
+  "id": "FUNC-000C3520",
+  "title": "Reconstruct InvokeFlaggedOperation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c3520",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x000c3520",
+   "entry evidence documented in research/flagged-operation-invoke.md",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flagged_operation_invoke.cpp is byte-exact; see research/flagged-operation-invoke.md."
+ },
+ {
+  "id": "FUNC-0016B460",
+  "title": "Reconstruct InvokeThreeOperations",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016b460",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x0016b460",
+   "entry evidence documented in research/three-operation-invoke.md",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/three_operation_invoke.cpp is byte-exact; see research/three-operation-invoke.md."
  }
 ]
