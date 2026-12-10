@@ -16833,5 +16833,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeGuardedObject is reconstructed in src/reconstructed/guarded_object_dispatch.cpp. Entry evidence includes one caller at 0x0009cc8a. The MSVC 4.2 candidate is byte-exact over all 23 reference bytes; see research/external-invocation-operations.md and research/guarded-object-dispatch-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015E080",
+  "title": "Reconstruct framed indexed indirect operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015e080",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "23-byte reference range at 0x0015e080",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
