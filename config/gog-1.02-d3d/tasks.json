@@ -17952,8 +17952,8 @@
  {
   "id": "FUNC-0009A5D0",
   "title": "Reconstruct ring slot flag reset",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0009a5d0",
   "depends_on": [
    "PILOT-001"
@@ -17964,7 +17964,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 18-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "ResetRingFlag is reconstructed in src/reconstructed/ring_slot_flag_reset.cpp. Entry evidence includes 33 callers beginning at 0x0000b84d. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/ring-slot-flag-reset.md and research/ring-slot-flag-reset-byteexact-report.json."
  }
 ]
