@@ -24608,5 +24608,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/guarded_dispatch_operations.cpp is byte-exact; see research/guarded-dispatch-operations.md."
+ },
+ {
+  "id": "FUNC-00167A00",
+  "title": "Reconstruct LockedOperation167",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00167a00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00167a00",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/locked_operation.cpp is byte-exact; see research/locked-operation.md."
  }
 ]

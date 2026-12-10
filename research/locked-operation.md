@@ -1,7 +1,9 @@
-# Locked operation wrapper
+# LockedOperation167 at `0x00167a00` (40 bytes)
 
-Status: **raw byte-exact**, 58/58 bytes at `0x0015b1b0`. Names are descriptive.
+Status: **raw byte-exact**, 40/40 bytes, direct caller evidence.
 
-`InvokeLockedOperation` acquires a lock/token with the operation at `0x0015eda0`, returns zero when acquisition fails, invokes the operation at `0x0015eb90` with its three arguments plus the token, releases the token through `0x0015e110`, and returns the operation result. A direct-call scan found 1 callers, beginning at RVA `0x0015b1fc`.
+Recovered behavior: a scoped lock/unlock wrapper — locks slot 11, invokes the intermediate operation on the object, unlocks slot 11, and returns the operation result. The lock/unlock callees are **cdecl** (caller-side `add esp,4` cleanup after each one-argument call); the two backward targets lie 0x70 bytes apart far behind the wrapper, which is why the earlier coupled harness oscillated — placing each backward target behind its own precisely-sized filler (`0x6f` between the stubs, `0x997f` after) reproduces both displacements simultaneously, and the converged geometry independently corroborates the reference target spacing.
 
-The reconstruction is [`locked_operation.cpp`](../src/reconstructed/locked_operation.cpp), ordinary C++ with no assembly. Harness-only filler reproduces the three reference-relative forward call displacements; filler and empty downstream stubs are layout scaffolding only. The strict unmasked comparison in [the report](locked-operation-byteexact-report.json) has zero unmatched bytes, with the mapping in [the range manifest](locked-operation-ranges.json). Historical naming, synchronization semantics, translation-unit membership, and final link order remain unverified.
+Notable ABI detail: the reference reloads `[esp+0xc]` for the middle call argument; this falls out when the first parameter is forwarded, not the second (verified negative result for the two-argument-forward form, which emits `[esp+0x10]`).
+
+Reconstruction notes: ordinary C++ in [`locked_operation.cpp`](../src/reconstructed/locked_operation.cpp); no assembly. See [the range manifest](locked-operation-ranges.json) and [the strict report](locked-operation-byteexact-report.json). Historical naming and ownership remain unverified.

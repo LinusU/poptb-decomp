@@ -1,13 +1,11 @@
-void *AcquireOperationLock(void);
-long PerformLockedOperation(long first,long second,long third,void *lock);
-void ReleaseOperationLock(void *lock);
-long InvokeLockedOperation(long first,long second,long third)
+extern void __cdecl Lock167(int slot);
+extern void __cdecl Unlock167(int slot);
+extern void *__cdecl T167a0(void *object);
+void *LockedOperation167(void *object, void *data)
 {
- void *lock=AcquireOperationLock();
- long result;
- if(lock==0)
-  return 0;
- result=PerformLockedOperation(first,second,third,lock);
- ReleaseOperationLock(lock);
+ void *result;
+ Lock167(11);
+ result=T167a0(object);
+ Unlock167(11);
  return result;
 }

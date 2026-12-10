@@ -1,19 +1,19 @@
 {
   "comparison": "raw",
   "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
-  "candidate_sha256": "0917e661679b08bed03ae9904cdb94822c1ee16ef7d7a91489a6613576148f4e",
-  "matched_bytes": 58,
+  "candidate_sha256": "fa38c8462bac602cec948901ee610caadcd1f38582fd062b3642e0a348155ef0",
+  "matched_bytes": 40,
   "unmatched_reference_bytes": 0,
   "unmatched_candidate_bytes": 0,
   "ranges": [
     {
-      "symbol": "InvokeLockedOperation",
+      "symbol": "LockedOperation167",
       "status": "exact",
-      "reference_rva": "0x15b1b0",
-      "reference_bytes": 58,
-      "candidate_rva": "0x1000",
-      "candidate_bytes": 58,
-      "matched_bytes": 58,
+      "reference_rva": "0x167a00",
+      "reference_bytes": 40,
+      "candidate_rva": "0xba00",
+      "candidate_bytes": 40,
+      "matched_bytes": 40,
       "unmatched_reference_bytes": 0,
       "unmatched_candidate_bytes": 0,
       "unmatched": []
