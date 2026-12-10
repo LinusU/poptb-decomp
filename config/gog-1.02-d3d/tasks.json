@@ -16909,8 +16909,8 @@
  {
   "id": "FUNC-00176350",
   "title": "Reconstruct table quad boolean invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00176350",
   "depends_on": [
    "PILOT-001"
@@ -16921,14 +16921,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeTableQuadBoolean is reconstructed in src/reconstructed/table_boolean_invocations.cpp. Entry evidence includes one caller at 0x0016f053. The MSVC 4.2 candidate is byte-exact over all 27 reference bytes; see research/table-boolean-invocations.md and research/table-boolean-invocations-byteexact-report.json."
  },
  {
   "id": "FUNC-00176370",
   "title": "Reconstruct table unary boolean invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00176370",
   "depends_on": [
    "PILOT-001"
@@ -16939,7 +16939,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeTableUnaryBoolean is reconstructed in src/reconstructed/table_boolean_invocations.cpp. Entry evidence includes one caller at 0x0016f19c. The MSVC 4.2 candidate is byte-exact over all 21 reference bytes; see research/table-boolean-invocations.md and research/table-boolean-invocations-byteexact-report.json."
  }
 ]

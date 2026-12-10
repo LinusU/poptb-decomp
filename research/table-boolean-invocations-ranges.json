@@ -1,0 +1,4 @@
+[
+ {"symbol":"InvokeTableQuadBoolean","reference_rva":"0x00176350","reference_size":27,"candidate_rva":"0x00001000","candidate_size":27},
+ {"symbol":"InvokeTableUnaryBoolean","reference_rva":"0x00176370","reference_size":21,"candidate_rva":"0x00001020","candidate_size":21}
+]
