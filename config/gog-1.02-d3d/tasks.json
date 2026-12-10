@@ -19208,5 +19208,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 25-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeQueuedOperationZeroingFlag is reconstructed in src/reconstructed/queued_operation_call.cpp. Entry evidence includes one caller at 0x0002ceeb. The MSVC 4.2 candidate is byte-exact over all 25 reference bytes; see research/queued-operation-call.md and research/queued-operation-call-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0001FB10",
+  "title": "Reconstruct static object tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001fb10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "10-byte reference range at 0x0001fb10",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 10-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeStaticObject is reconstructed in src/reconstructed/static_object_tail.cpp. Entry evidence includes 2 callers beginning at 0x0001892c. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/static-object-tail.md and research/static-object-tail-byteexact-report.json."
  }
 ]
