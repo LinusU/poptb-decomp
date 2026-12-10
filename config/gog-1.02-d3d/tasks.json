@@ -19280,5 +19280,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 10-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeNearStaticConstructor is reconstructed in src/reconstructed/static_tail_near.cpp. Entry evidence includes one caller at 0x0012be50. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/static-tail-near.md and research/static-tail-near-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012BE80",
+  "title": "Reconstruct near static destructor tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012be80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "10-byte reference range at 0x0012be80",
+   "indirect registration entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 10-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeNearStaticDestructor is reconstructed in src/reconstructed/static_tail_near_2.cpp. Entry evidence is indirect: no direct callers were found, while the adjacent registration operation at 0x0012be70 pushes this function address. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/static-tail-near-2.md and research/static-tail-near-2-byteexact-report.json."
  }
 ]
