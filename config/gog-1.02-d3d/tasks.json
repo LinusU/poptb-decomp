@@ -18020,5 +18020,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 74-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ResetRecordArray is reconstructed in src/reconstructed/record_array_reset.cpp. Entry evidence includes 4 callers beginning at 0x0002b581. The MSVC 4.2 candidate is byte-exact over all 74 reference bytes; see research/record-array-reset.md and research/record-array-reset-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00009BB0",
+  "title": "Reconstruct object flag reset",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00009bb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x00009bb0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 31-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ResetObjectFlags is reconstructed in src/reconstructed/object_flag_reset.cpp. Entry evidence includes one caller at 0x000d4c99. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-flag-reset.md and research/object-flag-reset-byteexact-report.json."
  }
 ]
