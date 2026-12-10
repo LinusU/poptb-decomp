@@ -20504,5 +20504,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 67-byte reference range.",
   "status": "byteexact",
   "result": "PushFreeListNode is reconstructed in src/reconstructed/free_list_push.cpp. Entry evidence includes 14 callers beginning at 0x000ef1b2. The MSVC 4.2 candidate is byte-exact; see research/free-list-push.md."
+ },
+ {
+  "id": "FUNC-00001B40",
+  "title": "Reconstruct sized free-list push operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00001b40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "90-byte reference range at 0x00001b40",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 90-byte reference range.",
+  "status": "byteexact",
+  "result": "PushSizedFreeListNode is reconstructed in src/reconstructed/free_list_push_sized.cpp. Entry evidence includes one caller at 0x000ec96d. The MSVC 4.2 candidate is byte-exact; see research/free-list-push-sized.md."
  }
 ]
