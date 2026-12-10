@@ -18146,5 +18146,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 38-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "TestModeRange is reconstructed in src/reconstructed/mode_range_test.cpp. Entry evidence includes one caller at 0x0001ab7f. The MSVC 4.2 candidate is byte-exact over all 38 reference bytes; see research/mode-range-test.md and research/mode-range-test-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000D3DD0",
+  "title": "Reconstruct word pair high-bit match",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000d3dd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "41-byte reference range at 0x000d3dd0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 41-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "MatchWordPairHighBits is reconstructed in src/reconstructed/word_pair_match.cpp. Entry evidence includes one caller at 0x000d3664. The MSVC 4.2 candidate is byte-exact over all 41 reference bytes; see research/word-pair-match.md and research/word-pair-match-byteexact-report.json."
  }
 ]
