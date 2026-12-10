@@ -18578,5 +18578,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 13-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeFieldOperation is reconstructed in src/reconstructed/object_field_operation.cpp. Entry evidence includes 2 callers beginning at 0x0170e83. The MSVC 4.2 candidate is byte-exact over all 13 reference bytes; see research/object-field-operation.md and research/object-field-operation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00178290",
+  "title": "Reconstruct vtable initialization operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00178290",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "18-byte reference range at 0x00178290",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 18-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeVtable is reconstructed in src/reconstructed/vtable_initialization.cpp. Entry evidence includes 1 callers beginning at 0x0170ae1. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/vtable-initialization.md and research/vtable-initialization-byteexact-report.json."
  }
 ]
