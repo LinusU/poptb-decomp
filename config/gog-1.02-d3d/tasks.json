@@ -23492,5 +23492,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/byte_invoker.cpp is byte-exact; see research/byte-invoker.md."
+ },
+ {
+  "id": "FUNC-0012B870",
+  "title": "Reconstruct copy-from member operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012b870",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012b870",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/copy_object_members.cpp is byte-exact; see research/copy-object-members.md."
+ },
+ {
+  "id": "FUNC-0012B8E0",
+  "title": "Reconstruct append-byte member operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012b8e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012b8e0",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/copy_object_members.cpp is byte-exact; see research/copy-object-members.md."
  }
 ]
