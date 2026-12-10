@@ -18434,5 +18434,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 19-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeFlaggedOperation is reconstructed in src/reconstructed/flagged_operation_call.cpp. Entry evidence includes one caller at 0x0008b815. The MSVC 4.2 candidate is byte-exact over all 19 reference bytes; see research/flagged-operation-call.md and research/flagged-operation-call-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00146E80",
+  "title": "Reconstruct operation result test",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00146e80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x00146e80",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 28-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeOperationTest is reconstructed in src/reconstructed/operation_result_test.cpp. Entry evidence includes three callers beginning at 0x00128328. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/operation-result-test.md and research/operation-result-test-byteexact-report.json."
  }
 ]
