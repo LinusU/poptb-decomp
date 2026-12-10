@@ -16855,8 +16855,8 @@
  {
   "id": "FUNC-0015E0A0",
   "title": "Reconstruct framed bounded object lookup",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015e0a0",
   "depends_on": [
    "PILOT-001"
@@ -16867,7 +16867,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "LookupBoundedObject is reconstructed in src/reconstructed/framed_bounded_lookup.c. Direct-call evidence includes 9 callers beginning at 0x0015acce. The MSVC 4.2 /Oy- candidate is byte-exact over all 54 reference bytes; see research/framed-bounded-lookup.md and research/framed-bounded-lookup-byteexact-report.json."
  }
 ]
