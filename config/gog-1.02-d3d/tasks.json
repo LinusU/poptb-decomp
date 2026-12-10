@@ -17578,5 +17578,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 75-byte reference range with no unmatched candidate bytes.",
   "status": "claimed",
   "result": ""
+ },
+ {
+  "id": "FUNC-00174A90",
+  "title": "Reconstruct indexed triple initialization",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00174a90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "70-byte reference range at 0x00174a90",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 70-byte reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
