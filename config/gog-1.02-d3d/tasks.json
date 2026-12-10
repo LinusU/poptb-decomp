@@ -17600,8 +17600,8 @@
  {
   "id": "FUNC-0004B070",
   "title": "Reconstruct doubled global initialization",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0004b070",
   "depends_on": [
    "PILOT-001"
@@ -17612,7 +17612,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 32-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InitializeDoubledGlobal is reconstructed in src/reconstructed/doubled_global_initialization.cpp. Entry evidence includes one caller at 0x000aa589. The MSVC 4.2 candidate is byte-exact over all 32 reference bytes; see research/doubled-global-initialization.md and research/doubled-global-initialization-byteexact-report.json."
  }
 ]
