@@ -22988,5 +22988,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/virtual_forwarders5.cpp is byte-exact; see research/virtual-forwarders5.md."
+ },
+ {
+  "id": "FUNC-00063190",
+  "title": "Reconstruct nested pair reset",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00063190",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "32-byte reference range at 0x00063190",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/nested_pair_reset.cpp is byte-exact; see research/nested-pair-reset.md."
  }
 ]
