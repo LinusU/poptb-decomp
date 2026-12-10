@@ -18308,5 +18308,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 24-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeFileOperation is reconstructed in src/reconstructed/three_arg_forward.cpp. Entry evidence includes 29 callers beginning at 0x0000c740. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/three-arg-forward.md and research/three-arg-forward-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015C210",
+  "title": "Reconstruct allocation wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015c210",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "20-byte reference range at 0x0015c210",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 20-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Allocate is reconstructed in src/reconstructed/allocation_wrapper.cpp. Entry evidence includes 60 callers beginning at 0x0001fd4d. The MSVC 4.2 candidate is byte-exact over all 20 reference bytes; see research/allocation-wrapper.md and research/allocation-wrapper-byteexact-report.json."
  }
 ]
