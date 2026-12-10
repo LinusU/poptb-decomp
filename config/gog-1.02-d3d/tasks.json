@@ -21836,5 +21836,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/static_thunk_tail_calls.cpp is byte-exact; see research/static-thunk-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0012E120",
+  "title": "Reconstruct vtable tail constructor",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012e120",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x0012e120",
+   "vtable pointer store evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/vtable_tail_constructors.cpp is byte-exact; see research/vtable-tail-constructors.md."
+ },
+ {
+  "id": "FUNC-0014E350",
+  "title": "Reconstruct vtable tail constructor",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0014e350",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x0014e350",
+   "vtable pointer store evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/vtable_tail_constructors.cpp is byte-exact; see research/vtable-tail-constructors.md."
  }
 ]
