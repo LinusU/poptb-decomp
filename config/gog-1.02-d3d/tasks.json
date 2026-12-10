@@ -17560,5 +17560,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 39-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "CheckPeriodicRecord is reconstructed in src/reconstructed/periodic_record_dispatch.cpp. Entry evidence includes one caller at 0x0001b5ff. The MSVC 4.2 candidate is byte-exact over all 39 reference bytes; see research/periodic-record-dispatch.md and research/periodic-record-dispatch-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00174C10",
+  "title": "Reconstruct linked payload minimum lookup",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00174c10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "75-byte reference range at 0x00174c10",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 75-byte reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
