@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "aa995193068ece24e0a4e0c0ee2d0e9d3c2bf6de218e8a383b0c13cdb06d6261",
+  "matched_bytes": 36,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "UpdateElevation",
+      "status": "exact",
+      "reference_rva": "0x45c20",
+      "reference_bytes": 36,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 36,
+      "matched_bytes": 36,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

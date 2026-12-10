@@ -18074,5 +18074,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 31-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "SelectModeByte is reconstructed in src/reconstructed/mode_byte_select.cpp. Entry evidence includes 43 callers beginning at 0x00015b2b. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/mode-byte-select.md and research/mode-byte-select-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00045C20",
+  "title": "Reconstruct elevation update",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00045c20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "36-byte reference range at 0x00045c20",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 36-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "UpdateElevation is reconstructed in src/reconstructed/elevation_update.cpp. Entry evidence includes 12 callers beginning at 0x00045b93. The MSVC 4.2 candidate is byte-exact over all 36 reference bytes; see research/elevation-update.md and research/elevation-update-byteexact-report.json."
  }
 ]
