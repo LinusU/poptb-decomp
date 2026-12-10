@@ -1,0 +1,82 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "84ddfe60ab7185f4723d77ab8ce46548cb798cbc6c7f222f9005464e1060fa24",
+  "matched_bytes": 209,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ConfigureStoreA41",
+      "status": "exact",
+      "reference_rva": "0xa41b0",
+      "reference_bytes": 34,
+      "candidate_rva": "0x2010",
+      "candidate_bytes": 34,
+      "matched_bytes": 34,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConditionalPair78c",
+      "status": "exact",
+      "reference_rva": "0x78c00",
+      "reference_bytes": 35,
+      "candidate_rva": "0xba3f1",
+      "candidate_bytes": 35,
+      "matched_bytes": 35,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConfigureTriple",
+      "status": "exact",
+      "reference_rva": "0xb0140",
+      "reference_bytes": 35,
+      "candidate_rva": "0x12eee2",
+      "candidate_bytes": 35,
+      "matched_bytes": 35,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TwoStageConfigure151",
+      "status": "exact",
+      "reference_rva": "0x151360",
+      "reference_bytes": 39,
+      "candidate_rva": "0x1da1f3",
+      "candidate_bytes": 39,
+      "matched_bytes": 39,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "TestByteChain",
+      "status": "exact",
+      "reference_rva": "0xf3590",
+      "reference_bytes": 32,
+      "candidate_rva": "0x219fce",
+      "candidate_bytes": 32,
+      "matched_bytes": 32,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ForwardTriplet",
+      "status": "exact",
+      "reference_rva": "0x1598a0",
+      "reference_bytes": 34,
+      "candidate_rva": "0x219fac",
+      "candidate_bytes": 34,
+      "matched_bytes": 34,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

@@ -25508,5 +25508,113 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/dispatch_query_pair.cpp is byte-exact; see research/dispatch-query-pair.md."
+ },
+ {
+  "id": "FUNC-000A41B0",
+  "title": "Reconstruct ConfigureStoreA41",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a41b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000a41b0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/configure_operations_batch.cpp is byte-exact; see research/configure-operations-batch.md."
+ },
+ {
+  "id": "FUNC-00078C00",
+  "title": "Reconstruct ConditionalPair78c",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00078c00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00078c00",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/configure_operations_batch.cpp is byte-exact; see research/configure-operations-batch.md."
+ },
+ {
+  "id": "FUNC-000B0140",
+  "title": "Reconstruct ConfigureTriple",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b0140",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000b0140",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/configure_operations_batch.cpp is byte-exact; see research/configure-operations-batch.md."
+ },
+ {
+  "id": "FUNC-00151360",
+  "title": "Reconstruct TwoStageConfigure151",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00151360",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00151360",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/configure_operations_batch.cpp is byte-exact; see research/configure-operations-batch.md."
+ },
+ {
+  "id": "FUNC-001598A0",
+  "title": "Reconstruct ForwardTriplet",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001598a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001598a0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/configure_operations_batch.cpp is byte-exact; see research/configure-operations-batch.md."
+ },
+ {
+  "id": "FUNC-000F3590",
+  "title": "Reconstruct TestByteChain",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f3590",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000f3590",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/configure_operations_batch.cpp is byte-exact; see research/configure-operations-batch.md."
  }
 ]
