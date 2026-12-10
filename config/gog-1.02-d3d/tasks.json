@@ -25812,5 +25812,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/global_arithmetic_operations.cpp is byte-exact; see research/global-arithmetic-operations.md."
+ },
+ {
+  "id": "FUNC-00025140",
+  "title": "Reconstruct Append251",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00025140",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00025140",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/vector_operations.cpp is byte-exact; see research/vector-operations.md."
+ },
+ {
+  "id": "FUNC-0001B520",
+  "title": "Reconstruct ZeroSlot1b520",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001b520",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0001b520",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/vector_operations.cpp is byte-exact; see research/vector-operations.md."
  }
 ]
