@@ -16617,5 +16617,95 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "StoreIncrementedRecordByte is reconstructed in src/reconstructed/indirect_record_operations.c. Entry evidence includes one caller at 0x000fb5d2. The MSVC 4.2 candidate is byte-exact over all 22 reference bytes; see research/indirect-record-operations.md and research/indirect-record-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00126390",
+  "title": "Reconstruct four-argument constant indirect operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00126390",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "18-byte reference range at 0x00126390",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-001263B0",
+  "title": "Reconstruct four-argument indirect operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001263b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x001263b0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00126560",
+  "title": "Reconstruct boolean indirect operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00126560",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "22-byte reference range at 0x00126560",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00129C50",
+  "title": "Reconstruct inner virtual release",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00129c50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "25-byte reference range at 0x00129c50",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-0016E380",
+  "title": "Reconstruct guarded field release",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016e380",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "26-byte reference range at 0x0016e380",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
