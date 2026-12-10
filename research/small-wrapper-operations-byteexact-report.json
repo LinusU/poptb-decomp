@@ -1,0 +1,142 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "16b0f462a09c9c70679214735137ffc21c11bd1906a9f5fe6e8dc13db5377379",
+  "matched_bytes": 169,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "Fwd2Args146",
+      "status": "exact",
+      "reference_rva": "0x146f10",
+      "reference_bytes": 19,
+      "candidate_rva": "0x2010",
+      "candidate_bytes": 19,
+      "matched_bytes": 19,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Fwd2Args14e",
+      "status": "exact",
+      "reference_rva": "0x14e6a0",
+      "reference_bytes": 19,
+      "candidate_rva": "0xc581",
+      "candidate_bytes": 19,
+      "matched_bytes": 19,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Cfg1617",
+      "status": "exact",
+      "reference_rva": "0x1617b0",
+      "reference_bytes": 19,
+      "candidate_rva": "0x20d22",
+      "candidate_bytes": 19,
+      "matched_bytes": 19,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FwdArg14d",
+      "status": "exact",
+      "reference_rva": "0x14df80",
+      "reference_bytes": 16,
+      "candidate_rva": "0x20d35",
+      "candidate_bytes": 16,
+      "matched_bytes": 16,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FwdArg102",
+      "status": "exact",
+      "reference_rva": "0x102080",
+      "reference_bytes": 14,
+      "candidate_rva": "0x44616",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CfgC910",
+      "status": "exact",
+      "reference_rva": "0xc910",
+      "reference_bytes": 14,
+      "candidate_rva": "0x44624",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Cfg7e4f0",
+      "status": "exact",
+      "reference_rva": "0x7e4f0",
+      "reference_bytes": 14,
+      "candidate_rva": "0xd3b35",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Cfg126980",
+      "status": "exact",
+      "reference_rva": "0x126980",
+      "reference_bytes": 14,
+      "candidate_rva": "0x17cb36",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Cfg12be70",
+      "status": "exact",
+      "reference_rva": "0x12be70",
+      "reference_bytes": 14,
+      "candidate_rva": "0x1b1d77",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeIndirect167",
+      "status": "exact",
+      "reference_rva": "0x167570",
+      "reference_bytes": 13,
+      "candidate_rva": "0x1e1ac8",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "CallAndClearB26",
+      "status": "exact",
+      "reference_rva": "0xb26b0",
+      "reference_bytes": 13,
+      "candidate_rva": "0x2681e5",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

@@ -24626,5 +24626,203 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/locked_operation.cpp is byte-exact; see research/locked-operation.md."
+ },
+ {
+  "id": "FUNC-00146F10",
+  "title": "Reconstruct Fwd2Args146",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00146f10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00146f10",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-0014E6A0",
+  "title": "Reconstruct Fwd2Args14e",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0014e6a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0014e6a0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-001617B0",
+  "title": "Reconstruct Cfg1617",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001617b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001617b0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-0014DF80",
+  "title": "Reconstruct FwdArg14d",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0014df80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0014df80",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-00102080",
+  "title": "Reconstruct FwdArg102",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00102080",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00102080",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-0000C910",
+  "title": "Reconstruct CfgC910",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000c910",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0000c910",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-0007E4F0",
+  "title": "Reconstruct Cfg7e4f0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0007e4f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0007e4f0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-00126980",
+  "title": "Reconstruct Cfg126980",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00126980",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00126980",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-0012BE70",
+  "title": "Reconstruct Cfg12be70",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012be70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012be70",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-00167570",
+  "title": "Reconstruct InvokeIndirect167",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00167570",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00167570",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-000B26B0",
+  "title": "Reconstruct CallAndClearB26",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b26b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000b26b0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
  }
 ]
