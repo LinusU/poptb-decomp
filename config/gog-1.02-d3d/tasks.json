@@ -18758,5 +18758,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 32-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeValueTable is reconstructed in src/reconstructed/value_table_init.cpp. Entry evidence includes 2 callers beginning at 0x017037b. The MSVC 4.2 candidate is byte-exact over all 32 reference bytes; see research/value-table-init.md and research/value-table-init-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00176D00",
+  "title": "Reconstruct extended table object initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00176d00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "32-byte reference range at 0x00176d00",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 32-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeExtendedTable is reconstructed in src/reconstructed/extended_table_init.cpp. Entry evidence includes 2 callers beginning at 0x0170463. The MSVC 4.2 candidate is byte-exact over all 32 reference bytes; see research/extended-table-init.md and research/extended-table-init-byteexact-report.json."
  }
 ]
