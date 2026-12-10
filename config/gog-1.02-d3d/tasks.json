@@ -24824,5 +24824,113 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/small_wrapper_operations.cpp is byte-exact; see research/small-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-0012B780",
+  "title": "Reconstruct Obj12b::Reinit",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012b780",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012b780",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_wrapper_operations.cpp is byte-exact; see research/member-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-000B0820",
+  "title": "Reconstruct ObjB08::InvokePair",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b0820",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000b0820",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_wrapper_operations.cpp is byte-exact; see research/member-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-001282D0",
+  "title": "Reconstruct Obj128::ConditionalInvoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001282d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001282d0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_wrapper_operations.cpp is byte-exact; see research/member-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-00155410",
+  "title": "Reconstruct Obj155::ForwardIfPresent",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00155410",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00155410",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_wrapper_operations.cpp is byte-exact; see research/member-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-0016E830",
+  "title": "Reconstruct Obj16e::InvokeBoth",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016e830",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0016e830",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_wrapper_operations.cpp is byte-exact; see research/member-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-0012A480",
+  "title": "Reconstruct Obj12a::Chain",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a480",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012a480",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_wrapper_operations.cpp is byte-exact; see research/member-wrapper-operations.md."
  }
 ]

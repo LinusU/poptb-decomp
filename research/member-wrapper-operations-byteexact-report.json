@@ -1,0 +1,82 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "77577db5bd097b6fc5aa6b9a517a7de974518b0d525d77cc809e01fe764b582b",
+  "matched_bytes": 99,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "Reinit12b780",
+      "status": "exact",
+      "reference_rva": "0x12b780",
+      "reference_bytes": 19,
+      "candidate_rva": "0x2010",
+      "candidate_bytes": 19,
+      "matched_bytes": 19,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokePairb0820",
+      "status": "exact",
+      "reference_rva": "0xb0820",
+      "reference_bytes": 17,
+      "candidate_rva": "0x315e1",
+      "candidate_bytes": 17,
+      "matched_bytes": 17,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConditionalInvoke1282d0",
+      "status": "exact",
+      "reference_rva": "0x1282d0",
+      "reference_bytes": 17,
+      "candidate_rva": "0x328d2",
+      "candidate_bytes": 17,
+      "matched_bytes": 17,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ForwardIfPresent155410",
+      "status": "exact",
+      "reference_rva": "0x155410",
+      "reference_bytes": 17,
+      "candidate_rva": "0x515d3",
+      "candidate_bytes": 17,
+      "matched_bytes": 17,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeBoth16e830",
+      "status": "exact",
+      "reference_rva": "0x16e830",
+      "reference_bytes": 17,
+      "candidate_rva": "0x556b6",
+      "candidate_bytes": 17,
+      "matched_bytes": 17,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Chain12a480",
+      "status": "exact",
+      "reference_rva": "0x12a480",
+      "reference_bytes": 12,
+      "candidate_rva": "0x55d47",
+      "candidate_bytes": 12,
+      "matched_bytes": 12,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
