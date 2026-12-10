@@ -19460,5 +19460,545 @@
   "acceptance": "Require compare_image_ranges exact over the full 29-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "StoreModeAndInvoke is reconstructed in src/reconstructed/store_mode_invoke.cpp. No direct callers were found; aligned entry and padding provide location evidence. The MSVC 4.2 candidate is byte-exact over all 29 reference bytes; see research/store-mode-invoke.md and research/store-mode-invoke-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00001980",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00001980",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x00001980",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation00 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0000E250",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000e250",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0000e250",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation01 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0000E490",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000e490",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0000e490",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation02 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0000E510",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000e510",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0000e510",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation03 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0000E680",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000e680",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0000e680",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation04 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0000E810",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000e810",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0000e810",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation05 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0000F560",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000f560",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0000f560",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation06 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0000FDE0",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000fde0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0000fde0",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation07 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000283A0",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000283a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x000283a0",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation08 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0002CDD0",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002cdd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0002cdd0",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation09 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0004ABE0",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0004abe0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0004abe0",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation10 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00072D80",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00072d80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x00072d80",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation11 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00072D90",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00072d90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x00072d90",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation12 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00086A30",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00086a30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x00086a30",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation13 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00086A40",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00086a40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x00086a40",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation14 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00086A50",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00086a50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x00086a50",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation15 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0009D060",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009d060",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0009d060",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation16 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0009EB40",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009eb40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0009eb40",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation17 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000A13B0",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a13b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x000a13b0",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation18 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000B1DE0",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b1de0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x000b1de0",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation19 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000B67C0",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b67c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x000b67c0",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation20 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000B67D0",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b67d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x000b67d0",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation21 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000C5A20",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c5a20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x000c5a20",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation22 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000C5A30",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c5a30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x000c5a30",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation23 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000E4570",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000e4570",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x000e4570",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation24 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000FFC10",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ffc10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x000ffc10",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation25 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-001272C0",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001272c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x001272c0",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation26 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-001276E0",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001276e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x001276e0",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation27 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015B6C0",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015b6c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0015b6c0",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation28 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016E770",
+  "title": "Reconstruct empty operation entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016e770",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "1-byte reference range at 0x0016e770",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "EmptyOperation29 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
  }
 ]
