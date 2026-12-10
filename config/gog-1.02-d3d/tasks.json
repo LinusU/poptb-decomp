@@ -18362,5 +18362,41 @@
   "acceptance": "Require compare_image_ranges exact over the full 18-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeModeOperation1 is reconstructed in src/reconstructed/mode_operation_forwarders.cpp. Entry evidence includes three callers beginning at 0x0015d848. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/mode-operation-forwarders.md and research/mode-operation-forwarders-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00165000",
+  "title": "Reconstruct byte operation forwarder",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00165000",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "18-byte reference range at 0x00165000",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 18-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeByteOperation4 is reconstructed in src/reconstructed/byte_operation_forwarder.cpp. Entry evidence includes one caller at 0x0015d7bf. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/other-operation-forwarders.md and research/other-operation-forwarders-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015C2E0",
+  "title": "Reconstruct wide operation forwarder",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015c2e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "26-byte reference range at 0x0015c2e0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 26-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeWideOperationZero is reconstructed in src/reconstructed/wide_operation_forwarder.cpp. Entry evidence includes one caller at 0x000262e7. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/other-operation-forwarders.md and research/other-operation-forwarders-byteexact-report.json."
  }
 ]

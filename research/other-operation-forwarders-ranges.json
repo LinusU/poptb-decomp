@@ -1,0 +1,1 @@
+[{"symbol":"InvokeByteOperation4","reference_rva":"0x00165000","reference_size":18,"candidate_rva":"0x00001000","candidate_size":18},{"symbol":"InvokeWideOperationZero","reference_rva":"0x0015c2e0","reference_size":26,"candidate_rva":"0x00001030","candidate_size":26}]
