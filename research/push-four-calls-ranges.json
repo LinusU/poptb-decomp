@@ -1,0 +1,1 @@
+[{"symbol": "PushFourCallC3600", "reference_rva": "0xc3600", "reference_size": 11, "candidate_rva": "0x6a240", "candidate_size": 11}, {"symbol": "PushFourCallFF550", "reference_rva": "0xff550", "reference_size": 11, "candidate_rva": "0x118430", "candidate_size": 11}]

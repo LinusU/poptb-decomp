@@ -20666,5 +20666,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "backward tail call is reconstructed in src/reconstructed/backward_tail_calls.cpp and is byte-exact; see research/backward-tail-calls.md."
+ },
+ {
+  "id": "FUNC-000C3600",
+  "title": "Reconstruct push-four call wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c3600",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x000c3600",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "push-four call wrapper is reconstructed in src/reconstructed/push_four_calls.cpp and is byte-exact; see research/push-four-calls.md."
+ },
+ {
+  "id": "FUNC-000FF550",
+  "title": "Reconstruct push-four call wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ff550",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x000ff550",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "push-four call wrapper is reconstructed in src/reconstructed/push_four_calls.cpp and is byte-exact; see research/push-four-calls.md."
  }
 ]

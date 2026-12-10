@@ -1,0 +1,3 @@
+# Push-four call wrapper batch
+
+Status: **raw byte-exact**, 22/22 bytes across two wrappers at `0x000c3600` and `0x000ff550`. Names are descriptive. Each wrapper pushes the constant `4`, calls a backward operation and discards the argument. Both are ordinary C++ in [`push_four_calls.cpp`](../src/reconstructed/push_four_calls.cpp), with no assembly. Harness-only filler reproduces the backward call displacements; filler and downstream stubs are layout scaffolding. Entry evidence is the aligned padding-surrounded function shape; no direct callers were found, so these entries may be indirect or unreferenced. See [the range manifest](push-four-calls-ranges.json) and [the strict report](push-four-calls-byteexact-report.json). Historical naming and ownership remain unverified.
