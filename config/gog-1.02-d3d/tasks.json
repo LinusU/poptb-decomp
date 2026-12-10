@@ -17860,8 +17860,8 @@
  {
   "id": "FUNC-000B12B0",
   "title": "Reconstruct triple record lookup",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x000b12b0",
   "depends_on": [
    "PILOT-001"
@@ -17872,7 +17872,27 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 65-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "The triple record lookup is understood and closely reproduced, but MSVC reloads the count from memory instead of preserving it in ebx. See research/count-lookup-codegen-blocked.md.",
+  "blocker": "MSVC 4.2 chooses memory-count comparisons rather than the reference preserved ebx count."
+ },
+ {
+  "id": "FUNC-000F2720",
+  "title": "Reconstruct mode-node count",
+  "state": "blocked",
+  "owner": "",
+  "function_rva": "0x000f2720",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "63-byte reference range at 0x000f2720",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 63-byte reference range with no unmatched candidate bytes.",
+  "status": "blocked-codegen",
+  "result": "The mode-node count is understood and reproduces the loop exactly except for the initial null test form. See research/count-lookup-codegen-blocked.md.",
+  "blocker": "MSVC 4.2 canonicalizes the initial null check to test despite the reference cmp with the zeroed count register."
  }
 ]
