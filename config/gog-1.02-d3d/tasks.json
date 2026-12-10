@@ -18416,5 +18416,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 19-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeProcessMode is reconstructed in src/reconstructed/boolean_mode_call.cpp. Entry evidence includes 18 callers beginning at 0x00010e7c. The MSVC 4.2 candidate is byte-exact over all 19 reference bytes; see research/boolean-mode-call.md and research/boolean-mode-call-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016E460",
+  "title": "Reconstruct flagged operation call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016e460",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "19-byte reference range at 0x0016e460",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 19-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeFlaggedOperation is reconstructed in src/reconstructed/flagged_operation_call.cpp. Entry evidence includes one caller at 0x0008b815. The MSVC 4.2 candidate is byte-exact over all 19 reference bytes; see research/flagged-operation-call.md and research/flagged-operation-call-byteexact-report.json."
  }
 ]
