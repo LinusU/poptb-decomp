@@ -1,0 +1,1 @@
+[{"symbol": "AdjustModeFlags", "reference_rva": "0x43910", "reference_size": 57, "candidate_rva": "0x2010", "candidate_size": 57}, {"symbol": "SelectModeStore", "reference_rva": "0xa3e50", "reference_size": 46, "candidate_rva": "0x2049", "candidate_size": 46}]

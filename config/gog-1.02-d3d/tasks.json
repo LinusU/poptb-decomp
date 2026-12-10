@@ -23834,5 +23834,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/small_forward_operations.cpp is byte-exact; see research/small-forward-operations.md."
+ },
+ {
+  "id": "FUNC-00043910",
+  "title": "Reconstruct adjust mode flags leaf",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00043910",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00043910",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/mode_flag_leaves.cpp is byte-exact; see research/mode-flag-leaves.md."
+ },
+ {
+  "id": "FUNC-000A3E50",
+  "title": "Reconstruct select mode store leaf",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a3e50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000a3e50",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/mode_flag_leaves.cpp is byte-exact; see research/mode-flag-leaves.md."
  }
 ]
