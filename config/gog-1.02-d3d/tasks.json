@@ -18002,5 +18002,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 28-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeTripleWords is reconstructed in src/reconstructed/triple_word_initialization.cpp. Entry evidence includes 5 callers beginning at 0x00084e8d. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/triple-word-initialization.md and research/triple-word-initialization-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00001040",
+  "title": "Reconstruct record array reset",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00001040",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "74-byte reference range at 0x00001040",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 74-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ResetRecordArray is reconstructed in src/reconstructed/record_array_reset.cpp. Entry evidence includes 4 callers beginning at 0x0002b581. The MSVC 4.2 candidate is byte-exact over all 74 reference bytes; see research/record-array-reset.md and research/record-array-reset-byteexact-report.json."
  }
 ]
