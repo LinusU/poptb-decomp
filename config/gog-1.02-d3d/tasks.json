@@ -18200,5 +18200,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 32-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeGlobalMethodFive is reconstructed in src/reconstructed/global_method_five.cpp. Entry evidence includes callers at 0x0007a2f2 and 0x000a4650. The MSVC 4.2 candidate is byte-exact over all 32 reference bytes; see research/global-method-five.md and research/global-method-five-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0008B450",
+  "title": "Reconstruct linked-list apply",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0008b450",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "35-byte reference range at 0x0008b450",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 35-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ApplyToLinkedNodes is reconstructed in src/reconstructed/linked_list_apply.cpp. Entry evidence includes six callers beginning at 0x0001c5c9. The MSVC 4.2 candidate is byte-exact over all 35 reference bytes; see research/linked-list-apply.md and research/linked-list-apply-byteexact-report.json."
  }
 ]
