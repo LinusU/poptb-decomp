@@ -23186,5 +23186,167 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/deleting_destructors.cpp is byte-exact; see research/deleting-destructors.md."
+ },
+ {
+  "id": "FUNC-000283B0",
+  "title": "Reconstruct constructor array loop at 0x000283b0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000283b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x000283b0",
+   "aligned entry, static-array construction shape",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/constructor_array_loops.cpp is byte-exact; see research/constructor-array-loops.md."
+ },
+ {
+  "id": "FUNC-0007E2A0",
+  "title": "Reconstruct constructor array loop at 0x0007e2a0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0007e2a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x0007e2a0",
+   "aligned entry, static-array construction shape",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/constructor_array_loops.cpp is byte-exact; see research/constructor-array-loops.md."
+ },
+ {
+  "id": "FUNC-0007E2D0",
+  "title": "Reconstruct constructor array loop at 0x0007e2d0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0007e2d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x0007e2d0",
+   "aligned entry, static-array construction shape",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/constructor_array_loops.cpp is byte-exact; see research/constructor-array-loops.md."
+ },
+ {
+  "id": "FUNC-000B6770",
+  "title": "Reconstruct constructor array loop at 0x000b6770",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b6770",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x000b6770",
+   "aligned entry, static-array construction shape",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/constructor_array_loops.cpp is byte-exact; see research/constructor-array-loops.md."
+ },
+ {
+  "id": "FUNC-000B67E0",
+  "title": "Reconstruct constructor array loop at 0x000b67e0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b67e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x000b67e0",
+   "aligned entry, static-array construction shape",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/constructor_array_loops.cpp is byte-exact; see research/constructor-array-loops.md."
+ },
+ {
+  "id": "FUNC-000B6800",
+  "title": "Reconstruct constructor array loop at 0x000b6800",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b6800",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x000b6800",
+   "aligned entry, static-array construction shape",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/constructor_array_loops.cpp is byte-exact; see research/constructor-array-loops.md."
+ },
+ {
+  "id": "FUNC-000E4590",
+  "title": "Reconstruct constructor array loop at 0x000e4590",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000e4590",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x000e4590",
+   "aligned entry, static-array construction shape",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/constructor_array_loops.cpp is byte-exact; see research/constructor-array-loops.md."
+ },
+ {
+  "id": "FUNC-000E45B0",
+  "title": "Reconstruct constructor array loop at 0x000e45b0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000e45b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x000e45b0",
+   "aligned entry, static-array construction shape",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/constructor_array_loops.cpp is byte-exact; see research/constructor-array-loops.md."
+ },
+ {
+  "id": "FUNC-000E4C30",
+  "title": "Reconstruct constructor array loop at 0x000e4c30",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000e4c30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x000e4c30",
+   "aligned entry, static-array construction shape",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/constructor_array_loops.cpp is byte-exact; see research/constructor-array-loops.md."
  }
 ]

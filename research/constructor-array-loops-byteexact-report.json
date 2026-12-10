@@ -1,0 +1,118 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "16fdc5853b99d62303f72e771367dbfc84201bd8056779745d6feb0e2f039cc8",
+  "matched_bytes": 252,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ConstructLoop283b0",
+      "status": "exact",
+      "reference_rva": "0x283b0",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1db208",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConstructLoop7e2a0",
+      "status": "exact",
+      "reference_rva": "0x7e2a0",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1db233",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConstructLoop7e2d0",
+      "status": "exact",
+      "reference_rva": "0x7e2d0",
+      "reference_bytes": 28,
+      "candidate_rva": "0x2020",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConstructLoopb6770",
+      "status": "exact",
+      "reference_rva": "0xb6770",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1db25e",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConstructLoopb67e0",
+      "status": "exact",
+      "reference_rva": "0xb67e0",
+      "reference_bytes": 28,
+      "candidate_rva": "0x9044c",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConstructLoopb6800",
+      "status": "exact",
+      "reference_rva": "0xb6800",
+      "reference_bytes": 28,
+      "candidate_rva": "0x11e898",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConstructLoope4590",
+      "status": "exact",
+      "reference_rva": "0xe4590",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1daa74",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConstructLoope45b0",
+      "status": "exact",
+      "reference_rva": "0xe45b0",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1daaf0",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ConstructLoope4c30",
+      "status": "exact",
+      "reference_rva": "0xe4c30",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1db1ec",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
