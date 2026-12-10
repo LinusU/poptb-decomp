@@ -18686,5 +18686,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 24-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeStaticDataOperation is reconstructed in src/reconstructed/static_data_operation.cpp. Entry evidence includes 1 callers beginning at 0x01672ac. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/static-data-operation.md and research/static-data-operation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00177820",
+  "title": "Reconstruct object field initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00177820",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "32-byte reference range at 0x00177820",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 32-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeWithFields is reconstructed in src/reconstructed/object_field_init.cpp. Entry evidence includes 1 callers beginning at 0x0170929. The MSVC 4.2 candidate is byte-exact over all 32 reference bytes; see research/object-field-init.md and research/object-field-init-byteexact-report.json."
  }
 ]
