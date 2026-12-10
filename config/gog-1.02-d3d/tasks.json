@@ -18938,5 +18938,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 38-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeByteCommand23 is reconstructed in src/reconstructed/byte_command_wrappers.cpp. Entry evidence includes 1 callers beginning at 0x0001077b. The MSVC 4.2 candidate is byte-exact over all 38 reference bytes; see research/byte-command-wrappers.md and research/byte-command-wrappers-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015B1B0",
+  "title": "Reconstruct locked operation wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015b1b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "58-byte reference range at 0x0015b1b0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 58-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeLockedOperation is reconstructed in src/reconstructed/locked_operation.cpp. Entry evidence includes 1 callers beginning at 0x0015b1fc. The MSVC 4.2 candidate is byte-exact over all 58 reference bytes; see research/locked-operation.md and research/locked-operation-byteexact-report.json."
  }
 ]
