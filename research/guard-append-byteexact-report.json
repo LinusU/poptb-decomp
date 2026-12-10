@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "23f2a422b5e0736e499e5be5764494ce32f583172fba9a5234091197203684bb",
+  "matched_bytes": 48,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "GuardAppend::AppendByte",
+      "status": "exact",
+      "reference_rva": "0x159730",
+      "reference_bytes": 48,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 48,
+      "matched_bytes": 48,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

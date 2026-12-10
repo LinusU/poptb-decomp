@@ -23546,5 +23546,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/guard_invoker.cpp is byte-exact; see research/guard-invoker.md."
+ },
+ {
+  "id": "FUNC-00159730",
+  "title": "Reconstruct guard append-byte operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00159730",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "48-byte reference range at 0x00159730",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/guard_append.cpp is byte-exact; see research/guard-append.md."
  }
 ]
