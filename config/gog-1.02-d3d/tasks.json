@@ -17749,8 +17749,8 @@
  {
   "id": "FUNC-00042B00",
   "title": "Reconstruct conditional byte overrides",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00042b00",
   "depends_on": [
    "PILOT-001"
@@ -17761,7 +17761,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 55-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "StoreByteOverrides is reconstructed in src/reconstructed/byte_override_store.cpp. Entry evidence includes 2 callers beginning at 0x000a527f. The MSVC 4.2 candidate is byte-exact over all 55 reference bytes; see research/byte-override-store.md and research/byte-override-store-byteexact-report.json."
  }
 ]
