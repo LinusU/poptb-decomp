@@ -19082,5 +19082,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 3-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ReturnZero is reconstructed in src/reconstructed/zero_result.cpp. Entry evidence includes 3 callers beginning at 0x000a3d37. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/zero-result.md and research/zero-result-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016E3C0",
+  "title": "Reconstruct field operation test",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016e3c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "33-byte reference range at 0x0016e3c0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 33-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeFieldOperationTest is reconstructed in src/reconstructed/field_operation_test.cpp. Entry evidence includes 3 callers beginning at 0x0008b3c9. The MSVC 4.2 candidate is byte-exact over all 33 reference bytes; see research/field-operation-test.md and research/field-operation-test-byteexact-report.json."
  }
 ]
