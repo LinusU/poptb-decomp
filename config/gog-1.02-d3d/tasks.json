@@ -19424,5 +19424,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 44-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ConfigureModeObject is reconstructed in src/reconstructed/object_mode_initialize.cpp. Entry evidence includes one caller at 0x000d37ef. The MSVC 4.2 candidate is byte-exact over all 44 reference bytes; see research/object-mode-initialize.md and research/object-mode-initialize-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000E4530",
+  "title": "Reconstruct two-vtable array initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000e4530",
+  "depends_on": [
+   "FUNC-000E4550"
+  ],
+  "scope": [
+   "28-byte reference range at 0x000e4530",
+   "indirect static-array entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 28-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeTwoVtableArray is reconstructed in src/reconstructed/two_vtable_array_init.cpp. No direct callers were found, consistent with indirect static-array construction. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/two-vtable-array-init.md and research/two-vtable-array-init-byteexact-report.json."
  }
 ]
