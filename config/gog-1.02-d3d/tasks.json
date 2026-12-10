@@ -16621,8 +16621,8 @@
  {
   "id": "FUNC-00126390",
   "title": "Reconstruct four-argument constant indirect operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00126390",
   "depends_on": [
    "PILOT-001"
@@ -16633,14 +16633,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeIndirectConstant is reconstructed in src/reconstructed/indirect_object_operations.cpp. Entry evidence includes one caller at 0x00159984. The MSVC 4.2 candidate is byte-exact over all 18 reference bytes; see research/indirect-object-operations.md and research/indirect-object-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001263B0",
   "title": "Reconstruct four-argument indirect operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001263b0",
   "depends_on": [
    "PILOT-001"
@@ -16651,14 +16651,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeIndirectQuad is reconstructed in src/reconstructed/indirect_object_operations.cpp. Entry evidence includes 4 callers beginning at 0x0009ac63. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/indirect-object-operations.md and research/indirect-object-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00126560",
   "title": "Reconstruct boolean indirect operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00126560",
   "depends_on": [
    "PILOT-001"
@@ -16669,14 +16669,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeIndirectBoolean is reconstructed in src/reconstructed/indirect_object_operations.cpp. Entry evidence includes 4 callers beginning at 0x0002747f. The MSVC 4.2 candidate is byte-exact over all 22 reference bytes; see research/indirect-object-operations.md and research/indirect-object-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00129C50",
   "title": "Reconstruct inner virtual release",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00129c50",
   "depends_on": [
    "PILOT-001"
@@ -16687,14 +16687,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "ReleaseInnerObject is reconstructed in src/reconstructed/indirect_object_operations.cpp. Entry evidence includes 5 callers beginning at 0x0012d8e8. The MSVC 4.2 candidate is byte-exact over all 25 reference bytes; see research/indirect-object-operations.md and research/indirect-object-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0016E380",
   "title": "Reconstruct guarded field release",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0016e380",
   "depends_on": [
    "PILOT-001"
@@ -16705,7 +16705,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "ReleaseField14 is reconstructed in src/reconstructed/indirect_object_operations.cpp. Entry evidence includes 4 callers beginning at 0x0016e2b0. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/indirect-object-operations.md and research/indirect-object-operations-byteexact-report.json."
  }
 ]
