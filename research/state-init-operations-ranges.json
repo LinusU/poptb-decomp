@@ -1,0 +1,1 @@
+[{"symbol": "UpdateIfCurrent", "reference_rva": "0x8c420", "reference_size": 26, "candidate_rva": "0x2200", "candidate_size": 26}, {"symbol": "InitStateBlock", "reference_rva": "0xb64a0", "reference_size": 51, "candidate_rva": "0x221a", "candidate_size": 51}]
