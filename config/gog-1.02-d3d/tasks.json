@@ -23960,5 +23960,131 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/init_sequence_operations.cpp is byte-exact; see research/init-sequence-operations.md."
+ },
+ {
+  "id": "FUNC-0014DF90",
+  "title": "Reconstruct FwdBytePair",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0014df90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0014df90",
+   "aligned entry, direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_object_operations.cpp is byte-exact; see research/small-object-operations.md."
+ },
+ {
+  "id": "FUNC-0016F190",
+  "title": "Reconstruct FwdIndexed16",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016f190",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0016f190",
+   "aligned entry, direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_object_operations.cpp is byte-exact; see research/small-object-operations.md."
+ },
+ {
+  "id": "FUNC-000EEFD0",
+  "title": "Reconstruct CallWhenFlagged",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000eefd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000eefd0",
+   "aligned entry, direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_object_operations.cpp is byte-exact; see research/small-object-operations.md."
+ },
+ {
+  "id": "FUNC-001484A0",
+  "title": "Reconstruct ReleaseField",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001484a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001484a0",
+   "aligned entry, direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_object_operations.cpp is byte-exact; see research/small-object-operations.md."
+ },
+ {
+  "id": "FUNC-00092FD0",
+  "title": "Reconstruct CallWhenNonzero92",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00092fd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00092fd0",
+   "aligned entry, direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_object_operations.cpp is byte-exact; see research/small-object-operations.md."
+ },
+ {
+  "id": "FUNC-0012E130",
+  "title": "Reconstruct ReleaseDirect",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012e130",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012e130",
+   "aligned entry, direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_object_operations.cpp is byte-exact; see research/small-object-operations.md."
+ },
+ {
+  "id": "FUNC-000297C0",
+  "title": "Reconstruct LookupNamed",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000297c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000297c0",
+   "aligned entry, direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/small_object_operations.cpp is byte-exact; see research/small-object-operations.md."
  }
 ]
