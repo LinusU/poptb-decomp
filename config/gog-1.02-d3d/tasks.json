@@ -19172,5 +19172,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 24-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "TwoVtableObject::Initialize is reconstructed in src/reconstructed/two_vtable_initialization.cpp. Entry evidence includes 3 callers beginning at 0x000e4541. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/two-vtable-initialization.md and research/two-vtable-initialization-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00019480",
+  "title": "Reconstruct indexed entry test",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00019480",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "47-byte reference range at 0x00019480",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 47-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TestIndexedEntry is reconstructed in src/reconstructed/indexed_entry_test.cpp. Entry evidence includes 20 callers beginning at 0x00022f64. The MSVC 4.2 candidate is byte-exact over all 47 reference bytes; see research/indexed-entry-test.md and research/indexed-entry-test-byteexact-report.json."
  }
 ]
