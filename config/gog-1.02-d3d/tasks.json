@@ -17674,8 +17674,8 @@
  {
   "id": "FUNC-000C2B00",
   "title": "Reconstruct clamped high-nibble update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000c2b00",
   "depends_on": [
    "PILOT-001"
@@ -17686,7 +17686,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 53-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "SetClampedHighNibble is reconstructed in src/reconstructed/clamped_high_nibble_update.cpp. Entry evidence includes one caller at 0x0001c5cc. The MSVC 4.2 candidate is byte-exact over all 53 reference bytes; see research/clamped-high-nibble-update.md and research/clamped-high-nibble-update-byteexact-report.json."
  }
 ]
