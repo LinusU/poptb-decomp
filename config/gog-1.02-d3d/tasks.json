@@ -24086,5 +24086,167 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/small_object_operations.cpp is byte-exact; see research/small-object-operations.md."
+ },
+ {
+  "id": "FUNC-00160A30",
+  "title": "Reconstruct ConditionalForward160",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00160a30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00160a30",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_forward_operations.cpp is byte-exact; see research/member-forward-operations.md."
+ },
+ {
+  "id": "FUNC-0016CE10",
+  "title": "Reconstruct ObjCE::Operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016ce10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0016ce10",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_forward_operations.cpp is byte-exact; see research/member-forward-operations.md."
+ },
+ {
+  "id": "FUNC-0016E3A0",
+  "title": "Reconstruct ObjE3::QueryStatus",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016e3a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0016e3a0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_forward_operations.cpp is byte-exact; see research/member-forward-operations.md."
+ },
+ {
+  "id": "FUNC-00117200",
+  "title": "Reconstruct FilterResult117",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00117200",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00117200",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_forward_operations.cpp is byte-exact; see research/member-forward-operations.md."
+ },
+ {
+  "id": "FUNC-00126DB0",
+  "title": "Reconstruct InitPair126",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00126db0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00126db0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_forward_operations.cpp is byte-exact; see research/member-forward-operations.md."
+ },
+ {
+  "id": "FUNC-00146F30",
+  "title": "Reconstruct StoreTripleResult",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00146f30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00146f30",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_forward_operations.cpp is byte-exact; see research/member-forward-operations.md."
+ },
+ {
+  "id": "FUNC-00173C80",
+  "title": "Reconstruct Obj173::Obj173",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00173c80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00173c80",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_forward_operations.cpp is byte-exact; see research/member-forward-operations.md."
+ },
+ {
+  "id": "FUNC-001294C0",
+  "title": "Reconstruct HolderH::ReleaseH",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001294c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001294c0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_forward_operations.cpp is byte-exact; see research/member-forward-operations.md."
+ },
+ {
+  "id": "FUNC-0002B910",
+  "title": "Reconstruct ZeroFillRegion",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002b910",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0002b910",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_forward_operations.cpp is byte-exact; see research/member-forward-operations.md."
  }
 ]

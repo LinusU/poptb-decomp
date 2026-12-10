@@ -1,0 +1,118 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "30608f68f4e453b0025dda6d404fb8697f4a4a95d73eb679b87c5245c7df78e1",
+  "matched_bytes": 225,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ConditionalForward160",
+      "status": "exact",
+      "reference_rva": "0x160a30",
+      "reference_bytes": 24,
+      "candidate_rva": "0x4e9a",
+      "candidate_bytes": 24,
+      "matched_bytes": 24,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Operation",
+      "status": "exact",
+      "reference_rva": "0x16ce10",
+      "reference_bytes": 24,
+      "candidate_rva": "0xb04b",
+      "candidate_bytes": 24,
+      "matched_bytes": 24,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "QueryStatus",
+      "status": "exact",
+      "reference_rva": "0x16e3a0",
+      "reference_bytes": 24,
+      "candidate_rva": "0xc8ee",
+      "candidate_bytes": 24,
+      "matched_bytes": 24,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FilterResult117",
+      "status": "exact",
+      "reference_rva": "0x117200",
+      "reference_bytes": 25,
+      "candidate_rva": "0x13cd1",
+      "candidate_bytes": 25,
+      "matched_bytes": 25,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InitPair126",
+      "status": "exact",
+      "reference_rva": "0x126db0",
+      "reference_bytes": 25,
+      "candidate_rva": "0x1ee84",
+      "candidate_bytes": 25,
+      "matched_bytes": 25,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "StoreTripleResult",
+      "status": "exact",
+      "reference_rva": "0x146f30",
+      "reference_bytes": 25,
+      "candidate_rva": "0x256e5",
+      "candidate_bytes": 25,
+      "matched_bytes": 25,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "Obj173",
+      "status": "exact",
+      "reference_rva": "0x173c80",
+      "reference_bytes": 25,
+      "candidate_rva": "0x2fcc8",
+      "candidate_bytes": 25,
+      "matched_bytes": 25,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ReleaseH",
+      "status": "exact",
+      "reference_rva": "0x1294c0",
+      "reference_bytes": 26,
+      "candidate_rva": "0x4e80",
+      "candidate_bytes": 26,
+      "matched_bytes": 26,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ZeroFillRegion",
+      "status": "exact",
+      "reference_rva": "0x2b910",
+      "reference_bytes": 27,
+      "candidate_rva": "0x346db",
+      "candidate_bytes": 27,
+      "matched_bytes": 27,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
