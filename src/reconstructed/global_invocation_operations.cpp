@@ -14,3 +14,18 @@ long InvokeExternalPairInverted(long first,long second)
  if(FP2(0xd0c604)(first,second)!=0) output=0;
  return output;
 }
+
+long InvokeExternalPairInverted600(long first,long second)
+{
+ long output=1;
+ if(FP2(0xd0c600)(first,second)!=0) output=0;
+ return output;
+}
+typedef long (__stdcall *External1)(long);
+#define FP1(address) (*(External1 *)(dta_58f150+((address)-0x58f150)))
+long InvokeExternalUnaryInverted5FC(long value)
+{
+ long output=1;
+ if(FP1(0xd0c5fc)(value)!=0) output=0;
+ return output;
+}
