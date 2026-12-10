@@ -25848,5 +25848,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/vector_operations.cpp is byte-exact; see research/vector-operations.md."
+ },
+ {
+  "id": "FUNC-0001FB80",
+  "title": "Reconstruct Chain1fb8",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001fb80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0001fb80",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/dispatch_chain_operations.cpp is byte-exact; see research/dispatch-chain-operations.md."
  }
 ]

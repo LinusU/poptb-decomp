@@ -1,0 +1,65 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "c6758f95ff0ee660391a919d26e1ece43ea054bfb618d383e0f90ee6647fff02",
+  "matched_bytes": 11,
+  "unmatched_reference_bytes": 32,
+  "unmatched_candidate_bytes": 32,
+  "ranges": [
+    {
+      "symbol": "Chain1fb8",
+      "status": "different",
+      "reference_rva": "0x1fb80",
+      "reference_bytes": 43,
+      "candidate_rva": "0x1b9c91",
+      "candidate_bytes": 43,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 32,
+      "unmatched_candidate_bytes": 32,
+      "unmatched": [
+        {
+          "kind": "different",
+          "reference_rva": "0x1fb80",
+          "candidate_rva": "0x1b9c91",
+          "size": 3
+        },
+        {
+          "kind": "different",
+          "reference_rva": "0x1fb85",
+          "candidate_rva": "0x1b9c96",
+          "size": 5
+        },
+        {
+          "kind": "different",
+          "reference_rva": "0x1fb8b",
+          "candidate_rva": "0x1b9c9c",
+          "size": 7
+        },
+        {
+          "kind": "different",
+          "reference_rva": "0x1fb93",
+          "candidate_rva": "0x1b9ca4",
+          "size": 5
+        },
+        {
+          "kind": "different",
+          "reference_rva": "0x1fb99",
+          "candidate_rva": "0x1b9caa",
+          "size": 6
+        },
+        {
+          "kind": "different",
+          "reference_rva": "0x1fba1",
+          "candidate_rva": "0x1b9cb2",
+          "size": 3
+        },
+        {
+          "kind": "different",
+          "reference_rva": "0x1fba6",
+          "candidate_rva": "0x1b9cb7",
+          "size": 3
+        }
+      ]
+    }
+  ]
+}
