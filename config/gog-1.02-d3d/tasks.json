@@ -17730,7 +17730,7 @@
  {
   "id": "FUNC-0004C620",
   "title": "Reconstruct constant-table key lookup",
-  "state": "blocked",
+  "state": "done",
   "owner": "",
   "function_rva": "0x0004c620",
   "depends_on": [
@@ -17742,9 +17742,8 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 42-byte reference range with no unmatched candidate bytes.",
-  "status": "blocked-codegen",
-  "result": "The constant-table key lookup is understood and closely reproduced, including the word failure result, but the loop-latch comparison is the inverse equivalent form. See research/table-lookup-codegen-blocked.md.",
-  "blocker": "MSVC 4.2 canonicalizes the loop-latch comparison to the inverse operand order."
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/global_arithmetic_operations.cpp is byte-exact; see research/global-arithmetic-operations.md. The earlier loop-latch blocker is resolved: the 1-based count>=i form with pragma-pack stride-6 entries reproduces the mem-left compare."
  },
  {
   "id": "FUNC-00042B00",

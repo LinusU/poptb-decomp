@@ -15,3 +15,7 @@ The operation scans the constant table at `0x684222` in six-byte steps, starting
 The operation sets dword `0x5d4678` to one, scans words from `0x5a80d2` in `0x3e` byte steps up to `0x5a85e8`, and writes bit three of dword `0x89c661` as a zero/one word before each nonzero entry. The loop and memory schedule are reproduced. The remaining difference is bit extraction order: the reference masks with eight before shifting right by three, while MSVC 4.2 algebraically rewrites every tested mask/shift/division formulation into shift-first followed by a narrow one-bit mask.
 
 No assembly or byte patching was used.
+
+## Update: `0x0004c620` resolved
+
+The constant-table key lookup is now byte-exact in `src/reconstructed/global_arithmetic_operations.cpp` (see research/global-arithmetic-operations.md). The blocker lifted when three details combined: the table keys are full dwords (not words), the stride-6 entry requires `#pragma pack(1)` (default alignment rounds it to 8), and the 1-based `count>=i` loop condition reproduces the mem-left `cmp [count],eax`/`jge` latch that the inverse formulations canonicalized away. The same latch form may apply to the still-open `0x00012930`/`0x00012f00` twins, whose remaining difference is the identical compare-operand flip.
