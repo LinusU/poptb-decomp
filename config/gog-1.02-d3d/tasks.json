@@ -16999,8 +16999,8 @@
  {
   "id": "FUNC-00120B40",
   "title": "Reconstruct field EC object release",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00120b40",
   "depends_on": [
    "PILOT-001"
@@ -17011,14 +17011,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "ReleaseFieldEC is reconstructed in src/reconstructed/object_release_operations.cpp. Entry evidence includes an embedded VA at .rdata RVA 0x0018f6ec. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-release-operations.md and research/object-release-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0008C060",
   "title": "Reconstruct method result field store",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0008c060",
   "depends_on": [
    "PILOT-001"
@@ -17029,14 +17029,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "StoreMethod8Result is reconstructed in src/reconstructed/object_release_operations.cpp. Entry evidence includes four embedded VAs beginning at .rdata RVA 0x0018f5e0. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-release-operations.md and research/object-release-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0007C770",
   "title": "Reconstruct global object release",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0007c770",
   "depends_on": [
    "PILOT-001"
@@ -17047,14 +17047,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "ReleaseGlobalObject is reconstructed in src/reconstructed/object_release_operations.cpp. Entry evidence includes 3 callers beginning at 0x000b4d8a. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-release-operations.md and research/object-release-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000287C0",
   "title": "Reconstruct indexed inner method invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000287c0",
   "depends_on": [
    "PILOT-001"
@@ -17065,7 +17065,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeRootMethod5C is reconstructed in src/reconstructed/object_release_operations.cpp. Entry evidence includes 3 callers beginning at 0x00056602. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/object-release-operations.md and research/object-release-operations-byteexact-report.json."
  }
 ]
