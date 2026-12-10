@@ -16869,5 +16869,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "LookupBoundedObject is reconstructed in src/reconstructed/framed_bounded_lookup.c. Direct-call evidence includes 9 callers beginning at 0x0015acce. The MSVC 4.2 /Oy- candidate is byte-exact over all 54 reference bytes; see research/framed-bounded-lookup.md and research/framed-bounded-lookup-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015E0E0",
+  "title": "Reconstruct framed small-index lookup",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015e0e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "40-byte reference range at 0x0015e0e0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-0015E110",
+  "title": "Reconstruct framed bounded indirect lookup",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015e110",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "54-byte reference range at 0x0015e110",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
