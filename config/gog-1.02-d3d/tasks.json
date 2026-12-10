@@ -21260,5 +21260,59 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/push_call_wrappers.cpp is byte-exact; see research/push-call-wrappers.md."
+ },
+ {
+  "id": "FUNC-000B6E50",
+  "title": "Reconstruct static object tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b6e50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "10-byte reference range at 0x000b6e50",
+   "static object address evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/static_object_tail_calls_2.cpp is byte-exact; see research/static-object-tail-calls-2.md."
+ },
+ {
+  "id": "FUNC-000B7970",
+  "title": "Reconstruct static object tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b7970",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "10-byte reference range at 0x000b7970",
+   "static object address evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/static_object_tail_calls_2.cpp is byte-exact; see research/static-object-tail-calls-2.md."
+ },
+ {
+  "id": "FUNC-0012B4F0",
+  "title": "Reconstruct static object tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012b4f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "10-byte reference range at 0x0012b4f0",
+   "static object address evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/static_object_tail_calls_2.cpp is byte-exact; see research/static-object-tail-calls-2.md."
  }
 ]
