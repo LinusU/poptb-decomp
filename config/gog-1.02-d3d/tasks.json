@@ -23600,5 +23600,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/invoke_when_empty.cpp is byte-exact; see research/invoke-when-empty.md."
+ },
+ {
+  "id": "FUNC-0002CF00",
+  "title": "Reconstruct mode tail dispatch",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002cf00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "39-byte reference range at 0x0002cf00",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/mode_tail_dispatch.cpp is byte-exact; see research/mode-tail-dispatch.md."
+ },
+ {
+  "id": "FUNC-0002CF90",
+  "title": "Reconstruct mode tail dispatch",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002cf90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "39-byte reference range at 0x0002cf90",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/mode_tail_dispatch.cpp is byte-exact; see research/mode-tail-dispatch.md."
  }
 ]
