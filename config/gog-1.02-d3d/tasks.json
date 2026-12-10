@@ -18956,5 +18956,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 58-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeLockedOperation is reconstructed in src/reconstructed/locked_operation.cpp. Entry evidence includes 1 callers beginning at 0x0015b1fc. The MSVC 4.2 candidate is byte-exact over all 58 reference bytes; see research/locked-operation.md and research/locked-operation-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-001774E0",
+  "title": "Reconstruct simple derived table initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001774e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "25-byte reference range at 0x001774e0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 25-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeSimpleDerivedTable is reconstructed in src/reconstructed/simple_derived_table.cpp. Entry evidence includes 1 callers beginning at 0x001702a9. The MSVC 4.2 candidate is byte-exact over all 25 reference bytes; see research/simple-derived-table.md and research/simple-derived-table-byteexact-report.json."
  }
 ]
