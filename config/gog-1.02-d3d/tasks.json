@@ -19298,5 +19298,77 @@
   "acceptance": "Require compare_image_ranges exact over the full 10-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeNearStaticDestructor is reconstructed in src/reconstructed/static_tail_near_2.cpp. Entry evidence is indirect: no direct callers were found, while the adjacent registration operation at 0x0012be70 pushes this function address. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/static-tail-near-2.md and research/static-tail-near-2-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000B6750",
+  "title": "Reconstruct static construction tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b6750",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "10-byte reference range at 0x000b6750",
+   "indirect static-construction entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 10-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeStaticConstructionA is reconstructed in src/reconstructed/static_construction_tail_calls.cpp. No direct callers were found, consistent with indirect static-construction bookkeeping. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/static-construction-tail-calls.md and research/static-construction-tail-calls-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000B6760",
+  "title": "Reconstruct static construction tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b6760",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "10-byte reference range at 0x000b6760",
+   "indirect static-construction entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 10-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeStaticConstructionB is reconstructed in src/reconstructed/static_construction_tail_calls.cpp. No direct callers were found, consistent with indirect static-construction bookkeeping. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/static-construction-tail-calls.md and research/static-construction-tail-calls-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000B6790",
+  "title": "Reconstruct static construction tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b6790",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "10-byte reference range at 0x000b6790",
+   "indirect static-construction entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 10-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeStaticConstructionC is reconstructed in src/reconstructed/static_construction_tail_calls.cpp. No direct callers were found, consistent with indirect static-construction bookkeeping. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/static-construction-tail-calls.md and research/static-construction-tail-calls-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000B67A0",
+  "title": "Reconstruct static construction tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b67a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "10-byte reference range at 0x000b67a0",
+   "indirect static-construction entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 10-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeStaticConstructionD is reconstructed in src/reconstructed/static_construction_tail_calls.cpp. No direct callers were found, consistent with indirect static-construction bookkeeping. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/static-construction-tail-calls.md and research/static-construction-tail-calls-byteexact-report.json."
  }
 ]
