@@ -20486,5 +20486,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
   "status": "byteexact",
   "result": "TailCall1786F0 is reconstructed in src/reconstructed/tail_call_1786f0.cpp and is byte-exact; see research/tail-call-1786f0.md."
+ },
+ {
+  "id": "FUNC-00001BA0",
+  "title": "Reconstruct free-list push operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00001ba0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "67-byte reference range at 0x00001ba0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 67-byte reference range.",
+  "status": "byteexact",
+  "result": "PushFreeListNode is reconstructed in src/reconstructed/free_list_push.cpp. Entry evidence includes 14 callers beginning at 0x000ef1b2. The MSVC 4.2 candidate is byte-exact; see research/free-list-push.md."
  }
 ]

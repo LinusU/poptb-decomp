@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "6a3f4eeb3fbfffc864214b9e792cb42c0c60103ceb9635ee45e6757769b6d4cd",
+  "matched_bytes": 67,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "PushFreeListNode",
+      "status": "exact",
+      "reference_rva": "0x1ba0",
+      "reference_bytes": 67,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 67,
+      "matched_bytes": 67,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
