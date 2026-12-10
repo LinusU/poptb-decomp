@@ -19370,5 +19370,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 10-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeStaticConstructionD is reconstructed in src/reconstructed/static_construction_tail_calls.cpp. No direct callers were found, consistent with indirect static-construction bookkeeping. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/static-construction-tail-calls.md and research/static-construction-tail-calls-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0001CDB0",
+  "title": "Reconstruct third static object tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001cdb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "10-byte reference range at 0x0001cdb0",
+   "indirect static-object entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 10-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeStaticObject3 is reconstructed in src/reconstructed/static_object_tail_3.cpp. No direct callers were found, consistent with indirect static-object bookkeeping. The MSVC 4.2 candidate is byte-exact over all 10 reference bytes; see research/static-object-tail-3.md and research/static-object-tail-3-byteexact-report.json."
  }
 ]
