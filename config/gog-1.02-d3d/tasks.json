@@ -18290,5 +18290,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 31-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeGlobalOperation is reconstructed in src/reconstructed/global_forward_three.cpp. Entry evidence includes 26 callers beginning at 0x00058b69. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/global-forward-three.md and research/global-forward-three-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00126280",
+  "title": "Reconstruct three-argument forwarder",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00126280",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x00126280",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 24-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeFileOperation is reconstructed in src/reconstructed/three_arg_forward.cpp. Entry evidence includes 29 callers beginning at 0x0000c740. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/three-arg-forward.md and research/three-arg-forward-byteexact-report.json."
  }
 ]
