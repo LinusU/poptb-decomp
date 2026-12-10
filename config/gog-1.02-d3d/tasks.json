@@ -16711,8 +16711,8 @@
  {
   "id": "FUNC-0005D7F0",
   "title": "Reconstruct stride-24 handler dispatch",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0005d7f0",
   "depends_on": [
    "PILOT-001"
@@ -16723,14 +16723,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "DispatchRecord24 is reconstructed in src/reconstructed/dispatch_operations.cpp. Entry evidence includes one caller at 0x000c5c28. The MSVC 4.2 candidate is byte-exact over all 22 reference bytes; see research/dispatch-operations.md and research/dispatch-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001764B0",
   "title": "Reconstruct object base initialization",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001764b0",
   "depends_on": [
    "PILOT-001"
@@ -16741,14 +16741,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InitializeVtableObject is reconstructed in src/reconstructed/dispatch_operations.cpp. Entry evidence includes one caller at 0x001701f8. The MSVC 4.2 candidate is byte-exact over all 17 reference bytes; see research/dispatch-operations.md and research/dispatch-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00157E40",
   "title": "Reconstruct dispatch pair invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00157e40",
   "depends_on": [
    "PILOT-001"
@@ -16759,7 +16759,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeDispatchPair is reconstructed in src/reconstructed/dispatch_operations.cpp. Entry evidence includes 2 callers beginning at 0x00150301. The MSVC 4.2 candidate is byte-exact over all 20 reference bytes; see research/dispatch-operations.md and research/dispatch-operations-byteexact-report.json."
  }
 ]
