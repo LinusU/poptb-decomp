@@ -1,0 +1,13 @@
+# Cleanup and scan operations batch (5 functions, 231 bytes)
+
+Status: **raw byte-exact** for all five ranges, direct caller evidence each, aligned and `int3`-delimited.
+
+- `Cleanup1a` at `0x00001a10` (44 bytes) — `thiscall` member walking 0xde table slots, freeing each chained list through the cdecl helper; node links at offset +4. The exact counter/pointer register split (esi counter, edi walker, ebx link) falls out of the nested-loop form.
+- `InitBlock1ce` at `0x0001ce00` (47 bytes) — stores 6 and five zeroes into the global state block at `0x5fe418`–`0x5fe434`, then tail-dispatches a `thiscall` member on the global object at `0x5fe2f0` (ecx preloaded — non-virtual member tail-call).
+- `Op1b4f0` at `0x0001b4f0` (40 bytes) — when bit 3 of the byte at `0x89c661` is clear, reads byte `0x89c6f0`, sets bit `0x8000000` of the dword at `0x89c665`, and invokes the configure; otherwise ors `0x20` into the flag byte. Two findings: the *positive* if/else form (`==0` first) reproduces the block ordering MSVC emits; and the bare partial-register byte push (`mov al` with no zero/sign extension) is reproduced by declaring the callee's first parameter `unsigned char` — MSVC knows only `al` is semantically meaningful.
+- `Op3820` at `0x00003820` (54 bytes) — same char-param finding: when bit `0x40` of byte +0x14 is clear, invokes a near helper (target only 0x40 bytes ahead), then conditionally configures when byte +0xaf is not `0xff`; the trailing helper call runs unconditionally. Skip-target analysis: both branches merge at the unconditional final call.
+- `OpC8e0` at `0x0000c8e0` (46 bytes) — one-shot guard on byte `0x89ce39`: configure-table call, four-argument call `(6,3,0,0)`, clear the guard. Geometric finding: the second target precedes the first in the reference; the iteration only converged after mirroring that order in the stub layout.
+
+Negative results: the scan-loop twins at `0x00012930`/`0x00012f00` (table search over the stride-0x34 array at `0x5f13bc`) resisted — everything matches except the loop-tail compare operand order. MSVC emits `cmp eax,[count]`/`jl` at the tail across for/while variants and both compare directions, while the reference uses `cmp [count],eax`/`jg`. Register coloring otherwise solved (while-loop form reproduces the reference allocation exactly for the int-returning copy).
+
+Reconstruction notes: ordinary C++ in [`cleanup_scan_operations.cpp`](../src/reconstructed/cleanup_scan_operations.cpp); no assembly. See [the range manifest](cleanup-scan-operations-ranges.json) and [the strict report](cleanup-scan-operations-byteexact-report.json). Historical naming and ownership remain unverified.

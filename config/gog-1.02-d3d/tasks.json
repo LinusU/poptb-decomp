@@ -25706,5 +25706,95 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/init_table_operations.cpp is byte-exact; see research/init-table-operations.md."
+ },
+ {
+  "id": "FUNC-00001A10",
+  "title": "Reconstruct Cleanup1a",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00001a10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00001a10",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/cleanup_scan_operations.cpp is byte-exact; see research/cleanup-scan-operations.md."
+ },
+ {
+  "id": "FUNC-0001CE00",
+  "title": "Reconstruct InitBlock1ce",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001ce00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0001ce00",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/cleanup_scan_operations.cpp is byte-exact; see research/cleanup-scan-operations.md."
+ },
+ {
+  "id": "FUNC-0001B4F0",
+  "title": "Reconstruct Op1b4f0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001b4f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0001b4f0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/cleanup_scan_operations.cpp is byte-exact; see research/cleanup-scan-operations.md."
+ },
+ {
+  "id": "FUNC-00003820",
+  "title": "Reconstruct Op3820",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00003820",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00003820",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/cleanup_scan_operations.cpp is byte-exact; see research/cleanup-scan-operations.md."
+ },
+ {
+  "id": "FUNC-0000C8E0",
+  "title": "Reconstruct OpC8e0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000c8e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0000c8e0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/cleanup_scan_operations.cpp is byte-exact; see research/cleanup-scan-operations.md."
  }
 ]
