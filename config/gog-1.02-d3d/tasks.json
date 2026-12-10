@@ -19028,5 +19028,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 15-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeConditionalEntry2 is reconstructed in src/reconstructed/conditional_entry2.cpp. Entry evidence includes 1 callers beginning at 0x000a4bc4. The MSVC 4.2 candidate is byte-exact over all 15 reference bytes; see research/conditional-entry2.md and research/conditional-entry2-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0007FFC0",
+  "title": "Reconstruct conditional entry operation 8",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0007ffc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "15-byte reference range at 0x0007ffc0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 15-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeConditionalEntry8 is reconstructed in src/reconstructed/conditional_entry8.cpp. Entry evidence includes 4 callers beginning at 0x000a4c76. The MSVC 4.2 candidate is byte-exact over all 15 reference bytes; see research/conditional-entry8.md and research/conditional-entry8-byteexact-report.json."
  }
 ]
