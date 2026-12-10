@@ -17193,5 +17193,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeExternalUnaryInverted5FC is reconstructed in src/reconstructed/global_invocation_operations.cpp. Entry evidence includes 2 callers beginning at 0x001626c5. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/global-invocation-operations.md and research/inverted-external-results-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015D6A0",
+  "title": "Reconstruct callback range invoker",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015d6a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "32-byte reference range at 0x0015d6a0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
