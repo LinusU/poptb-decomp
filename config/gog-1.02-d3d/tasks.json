@@ -17656,8 +17656,8 @@
  {
   "id": "FUNC-000C2B60",
   "title": "Reconstruct clamped low-nibble update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000c2b60",
   "depends_on": [
    "PILOT-001"
@@ -17668,7 +17668,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 50-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "UpdateClampedLowNibble is reconstructed in src/reconstructed/clamped_nibble_update.cpp. Entry evidence includes 7 callers beginning at 0x0001af0f. The MSVC 4.2 candidate is byte-exact over all 50 reference bytes; see research/clamped-nibble-update.md and research/clamped-nibble-update-byteexact-report.json."
  }
 ]
