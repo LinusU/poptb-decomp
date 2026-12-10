@@ -18452,5 +18452,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 28-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeOperationTest is reconstructed in src/reconstructed/operation_result_test.cpp. Entry evidence includes three callers beginning at 0x00128328. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/operation-result-test.md and research/operation-result-test-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015D4D0",
+  "title": "Reconstruct stream operation forwarder",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015d4d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "14-byte reference range at 0x0015d4d0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 14-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeStreamOperation is reconstructed in src/reconstructed/stream_operation_forwarder.cpp. Entry evidence includes five callers beginning at 0x000a5452. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/stream-operation-forwarder.md and research/stream-operation-forwarder-byteexact-report.json."
  }
 ]
