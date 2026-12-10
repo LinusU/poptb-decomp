@@ -17898,8 +17898,8 @@
  {
   "id": "FUNC-0001AE60",
   "title": "Reconstruct linked word sum",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0001ae60",
   "depends_on": [
    "PILOT-001"
@@ -17910,7 +17910,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 66-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "SumLinkedWords is reconstructed in src/reconstructed/linked_word_sum.cpp. Entry evidence includes one caller at 0x000d600d. The MSVC 4.2 candidate is byte-exact over all 66 reference bytes; see research/linked-word-sum.md and research/linked-word-sum-byteexact-report.json."
  }
 ]
