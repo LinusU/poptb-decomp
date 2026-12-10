@@ -17745,5 +17745,23 @@
   "status": "blocked-codegen",
   "result": "The constant-table key lookup is understood and closely reproduced, including the word failure result, but the loop-latch comparison is the inverse equivalent form. See research/table-lookup-codegen-blocked.md.",
   "blocker": "MSVC 4.2 canonicalizes the loop-latch comparison to the inverse operand order."
+ },
+ {
+  "id": "FUNC-00042B00",
+  "title": "Reconstruct conditional byte overrides",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00042b00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "55-byte reference range at 0x00042b00",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 55-byte reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
