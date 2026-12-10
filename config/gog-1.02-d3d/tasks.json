@@ -25616,5 +25616,95 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/configure_operations_batch.cpp is byte-exact; see research/configure-operations-batch.md."
+ },
+ {
+  "id": "FUNC-00029C00",
+  "title": "Reconstruct Init29c",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00029c00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00029c00",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/init_table_operations.cpp is byte-exact; see research/init-table-operations.md."
+ },
+ {
+  "id": "FUNC-00058B00",
+  "title": "Reconstruct InitPair58b",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00058b00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00058b00",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/init_table_operations.cpp is byte-exact; see research/init-table-operations.md."
+ },
+ {
+  "id": "FUNC-00176140",
+  "title": "Reconstruct Op176",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00176140",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00176140",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/init_table_operations.cpp is byte-exact; see research/init-table-operations.md."
+ },
+ {
+  "id": "FUNC-0002CD30",
+  "title": "Reconstruct Op2cd3",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002cd30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0002cd30",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/init_table_operations.cpp is byte-exact; see research/init-table-operations.md."
+ },
+ {
+  "id": "FUNC-00048CA0",
+  "title": "Reconstruct TableOp48c",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00048ca0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00048ca0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/init_table_operations.cpp is byte-exact; see research/init-table-operations.md."
  }
 ]
