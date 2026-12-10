@@ -17067,5 +17067,59 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeRootMethod5C is reconstructed in src/reconstructed/object_release_operations.cpp. Entry evidence includes 3 callers beginning at 0x00056602. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/object-release-operations.md and research/object-release-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0015A150",
+  "title": "Reconstruct table zero-result invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0015a150",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x0015a150",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-001782B0",
+  "title": "Reconstruct inner quad invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001782b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "26-byte reference range at 0x001782b0",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00159D00",
+  "title": "Reconstruct synchronized field update",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00159d00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "32-byte reference range at 0x00159d00",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
