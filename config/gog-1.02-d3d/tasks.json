@@ -17210,13 +17210,14 @@
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "blocked-codegen",
-  "result": "Closest readable C probe matches 30/32 bytes, but MSVC 4.2 canonicalizes the loop-closing comparison to cmp esi,edi/jb while the reference uses cmp edi,esi/ja. Structured loop, goto, register, preincrement, negated-predicate, and optimization-flag variants did not solve both scheduling and orientation. See research/callback-range-invoker-blocked.md."
+  "result": "Closest readable C probe matches 30/32 bytes, but MSVC 4.2 canonicalizes the loop-closing comparison to cmp esi,edi/jb while the reference uses cmp edi,esi/ja. Structured loop, goto, register, preincrement, negated-predicate, and optimization-flag variants did not solve both scheduling and orientation. See research/callback-range-invoker-blocked.md.",
+  "blocker": "MSVC 4.2 canonicalizes the loop-closing comparison direction in readable structured loops; see research/callback-range-invoker-blocked.md."
  },
  {
   "id": "FUNC-0009CFC0",
   "title": "Reconstruct paired byte mode predicate",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0009cfc0",
   "depends_on": [
    "PILOT-001"
@@ -17227,14 +17228,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "TestPairedByteMode is reconstructed in src/reconstructed/small_byte_operations.c. Entry evidence includes one caller at 0x000a4792. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/small-byte-operations.md and research/small-byte-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000C2FC0",
   "title": "Reconstruct global mode value store",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x000c2fc0",
   "depends_on": [
    "PILOT-001"
@@ -17245,14 +17246,15 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "StoreGlobalModeValue is semantically clear, but readable probes consistently use eax/opcode-a3 for the absolute argument store while the reference uses ecx/mov. Volatile, comma-expression, register-local, nested-expression, and lower-optimization variants did not solve this without disturbing the body. See research/small-byte-operations.md.",
+  "blocker": "MSVC 4.2 consistently selects the shorter eax/opcode-a3 absolute store instead of the reference ecx/mov form; see research/small-byte-operations.md."
  },
  {
   "id": "FUNC-000C2AE0",
   "title": "Reconstruct high nibble table lookup",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000c2ae0",
   "depends_on": [
    "PILOT-001"
@@ -17263,14 +17265,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "LookupHighNibble is reconstructed in src/reconstructed/small_byte_operations.c. Entry evidence includes 2 callers beginning at 0x0001c3da. The MSVC 4.2 candidate is byte-exact over all 32 reference bytes; see research/small-byte-operations.md and research/small-byte-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000F0F60",
   "title": "Reconstruct wrapping object byte counter",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f0f60",
   "depends_on": [
    "PILOT-001"
@@ -17281,7 +17283,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "IncrementWrappingByte is reconstructed in src/reconstructed/small_byte_operations.c. Entry evidence includes 3 callers beginning at 0x00003486. The MSVC 4.2 candidate is byte-exact over all 34 reference bytes; see research/small-byte-operations.md and research/small-byte-operations-byteexact-report.json."
  }
 ]
