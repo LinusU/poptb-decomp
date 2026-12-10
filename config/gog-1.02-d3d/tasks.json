@@ -24482,5 +24482,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/bit_test_operations.cpp is byte-exact; see research/bit-test-operations.md."
+ },
+ {
+  "id": "FUNC-00099930",
+  "title": "Reconstruct ZeroSixFlags999",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00099930",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00099930",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/scaled_word_operations.cpp is byte-exact; see research/scaled-word-operations.md."
+ },
+ {
+  "id": "FUNC-001616D0",
+  "title": "Reconstruct RefcountOp161",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001616d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001616d0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/scaled_word_operations.cpp is byte-exact; see research/scaled-word-operations.md."
+ },
+ {
+  "id": "FUNC-0001EF80",
+  "title": "Reconstruct ForwardScaledWords",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001ef80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0001ef80",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/scaled_word_operations.cpp is byte-exact; see research/scaled-word-operations.md."
+ },
+ {
+  "id": "FUNC-000FC9D0",
+  "title": "Reconstruct InitOnceFc9",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fc9d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000fc9d0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/scaled_word_operations.cpp is byte-exact; see research/scaled-word-operations.md."
  }
 ]
