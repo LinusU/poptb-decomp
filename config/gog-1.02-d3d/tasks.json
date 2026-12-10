@@ -19406,5 +19406,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 25-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ResetIndexedWord is reconstructed in src/reconstructed/indexed_word_reset.cpp. Entry evidence includes one caller at 0x00005482. The MSVC 4.2 candidate is byte-exact over all 25 reference bytes; see research/indexed-word-reset.md and research/indexed-word-reset-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000D3E00",
+  "title": "Reconstruct object mode initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000d3e00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "44-byte reference range at 0x000d3e00",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 44-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ConfigureModeObject is reconstructed in src/reconstructed/object_mode_initialize.cpp. Entry evidence includes one caller at 0x000d37ef. The MSVC 4.2 candidate is byte-exact over all 44 reference bytes; see research/object-mode-initialize.md and research/object-mode-initialize-byteexact-report.json."
  }
 ]
