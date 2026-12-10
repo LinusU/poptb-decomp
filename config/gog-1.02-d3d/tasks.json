@@ -18668,5 +18668,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 11-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeIndexedMinus3 is reconstructed in src/reconstructed/minus_three_call.cpp. Entry evidence includes 1 callers beginning at 0x015d753. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/minus-three-call.md and research/minus-three-call-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00167240",
+  "title": "Reconstruct static data operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00167240",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x00167240",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 24-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeStaticDataOperation is reconstructed in src/reconstructed/static_data_operation.cpp. Entry evidence includes 1 callers beginning at 0x01672ac. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/static-data-operation.md and research/static-data-operation-byteexact-report.json."
  }
 ]
