@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "709e708bf8a9b7b51faa6871022e6b3da570c148c5b4cca737d8f8969638f61a",
+  "matched_bytes": 39,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "CheckPeriodicRecord",
+      "status": "exact",
+      "reference_rva": "0x1c6d0",
+      "reference_bytes": 39,
+      "candidate_rva": "0x11b0",
+      "candidate_bytes": 39,
+      "matched_bytes": 39,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
