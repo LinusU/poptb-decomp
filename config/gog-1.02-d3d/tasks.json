@@ -18398,5 +18398,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 26-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeWideOperationZero is reconstructed in src/reconstructed/wide_operation_forwarder.cpp. Entry evidence includes one caller at 0x000262e7. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/other-operation-forwarders.md and research/other-operation-forwarders-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-001231C0",
+  "title": "Reconstruct boolean mode call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001231c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "19-byte reference range at 0x001231c0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 19-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeProcessMode is reconstructed in src/reconstructed/boolean_mode_call.cpp. Entry evidence includes 18 callers beginning at 0x00010e7c. The MSVC 4.2 candidate is byte-exact over all 19 reference bytes; see research/boolean-mode-call.md and research/boolean-mode-call-byteexact-report.json."
  }
 ]
