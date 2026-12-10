@@ -17948,5 +17948,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 19-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeSmallObject is reconstructed in src/reconstructed/small_object_initialization.cpp. Entry evidence includes 2 callers beginning at 0x0016287e. The MSVC 4.2 candidate is byte-exact over all 19 reference bytes; see research/small-object-initialization.md and research/small-object-initialization-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0009A5D0",
+  "title": "Reconstruct ring slot flag reset",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009a5d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "18-byte reference range at 0x0009a5d0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 18-byte reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
