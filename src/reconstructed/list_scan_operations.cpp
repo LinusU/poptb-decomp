@@ -1,24 +1,3 @@
-extern unsigned char image_data[];
-
-extern void T2b910();
-void FillAndStore2b9()
-{
- int *p=(int *)&image_data[0x8979d3-0x402000];
- for (int i=0x5e2;i!=0;i--)
-   *p++=0;
- *(int *)&image_data[0x89d184-0x402000]=0;
- T2b910();
-}
-
-extern void T126db0a();
-struct Obj126d { void Op126d(); void Op126e(); };
-void Chain126d()
-{
- T126db0a();
- ((Obj126d *)&image_data[0xd0595c-0x402000])->Op126d();
- ((Obj126d *)&image_data[0xd05940-0x402000])->Op126e();
-}
-
 #pragma pack(1)
 struct Node18da {
  char pad[0x8];
