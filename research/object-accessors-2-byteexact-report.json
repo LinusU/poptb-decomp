@@ -1,0 +1,84 @@
+{
+ "comparison": "raw",
+ "note": "merged per-candidate strict reports; see research/object-accessors-2.md",
+ "segments": [
+  {
+   "candidate": "build/probe-multi/c4d40/t.exe",
+   "matched_bytes": 36,
+   "unmatched_reference_bytes": 0,
+   "ranges": [
+    {
+     "symbol": "ClampVolumeAndInvoke",
+     "status": "exact",
+     "reference_rva": "0xc4d40",
+     "reference_bytes": 36,
+     "candidate_rva": "0x3ba00",
+     "candidate_bytes": 36,
+     "matched_bytes": 36,
+     "unmatched_reference_bytes": 0,
+     "unmatched_candidate_bytes": 0,
+     "unmatched": []
+    }
+   ]
+  },
+  {
+   "candidate": "build/probe-multi/c4d70/t.exe",
+   "matched_bytes": 29,
+   "unmatched_reference_bytes": 0,
+   "ranges": [
+    {
+     "symbol": "CopyResultToField",
+     "status": "exact",
+     "reference_rva": "0xc4d70",
+     "reference_bytes": 29,
+     "candidate_rva": "0x2d4d0",
+     "candidate_bytes": 29,
+     "matched_bytes": 29,
+     "unmatched_reference_bytes": 0,
+     "unmatched_candidate_bytes": 0,
+     "unmatched": []
+    }
+   ]
+  },
+  {
+   "candidate": "build/probe-multi/c4d90/t.exe",
+   "matched_bytes": 20,
+   "unmatched_reference_bytes": 0,
+   "ranges": [
+    {
+     "symbol": "SelectByField28",
+     "status": "exact",
+     "reference_rva": "0xc4d90",
+     "reference_bytes": 20,
+     "candidate_rva": "0x2d4e0",
+     "candidate_bytes": 20,
+     "matched_bytes": 20,
+     "unmatched_reference_bytes": 0,
+     "unmatched_candidate_bytes": 0,
+     "unmatched": []
+    }
+   ]
+  },
+  {
+   "candidate": "build/probe-multi/c4dd0/t.exe",
+   "matched_bytes": 45,
+   "unmatched_reference_bytes": 0,
+   "ranges": [
+    {
+     "symbol": "ScaleStoreAndInvoke",
+     "status": "exact",
+     "reference_rva": "0xc4dd0",
+     "reference_bytes": 45,
+     "candidate_rva": "0x238b0",
+     "candidate_bytes": 45,
+     "matched_bytes": 45,
+     "unmatched_reference_bytes": 0,
+     "unmatched_candidate_bytes": 0,
+     "unmatched": []
+    }
+   ]
+  }
+ ],
+ "matched_bytes": 130,
+ "unmatched_reference_bytes": 0
+}

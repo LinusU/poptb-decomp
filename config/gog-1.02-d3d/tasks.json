@@ -22610,5 +22610,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/set_flag_invoke.cpp is byte-exact; see research/object-accessors.md."
+ },
+ {
+  "id": "FUNC-000C4D40",
+  "title": "Reconstruct ClampVolumeAndInvoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4d40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "36-byte reference range at 0x000c4d40",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/clamp_volume_invoke.cpp is byte-exact; see research/object-accessors-2.md."
+ },
+ {
+  "id": "FUNC-000C4D70",
+  "title": "Reconstruct CopyResultToField",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4d70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "29-byte reference range at 0x000c4d70",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/copy_result_field.cpp is byte-exact; see research/object-accessors-2.md."
+ },
+ {
+  "id": "FUNC-000C4D90",
+  "title": "Reconstruct SelectByField28",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4d90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "20-byte reference range at 0x000c4d90",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/select_field28.cpp is byte-exact; see research/object-accessors-2.md."
+ },
+ {
+  "id": "FUNC-000C4DD0",
+  "title": "Reconstruct ScaleStoreAndInvoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4dd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "45-byte reference range at 0x000c4dd0",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/scale_store_invoke.cpp is byte-exact; see research/object-accessors-2.md."
  }
 ]
