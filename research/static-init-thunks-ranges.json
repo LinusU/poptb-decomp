@@ -1,0 +1,1 @@
+[{"symbol": "StaticInitializeA", "reference_rva": "0x5d810", "reference_size": 24, "candidate_rva": "0x3a620", "candidate_size": 24}, {"symbol": "StaticInitializeB", "reference_rva": "0x5d840", "reference_size": 24, "candidate_rva": "0x171011", "candidate_size": 24}]

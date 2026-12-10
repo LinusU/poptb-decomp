@@ -23438,5 +23438,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/float_configure_invokers.cpp is byte-exact; see research/float-configure-invokers.md."
+ },
+ {
+  "id": "FUNC-0005D810",
+  "title": "Reconstruct static initialization thunk A",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0005d810",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x0005d810",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/static_init_thunks.cpp is byte-exact; see research/static-init-thunks.md."
+ },
+ {
+  "id": "FUNC-0005D840",
+  "title": "Reconstruct static initialization thunk B",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0005d840",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x0005d840",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/static_init_thunks.cpp is byte-exact; see research/static-init-thunks.md."
  }
 ]
