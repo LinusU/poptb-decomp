@@ -16761,5 +16761,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeDispatchPair is reconstructed in src/reconstructed/dispatch_operations.cpp. Entry evidence includes 2 callers beginning at 0x00150301. The MSVC 4.2 candidate is byte-exact over all 20 reference bytes; see research/dispatch-operations.md and research/dispatch-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00126540",
+  "title": "Reconstruct two-argument indirect boolean",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00126540",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "22-byte reference range at 0x00126540",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-001769F0",
+  "title": "Reconstruct offset pair invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001769f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x001769f0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-0012BD70",
+  "title": "Reconstruct external object initialization",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012bd70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "23-byte reference range at 0x0012bd70",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00126FD0",
+  "title": "Reconstruct guarded object dispatch",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00126fd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "23-byte reference range at 0x00126fd0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
