@@ -25418,5 +25418,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/conditional_object_operations.cpp is byte-exact; see research/conditional-object-operations.md."
+ },
+ {
+  "id": "FUNC-0005D8B0",
+  "title": "Reconstruct ForwardGlobal5d",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0005d8b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0005d8b0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/global_copy_operations.cpp is byte-exact; see research/global-copy-operations.md."
+ },
+ {
+  "id": "FUNC-0014DFD0",
+  "title": "Reconstruct Fwd4ArgsD0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0014dfd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0014dfd0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/global_copy_operations.cpp is byte-exact; see research/global-copy-operations.md."
+ },
+ {
+  "id": "FUNC-0002CEA0",
+  "title": "Reconstruct CopyPairGlobals",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002cea0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0002cea0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/global_copy_operations.cpp is byte-exact; see research/global-copy-operations.md."
+ },
+ {
+  "id": "FUNC-00039550",
+  "title": "Reconstruct TestClearForward",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00039550",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00039550",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/global_copy_operations.cpp is byte-exact; see research/global-copy-operations.md."
  }
 ]
