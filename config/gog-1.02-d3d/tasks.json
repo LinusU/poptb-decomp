@@ -17489,8 +17489,8 @@
  {
   "id": "FUNC-0016A800",
   "title": "Reconstruct multiword left shift",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x0016a800",
   "depends_on": [
    "PILOT-001"
@@ -17501,14 +17501,15 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "The 96-bit left-shift operation is understood, but MSVC 4.2 removes the redundant high-bit mask that the reference materializes before carry alignment. See research/multiword-shift-blocked.md.",
+  "blocker": "MSVC 4.2 algebraic optimization removes the redundant carry mask required by the reference bytes."
  },
  {
   "id": "FUNC-0016A840",
   "title": "Reconstruct multiword right shift",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x0016a840",
   "depends_on": [
    "PILOT-001"
@@ -17519,14 +17520,15 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "The 96-bit right-shift operation is understood, but MSVC 4.2 removes the redundant low-bit mask that the reference materializes before carry alignment. See research/multiword-shift-blocked.md.",
+  "blocker": "MSVC 4.2 algebraic optimization removes the redundant carry mask required by the reference bytes."
  },
  {
   "id": "FUNC-000BA600",
   "title": "Reconstruct aligned bounded size calculation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x000ba600",
   "depends_on": [
    "PILOT-001"
@@ -17537,7 +17539,8 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 56-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "The aligned bounded size operation is understood, but MSVC 4.2 uses fewer callee-saved registers and the inverse comparison form. See research/aligned-size-blocked.md.",
+  "blocker": "MSVC 4.2 register allocation and comparison-direction selection differ from the reference."
  }
 ]

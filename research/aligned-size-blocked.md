@@ -1,0 +1,3 @@
+# Aligned bounded size blocker
+
+`0x000ba600` chooses the nearer 64-byte boundary around the input and clamps the selected boundary to `[64,1024]`. Readable C reproduces the arithmetic and clamp sequence exactly, including the signed branches, but MSVC 4.2 uses only `esi` and the original-input register for the two distances. The reference uses both `esi` and `edi` and compares the distances in the opposite-but-equivalent operand order. Tested conditional-expression, `goto`, separated-temporary, and copied-input formulations all converged to the same shorter allocation. The task is therefore blocked on register allocation and comparison-direction control. No assembly or byte patching was used.
