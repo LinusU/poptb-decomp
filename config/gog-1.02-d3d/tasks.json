@@ -16765,8 +16765,8 @@
  {
   "id": "FUNC-00126540",
   "title": "Reconstruct two-argument indirect boolean",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00126540",
   "depends_on": [
    "PILOT-001"
@@ -16777,14 +16777,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeIndirectFalse is reconstructed in src/reconstructed/external_invocation_operations.cpp. Entry evidence includes 3 callers beginning at 0x00042ec0. The MSVC 4.2 candidate is byte-exact over all 22 reference bytes; see research/external-invocation-operations.md and research/external-invocation-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001769F0",
   "title": "Reconstruct offset pair invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001769f0",
   "depends_on": [
    "PILOT-001"
@@ -16795,14 +16795,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeOffsetPair is reconstructed in src/reconstructed/external_invocation_operations.cpp. Entry evidence includes 3 callers beginning at 0x00176a44. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/external-invocation-operations.md and research/external-invocation-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0012BD70",
   "title": "Reconstruct external object initialization",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012bd70",
   "depends_on": [
    "PILOT-001"
@@ -16813,14 +16813,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InitializeExternalObject is reconstructed in src/reconstructed/external_invocation_operations.cpp. Entry evidence includes 6 callers beginning at 0x000fc86d. The MSVC 4.2 candidate is byte-exact over all 23 reference bytes; see research/external-invocation-operations.md and research/external-invocation-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00126FD0",
   "title": "Reconstruct guarded object dispatch",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00126fd0",
   "depends_on": [
    "PILOT-001"
@@ -16831,7 +16831,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeGuardedObject is reconstructed in src/reconstructed/guarded_object_dispatch.cpp. Entry evidence includes one caller at 0x0009cc8a. The MSVC 4.2 candidate is byte-exact over all 23 reference bytes; see research/external-invocation-operations.md and research/guarded-object-dispatch-byteexact-report.json."
  }
 ]

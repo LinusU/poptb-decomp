@@ -1,0 +1,5 @@
+[
+ {"symbol":"InvokeIndirectFalse","reference_rva":"0x00126540","reference_size":22,"candidate_rva":"0x00001000","candidate_size":22},
+ {"symbol":"InvokeOffsetPair","reference_rva":"0x001769f0","reference_size":24,"candidate_rva":"0x00001020","candidate_size":24},
+ {"symbol":"InitializeExternalObject","reference_rva":"0x0012bd70","reference_size":23,"candidate_rva":"0x00001040","candidate_size":23}
+]
