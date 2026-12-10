@@ -17692,8 +17692,8 @@
  {
   "id": "FUNC-000C2AA0",
   "title": "Reconstruct high-nibble increment",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000c2aa0",
   "depends_on": [
    "PILOT-001"
@@ -17704,14 +17704,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 61-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "IncrementHighNibble is reconstructed in src/reconstructed/high_nibble_adjustments.cpp. Entry evidence includes one caller at 0x000fb143. The MSVC 4.2 candidate is byte-exact over all 61 reference bytes; see research/high-nibble-adjustments.md and research/high-nibble-adjustments-byteexact-report.json."
  },
  {
   "id": "FUNC-000C2A50",
   "title": "Reconstruct guarded high-nibble decrement",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000c2a50",
   "depends_on": [
    "PILOT-001"
@@ -17722,7 +17722,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 65-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "DecrementHighNibble is reconstructed in src/reconstructed/high_nibble_decrement.cpp. Entry evidence includes 2 callers beginning at 0x0003fd55. The MSVC 4.2 candidate is byte-exact over all 65 reference bytes; see research/high-nibble-adjustments.md and research/high-nibble-adjustments-byteexact-report.json."
  }
 ]

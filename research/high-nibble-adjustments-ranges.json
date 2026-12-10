@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "IncrementHighNibble",
+  "reference_rva": "0x000c2aa0",
+  "reference_size": 61,
+  "candidate_rva": "0x00001000",
+  "candidate_size": 61
+ },
+ {
+  "symbol": "DecrementHighNibble",
+  "reference_rva": "0x000c2a50",
+  "reference_size": 65,
+  "candidate_rva": "0x00001040",
+  "candidate_size": 65
+ }
+]
