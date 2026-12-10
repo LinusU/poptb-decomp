@@ -1,0 +1,8 @@
+# Global arithmetic operations (2 functions, 89 bytes)
+
+Status: **raw byte-exact** for both ranges, direct caller evidence each (17 and 1 references in the export census), aligned and `int3`-delimited. Both are pure leaves — no call displacements — and matched on the first compile once the source shapes were right.
+
+- `Op21ff0` at `0x00021ff0` (47 bytes) — two-way global update over the dword state at `0x6513c4`–`0x6513d0`: when the compare dword is not greater, subtracts it and returns `0x6513c4`; otherwise adds the `0x6513cc` dword and returns `0x6513c0`. Important structural finding: the function is 47 bytes, not the 30 the queue row suggested — the conditional branch jumps *past a mid-function `ret`* into the second half, which sits in what naive scanning treats as the next aligned region. The positive `<=` if/else source form reproduces MSVC's exact block ordering.
+- `ScanWord4c6` at `0x0004c620` (42 bytes) — 1-based scan over the stride-6 key table at `0x684222` (entries: dword key + word), returning the short index of the match or 0. Findings: `#pragma pack(1)` is required — default alignment rounds the stride to 8; the count compare uses the mem-left form (`cmp [count],eax`/`jge`) that the resisted scan twins at `0x12930`/`0x12f00` also need, reproduced here naturally by the `count>=i` condition with a 1-based loop; the `66`-prefixed `xor ax,ax` epilogue falls out of the `short` return type.
+
+Reconstruction notes: ordinary C++ in [`global_arithmetic_operations.cpp`](../src/reconstructed/global_arithmetic_operations.cpp); no assembly. See [the range manifest](global-arithmetic-operations-ranges.json) and [the strict report](global-arithmetic-operations-byteexact-report.json). Historical naming and ownership remain unverified.

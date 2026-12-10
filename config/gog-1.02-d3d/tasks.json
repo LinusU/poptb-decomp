@@ -25796,5 +25796,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/cleanup_scan_operations.cpp is byte-exact; see research/cleanup-scan-operations.md."
+ },
+ {
+  "id": "FUNC-00021FF0",
+  "title": "Reconstruct Op21ff0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00021ff0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00021ff0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/global_arithmetic_operations.cpp is byte-exact; see research/global-arithmetic-operations.md."
  }
 ]
