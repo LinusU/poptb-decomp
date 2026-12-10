@@ -18164,5 +18164,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 41-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "MatchWordPairHighBits is reconstructed in src/reconstructed/word_pair_match.cpp. Entry evidence includes one caller at 0x000d3664. The MSVC 4.2 candidate is byte-exact over all 41 reference bytes; see research/word-pair-match.md and research/word-pair-match-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000D4840",
+  "title": "Reconstruct linked flag set",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000d4840",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "45-byte reference range at 0x000d4840",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 45-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "SetLinkedFlags is reconstructed in src/reconstructed/linked_flag_set.cpp. Entry evidence includes one caller at 0x0003ec10. The MSVC 4.2 candidate is byte-exact over all 45 reference bytes; see research/linked-flag-set.md and research/linked-flag-set-byteexact-report.json."
  }
 ]
