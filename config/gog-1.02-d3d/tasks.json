@@ -17375,5 +17375,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ReleaseGuardedObjectField is reconstructed in src/reconstructed/global_dispatch_operations.cpp. Entry evidence includes 16 callers beginning at 0x000fcb1d. The MSVC 4.2 candidate is byte-exact over all 37 reference bytes; see research/global-dispatch-operations.md and research/global-dispatch-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-001662C0",
+  "title": "Reconstruct indexed external invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x001662c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "40-byte reference range at 0x001662c0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-000A2920",
+  "title": "Reconstruct global record copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000a2920",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "36-byte reference range at 0x000a2920",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-000B1300",
+  "title": "Reconstruct record initialization invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b1300",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "37-byte reference range at 0x000b1300",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00158B80",
+  "title": "Reconstruct guarded short record copy",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00158b80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "39-byte reference range at 0x00158b80",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
