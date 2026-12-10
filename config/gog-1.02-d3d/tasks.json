@@ -24932,5 +24932,203 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/member_wrapper_operations.cpp is byte-exact; see research/member-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-0012E100",
+  "title": "Reconstruct DeleteDtor12e100",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012e100",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012e100",
+   "scanner-detected family copy",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors_wave2.cpp is byte-exact; see research/deleting-destructors-wave2.md."
+ },
+ {
+  "id": "FUNC-0014E210",
+  "title": "Reconstruct DeleteDtor14e210",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0014e210",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0014e210",
+   "scanner-detected family copy",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors_wave2.cpp is byte-exact; see research/deleting-destructors-wave2.md."
+ },
+ {
+  "id": "FUNC-0014E330",
+  "title": "Reconstruct DeleteDtor14e330",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0014e330",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0014e330",
+   "scanner-detected family copy",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors_wave2.cpp is byte-exact; see research/deleting-destructors-wave2.md."
+ },
+ {
+  "id": "FUNC-001551E0",
+  "title": "Reconstruct DeleteDtor1551e0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001551e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001551e0",
+   "scanner-detected family copy",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors_wave2.cpp is byte-exact; see research/deleting-destructors-wave2.md."
+ },
+ {
+  "id": "FUNC-00155860",
+  "title": "Reconstruct DeleteDtor155860",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00155860",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00155860",
+   "scanner-detected family copy",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors_wave2.cpp is byte-exact; see research/deleting-destructors-wave2.md."
+ },
+ {
+  "id": "FUNC-00156130",
+  "title": "Reconstruct DeleteDtor156130",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00156130",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00156130",
+   "scanner-detected family copy",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors_wave2.cpp is byte-exact; see research/deleting-destructors-wave2.md."
+ },
+ {
+  "id": "FUNC-00156390",
+  "title": "Reconstruct DeleteDtor156390",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00156390",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00156390",
+   "scanner-detected family copy",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors_wave2.cpp is byte-exact; see research/deleting-destructors-wave2.md."
+ },
+ {
+  "id": "FUNC-00156B90",
+  "title": "Reconstruct DeleteDtor156b90",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00156b90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00156b90",
+   "scanner-detected family copy",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors_wave2.cpp is byte-exact; see research/deleting-destructors-wave2.md."
+ },
+ {
+  "id": "FUNC-00158E20",
+  "title": "Reconstruct DeleteDtor158e20",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00158e20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00158e20",
+   "scanner-detected family copy",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors_wave2.cpp is byte-exact; see research/deleting-destructors-wave2.md."
+ },
+ {
+  "id": "FUNC-00159830",
+  "title": "Reconstruct DeleteDtor159830",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00159830",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00159830",
+   "scanner-detected family copy",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors_wave2.cpp is byte-exact; see research/deleting-destructors-wave2.md."
+ },
+ {
+  "id": "FUNC-0016CEE0",
+  "title": "Reconstruct DeleteDtor16cee0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016cee0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0016cee0",
+   "scanner-detected family copy",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/deleting_destructors_wave2.cpp is byte-exact; see research/deleting-destructors-wave2.md."
  }
 ]

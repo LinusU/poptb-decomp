@@ -1,0 +1,142 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "f7e75e8cd88cd759256c6718ff0d37a5368736af4d4a9b7d96e4ac23884cf390",
+  "matched_bytes": 330,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "DeleteDtor12e100",
+      "status": "exact",
+      "reference_rva": "0x12e100",
+      "reference_bytes": 30,
+      "candidate_rva": "0x2010",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeleteDtor14e210",
+      "status": "exact",
+      "reference_rva": "0x14e210",
+      "reference_bytes": 30,
+      "candidate_rva": "0x2ec61",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeleteDtor14e330",
+      "status": "exact",
+      "reference_rva": "0x14e330",
+      "reference_bytes": 30,
+      "candidate_rva": "0x3b7a2",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeleteDtor1551e0",
+      "status": "exact",
+      "reference_rva": "0x1551e0",
+      "reference_bytes": 30,
+      "candidate_rva": "0x481c3",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeleteDtor155860",
+      "status": "exact",
+      "reference_rva": "0x155860",
+      "reference_bytes": 30,
+      "candidate_rva": "0x4dd34",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeleteDtor156130",
+      "status": "exact",
+      "reference_rva": "0x156130",
+      "reference_bytes": 30,
+      "candidate_rva": "0x53225",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeleteDtor156390",
+      "status": "exact",
+      "reference_rva": "0x156390",
+      "reference_bytes": 30,
+      "candidate_rva": "0x57e46",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeleteDtor156b90",
+      "status": "exact",
+      "reference_rva": "0x156b90",
+      "reference_bytes": 30,
+      "candidate_rva": "0x5c807",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeleteDtor158e20",
+      "status": "exact",
+      "reference_rva": "0x158e20",
+      "reference_bytes": 30,
+      "candidate_rva": "0x609c8",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeleteDtor159830",
+      "status": "exact",
+      "reference_rva": "0x159830",
+      "reference_bytes": 30,
+      "candidate_rva": "0x628f9",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "DeleteDtor16cee0",
+      "status": "exact",
+      "reference_rva": "0x16cee0",
+      "reference_bytes": 30,
+      "candidate_rva": "0x75faa",
+      "candidate_bytes": 30,
+      "matched_bytes": 30,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
