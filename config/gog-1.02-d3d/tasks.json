@@ -23672,5 +23672,95 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/mode_guard_operations.cpp is byte-exact; see research/mode-guard-operations.md."
+ },
+ {
+  "id": "FUNC-000C3850",
+  "title": "Reconstruct mode dispatch entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c3850",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "25-byte reference range at 0x000c3850",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/mode_dispatch_family.cpp is byte-exact; see research/mode-dispatch-family.md."
+ },
+ {
+  "id": "FUNC-000C3870",
+  "title": "Reconstruct mode dispatch entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c3870",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "25-byte reference range at 0x000c3870",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/mode_dispatch_family.cpp is byte-exact; see research/mode-dispatch-family.md."
+ },
+ {
+  "id": "FUNC-000C3930",
+  "title": "Reconstruct mode dispatch entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c3930",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "25-byte reference range at 0x000c3930",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/mode_dispatch_family.cpp is byte-exact; see research/mode-dispatch-family.md."
+ },
+ {
+  "id": "FUNC-000C3950",
+  "title": "Reconstruct mode dispatch entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c3950",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "25-byte reference range at 0x000c3950",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/mode_dispatch_family.cpp is byte-exact; see research/mode-dispatch-family.md."
+ },
+ {
+  "id": "FUNC-000C3890",
+  "title": "Reconstruct mode dispatch entry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c3890",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "29-byte reference range at 0x000c3890",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/mode_dispatch_family.cpp is byte-exact; see research/mode-dispatch-family.md."
  }
 ]

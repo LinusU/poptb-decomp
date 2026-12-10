@@ -1,0 +1,37 @@
+[
+ {
+  "symbol": "DispatchEntry4",
+  "reference_rva": "0xc3850",
+  "reference_size": 25,
+  "candidate_rva": "0x6b4a0",
+  "candidate_size": 25
+ },
+ {
+  "symbol": "DispatchEntry5",
+  "reference_rva": "0xc3870",
+  "reference_size": 25,
+  "candidate_rva": "0x6b4c0",
+  "candidate_size": 25
+ },
+ {
+  "symbol": "DispatchEntry9",
+  "reference_rva": "0xc3930",
+  "reference_size": 25,
+  "candidate_rva": "0x6b580",
+  "candidate_size": 25
+ },
+ {
+  "symbol": "DispatchEntryB",
+  "reference_rva": "0xc3950",
+  "reference_size": 25,
+  "candidate_rva": "0x6b5a0",
+  "candidate_size": 25
+ },
+ {
+  "symbol": "DispatchEntryGlobal",
+  "reference_rva": "0xc3890",
+  "reference_size": 29,
+  "candidate_rva": "0x6b4e0",
+  "candidate_size": 29
+ }
+]
