@@ -19154,5 +19154,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 11-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "VtableTailObject::Initialize is reconstructed in src/reconstructed/vtable_tail_initialization.cpp. The entry is an aligned inventory lead with no direct callers found, consistent with indirect or virtual use. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/vtable-tail-initialization.md and research/vtable-tail-initialization-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000E4550",
+  "title": "Reconstruct two-vtable initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000e4550",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x000e4550",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 24-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TwoVtableObject::Initialize is reconstructed in src/reconstructed/two_vtable_initialization.cpp. Entry evidence includes 3 callers beginning at 0x000e4541. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/two-vtable-initialization.md and research/two-vtable-initialization-byteexact-report.json."
  }
 ]
