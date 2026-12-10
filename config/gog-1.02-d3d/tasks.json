@@ -18254,5 +18254,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 47-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeGlobalMethodForNodes6 is reconstructed in src/reconstructed/global_list_methods.cpp. Entry evidence includes two callers beginning at 0x0007a237. The MSVC 4.2 candidate is byte-exact over all 47 reference bytes; see research/global-list-methods.md and research/global-list-methods-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000C2E00",
+  "title": "Reconstruct scaled word wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c2e00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "35-byte reference range at 0x000c2e00",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 35-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "ComputeScaledWord is reconstructed in src/reconstructed/scaled_word_wrapper.cpp. Entry evidence includes callers at 0x000c79d5, 0x000d14b1, and 0x000f307f. The MSVC 4.2 candidate is byte-exact over all 35 reference bytes; see research/scaled-word-wrapper.md and research/scaled-word-wrapper-byteexact-report.json."
  }
 ]
