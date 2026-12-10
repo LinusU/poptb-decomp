@@ -19,3 +19,7 @@ No assembly or byte patching was used.
 ## Update: `0x0004c620` resolved
 
 The constant-table key lookup is now byte-exact in `src/reconstructed/global_arithmetic_operations.cpp` (see research/global-arithmetic-operations.md). The blocker lifted when three details combined: the table keys are full dwords (not words), the stride-6 entry requires `#pragma pack(1)` (default alignment rounds it to 8), and the 1-based `count>=i` loop condition reproduces the mem-left `cmp [count],eax`/`jge` latch that the inverse formulations canonicalized away. The same latch form may apply to the still-open `0x00012930`/`0x00012f00` twins, whose remaining difference is the identical compare-operand flip.
+
+## Update: twins narrowed to the strict-inequality latch canonicalization
+
+After the `0x0004c620` resolution, the `count>i` + cached-count-local formulation was retried on `0x00012930`/`0x00012f00`. `0x00012f00` now matches everywhere except the loop latch: candidate `cmp index,[count]`/`jl`, reference `cmp [count],index`/`jg`. Notably `0x0004c620`'s non-strict `count>=i` latch reproduces the mem-left form naturally, while every strict-inequality variant tested canonicalizes to the inverse — evidence that MSVC 4.2 treats strict and non-strict latch comparisons differently during loop inversion. The int-returning twin additionally has the base/key register swap (ecx/edx) unresolved. Probe artifacts in build/probe-batch23/pvsc3.obj.
