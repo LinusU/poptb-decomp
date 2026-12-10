@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "InvokeIndexedExternal",
+  "reference_rva": "0x001662c0",
+  "reference_size": 40,
+  "candidate_rva": "0x00001000",
+  "candidate_size": 40
+ },
+ {
+  "symbol": "InitializeRecord108",
+  "reference_rva": "0x000b1300",
+  "reference_size": 37,
+  "candidate_rva": "0x00001060",
+  "candidate_size": 37
+ }
+]

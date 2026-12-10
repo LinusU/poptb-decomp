@@ -6626,7 +6626,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 36-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "Reconstructed as IndexedCopyObject::CopyIndexedRecord with byte-exact raw comparison in research/record-copy-operations-byteexact-report.json.",
+  "result": "Reconstructed as IndexedCopyObject::CopyIndexedRecord with byte-exact raw comparison in research/indexed-record-operations-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -6644,7 +6644,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 49-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "Reconstructed as CopyFortyByteRecord with byte-exact raw comparison in research/record-copy-operations-byteexact-report.json.",
+  "result": "Reconstructed as CopyFortyByteRecord with byte-exact raw comparison in research/indexed-record-operations-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -6662,7 +6662,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 57-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "Reconstructed as RecordCopyObject::InitializeCopy with byte-exact raw comparison in research/record-copy-operations-byteexact-report.json.",
+  "result": "Reconstructed as RecordCopyObject::InitializeCopy with byte-exact raw comparison in research/indexed-record-operations-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -17379,8 +17379,8 @@
  {
   "id": "FUNC-001662C0",
   "title": "Reconstruct indexed external invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001662c0",
   "depends_on": [
    "PILOT-001"
@@ -17391,14 +17391,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeIndexedExternal is reconstructed in src/reconstructed/indexed_record_operations.cpp. Entry evidence includes 11 callers beginning at 0x0015e1c3. The MSVC 4.2 candidate is byte-exact over all 40 reference bytes; see research/indexed-record-operations.md and research/indexed-record-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000A2920",
   "title": "Reconstruct global record copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x000a2920",
   "depends_on": [
    "PILOT-001"
@@ -17409,14 +17409,15 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "CopyGlobalRecord64 reproduces the rep movsd body but MSVC 4.2 swaps the independent destination-immediate and source-add instructions relative to the reference. See research/record-copy-operations.md.",
+  "blocker": "MSVC 4.2 instruction scheduling orders the independent destination-immediate load before the source offset addition unlike the reference."
  },
  {
   "id": "FUNC-000B1300",
   "title": "Reconstruct record initialization invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000b1300",
   "depends_on": [
    "PILOT-001"
@@ -17427,14 +17428,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InitializeRecord108 is reconstructed in src/reconstructed/indexed_record_operations.cpp. Entry evidence includes 3 callers beginning at 0x000878dc. The MSVC 4.2 candidate is byte-exact over all 37 reference bytes; see research/indexed-record-operations.md and research/indexed-record-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00158B80",
   "title": "Reconstruct guarded short record copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x00158b80",
   "depends_on": [
    "PILOT-001"
@@ -17445,7 +17446,8 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "CopyShortRecord reproduces the guarded copy body but MSVC 4.2 schedules the destination lea before the third-argument reload unlike the reference. See research/record-copy-operations.md.",
+  "blocker": "MSVC 4.2 instruction scheduling places the destination lea before the third-argument reload unlike the reference."
  }
 ]
