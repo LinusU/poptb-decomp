@@ -17767,8 +17767,8 @@
  {
   "id": "FUNC-00048CD0",
   "title": "Reconstruct indexed object bit release",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x00048cd0",
   "depends_on": [
    "PILOT-001"
@@ -17779,8 +17779,9 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 55-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "The indexed bit release is understood, but MSVC algebraically folds the reference mask/shift calculation into a shorter scaled-index form. See research/register-allocation-blockers.md.",
+  "blocker": "MSVC 4.2 algebraic optimization folds the canceling shift and scale sequence."
  },
  {
   "id": "FUNC-000F7660",
@@ -17821,8 +17822,8 @@
  {
   "id": "FUNC-00109600",
   "title": "Reconstruct linked ordinal assignment",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x00109600",
   "depends_on": [
    "PILOT-001"
@@ -17833,14 +17834,15 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 48-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "The linked ordinal assignment is understood and closely reproduced, but the ordinal register and dead copy differ. See research/register-allocation-blockers.md.",
+  "blocker": "MSVC 4.2 register allocation chooses eax or ecx for the ordinal instead of reference edx."
  },
  {
   "id": "FUNC-000F76E0",
   "title": "Reconstruct strided record predicate",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "blocked",
+  "owner": "",
   "function_rva": "0x000f76e0",
   "depends_on": [
    "PILOT-001"
@@ -17851,7 +17853,8 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 63-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "blocked-codegen",
+  "result": "The strided record predicate is understood and closely reproduced, but isolated compilation rotates table/index/key registers. See research/register-allocation-blockers.md.",
+  "blocker": "MSVC 4.2 register-allocation tie-breaking rotates table/index/key registers."
  }
 ]
