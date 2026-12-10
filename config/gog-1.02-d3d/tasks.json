@@ -24356,5 +24356,95 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/virtual_dispatch_operations.cpp is byte-exact; see research/virtual-dispatch-operations.md."
+ },
+ {
+  "id": "FUNC-00151210",
+  "title": "Reconstruct NotifyPair",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00151210",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00151210",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/callback_object_operations.cpp is byte-exact; see research/callback-object-operations.md."
+ },
+ {
+  "id": "FUNC-00001B10",
+  "title": "Reconstruct UpdateWhenClear",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00001b10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00001b10",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/callback_object_operations.cpp is byte-exact; see research/callback-object-operations.md."
+ },
+ {
+  "id": "FUNC-000BA5D0",
+  "title": "Reconstruct FreeAndClearBa5",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ba5d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000ba5d0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/callback_object_operations.cpp is byte-exact; see research/callback-object-operations.md."
+ },
+ {
+  "id": "FUNC-0009D010",
+  "title": "Reconstruct ForwardPairLocal",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009d010",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0009d010",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/callback_object_operations.cpp is byte-exact; see research/callback-object-operations.md."
+ },
+ {
+  "id": "FUNC-00129FC0",
+  "title": "Reconstruct Holder129::CloseAndClear",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00129fc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00129fc0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/callback_object_operations.cpp is byte-exact; see research/callback-object-operations.md."
  }
 ]
