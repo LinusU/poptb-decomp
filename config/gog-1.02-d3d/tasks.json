@@ -24554,5 +24554,59 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/scaled_word_operations.cpp is byte-exact; see research/scaled-word-operations.md."
+ },
+ {
+  "id": "FUNC-00028AA0",
+  "title": "Reconstruct Obj28a::Obj28a",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00028aa0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00028aa0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/guarded_dispatch_operations.cpp is byte-exact; see research/guarded-dispatch-operations.md."
+ },
+ {
+  "id": "FUNC-000F1800",
+  "title": "Reconstruct GuardedForwardF18",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f1800",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000f1800",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/guarded_dispatch_operations.cpp is byte-exact; see research/guarded-dispatch-operations.md."
+ },
+ {
+  "id": "FUNC-0006C310",
+  "title": "Reconstruct DispatchByQuery6c3",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0006c310",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0006c310",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/guarded_dispatch_operations.cpp is byte-exact; see research/guarded-dispatch-operations.md."
  }
 ]
