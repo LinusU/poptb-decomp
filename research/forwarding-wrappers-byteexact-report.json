@@ -1,0 +1,82 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "a5f53da6642606ed0c1ffb096ab9e0f229681a0aebb41561ca9e698e2da7910f",
+  "matched_bytes": 78,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "WrapA1",
+      "status": "exact",
+      "reference_rva": "0x155e00",
+      "reference_bytes": 13,
+      "candidate_rva": "0x67b97",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "WrapA2",
+      "status": "exact",
+      "reference_rva": "0x159970",
+      "reference_bytes": 13,
+      "candidate_rva": "0x34560",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "WrapA3",
+      "status": "exact",
+      "reference_rva": "0x159980",
+      "reference_bytes": 13,
+      "candidate_rva": "0x67b5d",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "WrapB1",
+      "status": "exact",
+      "reference_rva": "0x16f1b0",
+      "reference_bytes": 13,
+      "candidate_rva": "0x67b8a",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "WrapB2",
+      "status": "exact",
+      "reference_rva": "0x173a50",
+      "reference_bytes": 13,
+      "candidate_rva": "0x6caf2",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "WrapB3",
+      "status": "exact",
+      "reference_rva": "0x178280",
+      "reference_bytes": 13,
+      "candidate_rva": "0x71781",
+      "candidate_bytes": 13,
+      "matched_bytes": 13,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

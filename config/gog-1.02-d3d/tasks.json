@@ -23006,5 +23006,113 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/nested_pair_reset.cpp is byte-exact; see research/nested-pair-reset.md."
+ },
+ {
+  "id": "FUNC-00155E00",
+  "title": "Reconstruct member field forwarder A",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00155e00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "13-byte reference range at 0x00155e00",
+   "aligned entry, .data table reference",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/forwarding_wrappers.cpp is byte-exact; see research/forwarding-wrappers.md."
+ },
+ {
+  "id": "FUNC-00159970",
+  "title": "Reconstruct member field forwarder B",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00159970",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "13-byte reference range at 0x00159970",
+   "aligned entry, .data table reference",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/forwarding_wrappers.cpp is byte-exact; see research/forwarding-wrappers.md."
+ },
+ {
+  "id": "FUNC-00159980",
+  "title": "Reconstruct member field forwarder C",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00159980",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "13-byte reference range at 0x00159980",
+   "aligned entry, .data table reference",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/forwarding_wrappers.cpp is byte-exact; see research/forwarding-wrappers.md."
+ },
+ {
+  "id": "FUNC-0016F1B0",
+  "title": "Reconstruct stack argument forwarder A",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016f1b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "13-byte reference range at 0x0016f1b0",
+   "aligned entry, .data table reference",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/forwarding_wrappers.cpp is byte-exact; see research/forwarding-wrappers.md."
+ },
+ {
+  "id": "FUNC-00173A50",
+  "title": "Reconstruct stack argument forwarder B",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00173a50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "13-byte reference range at 0x00173a50",
+   "aligned entry, .data table reference",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/forwarding_wrappers.cpp is byte-exact; see research/forwarding-wrappers.md."
+ },
+ {
+  "id": "FUNC-00178280",
+  "title": "Reconstruct stack argument forwarder C",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00178280",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "13-byte reference range at 0x00178280",
+   "aligned entry, .data table reference",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/forwarding_wrappers.cpp is byte-exact; see research/forwarding-wrappers.md."
  }
 ]
