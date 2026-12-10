@@ -18128,5 +18128,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 28-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "CopyTableStruct is reconstructed in src/reconstructed/table_copy.cpp. Entry evidence includes four callers beginning at 0x0001112a. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/table-copy.md and research/table-copy-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00099970",
+  "title": "Reconstruct mode range test",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00099970",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "38-byte reference range at 0x00099970",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 38-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "TestModeRange is reconstructed in src/reconstructed/mode_range_test.cpp. Entry evidence includes one caller at 0x0001ab7f. The MSVC 4.2 candidate is byte-exact over all 38 reference bytes; see research/mode-range-test.md and research/mode-range-test-byteexact-report.json."
  }
 ]
