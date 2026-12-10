@@ -22502,5 +22502,113 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/three_operation_invoke.cpp is byte-exact; see research/three-operation-invoke.md."
+ },
+ {
+  "id": "FUNC-000C4C20",
+  "title": "Reconstruct SetSubMode1",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4c20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "16-byte reference range at 0x000c4c20",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/sub_mode_accessors.cpp is byte-exact; see research/object-accessors.md."
+ },
+ {
+  "id": "FUNC-000C4C30",
+  "title": "Reconstruct SetSubMode2",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4c30",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "16-byte reference range at 0x000c4c30",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/sub_mode_accessors.cpp is byte-exact; see research/object-accessors.md."
+ },
+ {
+  "id": "FUNC-000C4C40",
+  "title": "Reconstruct SetSubMode3",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4c40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "16-byte reference range at 0x000c4c40",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/sub_mode_accessors.cpp is byte-exact; see research/object-accessors.md."
+ },
+ {
+  "id": "FUNC-000C4C50",
+  "title": "Reconstruct SetField28Mode0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4c50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "29-byte reference range at 0x000c4c50",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/sub_mode_accessors.cpp is byte-exact; see research/object-accessors.md."
+ },
+ {
+  "id": "FUNC-000C4C70",
+  "title": "Reconstruct ClearFlagAndInvoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4c70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "30-byte reference range at 0x000c4c70",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/clear_flag_invoke.cpp is byte-exact; see research/object-accessors.md."
+ },
+ {
+  "id": "FUNC-000C4CF0",
+  "title": "Reconstruct SetFlagAndInvoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4cf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "34-byte reference range at 0x000c4cf0",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/set_flag_invoke.cpp is byte-exact; see research/object-accessors.md."
  }
 ]
