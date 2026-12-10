@@ -23348,5 +23348,95 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/constructor_array_loops.cpp is byte-exact; see research/constructor-array-loops.md."
+ },
+ {
+  "id": "FUNC-000895A0",
+  "title": "Reconstruct float configure invoker at 0x000895a0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000895a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x000895a0",
+   "aligned entry, .data table reference",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/float_configure_invokers.cpp is byte-exact; see research/float-configure-invokers.md."
+ },
+ {
+  "id": "FUNC-00109B90",
+  "title": "Reconstruct float configure invoker at 0x00109b90",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00109b90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x00109b90",
+   "aligned entry, .data table reference",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/float_configure_invokers.cpp is byte-exact; see research/float-configure-invokers.md."
+ },
+ {
+  "id": "FUNC-00109BB0",
+  "title": "Reconstruct float configure invoker at 0x00109bb0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00109bb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x00109bb0",
+   "aligned entry, .data table reference",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/float_configure_invokers.cpp is byte-exact; see research/float-configure-invokers.md."
+ },
+ {
+  "id": "FUNC-00109BD0",
+  "title": "Reconstruct float configure invoker at 0x00109bd0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00109bd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x00109bd0",
+   "aligned entry, .data table reference",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/float_configure_invokers.cpp is byte-exact; see research/float-configure-invokers.md."
+ },
+ {
+  "id": "FUNC-00109BF0",
+  "title": "Reconstruct float configure invoker at 0x00109bf0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00109bf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x00109bf0",
+   "aligned entry, .data table reference",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/float_configure_invokers.cpp is byte-exact; see research/float-configure-invokers.md."
  }
 ]

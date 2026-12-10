@@ -1,0 +1,70 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "c35cd84fce6f07e09cc29b51bcf509e67d19b7bd95826c052c3416b7ee180154",
+  "matched_bytes": 140,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "InvokeCfg895a0",
+      "status": "exact",
+      "reference_rva": "0x895a0",
+      "reference_bytes": 28,
+      "candidate_rva": "0x2010",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeCfg109b90",
+      "status": "exact",
+      "reference_rva": "0x109b90",
+      "reference_bytes": 28,
+      "candidate_rva": "0xe5758",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeCfg109bb0",
+      "status": "exact",
+      "reference_rva": "0x109bb0",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1488b0",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeCfg109bd0",
+      "status": "exact",
+      "reference_rva": "0x109bd0",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1ab9e8",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeCfg109bf0",
+      "status": "exact",
+      "reference_rva": "0x109bf0",
+      "reference_bytes": 28,
+      "candidate_rva": "0x20eb00",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
