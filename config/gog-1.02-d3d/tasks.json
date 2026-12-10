@@ -22754,5 +22754,95 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/leaf_operations_batch.cpp is byte-exact; see research/leaf-batch.md."
+ },
+ {
+  "id": "FUNC-000FEFC0",
+  "title": "Reconstruct TestByte1or2",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fefc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "27-byte reference range at 0x000fefc0",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/byte_tests_scaling.cpp is byte-exact; see research/leaf-batch-2.md."
+ },
+ {
+  "id": "FUNC-000FF460",
+  "title": "Reconstruct TestByteCor10",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ff460",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "27-byte reference range at 0x000ff460",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/byte_tests_scaling.cpp is byte-exact; see research/leaf-batch-2.md."
+ },
+ {
+  "id": "FUNC-000FF480",
+  "title": "Reconstruct TestByteCompound",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ff480",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "36-byte reference range at 0x000ff480",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/byte_tests_scaling.cpp is byte-exact; see research/leaf-batch-2.md."
+ },
+ {
+  "id": "FUNC-000FF510",
+  "title": "Reconstruct TestEitherNonzero",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ff510",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "27-byte reference range at 0x000ff510",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/byte_tests_scaling.cpp is byte-exact; see research/leaf-batch-2.md."
+ },
+ {
+  "id": "FUNC-000C4DB0",
+  "title": "Reconstruct ScaleFromStoredWord",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000c4db0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "30-byte reference range at 0x000c4db0",
+   "aligned entry, int3 padding, embedded .data table pointer",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/byte_tests_scaling.cpp is byte-exact; see research/leaf-batch-2.md."
  }
 ]
