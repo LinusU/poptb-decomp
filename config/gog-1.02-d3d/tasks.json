@@ -17542,5 +17542,23 @@
   "status": "blocked-codegen",
   "result": "The aligned bounded size operation is understood, but MSVC 4.2 uses fewer callee-saved registers and the inverse comparison form. See research/aligned-size-blocked.md.",
   "blocker": "MSVC 4.2 register allocation and comparison-direction selection differ from the reference."
+ },
+ {
+  "id": "FUNC-0001C6D0",
+  "title": "Reconstruct periodic record dispatch",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0001c6d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "39-byte reference range at 0x0001c6d0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 39-byte reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
