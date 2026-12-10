@@ -17211,5 +17211,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "blocked-codegen",
   "result": "Closest readable C probe matches 30/32 bytes, but MSVC 4.2 canonicalizes the loop-closing comparison to cmp esi,edi/jb while the reference uses cmp edi,esi/ja. Structured loop, goto, register, preincrement, negated-predicate, and optimization-flag variants did not solve both scheduling and orientation. See research/callback-range-invoker-blocked.md."
+ },
+ {
+  "id": "FUNC-0009CFC0",
+  "title": "Reconstruct paired byte mode predicate",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0009cfc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x0009cfc0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-000C2FC0",
+  "title": "Reconstruct global mode value store",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c2fc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "21-byte reference range at 0x000c2fc0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-000C2AE0",
+  "title": "Reconstruct high nibble table lookup",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000c2ae0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "32-byte reference range at 0x000c2ae0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-000F0F60",
+  "title": "Reconstruct wrapping object byte counter",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000f0f60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "34-byte reference range at 0x000f0f60",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
