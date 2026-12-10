@@ -18974,5 +18974,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 25-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeSimpleDerivedTable is reconstructed in src/reconstructed/simple_derived_table.cpp. Entry evidence includes 1 callers beginning at 0x001702a9. The MSVC 4.2 candidate is byte-exact over all 25 reference bytes; see research/simple-derived-table.md and research/simple-derived-table-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00177460",
+  "title": "Reconstruct flags table initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00177460",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "39-byte reference range at 0x00177460",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 39-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeFlagsTable is reconstructed in src/reconstructed/flags_table_init.cpp. Entry evidence includes 6 callers beginning at 0x00177683. The MSVC 4.2 candidate is byte-exact over all 39 reference bytes; see research/flags-table-init.md and research/flags-table-init-byteexact-report.json."
  }
 ]
