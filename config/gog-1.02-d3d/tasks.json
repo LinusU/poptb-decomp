@@ -18110,5 +18110,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 43-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ScaleByHalfWidth is reconstructed in src/reconstructed/fixed_scale.cpp. Entry evidence includes 63 callers beginning at 0x00030dfd. The MSVC 4.2 candidate is byte-exact over all 43 reference bytes; see research/fixed-scale.md and research/fixed-scale-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000A3420",
+  "title": "Reconstruct table copy",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a3420",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x000a3420",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 28-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "CopyTableStruct is reconstructed in src/reconstructed/table_copy.cpp. Entry evidence includes four callers beginning at 0x0001112a. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/table-copy.md and research/table-copy-byteexact-report.json."
  }
 ]
