@@ -18632,5 +18632,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 26-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeDerivedTable is reconstructed in src/reconstructed/derived_table_init.cpp. Entry evidence includes 3 callers beginning at 0x01739f6. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/derived-table-init.md and research/derived-table-init-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00126FF0",
+  "title": "Reconstruct triple-zero operation call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00126ff0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "15-byte reference range at 0x00126ff0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 15-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeTripleZero is reconstructed in src/reconstructed/triple_zero_call.cpp. Entry evidence includes 2 callers beginning at 0x0126db0. The MSVC 4.2 candidate is byte-exact over all 15 reference bytes; see research/triple-zero-call.md and research/triple-zero-call-byteexact-report.json."
  }
 ]
