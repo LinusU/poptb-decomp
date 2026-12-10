@@ -18542,5 +18542,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 24-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeMaskedOperation is reconstructed in src/reconstructed/masked_operation_call.cpp. Entry evidence includes one caller at 0x001617ba. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/masked-operation-call.md and research/masked-operation-call-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016E7B0",
+  "title": "Reconstruct object-returning operation call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016e7b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0016e7b0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 12-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeOperation is reconstructed in src/reconstructed/object_returning_call.cpp. Entry evidence includes one caller at 0x0016ccfe. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/object-returning-call.md and research/object-returning-call-byteexact-report.json."
  }
 ]
