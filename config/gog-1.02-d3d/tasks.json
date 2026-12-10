@@ -20000,5 +20000,23 @@
   "acceptance": "Require compare_image_ranges exact over the 1-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "EmptyOperation29 is reconstructed in src/reconstructed/empty_operations.cpp. The aligned padding-surrounded ret entry is byte-exact; see research/empty-operations.md and research/empty-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00011780",
+  "title": "Reconstruct near backward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00011780",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00011780",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeBackwardTail is reconstructed in src/reconstructed/backward_tail_near.cpp. No direct callers were found; aligned entry and padding provide location evidence. The MSVC 4.2 candidate is byte-exact over all 5 reference bytes; see research/backward-tail-near.md and research/backward-tail-near-byteexact-report.json."
  }
 ]
