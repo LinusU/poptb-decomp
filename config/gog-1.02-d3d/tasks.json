@@ -16873,8 +16873,8 @@
  {
   "id": "FUNC-0015E0E0",
   "title": "Reconstruct framed small-index lookup",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015e0e0",
   "depends_on": [
    "PILOT-001"
@@ -16885,14 +16885,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "LookupSmallIndex is reconstructed in src/reconstructed/framed_small_index_lookup.c. Entry evidence includes 2 callers beginning at 0x0015e3bf. The MSVC 4.2 /Oy- candidate is byte-exact over all 40 reference bytes; see research/framed-lookup-operations.md and research/framed-small-index-lookup-byteexact-report.json."
  },
  {
   "id": "FUNC-0015E110",
   "title": "Reconstruct framed bounded indirect lookup",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015e110",
   "depends_on": [
    "PILOT-001"
@@ -16903,7 +16903,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "LookupBoundedIndirect is reconstructed in src/reconstructed/framed_bounded_indirect_lookup.c. Entry evidence includes 10 callers beginning at 0x0015ace2. The MSVC 4.2 /Oy- candidate is byte-exact over all 54 reference bytes; see research/framed-lookup-operations.md and research/framed-bounded-indirect-lookup-byteexact-report.json."
  }
 ]
