@@ -18650,5 +18650,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 15-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeTripleZero is reconstructed in src/reconstructed/triple_zero_call.cpp. Entry evidence includes 2 callers beginning at 0x0126db0. The MSVC 4.2 candidate is byte-exact over all 15 reference bytes; see research/triple-zero-call.md and research/triple-zero-call-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00165860",
+  "title": "Reconstruct indexed minus-three operation call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00165860",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "11-byte reference range at 0x00165860",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 11-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeIndexedMinus3 is reconstructed in src/reconstructed/minus_three_call.cpp. Entry evidence includes 1 callers beginning at 0x015d753. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/minus-three-call.md and research/minus-three-call-byteexact-report.json."
  }
 ]
