@@ -21872,5 +21872,563 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/vtable_tail_constructors.cpp is byte-exact; see research/vtable-tail-constructors.md."
+ },
+ {
+  "id": "FUNC-0000FBE9",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000fbe9",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0000fbe9",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0000FBF5",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000fbf5",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0000fbf5",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0000FC01",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000fc01",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0000fc01",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0000FC0D",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000fc0d",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0000fc0d",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0000FC8A",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000fc8a",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0000fc8a",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0000FC96",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000fc96",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0000fc96",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0000FD02",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000fd02",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0000fd02",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0000FE1A",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000fe1a",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0000fe1a",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0000FE26",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000fe26",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0000fe26",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-00012A88",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00012a88",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x00012a88",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0001387E",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001387e",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0001387e",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0001388A",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001388a",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0001388a",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-00013945",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00013945",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x00013945",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0002A554",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002a554",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0002a554",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0005485E",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0005485e",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0005485e",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000590CD",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000590cd",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000590cd",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000590E1",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000590e1",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000590e1",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000590ED",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000590ed",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000590ed",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-0005B126",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0005b126",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x0005b126",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-00068C2B",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00068c2b",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x00068c2b",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000A9DD9",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a9dd9",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000a9dd9",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000A9DE5",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a9de5",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000a9de5",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000A9FD2",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a9fd2",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000a9fd2",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000AB141",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ab141",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000ab141",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000AB289",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ab289",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000ab289",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000AB4EA",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ab4ea",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000ab4ea",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000AB4F6",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ab4f6",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000ab4f6",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000AB8BE",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ab8be",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000ab8be",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000AB8E1",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ab8e1",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000ab8e1",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000AC71E",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ac71e",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000ac71e",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
+ },
+ {
+  "id": "FUNC-000AC77C",
+  "title": "Reconstruct flag-operation initialization thunk",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ac77c",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "12-byte reference range at 0x000ac77c",
+   "static initialization flag evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_thunks.cpp is byte-exact; see research/flag-thunks.md."
  }
 ]
