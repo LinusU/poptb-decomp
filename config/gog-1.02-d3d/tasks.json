@@ -16995,5 +16995,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeTableResult is reconstructed in src/reconstructed/object_result_operations.cpp. Entry evidence includes 5 callers beginning at 0x00028e13. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-result-operations.md and research/object-result-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00120B40",
+  "title": "Reconstruct field EC object release",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00120b40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x00120b40",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-0008C060",
+  "title": "Reconstruct method result field store",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0008c060",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x0008c060",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-0007C770",
+  "title": "Reconstruct global object release",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0007c770",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x0007c770",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-000287C0",
+  "title": "Reconstruct indexed inner method invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000287c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x000287c0",
+   "entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
