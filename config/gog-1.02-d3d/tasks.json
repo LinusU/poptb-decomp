@@ -17485,5 +17485,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeExternalOctupleBoolean is reconstructed in src/reconstructed/external_object_invocations.cpp. Entry evidence includes one caller at 0x0012b448. The MSVC 4.2 candidate is byte-exact over all 39 reference bytes; see research/external-object-invocations.md and research/external-object-invocations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0016A800",
+  "title": "Reconstruct multiword left shift",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016a800",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "62-byte reference range at 0x0016a800",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-0016A840",
+  "title": "Reconstruct multiword right shift",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0016a840",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "54-byte reference range at 0x0016a840",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
