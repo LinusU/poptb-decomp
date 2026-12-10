@@ -21152,5 +21152,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-0016F150",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016f150",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0016f150",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
  }
 ]
