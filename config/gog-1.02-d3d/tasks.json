@@ -18038,5 +18038,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 31-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "ResetObjectFlags is reconstructed in src/reconstructed/object_flag_reset.cpp. Entry evidence includes one caller at 0x000d4c99. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-flag-reset.md and research/object-flag-reset-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0002FD60",
+  "title": "Reconstruct two-argument forwarder",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002fd60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "24-byte reference range at 0x0002fd60",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 24-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "Forwarder::Forward is reconstructed in src/reconstructed/two_argument_forwarder.cpp. Entry evidence includes one caller at 0x00088188. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/two-argument-forwarder.md and research/two-argument-forwarder-byteexact-report.json."
  }
 ]
