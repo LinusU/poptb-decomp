@@ -17453,8 +17453,8 @@
  {
   "id": "FUNC-000998A0",
   "title": "Reconstruct external object zero invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000998a0",
   "depends_on": [
    "PILOT-001"
@@ -17465,14 +17465,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeExternalObjectZero is reconstructed in src/reconstructed/external_object_invocations.cpp. Entry evidence includes one caller at 0x0000f9d0. The MSVC 4.2 candidate is byte-exact over all 15 reference bytes; see research/external-object-invocations.md and research/external-object-invocations-byteexact-report.json."
  },
  {
   "id": "FUNC-0012B4B0",
   "title": "Reconstruct external octuple boolean invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012b4b0",
   "depends_on": [
    "PILOT-001"
@@ -17483,7 +17483,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeExternalOctupleBoolean is reconstructed in src/reconstructed/external_object_invocations.cpp. Entry evidence includes one caller at 0x0012b448. The MSVC 4.2 candidate is byte-exact over all 39 reference bytes; see research/external-object-invocations.md and research/external-object-invocations-byteexact-report.json."
  }
 ]
