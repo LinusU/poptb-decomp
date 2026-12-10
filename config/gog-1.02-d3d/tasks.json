@@ -19118,5 +19118,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 47-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "LookupPairedTableByte is reconstructed in src/reconstructed/paired_table_byte.cpp. Entry evidence includes 7 callers beginning at 0x0001a9c8. The MSVC 4.2 candidate is byte-exact over all 47 reference bytes; see research/paired-table-byte.md and research/paired-table-byte-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00164590",
+  "title": "Reconstruct error mode mapping",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00164590",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "44-byte reference range at 0x00164590",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 44-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "MapErrorMode is reconstructed in src/reconstructed/error_mode_map.cpp. Entry evidence includes 4 callers beginning at 0x00163e84. The MSVC 4.2 candidate is byte-exact over all 44 reference bytes; see research/error-mode-map.md and research/error-mode-map-byteexact-report.json."
  }
 ]
