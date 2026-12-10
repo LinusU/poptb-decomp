@@ -1,0 +1,82 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "f75c46a116def361b569a70c060e2a217b468d695d4653c6afe54b27bda53242",
+  "matched_bytes": 84,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "InvokeObject30A",
+      "status": "exact",
+      "reference_rva": "0x174bf0",
+      "reference_bytes": 11,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeObject30B",
+      "status": "exact",
+      "reference_rva": "0x174c00",
+      "reference_bytes": 11,
+      "candidate_rva": "0x1010",
+      "candidate_bytes": 11,
+      "matched_bytes": 11,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeIndirectValue",
+      "status": "exact",
+      "reference_rva": "0x127b80",
+      "reference_bytes": 12,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 12,
+      "matched_bytes": 12,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "StoreGlobalInField28",
+      "status": "exact",
+      "reference_rva": "0xc5990",
+      "reference_bytes": 14,
+      "candidate_rva": "0x1030",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "StoreField28InGlobal",
+      "status": "exact",
+      "reference_rva": "0xc59a0",
+      "reference_bytes": 14,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "StoreIncrementedRecordByte",
+      "status": "exact",
+      "reference_rva": "0x30fc0",
+      "reference_bytes": 22,
+      "candidate_rva": "0x1050",
+      "candidate_bytes": 22,
+      "matched_bytes": 22,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

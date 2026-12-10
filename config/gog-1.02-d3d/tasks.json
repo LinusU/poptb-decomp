@@ -16513,8 +16513,8 @@
  {
   "id": "FUNC-00174BF0",
   "title": "Reconstruct object field indirect operation A",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00174bf0",
   "depends_on": [
    "PILOT-001"
@@ -16525,14 +16525,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeObject30A is reconstructed in src/reconstructed/indirect_record_operations.c. Entry evidence includes one caller at 0x0017472b. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/indirect-record-operations.md and research/indirect-record-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00174C00",
   "title": "Reconstruct object field indirect operation B",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00174c00",
   "depends_on": [
    "PILOT-001"
@@ -16543,14 +16543,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeObject30B is reconstructed in src/reconstructed/indirect_record_operations.c. Entry evidence includes one caller at 0x001749dc. The MSVC 4.2 candidate is byte-exact over all 11 reference bytes; see research/indirect-record-operations.md and research/indirect-record-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00127B80",
   "title": "Reconstruct single-argument indirect operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00127b80",
   "depends_on": [
    "PILOT-001"
@@ -16561,14 +16561,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeIndirectValue is reconstructed in src/reconstructed/indirect_record_operations.c. Entry evidence includes one caller at 0x0016f42a. The MSVC 4.2 candidate is byte-exact over all 12 reference bytes; see research/indirect-record-operations.md and research/indirect-record-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000C5990",
   "title": "Reconstruct global-to-field copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000c5990",
   "depends_on": [
    "PILOT-001"
@@ -16579,14 +16579,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "StoreGlobalInField28 is reconstructed in src/reconstructed/indirect_record_operations.c. Entry evidence includes embedded entry evidence at .data RVA 0x001d9498. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/indirect-record-operations.md and research/indirect-record-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-000C59A0",
   "title": "Reconstruct field-to-global copy",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000c59a0",
   "depends_on": [
    "PILOT-001"
@@ -16597,14 +16597,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "StoreField28InGlobal is reconstructed in src/reconstructed/indirect_record_operations.c. Entry evidence includes embedded entry evidence at .data RVA 0x001d949c. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/indirect-record-operations.md and research/indirect-record-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00030FC0",
   "title": "Reconstruct stride-record byte increment store",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00030fc0",
   "depends_on": [
    "PILOT-001"
@@ -16615,7 +16615,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "StoreIncrementedRecordByte is reconstructed in src/reconstructed/indirect_record_operations.c. Entry evidence includes one caller at 0x000fb5d2. The MSVC 4.2 candidate is byte-exact over all 22 reference bytes; see research/indirect-record-operations.md and research/indirect-record-operations-byteexact-report.json."
  }
 ]
