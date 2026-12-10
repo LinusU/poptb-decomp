@@ -23906,5 +23906,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/state_init_operations.cpp is byte-exact; see research/state-init-operations.md."
+ },
+ {
+  "id": "FUNC-0000FA10",
+  "title": "Reconstruct dispatch notify operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000fa10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0000fa10",
+   "aligned entry",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/dispatch_notify.cpp is byte-exact; see research/dispatch-notify.md."
  }
 ]
