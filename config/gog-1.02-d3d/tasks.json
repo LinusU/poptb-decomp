@@ -17856,5 +17856,23 @@
   "status": "blocked-codegen",
   "result": "The strided record predicate is understood and closely reproduced, but isolated compilation rotates table/index/key registers. See research/register-allocation-blockers.md.",
   "blocker": "MSVC 4.2 register-allocation tie-breaking rotates table/index/key registers."
+ },
+ {
+  "id": "FUNC-000B12B0",
+  "title": "Reconstruct triple record lookup",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x000b12b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "65-byte reference range at 0x000b12b0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 65-byte reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
