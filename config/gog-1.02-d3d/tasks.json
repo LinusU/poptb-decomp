@@ -16941,5 +16941,59 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeTableUnaryBoolean is reconstructed in src/reconstructed/table_boolean_invocations.cpp. Entry evidence includes one caller at 0x0016f19c. The MSVC 4.2 candidate is byte-exact over all 21 reference bytes; see research/table-boolean-invocations.md and research/table-boolean-invocations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00175740",
+  "title": "Reconstruct guarded external handle release",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00175740",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "29-byte reference range at 0x00175740",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00129E60",
+  "title": "Reconstruct inner table notification",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00129e60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "28-byte reference range at 0x00129e60",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00030B90",
+  "title": "Reconstruct table result passthrough",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00030b90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "31-byte reference range at 0x00030b90",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
