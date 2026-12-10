@@ -18614,5 +18614,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 29-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InitializeTableObject is reconstructed in src/reconstructed/object_table_init.cpp. Entry evidence includes 8 callers beginning at 0x0170a7e. The MSVC 4.2 candidate is byte-exact over all 29 reference bytes; see research/object-table-init.md and research/object-table-init-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00178690",
+  "title": "Reconstruct derived table object initialization",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00178690",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "26-byte reference range at 0x00178690",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 26-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InitializeDerivedTable is reconstructed in src/reconstructed/derived_table_init.cpp. Entry evidence includes 3 callers beginning at 0x01739f6. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/derived-table-init.md and research/derived-table-init-byteexact-report.json."
  }
 ]
