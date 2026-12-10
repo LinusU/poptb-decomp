@@ -24248,5 +24248,113 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/member_forward_operations.cpp is byte-exact; see research/member-forward-operations.md."
+ },
+ {
+  "id": "FUNC-00151240",
+  "title": "Reconstruct DispatchOrFallback",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00151240",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00151240",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_dispatch_operations.cpp is byte-exact; see research/virtual-dispatch-operations.md."
+ },
+ {
+  "id": "FUNC-0012A7E0",
+  "title": "Reconstruct ForwardVirtual3",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a7e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012a7e0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_dispatch_operations.cpp is byte-exact; see research/virtual-dispatch-operations.md."
+ },
+ {
+  "id": "FUNC-000283D0",
+  "title": "Reconstruct Obj283::Obj283",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000283d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000283d0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_dispatch_operations.cpp is byte-exact; see research/virtual-dispatch-operations.md."
+ },
+ {
+  "id": "FUNC-0014DF00",
+  "title": "Reconstruct Forward3Args",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0014df00",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0014df00",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_dispatch_operations.cpp is byte-exact; see research/virtual-dispatch-operations.md."
+ },
+ {
+  "id": "FUNC-00101BE0",
+  "title": "Reconstruct ClearBitAndCall",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00101be0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00101be0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_dispatch_operations.cpp is byte-exact; see research/virtual-dispatch-operations.md."
+ },
+ {
+  "id": "FUNC-00126D50",
+  "title": "Reconstruct StaticInit126d",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00126d50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00126d50",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_dispatch_operations.cpp is byte-exact; see research/virtual-dispatch-operations.md."
  }
 ]
