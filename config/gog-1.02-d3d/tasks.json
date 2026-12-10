@@ -20432,5 +20432,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
   "status": "byteexact",
   "result": "FarTail4 is reconstructed in src/reconstructed/far_tail_calls.cpp and is byte-exact; see research/far-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0002FD50",
+  "title": "Reconstruct return-this object operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002fd50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "3-byte reference range at 0x0002fd50",
+   "aligned entry and padding evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 3-byte reference range.",
+  "status": "byteexact",
+  "result": "SmallObject::GetObject is reconstructed in src/reconstructed/return_this.cpp and is byte-exact; see research/return-this.md."
  }
 ]
