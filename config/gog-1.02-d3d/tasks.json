@@ -25490,5 +25490,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/global_copy_operations.cpp is byte-exact; see research/global-copy-operations.md."
+ },
+ {
+  "id": "FUNC-0006C2F0",
+  "title": "Reconstruct DispatchByQuery6c2",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0006c2f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0006c2f0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/dispatch_query_pair.cpp is byte-exact; see research/dispatch-query-pair.md."
  }
 ]
