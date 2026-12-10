@@ -1,0 +1,3 @@
+# Far tail-call batch
+
+Status: **raw byte-exact**, 25/25 bytes across five tail calls at `0x000581b0`, `0x0012bdc0`, `0x0016e140`, `0x00176da0`, `0x00178320`. Names are descriptive. Each is ordinary C++ in [`far_tail_calls.cpp`](../src/reconstructed/far_tail_calls.cpp), with no assembly. Harness-only filler reproduces the forward displacements; filler and downstream stubs are layout scaffolding. Entry evidence is the aligned padding-surrounded function shape; these entries may be indirect or unreferenced. See [the range manifest](far-tail-calls-ranges.json) and [the strict report](far-tail-calls-byteexact-report.json). Historical naming and ownership remain unverified.

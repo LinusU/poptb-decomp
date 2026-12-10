@@ -20342,5 +20342,95 @@
   "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
   "status": "byteexact",
   "result": "NearTail17 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-000581B0",
+  "title": "Reconstruct forward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000581b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000581b0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "FarTail0 is reconstructed in src/reconstructed/far_tail_calls.cpp and is byte-exact; see research/far-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0012BDC0",
+  "title": "Reconstruct forward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012bdc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0012bdc0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "FarTail1 is reconstructed in src/reconstructed/far_tail_calls.cpp and is byte-exact; see research/far-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0016E140",
+  "title": "Reconstruct forward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016e140",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0016e140",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "FarTail2 is reconstructed in src/reconstructed/far_tail_calls.cpp and is byte-exact; see research/far-tail-calls.md."
+ },
+ {
+  "id": "FUNC-00176DA0",
+  "title": "Reconstruct forward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00176da0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00176da0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "FarTail3 is reconstructed in src/reconstructed/far_tail_calls.cpp and is byte-exact; see research/far-tail-calls.md."
+ },
+ {
+  "id": "FUNC-00178320",
+  "title": "Reconstruct forward tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00178320",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00178320",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "FarTail4 is reconstructed in src/reconstructed/far_tail_calls.cpp and is byte-exact; see research/far-tail-calls.md."
  }
 ]

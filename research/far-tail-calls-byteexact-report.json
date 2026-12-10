@@ -1,0 +1,70 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "424bc477c1773048e64be7d63a8bdcbc9d826804837f9c2398eedd4d362dff2b",
+  "matched_bytes": 25,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "FarTail0",
+      "status": "exact",
+      "reference_rva": "0x581b0",
+      "reference_bytes": 5,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 5,
+      "matched_bytes": 5,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FarTail1",
+      "status": "exact",
+      "reference_rva": "0x12bdc0",
+      "reference_bytes": 5,
+      "candidate_rva": "0x1a30",
+      "candidate_bytes": 5,
+      "matched_bytes": 5,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FarTail2",
+      "status": "exact",
+      "reference_rva": "0x16e140",
+      "reference_bytes": 5,
+      "candidate_rva": "0x1aa0",
+      "candidate_bytes": 5,
+      "matched_bytes": 5,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FarTail3",
+      "status": "exact",
+      "reference_rva": "0x176da0",
+      "reference_bytes": 5,
+      "candidate_rva": "0x1c10",
+      "candidate_bytes": 5,
+      "matched_bytes": 5,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "FarTail4",
+      "status": "exact",
+      "reference_rva": "0x178320",
+      "reference_bytes": 5,
+      "candidate_rva": "0x3250",
+      "candidate_bytes": 5,
+      "matched_bytes": 5,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
