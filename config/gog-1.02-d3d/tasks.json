@@ -17071,8 +17071,8 @@
  {
   "id": "FUNC-0015A150",
   "title": "Reconstruct table zero-result invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0015a150",
   "depends_on": [
    "PILOT-001"
@@ -17083,14 +17083,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeTable4Zero is reconstructed in src/reconstructed/object_invocation_operations.cpp. Entry evidence includes compiler-aligned padding and a complete stdcall body; no direct or embedded callers were found. The MSVC 4.2 candidate is byte-exact over all 24 reference bytes; see research/object-invocation-operations.md and research/object-invocation-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-001782B0",
   "title": "Reconstruct inner quad invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x001782b0",
   "depends_on": [
    "PILOT-001"
@@ -17101,14 +17101,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeInner20 is reconstructed in src/reconstructed/object_invocation_operations.cpp. Entry evidence includes compiler-aligned padding and a complete member body; no direct or embedded callers were found. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/object-invocation-operations.md and research/object-invocation-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00159D00",
   "title": "Reconstruct synchronized field update",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00159d00",
   "depends_on": [
    "PILOT-001"
@@ -17119,7 +17119,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "SynchronizeField10 is reconstructed in src/reconstructed/object_invocation_operations.cpp. Entry evidence includes 4 callers beginning at 0x00159afe. The MSVC 4.2 candidate is byte-exact over all 32 reference bytes; see research/object-invocation-operations.md and research/object-invocation-operations-byteexact-report.json."
  }
 ]
