@@ -1,0 +1,1 @@
+[{"symbol": "TestShiftedBits", "reference_rva": "0xf3ef0", "reference_size": 38, "candidate_rva": "0x2010", "candidate_size": 38}, {"symbol": "Operation", "reference_rva": "0x12e220", "reference_size": 38, "candidate_rva": "0x2036", "candidate_size": 38}]

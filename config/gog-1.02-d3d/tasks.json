@@ -24446,5 +24446,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/callback_object_operations.cpp is byte-exact; see research/callback-object-operations.md."
+ },
+ {
+  "id": "FUNC-000F3EF0",
+  "title": "Reconstruct TestShiftedBits",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f3ef0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000f3ef0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/bit_test_operations.cpp is byte-exact; see research/bit-test-operations.md."
+ },
+ {
+  "id": "FUNC-0012E220",
+  "title": "Reconstruct Obj12e::Operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012e220",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012e220",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/bit_test_operations.cpp is byte-exact; see research/bit-test-operations.md."
  }
 ]
