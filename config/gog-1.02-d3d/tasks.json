@@ -20018,5 +20018,329 @@
   "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeBackwardTail is reconstructed in src/reconstructed/backward_tail_near.cpp. No direct callers were found; aligned entry and padding provide location evidence. The MSVC 4.2 candidate is byte-exact over all 5 reference bytes; see research/backward-tail-near.md and research/backward-tail-near-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00127B90",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00127b90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00127b90",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail0 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-00127BC0",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00127bc0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00127bc0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail1 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-00127BF0",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00127bf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00127bf0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail2 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-00127C50",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00127c50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00127c50",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail3 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-00127C70",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00127c70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00127c70",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail4 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-00127C90",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00127c90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00127c90",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail5 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-00127CB0",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00127cb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00127cb0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail6 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-00129640",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00129640",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00129640",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail7 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-00129690",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00129690",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00129690",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail8 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-001296E0",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001296e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x001296e0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail9 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0012A840",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a840",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0012a840",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail10 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0012A890",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a890",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0012a890",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail11 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0012AEC0",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012aec0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0012aec0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail12 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0012AF10",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012af10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0012af10",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail13 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0012AF60",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012af60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0012af60",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail14 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0012B4E0",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012b4e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0012b4e0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail15 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-001674E0",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001674e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x001674e0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail16 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
+ },
+ {
+  "id": "FUNC-00173760",
+  "title": "Reconstruct near tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00173760",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00173760",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 5-byte reference range.",
+  "status": "byteexact",
+  "result": "NearTail17 is reconstructed in src/reconstructed/near_tail_calls.cpp and is byte-exact; see research/near-tail-calls.md."
  }
 ]
