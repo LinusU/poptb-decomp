@@ -23564,5 +23564,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/guard_append.cpp is byte-exact; see research/guard-append.md."
+ },
+ {
+  "id": "FUNC-001774B0",
+  "title": "Reconstruct bit-test invoke pair",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001774b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "47-byte reference range at 0x001774b0",
+   "aligned entry, int3 padding",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/bit_invoker.cpp is byte-exact; see research/bit-invoker.md."
  }
 ]
