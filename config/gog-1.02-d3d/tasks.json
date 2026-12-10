@@ -17285,5 +17285,95 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "IncrementWrappingByte is reconstructed in src/reconstructed/small_byte_operations.c. Entry evidence includes 3 callers beginning at 0x00003486. The MSVC 4.2 candidate is byte-exact over all 34 reference bytes; see research/small-byte-operations.md and research/small-byte-operations-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00127B10",
+  "title": "Reconstruct global pair first-result operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00127b10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "39-byte reference range at 0x00127b10",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00127B40",
+  "title": "Reconstruct global pair second-result operation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00127b40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "39-byte reference range at 0x00127b40",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-00127EB0",
+  "title": "Reconstruct global method 30 invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x00127eb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "39-byte reference range at 0x00127eb0",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-0012C300",
+  "title": "Reconstruct global method 3c invocation",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012c300",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "39-byte reference range at 0x0012c300",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
+ },
+ {
+  "id": "FUNC-0012BE20",
+  "title": "Reconstruct guarded object field release",
+  "state": "claimed",
+  "owner": "Devin",
+  "function_rva": "0x0012be20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "37-byte reference range at 0x0012be20",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
+  "status": "claimed",
+  "result": ""
  }
 ]
