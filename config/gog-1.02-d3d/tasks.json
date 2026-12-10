@@ -18812,5 +18812,23 @@
   "acceptance": "Require compare_image_ranges exact over the full 26-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
   "result": "InvokeIndexedOperation15 is reconstructed in src/reconstructed/indexed_operation_forwarder.cpp. Entry evidence includes 1 callers beginning at 0x01471f7. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/indexed-operation-forwarder.md and research/indexed-operation-forwarder-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0003DD20",
+  "title": "Reconstruct static data forwarder",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0003dd20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "14-byte reference range at 0x0003dd20",
+   "direct-call entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full 14-byte reference range with no unmatched candidate bytes.",
+  "status": "byteexact",
+  "result": "InvokeStaticDataForward is reconstructed in src/reconstructed/static_data_forwarder.cpp. Entry evidence includes 1 callers beginning at 0x00a4b51. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/static-data-forwarder.md and research/static-data-forwarder-byteexact-report.json."
  }
 ]
