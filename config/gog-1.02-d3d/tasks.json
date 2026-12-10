@@ -20846,5 +20846,311 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "static object tail call is reconstructed in src/reconstructed/static_object_tail_calls.cpp and is byte-exact; see research/static-object-tail-calls.md."
+ },
+ {
+  "id": "FUNC-0007E3D0",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0007e3d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0007e3d0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-00099950",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00099950",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00099950",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-0009D130",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009d130",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0009d130",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-000A5B50",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a5b50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000a5b50",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-000BCD50",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000bcd50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000bcd50",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-000BCE10",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000bce10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000bce10",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-000FC8F0",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fc8f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000fc8f0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-000FCC80",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fcc80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000fcc80",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-000FD2E0",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fd2e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000fd2e0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-000FD360",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fd360",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000fd360",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-000FD580",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fd580",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000fd580",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-000FD7A0",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fd7a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x000fd7a0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-00129600",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00129600",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00129600",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-00129FB0",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00129fb0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x00129fb0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-0012DAF0",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012daf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0012daf0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-0012DE10",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012de10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0012de10",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
+ },
+ {
+  "id": "FUNC-0016CED0",
+  "title": "Reconstruct tail call",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016ced0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "5-byte reference range at 0x0016ced0",
+   "aligned entry evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/tail_calls_3.cpp is byte-exact; see research/tail-calls-3.md."
  }
 ]
