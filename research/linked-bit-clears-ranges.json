@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "ClearLinkedLowBits",
+  "reference_rva": "0x000f7660",
+  "reference_size": 60,
+  "candidate_rva": "0x00001000",
+  "candidate_size": 60
+ },
+ {
+  "symbol": "ClearLinkedHighBits",
+  "reference_rva": "0x000f76a0",
+  "reference_size": 60,
+  "candidate_rva": "0x00001040",
+  "candidate_size": 60
+ }
+]

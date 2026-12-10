@@ -17785,8 +17785,8 @@
  {
   "id": "FUNC-000F7660",
   "title": "Reconstruct linked low-bit clear",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f7660",
   "depends_on": [
    "PILOT-001"
@@ -17797,14 +17797,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 60-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "ClearLinkedLowBits is reconstructed in src/reconstructed/linked_bit_clears.cpp. Entry evidence includes one caller at 0x000cb382. The MSVC 4.2 candidate is byte-exact over all 60 reference bytes; see research/linked-bit-clears.md and research/linked-bit-clears-byteexact-report.json."
  },
  {
   "id": "FUNC-000F76A0",
   "title": "Reconstruct linked high-bit clear",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x000f76a0",
   "depends_on": [
    "PILOT-001"
@@ -17815,7 +17815,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full 60-byte reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "ClearLinkedHighBits is reconstructed in src/reconstructed/linked_bit_clears.cpp. Entry evidence includes one caller at 0x000ca9fe. The MSVC 4.2 candidate is byte-exact over all 60 reference bytes; see research/linked-bit-clears.md and research/linked-bit-clears-byteexact-report.json."
  }
 ]
