@@ -17289,8 +17289,8 @@
  {
   "id": "FUNC-00127B10",
   "title": "Reconstruct global pair first-result operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00127b10",
   "depends_on": [
    "PILOT-001"
@@ -17301,14 +17301,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeGlobalPairFirst is reconstructed in src/reconstructed/global_dispatch_operations.cpp. Entry evidence includes 42 callers beginning at 0x00015b32. The MSVC 4.2 candidate is byte-exact over all 39 reference bytes; see research/global-dispatch-operations.md and research/global-dispatch-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00127B40",
   "title": "Reconstruct global pair second-result operation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00127b40",
   "depends_on": [
    "PILOT-001"
@@ -17319,14 +17319,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeGlobalPairSecond is reconstructed in src/reconstructed/global_dispatch_operations.cpp. Entry evidence includes 84 callers beginning at 0x00015c40. The MSVC 4.2 candidate is byte-exact over all 39 reference bytes; see research/global-dispatch-operations.md and research/global-dispatch-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-00127EB0",
   "title": "Reconstruct global method 30 invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x00127eb0",
   "depends_on": [
    "PILOT-001"
@@ -17337,14 +17337,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeGlobalMethod30 is reconstructed in src/reconstructed/global_dispatch_operations.cpp. Entry evidence includes 3 callers beginning at 0x000e3d4c. The MSVC 4.2 candidate is byte-exact over all 39 reference bytes; see research/global-dispatch-operations.md and research/global-dispatch-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0012C300",
   "title": "Reconstruct global method 3c invocation",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012c300",
   "depends_on": [
    "PILOT-001"
@@ -17355,14 +17355,14 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "InvokeGlobalMethod3C is reconstructed in src/reconstructed/global_dispatch_operations.cpp. Entry evidence includes 3 callers beginning at 0x00116395. The MSVC 4.2 candidate is byte-exact over all 39 reference bytes; see research/global-dispatch-operations.md and research/global-dispatch-operations-byteexact-report.json."
  },
  {
   "id": "FUNC-0012BE20",
   "title": "Reconstruct guarded object field release",
-  "state": "claimed",
-  "owner": "Devin",
+  "state": "done",
+  "owner": "",
   "function_rva": "0x0012be20",
   "depends_on": [
    "PILOT-001"
@@ -17373,7 +17373,7 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "claimed",
-  "result": ""
+  "status": "byteexact",
+  "result": "ReleaseGuardedObjectField is reconstructed in src/reconstructed/global_dispatch_operations.cpp. Entry evidence includes 16 callers beginning at 0x000fcb1d. The MSVC 4.2 candidate is byte-exact over all 37 reference bytes; see research/global-dispatch-operations.md and research/global-dispatch-operations-byteexact-report.json."
  }
 ]
