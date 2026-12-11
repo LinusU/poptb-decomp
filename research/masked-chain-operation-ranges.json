@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "ObjB06_M",
+  "reference_rva": "0xb06e0",
+  "reference_size": 46,
+  "candidate_rva": "0x83210",
+  "candidate_size": 46
+ }
+]
