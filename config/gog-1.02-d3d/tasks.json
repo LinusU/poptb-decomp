@@ -26621,5 +26621,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/text_convert_operation.cpp is byte-exact; see research/text-convert-operation.md."
+ },
+ {
+  "id": "FUNC-00176460",
+  "title": "Reconstruct Obj176::M object init",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00176460",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00176460",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_init_operations.cpp is byte-exact; see research/member-init-operations.md."
+ },
+ {
+  "id": "FUNC-0016e5e0",
+  "title": "Reconstruct Obj16e::M guarded operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016e5e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0016e5e0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/member_init_operations.cpp is byte-exact; see research/member-init-operations.md."
  }
 ]
