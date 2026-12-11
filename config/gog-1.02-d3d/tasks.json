@@ -27467,5 +27467,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/object_init_float.cpp is byte-exact; see research/object-init-float.md."
+ },
+ {
+  "id": "FUNC-0016a790",
+  "title": "Reconstruct Op16A790 chained probe operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016a790",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0016a790",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/chained_probe_operation.cpp is byte-exact; see research/chained-probe-operation.md."
  }
 ]
