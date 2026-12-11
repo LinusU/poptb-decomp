@@ -1,0 +1,7 @@
+# Bracket chain wrapper (1 function, 73 bytes)
+
+Status: **raw byte-exact** for the full range, direct caller evidence.
+
+- `Op15BE40` at `0x0015be40` (73 bytes, 5 refs) — the most complex bracket-wrapper family member: prologue, a first middle operation on the bracket parameter, a second middle operation passing `(p1, p2, &p3)` with the out-parameter slot materialized by `lea` exactly as in `Op15BC20`, a two-argument chaining operation consuming the first result and the bracket parameter, epilogue, returning the second result held in ebx. Decode pitfall recorded again: the pre-cleanup `mov ecx,[esp+0x18]` reads the post-cleanup `esp+0x14` slot — consecutive parameters, not a strided read. **Harness advance:** the first 5-axis triangular iteration — chain-residual updates in target-distance order (`f_i += errs[s_i] - errs[s_{i-1}]`) converged in two iterations, extending the runner template beyond the previous 4-axis maximum. Also documented: `Op15AFD0` remains a register-coloring partial — reference holds the parameter in esi and result in edi while every tried form produces the mirror allocation.
+
+Reconstruction notes: ordinary C++ in [`bracket_chain_wrapper.cpp`](../src/reconstructed/bracket_chain_wrapper.cpp); no assembly. See [the range manifest](bracket-chain-wrapper-ranges.json) and [the strict report](bracket-chain-wrapper-byteexact-report.json). Historical naming and ownership remain unverified.

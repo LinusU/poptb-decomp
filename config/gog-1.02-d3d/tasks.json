@@ -27251,5 +27251,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/bracket_pair_wrapper.cpp is byte-exact; see research/bracket-pair-wrapper.md."
+ },
+ {
+  "id": "FUNC-0015be40",
+  "title": "Reconstruct Op15BE40 bracket chain wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015be40",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0015be40",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/bracket_chain_wrapper.cpp is byte-exact; see research/bracket-chain-wrapper.md."
  }
 ]
