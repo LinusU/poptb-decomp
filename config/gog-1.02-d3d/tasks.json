@@ -27215,5 +27215,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/bracket_outparam_wrapper.cpp is byte-exact; see research/bracket-outparam-wrapper.md."
+ },
+ {
+  "id": "FUNC-0015d4e0",
+  "title": "Reconstruct Op15D4E0 bracket stream read",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015d4e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0015d4e0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/bracket_stream_read.cpp is byte-exact; see research/bracket-stream-read.md."
+ },
+ {
+  "id": "FUNC-001856b0",
+  "title": "Reconstruct Op1856B0 bracket pair wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001856b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001856b0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/bracket_pair_wrapper.cpp is byte-exact; see research/bracket-pair-wrapper.md."
  }
 ]
