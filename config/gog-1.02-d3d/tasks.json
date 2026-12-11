@@ -27413,5 +27413,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/device_teardown.cpp is byte-exact; see research/device-teardown.md."
+ },
+ {
+  "id": "FUNC-000fe9a0",
+  "title": "Reconstruct OpFE9A0 hook dispatch teardown",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fe9a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000fe9a0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/hook_dispatch_teardown.cpp is byte-exact; see research/hook-dispatch-teardown.md."
  }
 ]
