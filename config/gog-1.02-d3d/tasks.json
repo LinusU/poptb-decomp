@@ -27377,5 +27377,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/guarded_invoke_chain.cpp is byte-exact; see research/guarded-invoke-chain.md."
+ },
+ {
+  "id": "FUNC-00049000",
+  "title": "Reconstruct Op49000 stride table scan",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00049000",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00049000",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/stride_table_scan.cpp is byte-exact; see research/stride-table-scan.md."
  }
 ]
