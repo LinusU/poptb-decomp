@@ -27341,5 +27341,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/message_dispatch.cpp is byte-exact; see research/message-dispatch.md."
+ },
+ {
+  "id": "FUNC-000b0230",
+  "title": "Reconstruct OpB0230 object init chain",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b0230",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000b0230",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/object_init_chain.cpp is byte-exact; see research/object-init-chain.md."
  }
 ]
