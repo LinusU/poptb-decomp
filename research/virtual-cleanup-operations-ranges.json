@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "M@Obj14e",
+  "reference_rva": "0x14e2b0",
+  "reference_size": 64,
+  "candidate_rva": "0x2010",
+  "candidate_size": 64
+ },
+ {
+  "symbol": "M@Obj156",
+  "reference_rva": "0x1561d0",
+  "reference_size": 64,
+  "candidate_rva": "0x2010",
+  "candidate_size": 64
+ }
+]

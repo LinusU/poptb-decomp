@@ -26657,5 +26657,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/member_init_operations.cpp is byte-exact; see research/member-init-operations.md."
+ },
+ {
+  "id": "FUNC-0014e2b0",
+  "title": "Reconstruct Obj14e::M virtual cleanup",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0014e2b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0014e2b0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_cleanup_operations.cpp is byte-exact; see research/virtual-cleanup-operations.md."
+ },
+ {
+  "id": "FUNC-001561d0",
+  "title": "Reconstruct Obj156::M virtual cleanup",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001561d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001561d0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/virtual_cleanup_operations.cpp is byte-exact; see research/virtual-cleanup-operations.md."
  }
 ]

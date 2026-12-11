@@ -1,0 +1,8 @@
+# Virtual cleanup operations (2 functions, 128 bytes)
+
+Status: **raw byte-exact** for both ranges, direct caller evidence each.
+
+- `Obj14e::M` at `0x0014e2b0` (64 bytes) — recursive virtual cleanup member: passes `&field+0xc` to a stdcall import through `0xd0c6b4` (which writes back the value returned on the positive path), and on a non-positive result invokes virtual slot 7 (`[vt+0x1c]`), recurses on the linked object at field `+4` and clears the link, then `delete this` — reproducing MSVC's scalar-deleting-destructor pattern exactly (`test edi / push 1 / mov ecx,edi / call [esi]`, slot 0), all before returning 0.
+- `Obj156::M` at `0x001561d0` (64 bytes) — identical twin except the cleanup virtual is slot 12 (`[vt+0x30]`), reproduced by declaring twelve virtuals in order.
+
+Reconstruction notes: ordinary C++ in [`virtual_cleanup_operations.cpp`](../src/reconstructed/virtual_cleanup_operations.cpp); no assembly. Two reusable facts confirmed here: genuine C++ virtual calls and `delete this` reproduce MSVC's thiscall vtable byte patterns naturally when the class declares its virtuals in slot order; and the positive-exit branch layout (`jg` forward to a shared tail at the function end) is reproduced by writing the cleanup path inside `if (r<=0)` positive nesting rather than as an early `if (r>0) return`. The recursive calls are position-independent self-references needing no displacement iteration. See [the range manifest](virtual-cleanup-operations-ranges.json) and [the strict report](virtual-cleanup-operations-byteexact-report.json). Historical naming and ownership remain unverified.
