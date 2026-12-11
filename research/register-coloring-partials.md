@@ -82,3 +82,11 @@ The byte-walk function-start detectors (padding-boundary heuristics in `build/fr
 ## Thiscall-indirect family — unlocked
 
 The PMF idiom validated in `OpF570` (`research/context-reset-operation.md`) applies to any site loading an object into ecx before an `ff15` memory-indirect call with no caller-side cleanup: `(obj->*pmf)(args)` reproduces the interleaved object load exactly. `build/ecx-family.json` lists 7 candidate sites of the `0x599c38` object family, but most are fragments — the real members need accurate function extents first. The same pattern likely applies to other ecx-objects beside `0x599c38`.
+
+## Table-index dispatch 0x00183140 (36 bytes)
+
+Logic decoded: load dword `0xd1f650`, index a dword table at `0xd1f44c` by its top 6 bits (`v >> 26`), invoke a thiscall-ish operation with `ecx = entry & 0xff` on the entry, return `entry >> 0x16` (arithmetic). Two blockers: (1) MSVC canonically fuses the index scaling into the shift — `(v & 0xfcffffff) >> 0x18` replacing `shr eax,0x1a` + `[eax*4+base]` addressing — the same fusion family as the `0x30f30` CSE blocker, since the reference keeps the unscaled shift and folds ×4 into the addressing mode instead; no source form tried inhibits it. (2) The trailing `sar eax,0x16` is mysteriously absent from the candidate — the return value compiles to unshifted `mov eax,esi` across both probe variants, cause unknown. Untried: unsigned entry type, or using the shift result in a second unscaled context.
+
+## Harness note — reference slice bug
+
+`run56.py`-style standalone runners must slice `ref[rva+rdelta:rva+rdelta+size]`; two batches wrote `+size+rdelta` producing 3000-byte "references" that always fail the shape check. Fixed in the runner template.
