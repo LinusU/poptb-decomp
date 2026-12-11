@@ -27485,5 +27485,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/chained_probe_operation.cpp is byte-exact; see research/chained-probe-operation.md."
+ },
+ {
+  "id": "FUNC-0012dff0",
+  "title": "Reconstruct Op12DFF0 scoped object operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012dff0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012dff0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/scoped_object_operation.cpp is byte-exact; see research/scoped-object-operation.md."
  }
 ]
