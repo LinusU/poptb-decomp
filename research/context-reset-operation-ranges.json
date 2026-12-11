@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "OpF570",
+  "reference_rva": "0x0000f570",
+  "reference_size": 57,
+  "candidate_rva": "0x2010",
+  "candidate_size": 57
+ }
+]

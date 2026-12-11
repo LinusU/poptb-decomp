@@ -27017,5 +27017,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/masked_chain_operation.cpp is byte-exact; see research/masked-chain-operation.md."
+ },
+ {
+  "id": "FUNC-0000f570",
+  "title": "Reconstruct OpF570 context reset",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000f570",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0000f570",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/context_reset_operation.cpp is byte-exact; see research/context-reset-operation.md."
  }
 ]
