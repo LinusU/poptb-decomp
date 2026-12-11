@@ -27521,5 +27521,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/guarded_scope_init.cpp is byte-exact; see research/guarded-scope-init.md."
+ },
+ {
+  "id": "FUNC-0014e1a0",
+  "title": "Reconstruct Op14E1A0 EH base constructor",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0014e1a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0014e1a0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/eh_base_constructor.cpp is byte-exact; see research/eh-base-constructor.md."
  }
 ]
