@@ -39,3 +39,8 @@ Three fully-decoded pure-leaf functions whose reconstruction matches semanticall
 ## probe-batch38 precise decode notes
 
 - `0x0009bdf0` exact loop structure now decoded: `bl=1; while (byte[esi]!=0x21) { push esi; mov eax,esi (dead); esi+=0x120; call 0x9beb0; esp+=4; test al,al; if (!al) bl=0; } return bl in al`. The post-increment byte test reads the NEW esi (do-while rotation with the initial test hoisted). Untried source form: `char *q=p; p+=0x120; if (!helper(q)) r=0;` inside the loop — the increment scheduling before the call is natural, but the dead `mov eax,esi` copy remains unexplained; possibly the argument expression was a cast or the copy is an artifact of the callee-saved evaluation order. The `(int)b==0` cast for `0x434e0` compiled identically to `test bl,bl` — negative result confirmed.
+
+## probe-batch41 member partials (`build/probe-batch41/`)
+
+- `0x0012be90` (53 bytes) — thiscall member: 8-iteration do-loop calling an operation over a stride-0xc member array, then `T(0x18)`, store at `this+0x60`, stdcall import-indirect through `0xd0c6f4`, return this. All logic matches; the register allocation is mirror-shifted (reference: esi=counter, ebx=stepping pointer, edi=this; MSVC assigns counter to ebx regardless of declaration order across for/do-while forms).
+- `0x0012bed0` (32 bytes) — thiscall member: operation call, stdcall import-indirect of `this+0x60` through `0xd0c6f8`, then cdecl operation on the same field. Everything matches except the second field reload uses eax in candidates vs ecx in the reference — the value is loaded twice in both (no caching), pure coloring coin-flip.
