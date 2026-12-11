@@ -27449,5 +27449,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/global_object_release.cpp is byte-exact; see research/global-object-release.md."
+ },
+ {
+  "id": "FUNC-0016ccf0",
+  "title": "Reconstruct Op16CCF0 object init float",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016ccf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0016ccf0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/object_init_float.cpp is byte-exact; see research/object-init-float.md."
  }
 ]

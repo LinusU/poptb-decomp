@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "Op16CCF0",
+  "reference_rva": "0x16ccf0",
+  "reference_size": 95,
+  "candidate_rva": "0x2010",
+  "candidate_size": 95
+ }
+]
