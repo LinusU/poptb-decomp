@@ -27359,5 +27359,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/object_init_chain.cpp is byte-exact; see research/object-init-chain.md."
+ },
+ {
+  "id": "FUNC-000b24f0",
+  "title": "Reconstruct OpB24F0 guarded invoke chain",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b24f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000b24f0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/guarded_invoke_chain.cpp is byte-exact; see research/guarded-invoke-chain.md."
  }
 ]
