@@ -26693,5 +26693,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/virtual_cleanup_operations.cpp is byte-exact; see research/virtual-cleanup-operations.md."
+ },
+ {
+  "id": "FUNC-001853e0",
+  "title": "Reconstruct Op1853e0 teardown exit",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001853e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001853e0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/teardown_exit_operation.cpp is byte-exact; see research/teardown-exit-operation.md."
  }
 ]

@@ -1,0 +1,7 @@
+# Teardown exit operation (1 function, 71 bytes)
+
+Status: **raw byte-exact** for the range, direct caller evidence.
+
+- `Op1853e0` at `0x001853e0` (71 bytes, 5 caller references) — final teardown and exit sequence: if the writable global at `0x5e2378` holds a hook pointer, invokes it (memory-indirect call through the same dword that the null-test reads — reproduced by reading both through image_data); then obtains an object through an operation, allocating `0x10` bytes through a second operation when null; closes the handle at object field `+4` through the stdcall import at `0xd0c7a4` when it is not -1, frees the object through a third operation, and finishes with a zero-argument import invocation through `0xd0c664` before the ordinary `pop esi; ret` epilogue — the queue's 69-byte scan cut the epilogue off; the true extent is 71 bytes. The allocation call target is the already-reconstructed operation at `0x15d870`, another self-referential edge in the graph.
+
+Reconstruction notes: ordinary C++ in [`teardown_exit_operation.cpp`](../src/reconstructed/teardown_exit_operation.cpp); no assembly. Iteration note: the three backward axes couple because fillers placed before the probe shift the whole probe uniformly; the triangular layout still converged in 3 iterations. See [the range manifest](teardown-exit-operation-ranges.json) and [the strict report](teardown-exit-operation-byteexact-report.json). Historical naming and ownership remain unverified.
