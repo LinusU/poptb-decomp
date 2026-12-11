@@ -26171,5 +26171,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/lock_update_release.cpp is byte-exact; see research/lock-update-release.md."
+ },
+ {
+  "id": "FUNC-00126500",
+  "title": "Reconstruct InvokeBuf126500",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00126500",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00126500",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/invoke_buf_operation.cpp is byte-exact; see research/invoke-buf-operation.md."
  }
 ]

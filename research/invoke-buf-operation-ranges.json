@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "InvokeBuf126500",
+  "reference_rva": "0x126500",
+  "reference_size": 52,
+  "candidate_rva": "0x2710",
+  "candidate_size": 52
+ }
+]
