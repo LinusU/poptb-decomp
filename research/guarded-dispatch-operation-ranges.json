@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "OpB2540",
+  "reference_rva": "0xb2540",
+  "reference_size": 58,
+  "candidate_rva": "0x42c0",
+  "candidate_size": 58
+ }
+]

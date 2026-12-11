@@ -26981,5 +26981,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/flag_init_operation.cpp is byte-exact; see research/flag-init-operation.md."
+ },
+ {
+  "id": "FUNC-000b2540",
+  "title": "Reconstruct OpB2540 guarded dispatch",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b2540",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000b2540",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/guarded_dispatch_operation.cpp is byte-exact; see research/guarded-dispatch-operation.md."
  }
 ]
