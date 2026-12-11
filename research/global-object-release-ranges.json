@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "OpF17D0",
+  "reference_rva": "0xf17d0",
+  "reference_size": 39,
+  "candidate_rva": "0xf1dd0",
+  "candidate_size": 39
+ }
+]

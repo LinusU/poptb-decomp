@@ -27431,5 +27431,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/hook_dispatch_teardown.cpp is byte-exact; see research/hook-dispatch-teardown.md."
+ },
+ {
+  "id": "FUNC-000f17d0",
+  "title": "Reconstruct OpF17D0 global object release",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f17d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000f17d0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/global_object_release.cpp is byte-exact; see research/global-object-release.md."
  }
 ]
