@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "Op8eab0",
+  "reference_rva": "0x8eab0",
+  "reference_size": 40,
+  "candidate_rva": "0x5fef0",
+  "candidate_size": 40
+ },
+ {
+  "symbol": "Op8eae0",
+  "reference_rva": "0x8eae0",
+  "reference_size": 40,
+  "candidate_rva": "0x5ff20",
+  "candidate_size": 40
+ }
+]
