@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "Op89e10",
+  "reference_rva": "0x89e10",
+  "reference_size": 59,
+  "candidate_rva": "0x2010",
+  "candidate_size": 59
+ }
+]

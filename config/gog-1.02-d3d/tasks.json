@@ -26927,5 +26927,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/table_scan_operations.cpp is byte-exact; see research/table-scan-operations.md."
+ },
+ {
+  "id": "FUNC-00089e10",
+  "title": "Reconstruct Op89e10 hook guard",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00089e10",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00089e10",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/hook_guard_operation.cpp is byte-exact; see research/hook-guard-operation.md."
  }
 ]
