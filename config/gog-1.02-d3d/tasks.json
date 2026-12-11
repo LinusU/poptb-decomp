@@ -27035,5 +27035,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/context_reset_operation.cpp is byte-exact; see research/context-reset-operation.md."
+ },
+ {
+  "id": "FUNC-000e9d80",
+  "title": "Reconstruct OpE9D80 two-stage update",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000e9d80",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000e9d80",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/two_stage_update_operation.cpp is byte-exact; see research/two-stage-update-operation.md."
  }
 ]
