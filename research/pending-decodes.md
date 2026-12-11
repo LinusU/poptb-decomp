@@ -68,3 +68,18 @@ SOLVED ForwardIfPresent, vtable 0x592ce0).
   probed class or /OPT:REF discards the ctor; trivial embedded dtors when no
   state-bump byte appears after the embedded ctor call; direction is always
   probe-relative.
+
+
+## 0x9a630 word-table loop — near-exact partial (52 refs — high value)
+
+Fully decoded: while-loop over a zero-terminated word table, per-entry no-arg
+query through solved 0x93210, then conditional dispatch (nonzero→solved 0x527d0,
+zero→solved 0x127b10) passing the zero-extended word, accumulating the result.
+Best probe `build/probe-batch47/p9a630v1.cpp` (int w, not unsigned short — reproduces
+the pre-zeroed partial-write `mov bx,[esi]` pattern, unsigned short emits a
+spurious movzx — verified negative). Remaining diff is pure register coloring:
+reference esi=param/edi=acc/ebx=word with the param load interleaved between the
+esi and edi pushes; candidate rotates. Same coin-flip class as 0x54ad0/0x15c910.
+Key structural facts now proven: the initial zero test uses the zeroed accumulator
+register (`cmp [esi],di`); the shared push serves both branch arms; loop-end
+re-tests memory with immediate (`cmp word [esi],0`).
