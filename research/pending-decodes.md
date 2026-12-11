@@ -83,3 +83,22 @@ esi and edi pushes; candidate rotates. Same coin-flip class as 0x54ad0/0x15c910.
 Key structural facts now proven: the initial zero test uses the zeroed accumulator
 register (`cmp [esi],di`); the shared push serves both branch arms; loop-end
 re-tests memory with immediate (`cmp word [esi],0`).
+
+
+## EH destructor-shape — hoisting mechanism cracked, immediate blocked
+
+**The hoisted prologue vtable store IS the compiler-generated reset of a genuinely
+polymorphic class** — probe `build/probe-batch47/p1563v.cpp` (`virtual ~Obj156v()`
+with a member-with-dtor, body just `Op();`) reproduces the reference shape
+byte-perfectly: the automatic vtable reset `mov dword [ecx],imm` hoists into the
+prologue before push eax exactly as in the original. The remaining blocker is the
+immediate VALUE: the reset stores the real vtable address, which must land at the
+original absolute (e.g. 0x592d78) — but the image_data spanning array physically
+occupies that range in the candidate (.data), so the linker can never place the
+real vtable there. Untried ideas: shrink/hole the spanning array layout so .rdata
+can reach those addresses; a class hierarchy where the reset stores a base vtable
+that could be positioned; or accept this family needs a different decomposition.
+The virtual-shape discovery at least explains WHY manual int stores never hoist —
+user statements schedule after the frame setup while the automatic reset is part
+of construction ordering. Everything else about the shape (EH frame, member call,
+finally, epilogue) is byte-exact.
