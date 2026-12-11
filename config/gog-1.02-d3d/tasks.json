@@ -27287,5 +27287,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/lock_bracket_call.cpp is byte-exact; see research/lock-bracket-call.md."
+ },
+ {
+  "id": "FUNC-0000b130",
+  "title": "Reconstruct OpB130 guarded pair release",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000b130",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0000b130",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/guarded_pair_release.cpp is byte-exact; see research/guarded-pair-release.md."
  }
 ]
