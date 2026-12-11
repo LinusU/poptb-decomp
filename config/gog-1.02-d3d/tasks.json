@@ -26099,5 +26099,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/node_scale_dispatch.cpp is byte-exact; see research/node-scale-dispatch.md."
+ },
+ {
+  "id": "FUNC-000F6440",
+  "title": "Reconstruct UpdateF6440",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f6440",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000f6440",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/lock_update_release.cpp is byte-exact; see research/lock-update-release.md."
+ },
+ {
+  "id": "FUNC-0012BDD0",
+  "title": "Reconstruct Obj12bd::Lock",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012bdd0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012bdd0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/lock_update_release.cpp is byte-exact; see research/lock-update-release.md."
+ },
+ {
+  "id": "FUNC-00126480",
+  "title": "Reconstruct InvokeBuf126480",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00126480",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00126480",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/lock_update_release.cpp is byte-exact; see research/lock-update-release.md."
+ },
+ {
+  "id": "FUNC-00178570",
+  "title": "Reconstruct Obj178570::Release",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00178570",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00178570",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/lock_update_release.cpp is byte-exact; see research/lock-update-release.md."
  }
 ]

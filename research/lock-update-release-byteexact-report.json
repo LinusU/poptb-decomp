@@ -1,0 +1,90 @@
+[
+ {
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "4dcc039639291ae1f0aeafe332d7e4056a82f46e3d2d043e1d9915ec98d4fcc3",
+  "matched_bytes": 50,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+   {
+    "symbol": "UpdateF6440",
+    "status": "exact",
+    "reference_rva": "0xf6440",
+    "reference_bytes": 50,
+    "candidate_rva": "0x2052",
+    "candidate_bytes": 50,
+    "matched_bytes": 50,
+    "unmatched_reference_bytes": 0,
+    "unmatched_candidate_bytes": 0,
+    "unmatched": []
+   }
+  ]
+ },
+ {
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "4dcc039639291ae1f0aeafe332d7e4056a82f46e3d2d043e1d9915ec98d4fcc3",
+  "matched_bytes": 66,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+   {
+    "symbol": "Obj12bd_lock",
+    "status": "exact",
+    "reference_rva": "0x12bdd0",
+    "reference_bytes": 66,
+    "candidate_rva": "0x2010",
+    "candidate_bytes": 66,
+    "matched_bytes": 66,
+    "unmatched_reference_bytes": 0,
+    "unmatched_candidate_bytes": 0,
+    "unmatched": []
+   }
+  ]
+ },
+ {
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "e1a34ef1e563dd4163a97fa33b11eb6bd44b958a145b3ab8665a6b9f1a5a5e83",
+  "matched_bytes": 54,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+   {
+    "symbol": "InvokeBuf126480",
+    "status": "exact",
+    "reference_rva": "0x126480",
+    "reference_bytes": 54,
+    "candidate_rva": "0x2690",
+    "candidate_bytes": 54,
+    "matched_bytes": 54,
+    "unmatched_reference_bytes": 0,
+    "unmatched_candidate_bytes": 0,
+    "unmatched": []
+   }
+  ]
+ },
+ {
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "9387d004075a68ac65b9370b8d824ac895e140a70183f9c10be26b419beb03e2",
+  "matched_bytes": 44,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+   {
+    "symbol": "Obj178570_release",
+    "status": "exact",
+    "reference_rva": "0x178570",
+    "reference_bytes": 44,
+    "candidate_rva": "0x1f830",
+    "candidate_bytes": 44,
+    "matched_bytes": 44,
+    "unmatched_reference_bytes": 0,
+    "unmatched_candidate_bytes": 0,
+    "unmatched": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,10 @@
+# Lock, update, and release operations (4 functions, 214 bytes)
+
+Status: **raw byte-exact** for all four ranges, direct caller evidence each.
+
+- `UpdateF6440` at `0x000f6440` (50 bytes) — pure leaf: divides a pointer-difference-minus-`0x36` by the stride `0x52` (signed `idiv` reproducing the `cdq` sequence), and when the quotient equals the byte counter at object `+0x5b3`, clears bit 1 of the dword at `+0x596` and stores `0xa` into the counter. The unaligned field offsets required `#pragma pack(1)` — without it MSVC aligns the dword and shifts everything by two.
+- `Obj12bd::Lock` at `0x0012bdd0` (66 bytes) — thiscall member invoking an OS synchronization primitive through the **stdcall** import pointer at `0x00d0c6cc` (mem-indirect `ff15` reproduces only when the pointer is referenced inline at each call site — caching it in a local makes MSVC load it into a register, verified negative) with timeout `-1` or `5` depending on the mode argument. The `(r==0)` booleanize reproduces `cmp eax,1; sbb eax,eax; neg eax` exactly, and storing into the member before reading it back reproduces the `mov eax,[esi+4]` reload because MSVC does not forward through the duplicated branch tails.
+- `InvokeBuf126480` at `0x00126480` (54 bytes) — fills a 260-byte stack buffer through a three-argument formatter, then invokes a **stdcall** import through `0x00d0c7a8` (no caller cleanup) and returns the booleanized result. The `inc/cmp/sbb/inc` chain is `(r==-1) ? 0 : 1` with MSVC's canonical transformations.
+- `Obj178570::Release` at `0x00178570` (44 bytes) — thiscall member: virtual slot-3 call through the interface at `+0x14` followed by a null store, virtual slot-0 call through `+0x1c`, then a forwarding call. Virtual calls carry no displacement, so only one filler axis needed iterating — converged in one round.
+
+Reconstruction notes: ordinary C++ in [`lock_update_release.cpp`](../src/reconstructed/lock_update_release.cpp); no assembly. See [the range manifest](lock-update-release-ranges.json) and [the strict report](lock-update-release-byteexact-report.json). Historical naming and ownership remain unverified.
