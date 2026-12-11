@@ -26387,5 +26387,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/forward_guard_operations.cpp is byte-exact; see research/forward-guard-operations.md."
+ },
+ {
+  "id": "FUNC-001262a0",
+  "title": "Reconstruct Op1262a0 buffer invoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001262a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001262a0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/buf_invoke_siblings.cpp is byte-exact; see research/buf-invoke-siblings.md."
+ },
+ {
+  "id": "FUNC-001262d0",
+  "title": "Reconstruct Op1262d0 buffer invoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001262d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001262d0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/buf_invoke_siblings.cpp is byte-exact; see research/buf-invoke-siblings.md."
+ },
+ {
+  "id": "FUNC-001263d0",
+  "title": "Reconstruct Op1263d0 buffer invoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001263d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001263d0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/buf_invoke_siblings.cpp is byte-exact; see research/buf-invoke-siblings.md."
+ },
+ {
+  "id": "FUNC-001264c0",
+  "title": "Reconstruct Op1264c0 buffer invoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001264c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001264c0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/buf_invoke_siblings.cpp is byte-exact; see research/buf-invoke-siblings.md."
  }
 ]

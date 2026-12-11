@@ -1,0 +1,30 @@
+[
+ {
+  "symbol": "Op1262a0",
+  "reference_rva": "0x1262a0",
+  "reference_size": 42,
+  "candidate_rva": "0x24b0",
+  "candidate_size": 42
+ },
+ {
+  "symbol": "Op1262d0",
+  "reference_rva": "0x1262d0",
+  "reference_size": 40,
+  "candidate_rva": "0x24e0",
+  "candidate_size": 40
+ },
+ {
+  "symbol": "Op1263d0",
+  "reference_rva": "0x1263d0",
+  "reference_size": 60,
+  "candidate_rva": "0x25e0",
+  "candidate_size": 60
+ },
+ {
+  "symbol": "Op1264c0",
+  "reference_rva": "0x1264c0",
+  "reference_size": 64,
+  "candidate_rva": "0x26d0",
+  "candidate_size": 64
+ }
+]
