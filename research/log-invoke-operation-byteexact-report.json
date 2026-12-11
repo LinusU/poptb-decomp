@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "77dbf14141d0f1754662f80dc0b8abc0faa9079dc6bcd687548c2520398625a3",
+  "matched_bytes": 59,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "LogInvoke28780",
+      "status": "exact",
+      "reference_rva": "0x28780",
+      "reference_bytes": 59,
+      "candidate_rva": "0x2114",
+      "candidate_bytes": 59,
+      "matched_bytes": 59,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}
