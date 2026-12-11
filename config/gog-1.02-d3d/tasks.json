@@ -27179,5 +27179,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/string_tail_copy.cpp is byte-exact; see research/string-tail-copy.md."
+ },
+ {
+  "id": "FUNC-0015b210",
+  "title": "Reconstruct Op15B210 bracket four-argument wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015b210",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0015b210",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/bracket_four_wrapper.cpp is byte-exact; see research/bracket-four-wrapper.md."
  }
 ]
