@@ -25937,5 +25937,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/global_release_operations.cpp is byte-exact; see research/global-release-operations.md."
+ },
+ {
+  "id": "FUNC-0002CD90",
+  "title": "Reconstruct SetFlag2cd90",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002cd90",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0002cd90",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_and_init_operations.cpp is byte-exact; see research/flag-and-init-operations.md."
+ },
+ {
+  "id": "FUNC-0002D0F0",
+  "title": "Reconstruct Init2d0f0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0002d0f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0002d0f0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_and_init_operations.cpp is byte-exact; see research/flag-and-init-operations.md."
  }
 ]

@@ -1,0 +1,1 @@
+[{"symbol": "SetFlag2cd90", "reference_rva": "0x2cd90", "reference_size": 49, "candidate_rva": "0x2010", "candidate_size": 49}, {"symbol": "Init2d0f0", "reference_rva": "0x2d0f0", "reference_size": 63, "candidate_rva": "0x2041", "candidate_size": 63}, {"symbol": "Invoke287c0", "reference_rva": "0x287c0", "reference_size": 28, "candidate_rva": "0x20ba", "candidate_size": 28}]
