@@ -26801,5 +26801,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/flagged_dispatch_operations.cpp is byte-exact; see research/flagged-dispatch-operations.md."
+ },
+ {
+  "id": "FUNC-0009e7d0",
+  "title": "Reconstruct Op9e7d0 validate chain",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009e7d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0009e7d0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/validate_report_operations.cpp is byte-exact; see research/validate-report-operations.md."
+ },
+ {
+  "id": "FUNC-0000eb70",
+  "title": "Reconstruct OpEb70 report guard",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0000eb70",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0000eb70",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/validate_report_operations.cpp is byte-exact; see research/validate-report-operations.md."
  }
 ]
