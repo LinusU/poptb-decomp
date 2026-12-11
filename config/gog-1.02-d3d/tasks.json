@@ -27017,23 +27017,5 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/masked_chain_operation.cpp is byte-exact; see research/masked-chain-operation.md."
- },
- {
-  "id": "FUNC-00018da0",
-  "title": "Reconstruct Op18DA0 keyed count scan",
-  "state": "done",
-  "owner": "",
-  "function_rva": "0x00018da0",
-  "depends_on": [
-   "PILOT-001"
-  ],
-  "scope": [
-   "reference range at 0x00018da0",
-   "direct caller evidence",
-   "raw byte reconstruction evidence"
-  ],
-  "acceptance": "Require compare_image_ranges exact over the full reference range.",
-  "status": "byteexact",
-  "result": "Reconstruction in src/reconstructed/keyed_count_scan.cpp is byte-exact; see research/keyed-count-scan.md."
  }
 ]
