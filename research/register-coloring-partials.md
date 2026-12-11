@@ -90,3 +90,11 @@ Logic decoded: load dword `0xd1f650`, index a dword table at `0xd1f44c` by its t
 ## Harness note — reference slice bug
 
 `run56.py`-style standalone runners must slice `ref[rva+rdelta:rva+rdelta+size]`; two batches wrote `+size+rdelta` producing 3000-byte "references" that always fail the shape check. Fixed in the runner template.
+
+## Bracket chain with strlen 0x0015c910 (100 bytes, 5 refs)
+
+Logic fully decoded: `len=strlen(p1)` (inlined intrinsic), prologue/epilogue bracket on p2, first middle op `0x163490` on p2, backward call into the already-byteexact `0x15b250` with args `(p1, 1, len, p2)`, result adjusted by `rb-=len`, chaining op `0x163530` on `(ra, p2)`, adc-carry booleanize tail `(unsigned)rb >= 1 ? -1 : 0`. Everything matches — prologue layout, strlen intrinsic sequence, `push 1` immediate interleaving, the backward call, even the trailing adc — except a pure ebp/edi register-coloring swap: reference keeps `len` in ebp and `ra` in edi (`lea ebp,[ecx-1]` / `mov edi,eax`); every tried form allocates the mirror (`lea edi,[ecx-1]` / `mov ebp,eax`). Verified negatives: int/unsigned len, subtraction before/after/inside the return, strlen reordering (worse — restructuring the whole layout). The v2 closest form is in `build/probe-batch47/p15c910.cpp` minus the inline subtraction; untried: making `ra` heavier (second use) or `len` lighter, or the `0x163490`-sibling `0x15be40` coloring comparison since that one matched naturally.
+
+## Op15AFD0 coloring mirror (40 bytes)
+
+Simplest bracket wrapper `(p1)` with 1-arg middle — reference holds parameter in esi and result in edi; all forms produce the mirror. Verified negatives: declaration-first, parameter reuse. Same coin-flip family as `0x15c910`.
