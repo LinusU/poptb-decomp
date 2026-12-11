@@ -27701,5 +27701,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/flag_accumulation.cpp is byte-exact; see research/flag-accumulation.md."
+ },
+ {
+  "id": "FUNC-0016e070",
+  "title": "Reconstruct Op16E070 five embedded constructor",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016e070",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0016e070",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/five_embedded_constructor.cpp is byte-exact; see research/five-embedded-constructor.md."
  }
 ]
