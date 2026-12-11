@@ -74,3 +74,11 @@ Logic decoded: two conditional field-swaps through the uncached `sub` pointer �
 ## Scan-list hygiene note
 
 `build/clean-leaf-scan-current.txt` is stale — it still lists already-byteexact entries (`0x18da0` was re-probed and re-solved before the duplicate was noticed). Candidates must be cross-checked against `tasks.json` byteexact coverage before investing probe effort.
+
+## Scanner hygiene — fragment false positives
+
+The byte-walk function-start detectors (padding-boundary heuristics in `build/fresh-candidates.json` and `build/ecx-family.json`) produce mostly mid-function fragments: tell-tales are epilogues popping registers never pushed in-window (`pop ebp` / `add esp,large`), registers used before any write, and jump targets landing outside the scanned extent. Verified examples: `0x86b70`, `0x98c08`, `0x98e80`, `0x155e4`, `0x160d0` (also contains a position-dependent `ff24 85` jump table), `0x98f50`, `0x54aa0` (jz targets past the first ret — the skip path continues in the real function). Future scans should validate that every popped register is pushed in-window and all short branches stay in-extent before investing decode effort.
+
+## Thiscall-indirect family — unlocked
+
+The PMF idiom validated in `OpF570` (`research/context-reset-operation.md`) applies to any site loading an object into ecx before an `ff15` memory-indirect call with no caller-side cleanup: `(obj->*pmf)(args)` reproduces the interleaved object load exactly. `build/ecx-family.json` lists 7 candidate sites of the `0x599c38` object family, but most are fragments — the real members need accurate function extents first. The same pattern likely applies to other ecx-objects beside `0x599c38`.
