@@ -27125,5 +27125,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/random_seed_update.cpp is byte-exact; see research/random-seed-update.md."
+ },
+ {
+  "id": "FUNC-001676e0",
+  "title": "Reconstruct Op1676E0 guarded once init",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001676e0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001676e0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/guarded_once_init.cpp is byte-exact; see research/guarded-once-init.md."
  }
 ]
