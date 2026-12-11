@@ -26333,5 +26333,59 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/scan_record_operation.cpp is byte-exact; see research/scan-record-operation.md."
+ },
+ {
+  "id": "FUNC-001516c0",
+  "title": "Reconstruct Op1516c0 paired forwarder",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001516c0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001516c0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/forward_guard_operations.cpp is byte-exact; see research/forward-guard-operations.md."
+ },
+ {
+  "id": "FUNC-00151440",
+  "title": "Reconstruct Op151440 guarded query",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00151440",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00151440",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/forward_guard_operations.cpp is byte-exact; see research/forward-guard-operations.md."
+ },
+ {
+  "id": "FUNC-0015d870",
+  "title": "Reconstruct Op15d870 indirect invoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015d870",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0015d870",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/forward_guard_operations.cpp is byte-exact; see research/forward-guard-operations.md."
  }
 ]
