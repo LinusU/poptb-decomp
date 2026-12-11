@@ -27683,5 +27683,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/eh_tall_constructor.cpp is byte-exact; see research/eh-tall-constructor.md."
+ },
+ {
+  "id": "FUNC-00126a20",
+  "title": "Reconstruct Op126A20 flag accumulation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00126a20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00126a20",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_accumulation.cpp is byte-exact; see research/flag-accumulation.md."
  }
 ]
