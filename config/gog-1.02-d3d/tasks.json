@@ -27611,5 +27611,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/eh_float_constructor.cpp is byte-exact; see research/eh-float-constructor.md."
+ },
+ {
+  "id": "FUNC-0016ebe0",
+  "title": "Reconstruct Op16EBE0 EH wide constructor",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0016ebe0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0016ebe0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/eh_wide_constructor.cpp is byte-exact; see research/eh-wide-constructor.md."
  }
 ]
