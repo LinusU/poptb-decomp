@@ -26891,5 +26891,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/state_copy_operations.cpp is byte-exact; see research/state-copy-operations.md."
+ },
+ {
+  "id": "FUNC-00098370",
+  "title": "Reconstruct Op98370 table init",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00098370",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00098370",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/table_scan_operations.cpp is byte-exact; see research/table-scan-operations.md."
+ },
+ {
+  "id": "FUNC-0008ed50",
+  "title": "Reconstruct Op8ed50 keyed scan",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0008ed50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0008ed50",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/table_scan_operations.cpp is byte-exact; see research/table-scan-operations.md."
  }
 ]
