@@ -26459,5 +26459,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/buf_invoke_siblings.cpp is byte-exact; see research/buf-invoke-siblings.md."
+ },
+ {
+  "id": "FUNC-0012a000",
+  "title": "Reconstruct Op12a000 API wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a000",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012a000",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/api_wrapper_operations.cpp is byte-exact; see research/api-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-0012a030",
+  "title": "Reconstruct Op12a030 API wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a030",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012a030",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/api_wrapper_operations.cpp is byte-exact; see research/api-wrapper-operations.md."
  }
 ]
