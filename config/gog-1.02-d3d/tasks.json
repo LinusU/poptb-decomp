@@ -27053,5 +27053,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/two_stage_update_operation.cpp is byte-exact; see research/two-stage-update-operation.md."
+ },
+ {
+  "id": "FUNC-001009b0",
+  "title": "Reconstruct Op1009B0 halved metrics",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001009b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001009b0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/halved_metrics_wrapper.cpp is byte-exact; see research/halved-metrics-wrapper.md."
+ },
+ {
+  "id": "FUNC-0015ad60",
+  "title": "Reconstruct Op15AD60 bracket wrapper",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015ad60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0015ad60",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/halved_metrics_wrapper.cpp is byte-exact; see research/halved-metrics-wrapper.md."
  }
 ]
