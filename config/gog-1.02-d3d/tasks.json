@@ -27305,5 +27305,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/guarded_pair_release.cpp is byte-exact; see research/guarded-pair-release.md."
+ },
+ {
+  "id": "FUNC-000f44d0",
+  "title": "Reconstruct OpF44D0 nested guard dispatch",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f44d0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000f44d0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/nested_guard_dispatch.cpp is byte-exact; see research/nested-guard-dispatch.md."
  }
 ]
