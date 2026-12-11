@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "Op7e500",
+  "reference_rva": "0x7e500",
+  "reference_size": 41,
+  "candidate_rva": "0x2010",
+  "candidate_size": 41
+ }
+]

@@ -26963,5 +26963,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/triple_release_operation.cpp is byte-exact; see research/triple-release-operation.md."
+ },
+ {
+  "id": "FUNC-0007e500",
+  "title": "Reconstruct Op7e500 flag init",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0007e500",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0007e500",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/flag_init_operation.cpp is byte-exact; see research/flag-init-operation.md."
  }
 ]
