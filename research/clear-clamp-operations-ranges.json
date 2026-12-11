@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "Clear",
+  "reference_rva": "0x127320",
+  "reference_size": 42,
+  "candidate_rva": "0x2ce0",
+  "candidate_size": 42
+ },
+ {
+  "symbol": "Clamp63750",
+  "reference_rva": "0x63750",
+  "reference_size": 39,
+  "candidate_rva": "0x16e20",
+  "candidate_size": 39
+ }
+]
