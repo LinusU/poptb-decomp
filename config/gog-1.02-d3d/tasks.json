@@ -26837,5 +26837,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/validate_report_operations.cpp is byte-exact; see research/validate-report-operations.md."
+ },
+ {
+  "id": "FUNC-000a9bf0",
+  "title": "Reconstruct OpA9bf0 list teardown",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a9bf0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000a9bf0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/list_teardown_operation.cpp is byte-exact; see research/list-teardown-operation.md."
  }
 ]
