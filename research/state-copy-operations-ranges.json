@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "Op78c30",
+  "reference_rva": "0x78c30",
+  "reference_size": 46,
+  "candidate_rva": "0x2010",
+  "candidate_size": 46
+ },
+ {
+  "symbol": "OpB2200",
+  "reference_rva": "0xb2200",
+  "reference_size": 46,
+  "candidate_rva": "0x24b0",
+  "candidate_size": 46
+ }
+]
