@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "OpFD260",
+  "reference_rva": "0xfd260",
+  "reference_size": 115,
+  "candidate_rva": "0xfd260",
+  "candidate_size": 115
+ }
+]

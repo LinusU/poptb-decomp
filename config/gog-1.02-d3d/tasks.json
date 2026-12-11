@@ -27629,5 +27629,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/eh_wide_constructor.cpp is byte-exact; see research/eh-wide-constructor.md."
+ },
+ {
+  "id": "FUNC-000fd260",
+  "title": "Reconstruct OpFD260 counter scope init",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fd260",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000fd260",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/counter_scope_init.cpp is byte-exact; see research/counter-scope-init.md."
  }
 ]
