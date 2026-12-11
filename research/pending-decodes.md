@@ -22,3 +22,10 @@ Shape notes: esi is the zeroing register interleaved into stores; the `push edi`
 - `build/probe-batch47/run70.py` — three-forward-axis triangular (probe, fN, stN, fM, stM, fF, stF layout; fillers BEFORE each stub; residual chaining near-to-far).
 - Forward fillers must sit between probe and stub — never after the stub (silent no-op otherwise).
 - struct-member packed declarations reproduce lea/store interleaving that pointer arithmetic cannot (see object-init-chain.md).
+
+## `0x54ad0` probe result — NEAR-EXACT, pure esi/edi coloring swap
+
+Probe `build/probe-batch47/p54ad0.cpp` compiles byte-perfect except the register coloring: reference has the object in **edi** and zeroing in **esi** (`33f6`/`8bf8`, modrm rm=111 forms `8947xx`/`8977xx`); candidate has them swapped (`33ff`/`8bf0`, `8946xx`/`897exx`). Everything else — instruction selection, store order, push interleaving, import slots, return — matches exactly. The named-zero variant (`v54z.cpp`) produces identical output (negative). Untried ideas for next session: remove `volatile` from the fp typedefs; reorder the two trailing import calls; write the object as a function parameter rather than a call result; introduce a second long-lived local before the object to pressure esi first. Once coloring flips, single forward axis to solved getter `0x12a6e0` plus link-time immediates — run70.py template adapted to one axis converges in ~2 iterations.
+
+Candidate bytes: `56576a2833ff6a40ff15.. 897818 8bf0 897814 897e20 e8.. 56 894610 a1.. 894624 c74604.. 897e1c 893e ff15.. 56 ff15.. b8010000005f5ec3`
+Reference bytes: `56576a2833f66a40ff15.. 897018 8bf8 897014 897720 e8.. 57 894710 a1.. 894724 c74704.. 89771c 8937 ff15.. 57 ff15.. b8010000005f5ec3`
