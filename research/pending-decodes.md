@@ -29,3 +29,42 @@ Probe `build/probe-batch47/p54ad0.cpp` compiles byte-perfect except the register
 
 Candidate bytes: `56576a2833ff6a40ff15.. 897818 8bf0 897814 897e20 e8.. 56 894610 a1.. 894624 c74604.. 897e1c 893e ff15.. 56 ff15.. b8010000005f5ec3`
 Reference bytes: `56576a2833f66a40ff15.. 897018 8bf8 897014 897720 e8.. 57 894710 a1.. 894724 c74704.. 89771c 8937 ff15.. 57 ff15.. b8010000005f5ec3`
+
+
+## EH destructor-shape partial — 0x1563b0 / 0x155200 family
+
+The EH destructor shape (vtable store hoisted into the SEH prologue, one member
+operation, forward finally tail-jump) is nearly cracked. Probe
+`build/probe-batch47/p1563b0.cpp` reproduces the entire frame byte-perfectly
+EXCEPT the vtable store position: the reference places `mov dword [ecx],imm`
+at pos 16 inside the prologue (before push eax), while the candidate emits it
+after the this-save at pos 43. The store is independent and schedulable; the
+hoisting likely marks it as the compiler-generated vtable reset of a genuinely
+polymorphic class rather than user code — but a real vtable immediate can never
+match the original's absolute address. Untried ideas: virtual-destructor class
+with the reset relying on harness vtable placement; reordering with additional
+independent memory operations creating scheduler pressure; two-phase store
+where the first is dead. Reference shape: `68xx` push handler, `c701 imm`
+vtable, `50` push eax, fs write, sub esp, state0, save this, ecx-call solved
+0x1565b0, state-end, forward finally +0x17, epilogue. Twins: 0x1563b0 (73b,
+target 0x1565b0 SOLVED, vtable 0x592d78) and 0x155200 (73b, target 0x155410
+SOLVED ForwardIfPresent, vtable 0x592ce0).
+
+## EH pipeline queue (all decode similarly to solved family members)
+
+- 0xfd260 (115b, 12 refs, 1 ctorfam + 2 solved) — high value
+- 0xb2150 (116b, 4 refs, 2 solved)
+- 0x12dec0 (119b, 2 ctorfam + 2 solved)
+- 0x1563b0/0x155200 — destructor shape above
+- 0x155200's finally tail-jumps to 0x1484bf-ish base destructor
+- Scan source: contained-scan entries starting with 64a100000000
+
+## Runner templates now in build/probe-batch47
+
+- run76/run77/run711 — EH 3-constraint (2 backward or forward + handler absolute)
+- run78/run79/run710/run713 — EH single-axis + handler absolute
+- run712 — EH two forward axes at different distances + handler absolute
+- Key rules: /GX needed for EH frames; harness needs a global object of the
+  probed class or /OPT:REF discards the ctor; trivial embedded dtors when no
+  state-bump byte appears after the embedded ctor call; direction is always
+  probe-relative.
