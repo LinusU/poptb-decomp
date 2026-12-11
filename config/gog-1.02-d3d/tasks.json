@@ -27557,5 +27557,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/eh_derived_constructor.cpp is byte-exact; see research/eh-derived-constructor.md."
+ },
+ {
+  "id": "FUNC-001597b0",
+  "title": "Reconstruct Op1597B0 EH derived constructor neg-init",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001597b0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001597b0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/eh_derived_constructor_neg.cpp is byte-exact; see research/eh-derived-constructor-neg.md."
  }
 ]
