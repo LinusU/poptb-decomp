@@ -17432,7 +17432,7 @@
  {
   "id": "FUNC-00158B80",
   "title": "Reconstruct guarded short record copy",
-  "state": "blocked",
+  "state": "done",
   "owner": "",
   "function_rva": "0x00158b80",
   "depends_on": [
@@ -17444,8 +17444,8 @@
    "raw byte reconstruction evidence"
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
-  "status": "blocked-codegen",
-  "result": "CopyShortRecord reproduces the guarded copy body but MSVC 4.2 schedules the destination lea before the third-argument reload unlike the reference. See research/record-copy-operations.md.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/list_splice_operation.cpp is byte-exact; see research/list-splice-operation.md. The previously documented lea-scheduling blocker was resolved by copying through a pragma-pack(1) five-byte struct instead of manual dword/byte copies.",
   "blocker": "MSVC 4.2 instruction scheduling places the destination lea before the third-argument reload unlike the reference."
  },
  {
@@ -26729,23 +26729,5 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/com_retry_operation.cpp is byte-exact; see research/com-retry-operation.md."
- },
- {
-  "id": "FUNC-00158b80",
-  "title": "Reconstruct Op158b80 list splice",
-  "state": "done",
-  "owner": "",
-  "function_rva": "0x00158b80",
-  "depends_on": [
-   "PILOT-001"
-  ],
-  "scope": [
-   "reference range at 0x00158b80",
-   "direct caller evidence",
-   "raw byte reconstruction evidence"
-  ],
-  "acceptance": "Require compare_image_ranges exact over the full reference range.",
-  "status": "byteexact",
-  "result": "Reconstruction in src/reconstructed/list_splice_operation.cpp is byte-exact; see research/list-splice-operation.md."
  }
 ]
