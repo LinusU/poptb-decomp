@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "Op15BC20",
+  "reference_rva": "0x15bc20",
+  "reference_size": 50,
+  "candidate_rva": "0x2010",
+  "candidate_size": 50
+ }
+]
