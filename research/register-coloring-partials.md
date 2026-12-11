@@ -98,3 +98,7 @@ Logic fully decoded: `len=strlen(p1)` (inlined intrinsic), prologue/epilogue bra
 ## Op15AFD0 coloring mirror (40 bytes)
 
 Simplest bracket wrapper `(p1)` with 1-arg middle — reference holds parameter in esi and result in edi; all forms produce the mirror. Verified negatives: declaration-first, parameter reuse. Same coin-flip family as `0x15c910`.
+
+## Wide-char classification loop 0x0009a630 (61 bytes)
+
+Logic fully decoded: `while (*p)` wide-char scan, per-character branch on a no-argument global state operation, either branch classifying the zero-extended wchar through one-argument backward/forward operations, summing. Pure three-register allocation rotation: reference assigns p→esi, sum→edi, wchar-temp→ebx; every tried form rotates them differently (p→ebx, sum→esi, wchar→edi). Verified negatives: unsigned/unsigned-short wchar temp, direct unassigned form (worse — restructures the branch). Everything else matches: loop layout, `cmp word [esi],0` widths, the hoisted shared `push ebx` argument, branch polarity.
