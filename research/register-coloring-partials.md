@@ -25,3 +25,8 @@ Three fully-decoded pure-leaf functions whose reconstruction matches semanticall
 
 - `0x00039240` (46 bytes) — flag-clear plus refcount-decrement member operation. Everything matches except the decrement: the reference uses direct `dec word[esi+0x70]` with the zero test folded into the decrement flags, while MSVC 4.2 emits load/dec-word-in-register/store plus a separate compare across four source forms (post-decrement, pre-decrement in condition, `!--` forms). Displacement iteration converged independently, so the entry is one fold short.
 - `0x0009bb20` (63 bytes) — fixed-point reciprocal scaling leaf writing two outputs. Reference divides by the memory operand directly (`idiv dword[esp+0xc]`) and uses scaled indexing for the first table plus a materialized `lea ecx,[eax*4]` for the second; MSVC caches the divisor and hoists a `shl eax,2`. Arithmetic-decomposition noise class.
+
+## Additional partials from probe-batch37 (`build/probe-batch37/`)
+
+- `0x00051390` (63 bytes) — rectangle overlap leaf. Control-flow structure matches with the single-expression form, but the reference reads the bound word twice (edx/esi) and uses edi for the second coordinate while MSVC CSEs the double read and compares with flipped operand order across six source variants (`&&`/`||` polarity, `!(x>bx)` forms, duplicated reads, volatile). Same comparison-canonicalization family as the scan twins.
+- `0x0009bdf0` (46 bytes) — byte-scan loop with char return now correct. Remaining diff: the reference emits a dead `mov eax,esi` copy of the pre-increment pointer immediately before incrementing esi — possibly evidence the callee receives a hidden second input in eax or the loop was written with a for-update clause. Untried: for-loop with update clause.
