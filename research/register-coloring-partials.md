@@ -66,3 +66,11 @@ Recomputed stride decomposition: `x` sign-extended byte at `0x89c6f0`; the lea c
 ## Signed-byte stride leaf 0x0000ab20 (41 bytes) — canonicalization-blocked
 
 Verified systematically: MSVC 4.2 decomposes the literal ×429 multiply into the shift-sub form (`lea eax,[eax+eax*8] / shl eax,4 / sub / lea eax,[eax+eax*2]`) under **every** optimization flag (/O1, /O2, /Ox, /Ot, /Os, /Ob0, /Og-), every type width (signed/unsigned), every source factorization (`x*99+x*8)*4+x` and stepwise named temporaries all canonicalize to the identical shift-sub output), and the array-indexing form `((Rec429*)base)[x]`. /O1 and /Os emit `imul` instead. The reference's pure-lea chain (5x → 11x → 99x → 107x → 429x keeping x live in ecx throughout) is therefore **not reachable** from any affine source expression in this compiler — it presumably reflects either a different compiler revision for that translation unit or a non-affine original computation. Blocked as canonicalization noise; the remaining bytes (movsx load, push order `push ptr / push 7` → `Tab(7, ptr)` right-to-left, cdecl cleanup) are all confirmed reproducible.
+
+## Field-swap member 0x0017b3c0 (53 bytes)
+
+Logic decoded: two conditional field-swaps through the uncached `sub` pointer — the reference reloads `[ecx]` for every access, swaps `f1c/f20` when `f20 && f4c==1`, and swaps `f50` into `sub2->f4c` when bit `0x800` of the dword at `+4` is set. Partially reproducible: writing accesses through `sub->` without a cached local reproduces most of the reload pattern, but three diffs resist: (1) ref loads the flag as a full dword and emits `test dh,8` while every source form (`&0x800`, temp variables, bitfield at bit 11) narrows to `test byte[mem+1],imm`; (2) temp register ordering in the second swap (f4c into esi before f50 into edx) is inverted; (3) ref does not reload `[ecx]` before the final `mov ecx,[eax]` but candidates do. Volatile-inhibited caching verified negative — it induces a frame and full restructure. Timeboxed.
+
+## Scan-list hygiene note
+
+`build/clean-leaf-scan-current.txt` is stale — it still lists already-byteexact entries (`0x18da0` was re-probed and re-solved before the duplicate was noticed). Candidates must be cross-checked against `tasks.json` byteexact coverage before investing probe effort.
