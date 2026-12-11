@@ -1,0 +1,9 @@
+[
+ {
+  "symbol": "Obj769_M",
+  "reference_rva": "0x769f0",
+  "reference_size": 60,
+  "candidate_rva": "0x2010",
+  "candidate_size": 60
+ }
+]
