@@ -26495,5 +26495,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/api_wrapper_operations.cpp is byte-exact; see research/api-wrapper-operations.md."
+ },
+ {
+  "id": "FUNC-0012a130",
+  "title": "Reconstruct Obj12a13::M import invoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a130",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012a130",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/import_resolve_operations.cpp is byte-exact; see research/import-resolve-operations.md."
+ },
+ {
+  "id": "FUNC-00161820",
+  "title": "Reconstruct Op161820 resolve and invoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00161820",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00161820",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/import_resolve_operations.cpp is byte-exact; see research/import-resolve-operations.md."
  }
 ]
