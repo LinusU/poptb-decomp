@@ -1,6 +1,1 @@
-[
- {"symbol":"ReleaseFieldEC","reference_rva":"0x00120b40","reference_size":31,"candidate_rva":"0x00001000","candidate_size":31},
- {"symbol":"StoreMethod8Result","reference_rva":"0x0008c060","reference_size":31,"candidate_rva":"0x00001020","candidate_size":31},
- {"symbol":"ReleaseGlobalObject","reference_rva":"0x0007c770","reference_size":31,"candidate_rva":"0x00001040","candidate_size":31},
- {"symbol":"InvokeRootMethod5C","reference_rva":"0x000287c0","reference_size":28,"candidate_rva":"0x00001060","candidate_size":28}
-]
+[{"symbol": "Release296", "reference_rva": "0x29680", "reference_size": 41, "candidate_rva": "0x2010", "candidate_size": 41}, {"symbol": "Store25180", "reference_rva": "0x25180", "reference_size": 55, "candidate_rva": "0x2039", "candidate_size": 55}, {"symbol": "Release25240", "reference_rva": "0x25240", "reference_size": 67, "candidate_rva": "0x2070", "candidate_size": 67}]

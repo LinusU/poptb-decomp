@@ -25865,5 +25865,59 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/dispatch_chain_operations.cpp is byte-exact; see research/dispatch-chain-operations.md."
+ },
+ {
+  "id": "FUNC-00029680",
+  "title": "Reconstruct Release296",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00029680",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00029680",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/object_release_operations.cpp is byte-exact; see research/object-release-operations.md."
+ },
+ {
+  "id": "FUNC-00025180",
+  "title": "Reconstruct Store25180",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00025180",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00025180",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/object_release_operations.cpp is byte-exact; see research/object-release-operations.md."
+ },
+ {
+  "id": "FUNC-00025240",
+  "title": "Reconstruct Release25240",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00025240",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00025240",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/object_release_operations.cpp is byte-exact; see research/object-release-operations.md."
  }
 ]
