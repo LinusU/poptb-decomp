@@ -1,0 +1,7 @@
+# COM retry operation (1 function, 61 bytes)
+
+Status: **raw byte-exact** for the range, direct caller evidence.
+
+- `OpB0ae0` at `0x000b0ae0` (61 bytes) — interface dispatch with a retry loop: when the global flag at `0x5cdc44` is zero, invokes a three-argument stdcall import through `0xd0c8a0` with the global at `0x5cdc4c` and returns; otherwise loops invoking vtable slot 11 (`+0x2c`) on the COM-style object whose pointer is stored at `0x98ea28` with arguments `(object, [0x98f13c], 1)`, retrying while the result equals either of the two interface error constants `0x887601ae`/`0x8876021c`. The reference sequences the argument evaluation strictly right-to-left interleaved with the pushes (`push 1 / mov eax,[v] / push eax / mov ecx,[obj] / push ecx / mov eax,[ecx] / call [eax+0x2c]`); this is reproduced by writing each global read self-contained inside the call expression — named locals cause MSVC to hoist or mirror the loads (two variants verified negative), and a named function-pointer local is a third verified negative.
+
+Reconstruction notes: ordinary C++ in [`com_retry_operation.cpp`](../src/reconstructed/com_retry_operation.cpp); no assembly. No displacement iteration needed — the function has no rel32 call or jump targets. See [the range manifest](com-retry-operation-ranges.json) and [the strict report](com-retry-operation-byteexact-report.json). Historical naming and ownership remain unverified.

@@ -26711,5 +26711,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/teardown_exit_operation.cpp is byte-exact; see research/teardown-exit-operation.md."
+ },
+ {
+  "id": "FUNC-000b0ae0",
+  "title": "Reconstruct OpB0ae0 COM retry dispatch",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b0ae0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000b0ae0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/com_retry_operation.cpp is byte-exact; see research/com-retry-operation.md."
  }
 ]
