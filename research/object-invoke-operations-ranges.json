@@ -1,0 +1,30 @@
+[
+ {
+  "symbol": "Obj175_M",
+  "reference_rva": "0x00175780",
+  "reference_size": 29,
+  "candidate_rva": "0x2010",
+  "candidate_size": 29
+ },
+ {
+  "symbol": "Release",
+  "reference_rva": "0x175560",
+  "reference_size": 51,
+  "candidate_rva": "0x1c820",
+  "candidate_size": 51
+ },
+ {
+  "symbol": "Op162c20",
+  "reference_rva": "0x162c20",
+  "reference_size": 57,
+  "candidate_rva": "0x2010",
+  "candidate_size": 57
+ },
+ {
+  "symbol": "Obj175b_M",
+  "reference_rva": "0x001757a0",
+  "reference_size": 43,
+  "candidate_rva": "0x2050",
+  "candidate_size": 43
+ }
+]

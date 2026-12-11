@@ -1,0 +1,90 @@
+[
+ {
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "d6a0d7126339e559cd7091714d6897eef7b7f87b0bb42ccfebfbf436a9c8604f",
+  "matched_bytes": 29,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+   {
+    "symbol": "Obj175_M",
+    "status": "exact",
+    "reference_rva": "0x175780",
+    "reference_bytes": 29,
+    "candidate_rva": "0x2010",
+    "candidate_bytes": 29,
+    "matched_bytes": 29,
+    "unmatched_reference_bytes": 0,
+    "unmatched_candidate_bytes": 0,
+    "unmatched": []
+   }
+  ]
+ },
+ {
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "9bbb30369aa3ee8bbc69e2f8479e81fac9557726ce91c0735804783b91e48ecc",
+  "matched_bytes": 51,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+   {
+    "symbol": "Release",
+    "status": "exact",
+    "reference_rva": "0x175560",
+    "reference_bytes": 51,
+    "candidate_rva": "0x1c820",
+    "candidate_bytes": 51,
+    "matched_bytes": 51,
+    "unmatched_reference_bytes": 0,
+    "unmatched_candidate_bytes": 0,
+    "unmatched": []
+   }
+  ]
+ },
+ {
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "5204a708204a459668b530b2f9f47c568063cd788168a47d3445a8bb2bbfdd23",
+  "matched_bytes": 57,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+   {
+    "symbol": "Op162c20",
+    "status": "exact",
+    "reference_rva": "0x162c20",
+    "reference_bytes": 57,
+    "candidate_rva": "0x2010",
+    "candidate_bytes": 57,
+    "matched_bytes": 57,
+    "unmatched_reference_bytes": 0,
+    "unmatched_candidate_bytes": 0,
+    "unmatched": []
+   }
+  ]
+ },
+ {
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "15fc0e077d6d4cb1ef1bd2e485c7058dbac82a344fc5889a98266466f68cc6fc",
+  "matched_bytes": 43,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+   {
+    "symbol": "Obj175b_M",
+    "status": "exact",
+    "reference_rva": "0x1757a0",
+    "reference_bytes": 43,
+    "candidate_rva": "0x2050",
+    "candidate_bytes": 43,
+    "matched_bytes": 43,
+    "unmatched_reference_bytes": 0,
+    "unmatched_candidate_bytes": 0,
+    "unmatched": []
+   }
+  ]
+ }
+]

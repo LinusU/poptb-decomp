@@ -26531,5 +26531,77 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/import_resolve_operations.cpp is byte-exact; see research/import-resolve-operations.md."
+ },
+ {
+  "id": "FUNC-00175780",
+  "title": "Reconstruct Obj175::M invoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00175780",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00175780",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/object_invoke_operations.cpp is byte-exact; see research/object-invoke-operations.md."
+ },
+ {
+  "id": "FUNC-001757a0",
+  "title": "Reconstruct Obj175b::M invoke",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x001757a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x001757a0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/object_invoke_operations.cpp is byte-exact; see research/object-invoke-operations.md."
+ },
+ {
+  "id": "FUNC-00175560",
+  "title": "Reconstruct Obj175c::Release",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00175560",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00175560",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/object_invoke_operations.cpp is byte-exact; see research/object-invoke-operations.md."
+ },
+ {
+  "id": "FUNC-00162c20",
+  "title": "Reconstruct Op162c20 lifecycle init",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00162c20",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00162c20",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/object_invoke_operations.cpp is byte-exact; see research/object-invoke-operations.md."
  }
 ]
