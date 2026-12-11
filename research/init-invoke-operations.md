@@ -1,0 +1,11 @@
+# Init and invoke operations (3 functions, 157 bytes)
+
+Status: **raw byte-exact** for all three ranges, direct caller evidence each.
+
+- `Init31e60` at `0x00031e60` (55 bytes) — stores three constants (`0x2800`, `0xccc`, `0x10000`) into the globals at `0x00683b78`–`0x00683b80`, invokes a one-argument operation with `0xccc`, and if the result has bit 0 set adds `0x66` to the second global.
+- `Invoke35730` at `0x00035730` (65 bytes, 63 caller references — the most-referenced small function reconstructed so far) — forwards six arguments to an operation that targets `0x00035780`, only 44 bytes forward: the callee's fourth parameter is a `unsigned short`/`short` type, which reproduces the partial-register word push (`mov ax,[esp+0x10]` with no extension), completing the width-typed partial-register family alongside the established unsigned-char byte-push fact. After the call, if the signed byte mode at object `+0x8bf` is at most 7, both it and the byte counter at `+0x8c0` are incremented.
+- `Call306a0` at `0x000306a0` (37 bytes) — invokes a three-argument member on a **one-byte local object** (the `char data[1]` class member form reproduces the odd local slot address `esp+0xb` at the top of the four-byte frame slot) with the first two arguments swapped, and returns the comparison result as a raw `-1`/`0` mask: the source form `(r==-1) ? -1 : 0` reproduces the `inc eax; cmp eax,1; sbb eax,eax` idiom without the normalization `neg` that plain `r==-1` emits (verified negative).
+
+Harness note: these three were recovered through **per-probe solo links** — `0x00035730`'s target lies only `+0x2c` forward of its call site, closer than any intervening probe body in a multi-probe link could allow. The solo-link iterator (`build/probe-batch32/solo.py`) compiles one probe plus one filler and one stub per link and converges in a few rounds; it is the right tool whenever a target is geometrically tight.
+
+Reconstruction notes: ordinary C++ in [`init_invoke_operations.cpp`](../src/reconstructed/init_invoke_operations.cpp); no assembly. See [the range manifest](init-invoke-operations-ranges.json) and [the strict report](init-invoke-operations-byteexact-report.json). Historical naming and ownership remain unverified.

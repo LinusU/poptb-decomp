@@ -26027,5 +26027,59 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/init_chain_operations.cpp is byte-exact; see research/init-chain-operations.md."
+ },
+ {
+  "id": "FUNC-00031E60",
+  "title": "Reconstruct Init31e60",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00031e60",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00031e60",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/init_invoke_operations.cpp is byte-exact; see research/init-invoke-operations.md."
+ },
+ {
+  "id": "FUNC-00035730",
+  "title": "Reconstruct Invoke35730",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00035730",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00035730",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/init_invoke_operations.cpp is byte-exact; see research/init-invoke-operations.md."
+ },
+ {
+  "id": "FUNC-000306A0",
+  "title": "Reconstruct Call306a0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000306a0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000306a0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/init_invoke_operations.cpp is byte-exact; see research/init-invoke-operations.md."
  }
 ]
