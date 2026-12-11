@@ -27647,5 +27647,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/counter_scope_init.cpp is byte-exact; see research/counter-scope-init.md."
+ },
+ {
+  "id": "FUNC-0012dec0",
+  "title": "Reconstruct Op12DEC0 scoped member operation",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012dec0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0012dec0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/scoped_member_operation.cpp is byte-exact; see research/scoped-member-operation.md."
  }
 ]
