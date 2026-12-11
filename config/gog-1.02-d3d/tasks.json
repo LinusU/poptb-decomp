@@ -26603,5 +26603,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/object_invoke_operations.cpp is byte-exact; see research/object-invoke-operations.md."
+ },
+ {
+  "id": "FUNC-0015b650",
+  "title": "Reconstruct Op15b650 text convert",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0015b650",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0015b650",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/text_convert_operation.cpp is byte-exact; see research/text-convert-operation.md."
  }
 ]
