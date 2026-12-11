@@ -27539,5 +27539,23 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/eh_base_constructor.cpp is byte-exact; see research/eh-base-constructor.md."
+ },
+ {
+  "id": "FUNC-00159d50",
+  "title": "Reconstruct Op159D50 EH derived constructor",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00159d50",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x00159d50",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/eh_derived_constructor.cpp is byte-exact; see research/eh-derived-constructor.md."
  }
 ]
