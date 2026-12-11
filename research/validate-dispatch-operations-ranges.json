@@ -1,0 +1,16 @@
+[
+ {
+  "symbol": "ValidateF39f0",
+  "reference_rva": "0xf39f0",
+  "reference_size": 41,
+  "candidate_rva": "0x2010",
+  "candidate_size": 41
+ },
+ {
+  "symbol": "Dispatch14c260",
+  "reference_rva": "0x14c260",
+  "reference_size": 43,
+  "candidate_rva": "0x2010",
+  "candidate_size": 43
+ }
+]

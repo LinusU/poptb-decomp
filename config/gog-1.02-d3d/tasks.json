@@ -26225,5 +26225,41 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/mode_invoke_operation.cpp is byte-exact; see research/mode-invoke-operation.md."
+ },
+ {
+  "id": "FUNC-000F39F0",
+  "title": "Reconstruct ValidateF39f0",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f39f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x000f39f0",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/validate_dispatch_operations.cpp is byte-exact; see research/validate-dispatch-operations.md."
+ },
+ {
+  "id": "FUNC-0014C260",
+  "title": "Reconstruct Dispatch14c260",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0014c260",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "reference range at 0x0014c260",
+   "direct caller evidence",
+   "raw byte reconstruction evidence"
+  ],
+  "acceptance": "Require compare_image_ranges exact over the full reference range.",
+  "status": "byteexact",
+  "result": "Reconstruction in src/reconstructed/validate_dispatch_operations.cpp is byte-exact; see research/validate-dispatch-operations.md."
  }
 ]
