@@ -39,4 +39,6 @@ The [source map](src/filenames.md) connects 14 prototype filename leads to the a
 
 The [whole-file comparison](docs/build.md#whole-file-comparison) also rebuilds 9,216 header and import bytes. The result is a non-runnable partial image. The full GOG executable remains open.
 
+The [startup call audit](docs/build.md#startup-call-audit) verifies 77 calls to 71 distinct targets in a separate local image. Of these targets, 50 compile from source and 21 use reference-derived assembly. The latter are excluded from independent coverage.
+
 The [layout](config/gog-1.02-d3d/layout.csv) lists each compiled contribution. Startup evidence covers the [runtime and entry point](research/startup.md), [settings](research/startup-settings.md), [logon name](research/startup-logon.md), [command line](research/startup-options.md), [directories](research/startup-directories.md), [configuration defaults](research/config-defaults.md) and [startup callees](research/startup-callees.md). See the [earlier survey](research/function-survey-2026-12-07.md) for historical probe results. The expansion, software renderer and PS1 port remain outside the PC build target.

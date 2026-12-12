@@ -28521,5 +28521,357 @@
   "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
   "status": "byteexact",
   "result": "DestroyStartupRegistry matches 8 bytes from src/reconstructed/startup_frame.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0009A9D0",
+  "title": "Replace local startup assembly at 0x0009a9d0 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x0009a9d0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0009a9d0",
+   "Direct call at RVA 0x000a44ee"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x0009ad18. All 840 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-00092FF0",
+  "title": "Replace local startup assembly at 0x00092ff0 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x00092ff0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00092ff0",
+   "Direct call at RVA 0x000a44f9"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x00093202. All 530 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-0002EF60",
+  "title": "Replace local startup assembly at 0x0002ef60 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x0002ef60",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0002ef60",
+   "Direct call at RVA 0x000a4547"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x0002f184. All 548 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-0002F190",
+  "title": "Replace local startup assembly at 0x0002f190 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x0002f190",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0002f190",
+   "Direct call at RVA 0x000a454c"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x0002f319. All 393 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000A3AC0",
+  "title": "Replace local startup assembly at 0x000a3ac0 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000a3ac0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a3ac0",
+   "Direct call at RVA 0x000a4551"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000a3d1a. All 602 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000A4F70",
+  "title": "Replace local startup assembly at 0x000a4f70 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000a4f70",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a4f70",
+   "Direct call at RVA 0x000a457a"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000a5301. All 913 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000A37D0",
+  "title": "Replace local startup assembly at 0x000a37d0 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000a37d0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a37d0",
+   "Direct call at RVA 0x000a45db"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000a391b. All 331 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000AAB80",
+  "title": "Replace local startup assembly at 0x000aab80 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000aab80",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000aab80",
+   "Direct call at RVA 0x000a463e"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000ad994. All 11796 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000A3670",
+  "title": "Replace local startup assembly at 0x000a3670 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000a3670",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a3670",
+   "Direct call at RVA 0x000a4674"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000a37c1. All 337 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000A2660",
+  "title": "Replace local startup assembly at 0x000a2660 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000a2660",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a2660",
+   "Direct call at RVA 0x000a472d"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000a27d0. All 368 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000A4960",
+  "title": "Replace local startup assembly at 0x000a4960 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000a4960",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a4960",
+   "Direct call at RVA 0x000a4755"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000a4d37. All 983 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-00057A60",
+  "title": "Replace local startup assembly at 0x00057a60 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x00057a60",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00057a60",
+   "Direct call at RVA 0x000a475c"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x0005805a. All 1530 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-00010E20",
+  "title": "Replace local startup assembly at 0x00010e20 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x00010e20",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00010e20",
+   "Direct call at RVA 0x000a4763"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x00010fcf. All 431 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000A4DF0",
+  "title": "Replace local startup assembly at 0x000a4df0 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000a4df0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a4df0",
+   "Direct call at RVA 0x000a476a"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000a4f6c. All 380 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000A9380",
+  "title": "Replace local startup assembly at 0x000a9380 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000a9380",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a9380",
+   "Direct call at RVA 0x000a4771"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000a96ec. All 876 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000A3000",
+  "title": "Replace local startup assembly at 0x000a3000 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000a3000",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a3000",
+   "Direct call at RVA 0x000a477b"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000a3151. All 337 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000FCA00",
+  "title": "Replace local startup assembly at 0x000fca00 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000fca00",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000fca00",
+   "Direct call at RVA 0x000a47e5"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000fcc85. All 645 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-00045430",
+  "title": "Replace local startup assembly at 0x00045430 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x00045430",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00045430",
+   "Direct call at RVA 0x000a47ff"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x00045578. All 328 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-00014130",
+  "title": "Replace local startup assembly at 0x00014130 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x00014130",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00014130",
+   "Direct call at RVA 0x000a4817"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000142bf. All 399 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-0009AD20",
+  "title": "Replace local startup assembly at 0x0009ad20 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x0009ad20",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0009ad20",
+   "Direct call at RVA 0x000a483a"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x0009af64. All 580 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-0002A5C0",
+  "title": "Replace local startup assembly at 0x0002a5c0 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x0002a5c0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0002a5c0",
+   "Direct call at RVA 0x000a484e"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x0002a763. All 419 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
+ },
+ {
+  "id": "FUNC-000A4450",
+  "title": "Replace local startup assembly at 0x000a4450 with source",
+  "state": "queued",
+  "owner": "",
+  "function_rva": "0x000a4450",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a4450",
+   "Local comparison image and call coverage"
+  ],
+  "acceptance": "Compare independent source at this entry, retire the local assembly range and rerun the direct-call audit.",
+  "result": "Resolved in the local startup image through exclusive RVA 0x000a495f. All 1295 bytes match by reference-derived reassembly. Independent source remains open. See research/startup-audit.json."
  }
 ]

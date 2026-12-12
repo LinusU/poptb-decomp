@@ -1,0 +1,1254 @@
+{
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "9ff66f80b82d1ea00542c14ec14a0daa330fd3205bb3d3c9b01ea3c2d823dec1",
+  "direct_calls": [
+    {
+      "site": "0xa4471",
+      "target": "0xa42a0"
+    },
+    {
+      "site": "0xa4483",
+      "target": "0xffc20"
+    },
+    {
+      "site": "0xa44bd",
+      "target": "0xa5310"
+    },
+    {
+      "site": "0xa44c5",
+      "target": "0xa59e0"
+    },
+    {
+      "site": "0xa44ca",
+      "target": "0xffce0"
+    },
+    {
+      "site": "0xa44e1",
+      "target": "0x1009e0"
+    },
+    {
+      "site": "0xa44e9",
+      "target": "0x9a940"
+    },
+    {
+      "site": "0xa44ee",
+      "target": "0x9a9d0"
+    },
+    {
+      "site": "0xa44f9",
+      "target": "0x92ff0"
+    },
+    {
+      "site": "0xa4507",
+      "target": "0x1009e0"
+    },
+    {
+      "site": "0xa451c",
+      "target": "0x9a690"
+    },
+    {
+      "site": "0xa452b",
+      "target": "0x12a7b0"
+    },
+    {
+      "site": "0xa453f",
+      "target": "0x9a690"
+    },
+    {
+      "site": "0xa4547",
+      "target": "0x2ef60"
+    },
+    {
+      "site": "0xa454c",
+      "target": "0x2f190"
+    },
+    {
+      "site": "0xa4551",
+      "target": "0xa3ac0"
+    },
+    {
+      "site": "0xa455b",
+      "target": "0x92fd0"
+    },
+    {
+      "site": "0xa4560",
+      "target": "0xfdac0"
+    },
+    {
+      "site": "0xa457a",
+      "target": "0xa4f70"
+    },
+    {
+      "site": "0xa4594",
+      "target": "0x12a780"
+    },
+    {
+      "site": "0xa45a6",
+      "target": "0x9cfe0"
+    },
+    {
+      "site": "0xa45db",
+      "target": "0xa37d0"
+    },
+    {
+      "site": "0xa45e0",
+      "target": "0x89e10"
+    },
+    {
+      "site": "0xa45e5",
+      "target": "0xb2670"
+    },
+    {
+      "site": "0xa45f7",
+      "target": "0x8b850"
+    },
+    {
+      "site": "0xa45fc",
+      "target": "0x8b4b0"
+    },
+    {
+      "site": "0xa4601",
+      "target": "0x18810"
+    },
+    {
+      "site": "0xa460c",
+      "target": "0x12a710"
+    },
+    {
+      "site": "0xa4615",
+      "target": "0x126c10"
+    },
+    {
+      "site": "0xa463e",
+      "target": "0xaab80"
+    },
+    {
+      "site": "0xa4646",
+      "target": "0xa9c50"
+    },
+    {
+      "site": "0xa464b",
+      "target": "0x8b890"
+    },
+    {
+      "site": "0xa4650",
+      "target": "0x8b4e0"
+    },
+    {
+      "site": "0xa4674",
+      "target": "0xa3670"
+    },
+    {
+      "site": "0xa467c",
+      "target": "0xb2670"
+    },
+    {
+      "site": "0xa46ad",
+      "target": "0x99900"
+    },
+    {
+      "site": "0xa46d6",
+      "target": "0x12b1e0"
+    },
+    {
+      "site": "0xa46e1",
+      "target": "0x9c9f0"
+    },
+    {
+      "site": "0xa4701",
+      "target": "0x7ad90"
+    },
+    {
+      "site": "0xa4706",
+      "target": "0x7ffb0"
+    },
+    {
+      "site": "0xa472d",
+      "target": "0xa2660"
+    },
+    {
+      "site": "0xa4732",
+      "target": "0x4fbd0"
+    },
+    {
+      "site": "0xa4755",
+      "target": "0xa4960"
+    },
+    {
+      "site": "0xa475c",
+      "target": "0x57a60"
+    },
+    {
+      "site": "0xa4763",
+      "target": "0x10e20"
+    },
+    {
+      "site": "0xa476a",
+      "target": "0xa4df0"
+    },
+    {
+      "site": "0xa4771",
+      "target": "0xa9380"
+    },
+    {
+      "site": "0xa4776",
+      "target": "0x9c960"
+    },
+    {
+      "site": "0xa477b",
+      "target": "0xa3000"
+    },
+    {
+      "site": "0xa4780",
+      "target": "0xb2670"
+    },
+    {
+      "site": "0xa478a",
+      "target": "0xb25d0"
+    },
+    {
+      "site": "0xa4792",
+      "target": "0x9cfc0"
+    },
+    {
+      "site": "0xa479b",
+      "target": "0x9cfe0"
+    },
+    {
+      "site": "0xa47e5",
+      "target": "0xfca00"
+    },
+    {
+      "site": "0xa47ff",
+      "target": "0x45430"
+    },
+    {
+      "site": "0xa4809",
+      "target": "0xa9bf0"
+    },
+    {
+      "site": "0xa480f",
+      "target": "0x1231c0"
+    },
+    {
+      "site": "0xa4817",
+      "target": "0x14130"
+    },
+    {
+      "site": "0xa481c",
+      "target": "0xf1900"
+    },
+    {
+      "site": "0xa4821",
+      "target": "0xf17d0"
+    },
+    {
+      "site": "0xa4826",
+      "target": "0x100540"
+    },
+    {
+      "site": "0xa482b",
+      "target": "0x59380"
+    },
+    {
+      "site": "0xa4830",
+      "target": "0x53cb0"
+    },
+    {
+      "site": "0xa4835",
+      "target": "0x11220"
+    },
+    {
+      "site": "0xa483a",
+      "target": "0x9ad20"
+    },
+    {
+      "site": "0xa483f",
+      "target": "0x17140"
+    },
+    {
+      "site": "0xa4844",
+      "target": "0x92fd0"
+    },
+    {
+      "site": "0xa4849",
+      "target": "0x8bd90"
+    },
+    {
+      "site": "0xa484e",
+      "target": "0x2a5c0"
+    },
+    {
+      "site": "0xa4853",
+      "target": "0xc8e0"
+    },
+    {
+      "site": "0xa4858",
+      "target": "0xc910"
+    },
+    {
+      "site": "0xa4863",
+      "target": "0x1fff0"
+    },
+    {
+      "site": "0xa4873",
+      "target": "0x12a480"
+    },
+    {
+      "site": "0xa4885",
+      "target": "0x129e80"
+    },
+    {
+      "site": "0xa48a3",
+      "target": "0x12a2e0"
+    },
+    {
+      "site": "0xa48b4",
+      "target": "0x129fc0"
+    },
+    {
+      "site": "0xa48df",
+      "target": "0xa492e"
+    }
+  ],
+  "compiled_targets": 50,
+  "reassembled_targets": 21,
+  "ranges": [
+    {
+      "symbol": "OpC8e0",
+      "status": "exact",
+      "reference_rva": "0xc8e0",
+      "reference_bytes": 46,
+      "candidate_rva": "0xc8e0",
+      "candidate_bytes": 46,
+      "matched_bytes": 46,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "CfgC910",
+      "status": "exact",
+      "reference_rva": "0xc910",
+      "reference_bytes": 14,
+      "candidate_rva": "0xc910",
+      "candidate_bytes": 14,
+      "matched_bytes": 14,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_00010E20",
+      "status": "exact",
+      "reference_rva": "0x10e20",
+      "reference_bytes": 431,
+      "candidate_rva": "0x10e20",
+      "candidate_bytes": 431,
+      "matched_bytes": 431,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "ReleaseRecordArrays",
+      "status": "exact",
+      "reference_rva": "0x11220",
+      "reference_bytes": 148,
+      "candidate_rva": "0x11220",
+      "candidate_bytes": 148,
+      "matched_bytes": 148,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_00014130",
+      "status": "exact",
+      "reference_rva": "0x14130",
+      "reference_bytes": 399,
+      "candidate_rva": "0x14130",
+      "candidate_bytes": 399,
+      "matched_bytes": 399,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "SaveStartupState",
+      "status": "exact",
+      "reference_rva": "0x17140",
+      "reference_bytes": 166,
+      "candidate_rva": "0x17140",
+      "candidate_bytes": 166,
+      "matched_bytes": 166,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "UpdateStartupMode",
+      "status": "exact",
+      "reference_rva": "0x18810",
+      "reference_bytes": 116,
+      "candidate_rva": "0x18810",
+      "candidate_bytes": 116,
+      "matched_bytes": 116,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "FreeStartupPair",
+      "status": "exact",
+      "reference_rva": "0x1fff0",
+      "reference_bytes": 74,
+      "candidate_rva": "0x1fff0",
+      "candidate_bytes": 74,
+      "matched_bytes": 74,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_0002A5C0",
+      "status": "exact",
+      "reference_rva": "0x2a5c0",
+      "reference_bytes": 419,
+      "candidate_rva": "0x2a5c0",
+      "candidate_bytes": 419,
+      "matched_bytes": 419,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "LocalAsm_0002EF60",
+      "status": "exact",
+      "reference_rva": "0x2ef60",
+      "reference_bytes": 548,
+      "candidate_rva": "0x2ef60",
+      "candidate_bytes": 548,
+      "matched_bytes": 548,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "LocalAsm_0002F190",
+      "status": "exact",
+      "reference_rva": "0x2f190",
+      "reference_bytes": 393,
+      "candidate_rva": "0x2f190",
+      "candidate_bytes": 393,
+      "matched_bytes": 393,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "LocalAsm_00045430",
+      "status": "exact",
+      "reference_rva": "0x45430",
+      "reference_bytes": 328,
+      "candidate_rva": "0x45430",
+      "candidate_bytes": 328,
+      "matched_bytes": 328,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "CycleStartupPalette",
+      "status": "exact",
+      "reference_rva": "0x4fbd0",
+      "reference_bytes": 111,
+      "candidate_rva": "0x4fbd0",
+      "candidate_bytes": 111,
+      "matched_bytes": 111,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "ReleaseStartupBuffers",
+      "status": "exact",
+      "reference_rva": "0x53cb0",
+      "reference_bytes": 115,
+      "candidate_rva": "0x53cb0",
+      "candidate_bytes": 115,
+      "matched_bytes": 115,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_00057A60",
+      "status": "exact",
+      "reference_rva": "0x57a60",
+      "reference_bytes": 1530,
+      "candidate_rva": "0x57a60",
+      "candidate_bytes": 1530,
+      "matched_bytes": 1530,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "ClearResourceState",
+      "status": "exact",
+      "reference_rva": "0x59380",
+      "reference_bytes": 157,
+      "candidate_rva": "0x59380",
+      "candidate_bytes": 157,
+      "matched_bytes": 157,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "PollStartupInput",
+      "status": "exact",
+      "reference_rva": "0x7ad90",
+      "reference_bytes": 108,
+      "candidate_rva": "0x7ad90",
+      "candidate_bytes": 108,
+      "matched_bytes": 108,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "EmptyLeaf0007FFB0",
+      "status": "exact",
+      "reference_rva": "0x7ffb0",
+      "reference_bytes": 1,
+      "candidate_rva": "0x7ffb0",
+      "candidate_bytes": 1,
+      "matched_bytes": 1,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "Op89e10",
+      "status": "exact",
+      "reference_rva": "0x89e10",
+      "reference_bytes": 59,
+      "candidate_rva": "0x89e10",
+      "candidate_bytes": 59,
+      "matched_bytes": 59,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "InvokeGlobalMethodForNodes6",
+      "status": "exact",
+      "reference_rva": "0x8b4b0",
+      "reference_bytes": 47,
+      "candidate_rva": "0x8b4b0",
+      "candidate_bytes": 47,
+      "matched_bytes": 47,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "InvokeGlobalMethodFive",
+      "status": "exact",
+      "reference_rva": "0x8b4e0",
+      "reference_bytes": 32,
+      "candidate_rva": "0x8b4e0",
+      "candidate_bytes": 32,
+      "matched_bytes": 32,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "NotifyBeforePump",
+      "status": "exact",
+      "reference_rva": "0x8b850",
+      "reference_bytes": 49,
+      "candidate_rva": "0x8b850",
+      "candidate_bytes": 49,
+      "matched_bytes": 49,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "NotifyAfterPump",
+      "status": "exact",
+      "reference_rva": "0x8b890",
+      "reference_bytes": 49,
+      "candidate_rva": "0x8b890",
+      "candidate_bytes": 49,
+      "matched_bytes": 49,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "StopStartupService",
+      "status": "exact",
+      "reference_rva": "0x8bd90",
+      "reference_bytes": 185,
+      "candidate_rva": "0x8bd90",
+      "candidate_bytes": 185,
+      "matched_bytes": 185,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "CallWhenNonzero92",
+      "status": "exact",
+      "reference_rva": "0x92fd0",
+      "reference_bytes": 24,
+      "candidate_rva": "0x92fd0",
+      "candidate_bytes": 24,
+      "matched_bytes": 24,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_00092FF0",
+      "status": "exact",
+      "reference_rva": "0x92ff0",
+      "reference_bytes": 530,
+      "candidate_rva": "0x92ff0",
+      "candidate_bytes": 530,
+      "matched_bytes": 530,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "Zero000499900",
+      "status": "exact",
+      "reference_rva": "0x99900",
+      "reference_bytes": 3,
+      "candidate_rva": "0x99900",
+      "candidate_bytes": 3,
+      "matched_bytes": 3,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "ConvertStartupText",
+      "status": "exact",
+      "reference_rva": "0x9a690",
+      "reference_bytes": 91,
+      "candidate_rva": "0x9a690",
+      "candidate_bytes": 91,
+      "matched_bytes": 91,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "ApplyConfigDefaults",
+      "status": "exact",
+      "reference_rva": "0x9a940",
+      "reference_bytes": 144,
+      "candidate_rva": "0x9a940",
+      "candidate_bytes": 144,
+      "matched_bytes": 144,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_0009A9D0",
+      "status": "exact",
+      "reference_rva": "0x9a9d0",
+      "reference_bytes": 840,
+      "candidate_rva": "0x9a9d0",
+      "candidate_bytes": 840,
+      "matched_bytes": 840,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "LocalAsm_0009AD20",
+      "status": "exact",
+      "reference_rva": "0x9ad20",
+      "reference_bytes": 580,
+      "candidate_rva": "0x9ad20",
+      "candidate_bytes": 580,
+      "matched_bytes": 580,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "UpdateStartupPoint",
+      "status": "exact",
+      "reference_rva": "0x9c960",
+      "reference_bytes": 130,
+      "candidate_rva": "0x9c960",
+      "candidate_bytes": 130,
+      "matched_bytes": 130,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "UpdateStartupClock",
+      "status": "exact",
+      "reference_rva": "0x9c9f0",
+      "reference_bytes": 211,
+      "candidate_rva": "0x9c9f0",
+      "candidate_bytes": 211,
+      "matched_bytes": 211,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "TestPairedByteMode",
+      "status": "exact",
+      "reference_rva": "0x9cfc0",
+      "reference_bytes": 24,
+      "candidate_rva": "0x9cfc0",
+      "candidate_bytes": 24,
+      "matched_bytes": 24,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "SelectFlagValue96ead4",
+      "status": "exact",
+      "reference_rva": "0x9cfe0",
+      "reference_bytes": 48,
+      "candidate_rva": "0x9cfe0",
+      "candidate_bytes": 48,
+      "matched_bytes": 48,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_000A2660",
+      "status": "exact",
+      "reference_rva": "0xa2660",
+      "reference_bytes": 368,
+      "candidate_rva": "0xa2660",
+      "candidate_bytes": 368,
+      "matched_bytes": 368,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "LocalAsm_000A3000",
+      "status": "exact",
+      "reference_rva": "0xa3000",
+      "reference_bytes": 337,
+      "candidate_rva": "0xa3000",
+      "candidate_bytes": 337,
+      "matched_bytes": 337,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "LocalAsm_000A3670",
+      "status": "exact",
+      "reference_rva": "0xa3670",
+      "reference_bytes": 337,
+      "candidate_rva": "0xa3670",
+      "candidate_bytes": 337,
+      "matched_bytes": 337,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "LocalAsm_000A37D0",
+      "status": "exact",
+      "reference_rva": "0xa37d0",
+      "reference_bytes": 331,
+      "candidate_rva": "0xa37d0",
+      "candidate_bytes": 331,
+      "matched_bytes": 331,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "LocalAsm_000A3AC0",
+      "status": "exact",
+      "reference_rva": "0xa3ac0",
+      "reference_bytes": 602,
+      "candidate_rva": "0xa3ac0",
+      "candidate_bytes": 602,
+      "matched_bytes": 602,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "ReadStartupSettings",
+      "status": "exact",
+      "reference_rva": "0xa42a0",
+      "reference_bytes": 420,
+      "candidate_rva": "0xa42a0",
+      "candidate_bytes": 420,
+      "matched_bytes": 420,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_000A4450",
+      "status": "exact",
+      "reference_rva": "0xa4450",
+      "reference_bytes": 1295,
+      "candidate_rva": "0xa4450",
+      "candidate_bytes": 1295,
+      "matched_bytes": 1295,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "DestroyStartupRegistry",
+      "status": "exact",
+      "reference_rva": "0xa492e",
+      "reference_bytes": 8,
+      "candidate_rva": "0xa492e",
+      "candidate_bytes": 8,
+      "matched_bytes": 8,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_000A4960",
+      "status": "exact",
+      "reference_rva": "0xa4960",
+      "reference_bytes": 983,
+      "candidate_rva": "0xa4960",
+      "candidate_bytes": 983,
+      "matched_bytes": 983,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "LocalAsm_000A4DF0",
+      "status": "exact",
+      "reference_rva": "0xa4df0",
+      "reference_bytes": 380,
+      "candidate_rva": "0xa4df0",
+      "candidate_bytes": 380,
+      "matched_bytes": 380,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "LocalAsm_000A4F70",
+      "status": "exact",
+      "reference_rva": "0xa4f70",
+      "reference_bytes": 913,
+      "candidate_rva": "0xa4f70",
+      "candidate_bytes": 913,
+      "matched_bytes": 913,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "ParseStartupOptions",
+      "status": "exact",
+      "reference_rva": "0xa5310",
+      "reference_bytes": 637,
+      "candidate_rva": "0xa5310",
+      "candidate_bytes": 637,
+      "matched_bytes": 637,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "ReturnZero",
+      "status": "exact",
+      "reference_rva": "0xa59e0",
+      "reference_bytes": 3,
+      "candidate_rva": "0xa59e0",
+      "candidate_bytes": 3,
+      "matched_bytes": 3,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_000A9380",
+      "status": "exact",
+      "reference_rva": "0xa9380",
+      "reference_bytes": 876,
+      "candidate_rva": "0xa9380",
+      "candidate_bytes": 876,
+      "matched_bytes": 876,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "OpA9bf0",
+      "status": "exact",
+      "reference_rva": "0xa9bf0",
+      "reference_bytes": 62,
+      "candidate_rva": "0xa9bf0",
+      "candidate_bytes": 62,
+      "matched_bytes": 62,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "ResetStartupKeys",
+      "status": "exact",
+      "reference_rva": "0xa9c50",
+      "reference_bytes": 305,
+      "candidate_rva": "0xa9c50",
+      "candidate_bytes": 305,
+      "matched_bytes": 305,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_000AAB80",
+      "status": "exact",
+      "reference_rva": "0xaab80",
+      "reference_bytes": 11796,
+      "candidate_rva": "0xaab80",
+      "candidate_bytes": 11796,
+      "matched_bytes": 11796,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "ResetStartupDisplay",
+      "status": "exact",
+      "reference_rva": "0xb25d0",
+      "reference_bytes": 122,
+      "candidate_rva": "0xb25d0",
+      "candidate_bytes": 122,
+      "matched_bytes": 122,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "GetGuardedGlobalValue",
+      "status": "exact",
+      "reference_rva": "0xb2670",
+      "reference_bytes": 18,
+      "candidate_rva": "0xb2670",
+      "candidate_bytes": 18,
+      "matched_bytes": 18,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "OpF17D0",
+      "status": "exact",
+      "reference_rva": "0xf17d0",
+      "reference_bytes": 39,
+      "candidate_rva": "0xf17d0",
+      "candidate_bytes": 39,
+      "matched_bytes": 39,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "DeleteStartupObject",
+      "status": "exact",
+      "reference_rva": "0xf1900",
+      "reference_bytes": 39,
+      "candidate_rva": "0xf1900",
+      "candidate_bytes": 39,
+      "matched_bytes": 39,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "LocalAsm_000FCA00",
+      "status": "exact",
+      "reference_rva": "0xfca00",
+      "reference_bytes": 645,
+      "candidate_rva": "0xfca00",
+      "candidate_bytes": 645,
+      "matched_bytes": 645,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "local-reassembly"
+    },
+    {
+      "symbol": "ReleaseResources",
+      "status": "exact",
+      "reference_rva": "0xfdac0",
+      "reference_bytes": 70,
+      "candidate_rva": "0xfdac0",
+      "candidate_bytes": 70,
+      "matched_bytes": 70,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "ReadLogonName",
+      "status": "exact",
+      "reference_rva": "0xffc20",
+      "reference_bytes": 183,
+      "candidate_rva": "0xffc20",
+      "candidate_bytes": 183,
+      "matched_bytes": 183,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "InitDirectories",
+      "status": "exact",
+      "reference_rva": "0xffce0",
+      "reference_bytes": 755,
+      "candidate_rva": "0xffce0",
+      "candidate_bytes": 755,
+      "matched_bytes": 755,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "StopSystemsOnce",
+      "status": "exact",
+      "reference_rva": "0x100540",
+      "reference_bytes": 50,
+      "candidate_rva": "0x100540",
+      "candidate_bytes": 50,
+      "matched_bytes": 50,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "Op1009e0",
+      "status": "exact",
+      "reference_rva": "0x1009e0",
+      "reference_bytes": 52,
+      "candidate_rva": "0x1009e0",
+      "candidate_bytes": 52,
+      "matched_bytes": 52,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "InvokeProcessMode",
+      "status": "exact",
+      "reference_rva": "0x1231c0",
+      "reference_bytes": 19,
+      "candidate_rva": "0x1231c0",
+      "candidate_bytes": 19,
+      "matched_bytes": 19,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "ReadStartupEvent",
+      "status": "exact",
+      "reference_rva": "0x126c10",
+      "reference_bytes": 248,
+      "candidate_rva": "0x126c10",
+      "candidate_bytes": 248,
+      "matched_bytes": 248,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "RegistryOpen",
+      "status": "exact",
+      "reference_rva": "0x129e80",
+      "reference_bytes": 115,
+      "candidate_rva": "0x129e80",
+      "candidate_bytes": 115,
+      "matched_bytes": 115,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "CloseAndClear",
+      "status": "exact",
+      "reference_rva": "0x129fc0",
+      "reference_bytes": 37,
+      "candidate_rva": "0x129fc0",
+      "candidate_bytes": 37,
+      "matched_bytes": 37,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "RegistryString",
+      "status": "exact",
+      "reference_rva": "0x12a2e0",
+      "reference_bytes": 168,
+      "candidate_rva": "0x12a2e0",
+      "candidate_bytes": 168,
+      "matched_bytes": 168,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "Chain12a480",
+      "status": "exact",
+      "reference_rva": "0x12a480",
+      "reference_bytes": 12,
+      "candidate_rva": "0x12a480",
+      "candidate_bytes": 12,
+      "matched_bytes": 12,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "PumpStartupMessages",
+      "status": "exact",
+      "reference_rva": "0x12a710",
+      "reference_bytes": 97,
+      "candidate_rva": "0x12a710",
+      "candidate_bytes": 97,
+      "matched_bytes": 97,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "Get00052a780",
+      "status": "exact",
+      "reference_rva": "0x12a780",
+      "reference_bytes": 6,
+      "candidate_rva": "0x12a780",
+      "candidate_bytes": 6,
+      "matched_bytes": 6,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "SetStartupText",
+      "status": "exact",
+      "reference_rva": "0x12a7b0",
+      "reference_bytes": 48,
+      "candidate_rva": "0x12a7b0",
+      "candidate_bytes": 48,
+      "matched_bytes": 48,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    },
+    {
+      "symbol": "SendStartupEvent",
+      "status": "exact",
+      "reference_rva": "0x12b1e0",
+      "reference_bytes": 38,
+      "candidate_rva": "0x12b1e0",
+      "candidate_bytes": 38,
+      "matched_bytes": 38,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": [],
+      "origin": "compiled"
+    }
+  ]
+}

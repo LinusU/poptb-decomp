@@ -30,6 +30,23 @@ The [import manifest](../config/gog-1.02-d3d/imports.csv) records the pinned PE'
 
 `coverage.json` reports disjoint contributions and half-open missing file offsets. Gaps remain unclaimed even when zero bytes happen to match. Verification checks each contribution against the pinned file. Add `--require-complete` for the release gate, which fails while any gap remains or the full hash differs. The comparison never fills gaps with game bytes.
 
+## Startup call audit
+
+After the integrated comparison build, use Cargo and the local GOG executable to prepare a separate fixed-address startup image.
+
+```sh
+cargo build --locked --manifest-path tools/startup_asm/Cargo.toml --target-dir build/startup-asm
+python3 -m tools.startup_targets prepare build/mapped
+python3 -m tools.startup_targets link build/mapped
+python3 -m tools.startup_targets audit build/mapped
+```
+
+Preparation checks the reference digest and creates a new `build/mapped/startup-asm/` directory. It preserves any existing work by refusing to overwrite that directory. Use a fresh build directory to regenerate. The local text describes each instruction by VA, iced-x86 encoding name, operands and prefixes. Intel syntax after the semicolon is a comment. Indexed jump tables use local JSON with label RVAs and selectors. Keep both types of files local.
+
+The link step reads the compiled comparison image and local text, without reading the game. It emits `startup.bin` and `startup-ranges.json` separately. The audit checks the caller and all target bytes against the original and writes `startup-audit.json`. The [recorded audit](../research/startup-audit.json) contains every call site, target and contribution origin. [Boundary notes](../research/startup-targets.md) describe the tables and the outstanding source work.
+
+Use `cargo test --locked --manifest-path tools/startup_asm/Cargo.toml --target-dir build/startup-asm` for the assembler tests. The standard Python test suite checks the call inventory, missing or displaced entries, table dimensions, branch targets and overlaps.
+
 ## Inputs
 
 Use a Windows x86-capable environment for the first probe. The reference package is the portable MSVC 4.2 snapshot pinned in the target manifest. The compiler candidate is `CL.EXE` 10.20.6166 and the linker candidate is `LINK.EXE` 4.20.6164. Runtime startup matches stock `LIBCMT.LIB`, and the PE import hints match pre-4.2b Win32 libraries. The game contains the DirectX 6.0 `DXGUID.LIB` data block. The archive's `DDRAW.LIB`, `DINPUT.LIB`, `DSOUND.LIB` and `DXGUID.LIB` are pinned as SDK inputs. Keep the SDK and compiler under separate directories so the library search order is explicit.
