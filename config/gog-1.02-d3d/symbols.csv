@@ -657,3 +657,5 @@ rva,kind,label,identity,evidence
 0x00086350,function,LoadLevelTables,descriptive,PC-ASSET-LOADERS
 0x00086450,function,LoadObjectives,descriptive,PC-ASSET-LOADERS
 0x0009a5f0,function,LoadWoodSearch,descriptive,PC-ASSET-LOADERS
+0x00029ff0,function,InitializeStartupState,descriptive,PC-STARTUP
+0x00183ef0,function,WinMain,descriptive,PC-STARTUP

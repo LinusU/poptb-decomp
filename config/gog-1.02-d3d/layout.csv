@@ -168,6 +168,7 @@ rva,size,source,symbol,coff,report
 0x000299d0,41,global_release_operations.cpp,Release299d0,?Release299d0@@YAXXZ,global-release-operations-byteexact-report.json
 0x00029c00,30,init_table_operations.cpp,Init29c,?Init29c@@YAXXZ,init-table-operations-byteexact-report.json
 0x00029c20,70,init_chain_operations.cpp,Init29c20,?Init29c20@@YAXXZ,init-chain-operations-byteexact-report.json
+0x00029ff0,115,startup_state.cpp,T29FF0x,?T29FF0x@@YAXXZ,startup-byteexact-report.json
 0x0002a070,38,indexed_object_accessors.c,InitializeDwordGrid,?InitializeDwordGrid@@YAXPAK@Z,indexed-object-accessors-byteexact-report.json
 0x0002a554,12,flag_thunks.cpp,FlagThunk2A554,?FlagThunk2A554@@YAXXZ,flag-thunks-byteexact-report.json
 0x0002b1a0,1,simple_leaf_stubs.c,EmptyLeaf0002B1A0,?EmptyLeaf0002b1a0@@YAXXZ,simple-leaf-stubs-byteexact-report.json
@@ -1509,6 +1510,7 @@ rva,size,source,symbol,coff,report
 0x0017adf0,3,simple_leaf_stubs.c,ZeroLeaf0017ADF0,?ZeroLeaf0017adf0@@YAJXZ,simple-leaf-stubs-byteexact-report.json
 0x0017b390,33,object_string_leaf_operations.c,InitializeHighObjectFields,?InitializeHighObjectFields@@YIXJPAE@Z,object-string-leaf-operations-byteexact-report.json
 0x0017bb20,16,low_zero_bit_count.c,CountLowZeroBits,?CountLowZeroBits@@YIHH@Z,low-zero-bit-count-byteexact-report.json
+0x00183ef0,37,winmain.cpp,WinMain,_WinMain@16,startup-byteexact-report.json
 0x00184fd0,16,table_operations.cpp,InitTagOne,?InitTagOne@@YIPAJPAJ@Z,global-setters-byteexact-report.json
 0x00184fe0,11,reference_count_operations.c,AddReference,?AddReference@RefCountedObject@@QAEXXZ,reference-count-operations-byteexact-report.json
 0x00184ff0,41,reference_count_operations.c,ReleaseReference,?ReleaseReference@RefCountedObject@@QAEJXZ,reference-count-operations-byteexact-report.json

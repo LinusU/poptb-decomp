@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "4b8c65f604d6b68c65fc0bb208fa17c4eb838a6f66f4995bd20be56a0dc01e00",
+  "matched_bytes": 575,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "T29FF0x",
+      "status": "exact",
+      "reference_rva": "0x29ff0",
+      "reference_bytes": 115,
+      "candidate_rva": "0x29ff0",
+      "candidate_bytes": 115,
+      "matched_bytes": 115,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "_WinMainCRTStartup",
+      "status": "exact",
+      "reference_rva": "0x15d6c0",
+      "reference_bytes": 423,
+      "candidate_rva": "0x15d6c0",
+      "candidate_bytes": 423,
+      "matched_bytes": 423,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "WinMain",
+      "status": "exact",
+      "reference_rva": "0x183ef0",
+      "reference_bytes": 37,
+      "candidate_rva": "0x183ef0",
+      "candidate_bytes": 37,
+      "matched_bytes": 37,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

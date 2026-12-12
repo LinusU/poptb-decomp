@@ -35,6 +35,6 @@ The GitHub workflow validates the registry and runs the tooling tests without ga
 
 ## Integrated build
 
-The [source map](src/filenames.md) connects 14 prototype filename leads to the available PC evidence. [Build and compare](docs/build.md#integrated-comparison-image) to reproduce **1,516 exact ranges covering 40,155 unique bytes**. This includes shared tails, compiler helpers and small stub-shaped methods. It is a raw comparison count, separate from gameplay coverage.
+The [source map](src/filenames.md) connects 14 prototype filename leads to the available PC evidence. [Build and compare](docs/build.md#integrated-comparison-image) to reproduce **1,764 exact ranges covering 102,178 unique bytes** with the pinned runtime. This includes shared tails, compiler helpers and small stub-shaped methods. It is a raw comparison count, separate from gameplay coverage.
 
-The result is a non-runnable partial image. The full GOG executable remains open. See the [integration record](research/source-integration.md) for limitations, the [layout](config/gog-1.02-d3d/layout.csv) for each mapped contribution, and the [earlier survey](research/function-survey-2026-12-07.md) for historical probe results. The expansion, software renderer and PS1 port remain outside the PC build target.
+The result is a non-runnable partial image. The full GOG executable remains open. See the [startup and runtime record](research/startup.md) for limitations, the [layout](config/gog-1.02-d3d/layout.csv) for each mapped contribution, and the [earlier survey](research/function-survey-2026-12-07.md) for historical probe results. The expansion, software renderer and PS1 port remain outside the PC build target.

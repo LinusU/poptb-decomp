@@ -27825,5 +27825,57 @@
   ],
   "acceptance": "Rebuild all mapped intervals, check full raw bytes, account for shared tails and record gaps.",
   "result": "All 1516 intervals match. See research/source-integration.md for build inputs, limitations and the comparison digest."
+ },
+ {
+  "id": "FUNC-00029FF0",
+  "title": "Reconstruct T29FF0x",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00029ff0",
+  "depends_on": [
+   "BUILD-002"
+  ],
+  "scope": [
+   "PC RVA 0x00029ff0, 115 bytes",
+   "src/reconstructed/startup_state.cpp",
+   "Startup calls and observed ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "T29FF0x in src/reconstructed/startup_state.cpp matches all 115 bytes. See research/startup.md and research/startup-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00183EF0",
+  "title": "Reconstruct WinMain",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00183ef0",
+  "depends_on": [
+   "BUILD-002"
+  ],
+  "scope": [
+   "PC RVA 0x00183ef0, 37 bytes",
+   "src/reconstructed/winmain.cpp",
+   "Startup calls and observed ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "WinMain in src/reconstructed/winmain.cpp matches all 37 bytes. See research/startup.md and research/startup-byteexact-report.json."
+ },
+ {
+  "id": "BUILD-003",
+  "title": "Place pinned CRT code including the process entry",
+  "state": "done",
+  "owner": "",
+  "depends_on": [
+   "BUILD-002"
+  ],
+  "scope": [
+   "config/gog-1.02-d3d/runtime.csv",
+   "tools/runtime_library.py",
+   "tools/link_reconstruction.py"
+  ],
+  "acceptance": "Place complete pinned library contributions without reading game bytes at link time. Require exact raw matches and separate the CRT total.",
+  "result": "246 complete sections from 151 library members match 61,871 bytes. See research/startup.md."
  }
 ]

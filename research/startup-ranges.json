@@ -1,0 +1,24 @@
+[
+  {
+    "symbol": "T29FF0x",
+    "reference_rva": "0x29ff0",
+    "reference_size": 115,
+    "candidate_rva": "0x29ff0",
+    "candidate_size": 115
+  },
+  {
+    "symbol": "_WinMainCRTStartup",
+    "reference_rva": "0x15d6c0",
+    "reference_size": 423,
+    "library_member": "wincrt0.obj",
+    "candidate_rva": "0x15d6c0",
+    "candidate_size": 423
+  },
+  {
+    "symbol": "WinMain",
+    "reference_rva": "0x183ef0",
+    "reference_size": 37,
+    "candidate_rva": "0x183ef0",
+    "candidate_size": 37
+  }
+]
