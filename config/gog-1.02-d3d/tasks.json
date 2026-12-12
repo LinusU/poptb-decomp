@@ -27979,5 +27979,20 @@
   "acceptance": "Compare the complete linked contribution without masking.",
   "status": "byteexact",
   "result": "RegistryType in src/reconstructed/registry.cpp matches all 104 bytes. See research/startup-settings.md and research/startup-settings-byteexact-report.json."
+ },
+ {
+  "id": "BUILD-004",
+  "title": "Reconstruct the PE layout and import tables",
+  "state": "done",
+  "owner": "",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PE headers, section accounting, import descriptors, thunks and names",
+   "tools/target_image.py"
+  ],
+  "acceptance": "Recreate headers and imports from declared inputs, verify all contributions, and report gaps separately.",
+  "result": "Header and .idata contributions match 1,024 and 8,192 bytes. All remaining file gaps are reported. See docs/build.md."
  }
 ]

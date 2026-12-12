@@ -16,6 +16,20 @@ The first command verifies the pinned MSVC inputs and compiles each source under
 
 The second command places complete code sections and applies i386 relocations using the checked-in [layout](../config/gog-1.02-d3d/layout.csv) and [external addresses](../config/gog-1.02-d3d/externals.csv). The `--libcmt` option also links the [runtime sections](../config/gog-1.02-d3d/runtime.csv) from the pinned library. Omit it for a source-only comparison. Both build steps run without a game binary. The comparison step reads the pinned reference and rejects missing, short, long or differing candidates. See the [startup record](../research/startup.md) for counts and omissions. Do not launch `partial.exe`. It is a PE32 container for comparing code, with zero-filled gaps and no startup path.
 
+## Whole-file comparison
+
+After the integrated link, run the following command. Omit `--verify` to build without the original game.
+
+```sh
+python3 -m tools.target_image build/mapped local/msvc-src/bin/LINK.EXE --verify original/D3DPopTB.exe
+```
+
+BUILD-004 emits a non-runnable `target.bin` with the target file size and section layout. The [builder](../tools/target_image.py) uses the standard DOS stub from the hash-checked linker, the target manifest, and observed section extents and flags. It generates the PE32 headers, including the two CSEG entries and the shorter relocation directory inside .reloc. The initialized data size in the optional header includes the aligned virtual extent of .data.
+
+The [import manifest](../config/gog-1.02-d3d/imports.csv) records the pinned PE's 14 descriptor groups and 258 imports in thunk order. Rows with empty name and ordinal fields declare a DLL. The hint/name pool follows the recorded name order, with two-byte alignment. The lookup and address tables use sorted DLL groups. Their RVA intervals are [0x90c140, 0x90c580) and [0x90c580, 0x90c9c0). Verification reproduced the entire header [0, 0x400) and .idata [0x1ee400, 0x1f0400), including file alignment, for 9,216 bytes separate from code coverage.
+
+`coverage.json` reports disjoint contributions and half-open missing file offsets. Gaps remain unclaimed even when zero bytes happen to match. Verification checks each contribution against the pinned file. Add `--require-complete` for the release gate, which fails while any gap remains or the full hash differs. The comparison never fills gaps with game bytes.
+
 ## Inputs
 
 Use a Windows x86-capable environment for the first probe. The reference package is the portable MSVC 4.2 snapshot pinned in the target manifest. The compiler candidate is `CL.EXE` 10.20.6166 and the linker candidate is `LINK.EXE` 4.20.6164. Runtime startup matches stock `LIBCMT.LIB`, and the PE import hints match pre-4.2b Win32 libraries. The game contains the DirectX 6.0 `DXGUID.LIB` data block. The archive's `DDRAW.LIB`, `DINPUT.LIB`, `DSOUND.LIB` and `DXGUID.LIB` are pinned as SDK inputs. Keep the SDK and compiler under separate directories so the library search order is explicit.
