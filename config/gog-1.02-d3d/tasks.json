@@ -28045,5 +28045,56 @@
   "acceptance": "Compare the complete linked contribution without masking.",
   "status": "byteexact",
   "result": "All 637 bytes in src/reconstructed/startup_options.cpp match. See research/startup-options.md and research/startup-options-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000FFCE0",
+  "title": "Initialize startup directories",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ffce0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000ffce0",
+   "Path strings, recursion and caller ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "InitDirectories matches all 755 bytes. See research/startup-directories.md and research/startup-directories-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00125CA0",
+  "title": "Set the base path with a trailing separator",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00125ca0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00125ca0",
+   "Path strings, recursion and caller ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "SetBasePath matches all 90 bytes. See research/startup-directories.md and research/startup-directories-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00125D20",
+  "title": "Walk parent directories at startup",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00125d20",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00125d20",
+   "Path strings, recursion and caller ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "EnsureDirectory matches all 214 bytes. See research/startup-directories.md and research/startup-directories-byteexact-report.json."
  }
 ]

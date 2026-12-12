@@ -669,3 +669,6 @@ rva,kind,label,identity,evidence
 0x00129f00,function,RegistryOpenPath,descriptive,PC-STARTUP-LOGON
 0x000a5310,function,ParseStartupOptions,descriptive,PC-STARTUP-OPTIONS
 0x0015d4d0,function,atoi,descriptive,PC-STARTUP-OPTIONS
+0x000ffce0,function,InitDirectories,descriptive,PC-STARTUP-DIRECTORIES
+0x00125ca0,function,SetBasePath,descriptive,PC-STARTUP-DIRECTORIES
+0x00125d20,function,EnsureDirectory,descriptive,PC-STARTUP-DIRECTORIES

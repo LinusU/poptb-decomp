@@ -1,0 +1,46 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "50cab65c493ce54ac42f793080f184439cbde84bd3827ddb773bcf728907b36e",
+  "matched_bytes": 1059,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "InitDirectories",
+      "status": "exact",
+      "reference_rva": "0xffce0",
+      "reference_bytes": 755,
+      "candidate_rva": "0xffce0",
+      "candidate_bytes": 755,
+      "matched_bytes": 755,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "SetBasePath",
+      "status": "exact",
+      "reference_rva": "0x125ca0",
+      "reference_bytes": 90,
+      "candidate_rva": "0x125ca0",
+      "candidate_bytes": 90,
+      "matched_bytes": 90,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "EnsureDirectory",
+      "status": "exact",
+      "reference_rva": "0x125d20",
+      "reference_bytes": 214,
+      "candidate_rva": "0x125d20",
+      "candidate_bytes": 214,
+      "matched_bytes": 214,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

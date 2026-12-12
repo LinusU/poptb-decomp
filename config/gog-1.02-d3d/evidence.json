@@ -177,5 +177,6 @@
   "PC-STARTUP": "Pinned LIBCMT.LIB wincrt0.obj and the direct calls at PC RVAs 0x0015d819 and 0x0007fe9f. See research/startup.md.",
   "PC-STARTUP-SETTINGS": "Startup call at PC RVA 0x000a4471, registry API imports and setting names. See research/startup-settings.md.",
   "PC-STARTUP-LOGON": "PC startup call at RVA 0x000a4483 and root table at VA 0x5e0990. See research/startup-logon.md.",
-  "PC-STARTUP-OPTIONS": "Call at PC RVA 0x000a44bd, command strings and atox.obj. See research/startup-options.md."
+  "PC-STARTUP-OPTIONS": "Call at PC RVA 0x000a44bd, command strings and atox.obj. See research/startup-options.md.",
+  "PC-STARTUP-DIRECTORIES": "Startup call at PC RVA 0x000a44ca and path format strings. See research/startup-directories.md."
 }

@@ -21,4 +21,4 @@ Run the [integrated build](../docs/build.md#integrated-comparison-image) with th
 python3 -m tools.compare_image_ranges original/D3DPopTB.exe --candidate build/settings-clean/partial.exe --ranges research/startup-settings-ranges.json --require-exact
 ```
 
-The [raw comparison](startup-settings-byteexact-report.json) covers all 1,007 bytes. Combined coverage is 41,314 unique source bytes plus 61,871 runtime bytes. The parent at 0xa4450 still has 51 unmapped direct targets. The next is 0xffc20 at the call at 0xa4483.
+The [raw comparison](startup-settings-byteexact-report.json) covers all 1,007 bytes. Combined coverage is 41,314 unique source bytes plus 61,871 runtime bytes. The parent at 0xa4450 still has 49 unmapped direct targets. The next is 0xffc20 at the call at 0xa4483.

@@ -1,0 +1,23 @@
+[
+  {
+    "symbol": "InitDirectories",
+    "reference_rva": "0xffce0",
+    "reference_size": 755,
+    "candidate_rva": "0xffce0",
+    "candidate_size": 755
+  },
+  {
+    "symbol": "SetBasePath",
+    "reference_rva": "0x125ca0",
+    "reference_size": 90,
+    "candidate_rva": "0x125ca0",
+    "candidate_size": 90
+  },
+  {
+    "symbol": "EnsureDirectory",
+    "reference_rva": "0x125d20",
+    "reference_size": 214,
+    "candidate_rva": "0x125d20",
+    "candidate_size": 214
+  }
+]

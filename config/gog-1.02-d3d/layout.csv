@@ -777,6 +777,7 @@ rva,size,source,symbol,coff,report
 0x000ffab0,33,global_memory_operations.c,InitQuad0004ffab0,?InitQuad0004ffab0@@YAXXZ,global-setters-byteexact-report.json
 0x000ffc10,1,empty_operations.cpp,EmptyOperation25,?EmptyOperation25@@YAXXZ,empty-operations-byteexact-report.json
 0x000ffc20,183,startup_logon.cpp,ReadLogonName,?ReadLogonName@@YAXXZ,startup-logon-byteexact-report.json
+0x000ffce0,755,startup_directories.cpp,InitDirectories,?InitDirectories@@YAXXZ,startup-directories-byteexact-report.json
 0x00100040,42,object_string_leaf_operations.c,CopyStringBytes,?CopyStringBytes@@YAXPAD0@Z,object-string-leaf-operations-byteexact-report.json
 0x001009b0,43,halved_metrics_wrapper.cpp,Op1009B0,?Op1009B0@@YAXXZ,halved-metrics-wrapper-byteexact-report.json
 0x001009e0,52,shutdown_operations.cpp,Op1009e0,?Op1009e0@@YAXXZ,shutdown-operations-byteexact-report.json
@@ -822,7 +823,9 @@ rva,size,source,symbol,coff,report
 0x00122be0,23,command_notify_operations.c,NotifyCommandFlag,?NotifyCommandFlag@@YAJJJ@Z,command-notify-byteexact-report.json
 0x001231c0,19,boolean_mode_call.cpp,InvokeProcessMode,?InvokeProcessMode@@YAXE@Z,boolean-mode-call-byteexact-report.json
 0x001231e0,32,direct_global_leaf_operations.c,UpdateByteCountdownAndWord,?UpdateByteCountdownAndWord@@YAXXZ,direct-global-leaf-operations-byteexact-report.json
+0x00125ca0,90,directory_path.cpp,SetBasePath,?SetBasePath@@YAXPBD@Z,startup-directories-byteexact-report.json
 0x00125d00,20,lazy_global_object.c,GetGlobalObject,?GetGlobalObject@@YAPAEXZ,lazy-global-object-byteexact-report.json
+0x00125d20,214,directory_path.cpp,EnsureDirectory,?EnsureDirectory@@YAHPBD@Z,startup-directories-byteexact-report.json
 0x00126280,24,three_arg_forward.cpp,InvokeFileOperation,?InvokeFileOperation@@YAJJJJ@Z,three-arg-forward-byteexact-report.json
 0x001262a0,42,buf_invoke_siblings.cpp,Op1262a0,?Op1262a0@@YAHH@Z,buf-invoke-siblings-byteexact-report.json
 0x001262d0,40,buf_invoke_siblings.cpp,Op1262d0,?Op1262d0@@YAHH@Z,buf-invoke-siblings-byteexact-report.json

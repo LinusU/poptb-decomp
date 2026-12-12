@@ -25,4 +25,4 @@ Run the [integrated MSVC build](../docs/build.md#integrated-comparison-image) wi
 python3 -m tools.compare_image_ranges original/D3DPopTB.exe --candidate build/mapped/partial.exe --ranges research/startup-options-ranges.json --require-exact
 ```
 
-The initialization routine at 0xa4450 still lacks 49 of 71 distinct direct targets. The next unmapped call at 0xa44ca enters 0xffce0.
+The initialization routine at 0xa4450 still lacks 47 of 71 distinct direct targets. The next unmapped call at 0xa44ca enters 0xffce0.
