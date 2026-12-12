@@ -1,0 +1,9 @@
+[
+  {
+    "symbol": "DispatchTurnPackets",
+    "reference_rva": "0x3e890",
+    "reference_size": 70,
+    "candidate_rva": "0x3e890",
+    "candidate_size": 70
+  }
+]

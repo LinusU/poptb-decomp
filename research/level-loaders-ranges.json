@@ -1,0 +1,16 @@
+[
+  {
+    "symbol": "LoadLevelTables",
+    "reference_rva": "0x86350",
+    "reference_size": 251,
+    "candidate_rva": "0x86350",
+    "candidate_size": 251
+  },
+  {
+    "symbol": "LoadObjectives",
+    "reference_rva": "0x86450",
+    "reference_size": 251,
+    "candidate_rva": "0x86450",
+    "candidate_size": 251
+  }
+]

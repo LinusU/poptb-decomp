@@ -1,0 +1,22 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "a478394503e1af2637f9593070be019917857b156bb7c28fb9325cd37f789f3f",
+  "matched_bytes": 60,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "LoadWoodSearch",
+      "status": "exact",
+      "reference_rva": "0x9a5f0",
+      "reference_bytes": 60,
+      "candidate_rva": "0x9a5f0",
+      "candidate_bytes": 60,
+      "matched_bytes": 60,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

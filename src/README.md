@@ -1,8 +1,10 @@
 # Source layout
 
-This directory reserves the reconstruction workspace. Historical file boundaries belong in the target split map only after review. Work that requires a provisional translation unit should use a descriptive name. Keep the candidate historical filename in the evidence record until PC inputs support the association.
+Start with the [filename leads and PC callers](filenames.md). The [integrated layout](../config/gog-1.02-d3d/layout.csv) lists every mapped interval in RVA order. `provisional/` contains the three file groupings supported by packet and asset evidence. `reconstructed/` retains separately compiled probes with descriptive names. Only independently reviewed PC boundaries belong in `splits.csv`.
 
-Prioritize declarations, packing, calling conventions, section placement and translation-unit order that can be demonstrated. Shared layout declarations are reviewed centrally. Build probes and repository tooling live under `tools/`.
+The [integrated comparison](../research/source-integration.md) supersedes earlier probe sizes and file associations where they differ.
+
+## Earlier reconstruction notes
 
 `reconstructed/constant_true_predicate.c` reconstructs the 3-byte leaf at PC RVA `0x00002e20` as an `unsigned char` function returning 1. The linked MSVC 4.2 probe is raw byte-exact over `[0x00002e20,0x00002e23)`; evidence is in `research/constant-true-predicate.md`. Its descriptive name and source-file placement are provisional, so no historical split is claimed.
 
