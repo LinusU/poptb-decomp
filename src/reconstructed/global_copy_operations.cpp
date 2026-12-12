@@ -29,9 +29,9 @@ struct Obj395 {
 };
 char TestClearForward(void *object)
 {
- Obj395 *obj=(Obj395 *)object;
- if ((obj->word76&0x10)!=0) {
-   obj->word76&=~0x10;
+ unsigned short flags=((Obj395 *)object)->word76;
+ if ((flags&0x10)!=0) {
+   ((Obj395 *)object)->word76=flags&~0x10;
    T39550(object);
  }
  return 0;

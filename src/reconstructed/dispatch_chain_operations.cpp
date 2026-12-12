@@ -1,18 +1,17 @@
-extern unsigned int image_data[];
+extern unsigned char image_data[];
+extern void T29070();
+extern void T7e660();
+extern void T2ced0();
+extern void T29160();
+extern void T29170();
 
-extern void T1fb80a();
-extern void T1fb80b();
-extern void T1fb80c();
-extern void T1fb80d();
-extern void T1fb80e();
 void Chain1fb8()
 {
- T1fb80a();
- if (((unsigned char *)image_data)[(0x5fc9f5-0x402000)/1]) {
-   T1fb80b();
-   if (!((unsigned char *)image_data)[(0x5fc9f5-0x402000)/1])
-     T1fb80c();
-   T1fb80d();
-   T1fb80e();
- }
+    T29070();
+    if (!(image_data[0x5fc9f5 - 0x402000] & 1))
+        T7e660();
+    if (image_data[0x5fc9f5 - 0x402000] & 1)
+        T2ced0();
+    T29160();
+    T29170();
 }

@@ -21,13 +21,6 @@ long InvokeIndexedExternal(long value)
  unsigned long stride=low+low*8;
  return FP1(0xd0c680)((long)(MEML(0xd0a890+high)+stride+0xc));
 }
-long InvokeIndexedExternal(long value)
-{
- long high=((long)(value & ~0x18L))>>3;
- unsigned long low=(unsigned long)(value & 0x1f)*4;
- unsigned long stride=low+low*8;
- return FP1(0xd0c680)((long)(MEML(0xd0a890+high)+stride+0xc));
-}
 void __stdcall InitializeRecord108(Record108 *record,MethodObject *object)
 {
  long index;

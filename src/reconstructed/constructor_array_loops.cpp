@@ -7,8 +7,9 @@ extern void __fastcall ObjectCtorE(void *);
 
 void ConstructArray283B0()
 {
+ int index;
  unsigned char *object=image_data+(0x67a348-0x402000);
- int index=3;
+ index=3;
  do {
    ObjectCtorA(object);
    object+=96;
@@ -18,8 +19,9 @@ void ConstructArray283B0()
 
 void ConstructArray7E2A0()
 {
+ int index;
  unsigned char *object=image_data+(0x985908-0x402000);
- int index=11;
+ index=11;
  do {
    ObjectCtorB(object);
    object+=8;
@@ -29,8 +31,9 @@ void ConstructArray7E2A0()
 
 void ConstructArray7E2D0()
 {
+ int index;
  unsigned char *object=image_data+(0x985980-0x402000);
- int index=31;
+ index=31;
  do {
    ObjectCtorB(object);
    object+=8;
@@ -40,8 +43,9 @@ void ConstructArray7E2D0()
 
 void ConstructArrayB6770()
 {
+ int index;
  unsigned char *object=image_data+(0x98f758-0x402000);
- int index=11;
+ index=11;
  do {
    ObjectCtorC(object);
    object+=24;
@@ -51,8 +55,9 @@ void ConstructArrayB6770()
 
 void ConstructArrayB67E0()
 {
+ int index;
  unsigned char *object=image_data+(0x991620-0x402000);
- int index=63;
+ index=63;
  do {
    ObjectCtorA(object);
    object+=96;
@@ -62,8 +67,9 @@ void ConstructArrayB67E0()
 
 void ConstructArrayB6800()
 {
+ int index;
  unsigned char *object=image_data+(0x98f878-0x402000);
- int index=63;
+ index=63;
  do {
    ObjectCtorA(object);
    object+=96;
@@ -73,8 +79,9 @@ void ConstructArrayB6800()
 
 void ConstructArrayE4590()
 {
+ int index;
  unsigned char *object=image_data+(0xa64c48-0x402000);
- int index=5;
+ index=5;
  do {
    ObjectCtorA(object);
    object+=96;
@@ -84,8 +91,9 @@ void ConstructArrayE4590()
 
 void ConstructArrayE45B0()
 {
+ int index;
  unsigned char *object=image_data+(0xa33f20-0x402000);
- int index=383;
+ index=383;
  do {
    ObjectCtorD(object);
    object+=100;

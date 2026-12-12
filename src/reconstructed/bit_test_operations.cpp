@@ -1,10 +1,3 @@
-int TestShiftedBits(void *object, void *other)
-{
- int mask=1;
- mask=mask << (*(char *)((char *)object+0xc22)+4);
- return (mask & (unsigned char)*(char *)((char *)other+0xf))!=0 ? 1 : 0;
-}
-
 struct Obj12e {
  char pad[4];
  void *field4;
@@ -28,4 +21,11 @@ void Obj12e::Operation(void *arg)
    ((VObj18 *)arg)->Op6(p);
  }
  field4=arg;
+}
+
+int TestShiftedBits(void *object, void *other)
+{
+ int mask=1;
+ mask=mask << (*(char *)((char *)object+0xc22)+4);
+ return (mask & (unsigned char)*(char *)((char *)other+0xf))!=0 ? 1 : 0;
 }
