@@ -1,0 +1,9 @@
+[
+  {
+   "symbol": "UpdateObjectThreshold",
+   "reference_rva": "0x0014bea0",
+   "reference_size": 25,
+   "candidate_rva": "0x00001000",
+   "candidate_size": 25
+  }
+ ]

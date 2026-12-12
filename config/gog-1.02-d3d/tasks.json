@@ -33,7 +33,7 @@
   "owner": "Codex",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0003e890\u20130x0003e8e0",
+   "PC RVA 0x0003e890–0x0003e8e0",
    "research/ps1-crosscheck.md"
   ],
   "acceptance": "Establish a PS1 code cross-reference and compare packet-field usage, opcode dispatch, and caller role before upgrading the association.",
@@ -970,11 +970,11 @@
   ],
   "scope": [
    "PC RVA 0x0014bea0 through 0x0014beb9",
-   "src/reconstructed/object_threshold_update.c",
+   "src/reconstructed/threshold_byte.c",
    "entry, ABI, field mutations and raw comparison evidence"
   ],
   "acceptance": "Record the 25-byte reference range, cdecl object argument, unsigned byte threshold at +0x11f, flag update at +0x68, byte write at +0x120 and direct-call evidence. Require compare_image_ranges exact over the full function with no unmatched candidate bytes.",
-  "result": "The thresholded object byte update is reconstructed in src/reconstructed/object_threshold_update.c. The linked MSVC 4.2 candidate matches all 25 reference bytes at [0x0014bea0,0x0014beb9) with zero unmatched bytes; see research/object-threshold-update-byteexact-report.json and research/object-threshold-update.md. The unsigned byte threshold at +0x11f, flag bit at +0x68, byte write at +0x120 and one direct caller are recorded. Historical names and complete layouts remain unclaimed.",
+  "result": "The thresholded object byte update is reconstructed in src/reconstructed/threshold_byte.c. The linked MSVC 4.2 candidate matches all 25 reference bytes at [0x0014bea0,0x0014beb9) with zero unmatched bytes; see research/threshold-byte-byteexact-report.json and research/threshold-byte.md. The unsigned byte threshold at +0x11f, flag bit at +0x68, byte write at +0x120 and one direct caller are recorded. Historical names and complete layouts remain unclaimed.",
   "status": "byteexact"
  },
  {
@@ -6068,7 +6068,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 27-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "Reconstructed as ThreeFieldObject::InitializeCopy with byte-exact raw comparison in research/small-object-operations-byteexact-report.json.",
+  "result": "Reconstructed as ThreeFieldObject::InitializeCopy with byte-exact raw comparison in research/packed-object-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -6086,7 +6086,7 @@
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 28-byte reference range, ABI, operation ordering and compare_image_ranges exact result.",
-  "result": "Reconstructed as WordPackingObject::DuplicateWord with byte-exact raw comparison in research/small-object-operations-byteexact-report.json.",
+  "result": "Reconstructed as WordPackingObject::DuplicateWord with byte-exact raw comparison in research/packed-object-methods-byteexact-report.json.",
   "status": "byteexact"
  },
  {
@@ -7576,7 +7576,7 @@
   ],
   "scope": [
    "PC RVA 0x00178860 through 0x17889b",
-   "src/reconstructed/bitstream_carry_update.c",
+   "src/reconstructed/bitstream_consume.c",
    "entry, ABI, operation ordering and raw comparison evidence"
   ],
   "acceptance": "Record the 60-byte reference range, two-argument stack ABI, guarded bitfield update, operation ordering and compare_image_ranges exact result.",
@@ -14534,12 +14534,12 @@
   ],
   "scope": [
    "26-byte reference range at 0x0016fad0",
-   "src/reconstructed/device_wrapper_operations.c",
+   "src/reconstructed/device_slot_calls.c",
    "embedded vtable evidence, device-handle invoke semantics and raw comparison evidence"
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 26-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeDeviceSlot800 is reconstructed in src/reconstructed/device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f64. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/device-wrapper-operations.md and research/device-wrapper-operations-byteexact-report.json."
+  "result": "InvokeDeviceSlot800 is reconstructed in src/reconstructed/device_slot_calls.c. Its entry VA is embedded at .rdata RVA 0x00193f64. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/device-slot-calls.md and research/device-slot-calls-byteexact-report.json."
  },
  {
   "id": "FUNC-0016FAF0",
@@ -14552,12 +14552,12 @@
   ],
   "scope": [
    "26-byte reference range at 0x0016faf0",
-   "src/reconstructed/device_wrapper_operations.c",
+   "src/reconstructed/device_slot_calls.c",
    "embedded vtable evidence, device-handle invoke semantics and raw comparison evidence"
   ],
   "acceptance": "Record embedded vtable evidence and require compare_image_ranges exact over the 26-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeDeviceSlot7fc is reconstructed in src/reconstructed/device_wrapper_operations.c. Its entry VA is embedded at .rdata RVA 0x00193f68. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/device-wrapper-operations.md and research/device-wrapper-operations-byteexact-report.json."
+  "result": "InvokeDeviceSlot7fc is reconstructed in src/reconstructed/device_slot_calls.c. Its entry VA is embedded at .rdata RVA 0x00193f68. The MSVC 4.2 candidate is byte-exact over all 26 reference bytes; see research/device-slot-calls.md and research/device-slot-calls-byteexact-report.json."
  },
  {
   "id": "FUNC-0016F9D0",
@@ -17010,7 +17010,7 @@
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "ReleaseFieldEC is reconstructed in src/reconstructed/object_release_operations.cpp. Entry evidence includes an embedded VA at .rdata RVA 0x0018f6ec. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-release-operations.md and research/object-release-operations-byteexact-report.json."
+  "result": "ReleaseFieldEC is reconstructed in src/reconstructed/object_release_calls.cpp. Entry evidence includes an embedded VA at .rdata RVA 0x0018f6ec. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-release-calls.md and research/object-release-calls-byteexact-report.json."
  },
  {
   "id": "FUNC-0008C060",
@@ -17028,7 +17028,7 @@
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "StoreMethod8Result is reconstructed in src/reconstructed/object_release_operations.cpp. Entry evidence includes four embedded VAs beginning at .rdata RVA 0x0018f5e0. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-release-operations.md and research/object-release-operations-byteexact-report.json."
+  "result": "StoreMethod8Result is reconstructed in src/reconstructed/object_release_calls.cpp. Entry evidence includes four embedded VAs beginning at .rdata RVA 0x0018f5e0. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-release-calls.md and research/object-release-calls-byteexact-report.json."
  },
  {
   "id": "FUNC-0007C770",
@@ -17046,7 +17046,7 @@
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "ReleaseGlobalObject is reconstructed in src/reconstructed/object_release_operations.cpp. Entry evidence includes 3 callers beginning at 0x000b4d8a. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-release-operations.md and research/object-release-operations-byteexact-report.json."
+  "result": "ReleaseGlobalObject is reconstructed in src/reconstructed/object_release_calls.cpp. Entry evidence includes 3 callers beginning at 0x000b4d8a. The MSVC 4.2 candidate is byte-exact over all 31 reference bytes; see research/object-release-calls.md and research/object-release-calls-byteexact-report.json."
  },
  {
   "id": "FUNC-000287C0",
@@ -17064,7 +17064,7 @@
   ],
   "acceptance": "Require compare_image_ranges exact over the full reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeRootMethod5C is reconstructed in src/reconstructed/object_release_operations.cpp. Entry evidence includes 3 callers beginning at 0x00056602. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/object-release-operations.md and research/object-release-operations-byteexact-report.json."
+  "result": "InvokeRootMethod5C is reconstructed in src/reconstructed/object_release_calls.cpp. Entry evidence includes 3 callers beginning at 0x00056602. The MSVC 4.2 candidate is byte-exact over all 28 reference bytes; see research/object-release-calls.md and research/object-release-calls-byteexact-report.json."
  },
  {
   "id": "FUNC-0015A150",
@@ -18952,7 +18952,7 @@
   ],
   "acceptance": "Require compare_image_ranges exact over the full 58-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeLockedOperation is reconstructed in src/reconstructed/locked_operation.cpp. Entry evidence includes 1 callers beginning at 0x0015b1fc. The MSVC 4.2 candidate is byte-exact over all 58 reference bytes; see research/locked-operation.md and research/locked-operation-byteexact-report.json."
+  "result": "InvokeLockedOperation is reconstructed in src/reconstructed/invoke_locked_operation.cpp. Entry evidence includes 1 callers beginning at 0x0015b1fc. The MSVC 4.2 candidate is byte-exact over all 58 reference bytes; see research/invoke-locked-operation.md and research/invoke-locked-operation-byteexact-report.json."
  },
  {
   "id": "FUNC-001774E0",

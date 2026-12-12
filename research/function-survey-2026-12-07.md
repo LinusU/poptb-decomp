@@ -23,7 +23,7 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 | `0x0017bb20` | `CountLowZeroBits` | 16 | [source](../src/reconstructed/low_zero_bit_count.c) | [report](low-zero-bit-count-byteexact-report.json) |
 | `0x00177310` | `DecrementObjectCounter` | 18 | [source](../src/reconstructed/object_counter_decrement.c) | [report](object-counter-decrement-byteexact-report.json) |
 | `0x0011ff40` | `ClearObjectFlagAndDecrementByte` | 24 | [source](../src/reconstructed/object_flag_byte_decrement.c) | [report](object-flag-byte-decrement-byteexact-report.json) |
-| `0x0014bea0` | `UpdateObjectThreshold` | 25 | [source](../src/reconstructed/object_threshold_update.c) | [report](object-threshold-update-byteexact-report.json) |
+| `0x0014bea0` | `UpdateObjectThreshold` | 25 | [source](../src/reconstructed/threshold_byte.c) | [report](threshold-byte-byteexact-report.json) |
 | `0x0015b680` | `WideStringLength` | 24 | [source](../src/reconstructed/wide_string_length.c) | [report](wide-string-length-byteexact-report.json) |
 | `0x001588c0` | `SetGuardedObjectFlagValue` | 27 | [source](../src/reconstructed/object_guarded_flag_value.c) | [report](object-guarded-flag-value-byteexact-report.json) |
 | `0x00102060` | `StoreObjectWordScanCount` | 28 | [source](../src/reconstructed/object_word_scan_count.c) | [report](object-word-scan-count-byteexact-report.json) |
@@ -248,8 +248,8 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 | `0x00171150` | `BuildImageInfo` | 99 | [source](../src/reconstructed/image_info_builders.c) | [report](image-info-builder-byteexact-report.json) |
 | `0x001711c0` | `BuildExtendedImageInfo` | 109 | [source](../src/reconstructed/image_info_builders.c) | [report](image-info-builder-byteexact-report.json) |
 | `0x0016fab0` | `InvokeDeviceSlot804` | 26 | [source](../src/reconstructed/device_wrapper_operations.c) | [report](device-wrapper-operations-byteexact-report.json) |
-| `0x0016fad0` | `InvokeDeviceSlot800` | 26 | [source](../src/reconstructed/device_wrapper_operations.c) | [report](device-wrapper-operations-byteexact-report.json) |
-| `0x0016faf0` | `InvokeDeviceSlot7fc` | 26 | [source](../src/reconstructed/device_wrapper_operations.c) | [report](device-wrapper-operations-byteexact-report.json) |
+| `0x0016fad0` | `InvokeDeviceSlot800` | 26 | [source](../src/reconstructed/device_slot_calls.c) | [report](device-slot-calls-byteexact-report.json) |
+| `0x0016faf0` | `InvokeDeviceSlot7fc` | 26 | [source](../src/reconstructed/device_slot_calls.c) | [report](device-slot-calls-byteexact-report.json) |
 | `0x0016f9d0` | `InvokeSlot804Checked` | 50 | [source](../src/reconstructed/checked_device_wrapper_operations.c) | [report](checked-device-wrappers-byteexact-report.json) |
 | `0x0016fa20` | `InvokeSlot800Checked` | 50 | [source](../src/reconstructed/checked_device_wrapper_operations.c) | [report](checked-device-wrappers-byteexact-report.json) |
 | `0x0016fa70` | `InvokeSlot7fcChecked` | 50 | [source](../src/reconstructed/checked_device_wrapper_operations.c) | [report](checked-device-wrappers-byteexact-report.json) |
@@ -622,8 +622,8 @@ Toolchain: pinned MSVC 4.2 (`CL.EXE` 10.20.6166, `LINK.EXE` 4.20.6164), `/O2 /MT
 | `0x0016e630` | `SixFieldObject::InitializeZero` | 22 | [source](../src/reconstructed/six_field_object.c) | [report](small-utility-operations-byteexact-report.json) |
 | `0x00166fa0` | `ThreeDwordsAreZero` | 29 | [source](../src/reconstructed/zero_man_operations.c) | [report](small-utility-operations-byteexact-report.json) |
 | `0x0015bf70` | `StoreDecimalTwoDigits` | 46 | [source](../src/reconstructed/decimal_digit_store.c) | [report](small-utility-operations-byteexact-report.json) |
-| `0x0012bda0` | `ThreeFieldObject::InitializeCopy` | 27 | [source](../src/reconstructed/three_field_object.c) | [report](small-object-operations-byteexact-report.json) |
-| `0x00175760` | `WordPackingObject::DuplicateWord` | 28 | [source](../src/reconstructed/word_packing_object.c) | [report](small-object-operations-byteexact-report.json) |
+| `0x0012bda0` | `ThreeFieldObject::InitializeCopy` | 27 | [source](../src/reconstructed/three_field_object.c) | [report](packed-object-methods-byteexact-report.json) |
+| `0x00175760` | `WordPackingObject::DuplicateWord` | 28 | [source](../src/reconstructed/word_packing_object.c) | [report](packed-object-methods-byteexact-report.json) |
 | `0x001757d0` | `WordPackingObject::ResetFields` | 21 | [source](../src/reconstructed/word_packing_object.c) | [report](small-object-operations-byteexact-report.json) |
 | `0x00170bd0` | `IndexedRecordContainer::IndexedRecord` | 18 | [source](../src/reconstructed/indexed_record_address.c) | [report](packed-bit-operations-byteexact-report.json) |
 | `0x00175b90` | `PackedDwordObject::MakePackedDword` | 34 | [source](../src/reconstructed/packed_dword_composition.c) | [report](packed-bit-operations-byteexact-report.json) |

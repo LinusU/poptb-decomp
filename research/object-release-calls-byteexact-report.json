@@ -1,0 +1,58 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "f9c3f6f235db2d77b988fe7bf3f98e95fa4d5a4a541cff15491b3c288ccdb1d8",
+  "matched_bytes": 121,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ReleaseFieldEC",
+      "status": "exact",
+      "reference_rva": "0x120b40",
+      "reference_bytes": 31,
+      "candidate_rva": "0x1000",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "StoreMethod8Result",
+      "status": "exact",
+      "reference_rva": "0x8c060",
+      "reference_bytes": 31,
+      "candidate_rva": "0x1020",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "ReleaseGlobalObject",
+      "status": "exact",
+      "reference_rva": "0x7c770",
+      "reference_bytes": 31,
+      "candidate_rva": "0x1040",
+      "candidate_bytes": 31,
+      "matched_bytes": 31,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "InvokeRootMethod5C",
+      "status": "exact",
+      "reference_rva": "0x287c0",
+      "reference_bytes": 28,
+      "candidate_rva": "0x1060",
+      "candidate_bytes": 28,
+      "matched_bytes": 28,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

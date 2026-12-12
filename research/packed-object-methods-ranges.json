@@ -1,0 +1,23 @@
+[
+ {
+  "symbol": "InitializeCopy",
+  "reference_rva": "0x12bda0",
+  "reference_size": 27,
+  "candidate_rva": "0x1000",
+  "candidate_size": 27
+ },
+ {
+  "symbol": "DuplicateWord",
+  "reference_rva": "0x175760",
+  "reference_size": 28,
+  "candidate_rva": "0x1020",
+  "candidate_size": 28
+ },
+ {
+  "symbol": "ResetFields",
+  "reference_rva": "0x1757d0",
+  "reference_size": 21,
+  "candidate_rva": "0x1040",
+  "candidate_size": 21
+ }
+]

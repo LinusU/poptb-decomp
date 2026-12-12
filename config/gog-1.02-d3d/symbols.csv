@@ -19,7 +19,7 @@ rva,kind,label,identity,evidence
 0x0017bb20,function,CountLowZeroBits,descriptive,PC-LOW-ZERO-BIT-COUNT
 0x00177310,function,DecrementObjectCounter,descriptive,PC-OBJECT-COUNTER-DECREMENT
 0x0011ff40,function,ClearObjectFlagAndDecrementByte,descriptive,PC-OBJECT-FLAG-BYTE-DECREMENT
-0x0014bea0,function,UpdateObjectThreshold,descriptive,PC-OBJECT-THRESHOLD-UPDATE
+0x0014bea0,function,UpdateObjectThreshold,descriptive,PC-THRESHOLD-BYTE
 0x0015b680,function,WideStringLength,descriptive,PC-WIDE-STRING-LENGTH
 0x001588c0,function,SetGuardedObjectFlagValue,descriptive,PC-OBJECT-GUARDED-FLAG-VALUE
 0x00102060,function,StoreObjectWordScanCount,descriptive,PC-OBJECT-WORD-SCAN-COUNT

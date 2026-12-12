@@ -38,7 +38,7 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/object_flag_byte_decrement.c` reconstructs the 24-byte object flag clear and byte decrement at PC RVA `0x0011ff40`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0011ff40,0x0011ff58)`; evidence is in `research/object-flag-byte-decrement.md`. The bit-20 clear at `+0x10` and guarded decrement at `+0x31` are recorded without claiming a complete layout or historical split.
 
-`reconstructed/object_threshold_update.c` reconstructs the 25-byte thresholded object byte update at PC RVA `0x0014bea0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0014bea0,0x0014beb9)`; evidence is in `research/object-threshold-update.md`. The unsigned threshold at `+0x11f`, flag bit at `+0x68`, and byte write at `+0x120` are recorded without claiming a complete layout or historical split.
+`reconstructed/threshold_byte.c` reconstructs the 25-byte thresholded object byte update at PC RVA `0x0014bea0`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0014bea0,0x0014beb9)`; evidence is in `research/threshold-byte.md`. The unsigned threshold at `+0x11f`, flag bit at `+0x68`, and byte write at `+0x120` are recorded without claiming a complete layout or historical split.
 
 `reconstructed/wide_string_length.c` reconstructs the 24-byte wide string length scan at PC RVA `0x0015b680`. The linked MSVC 4.2 probe is raw byte-exact over `[0x0015b680,0x0015b698)`; evidence is in `research/wide-string-length.md`. The two-byte post-increment scan and length adjustment are recorded without claiming a historical split.
 
@@ -242,7 +242,7 @@ Prioritize declarations, packing, calling conventions, section placement and tra
 
 `reconstructed/zero_man_operations.c` reconstructs the 29-byte three-dword zero predicate. `reconstructed/decimal_digit_store.c` reconstructs the 46-byte two-digit decimal store. `reconstructed/six_field_object.c` also includes the 22-byte zero initializer. Evidence is in `research/small-utility-operations.md`.
 
-`reconstructed/three_field_object.c` reconstructs the 27-byte three-field object copy initializer. `reconstructed/word_packing_object.c` reconstructs two word-packing object methods totaling 49 bytes. Evidence is in `research/small-object-operations.md`.
+`reconstructed/three_field_object.c` reconstructs the 27-byte three-field object copy initializer. `reconstructed/word_packing_object.c` reconstructs two word-packing object methods totaling 49 bytes. Evidence is in `research/packed-object-methods.md`.
 
 `reconstructed/indexed_record_address.c`, `reconstructed/packed_dword_composition.c`, and `reconstructed/bit_position_split.c` reconstruct packed bit operations totaling 87 bytes. Evidence is in `research/packed-bit-operations.md`.
 
