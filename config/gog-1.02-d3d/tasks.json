@@ -2374,12 +2374,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x00171240",
+   "PC RVA 0x00171240, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error8A is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193fd8. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method240 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2392,12 +2392,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x00171250",
+   "PC RVA 0x00171250, 1 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Empty0 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193fdc. The MSVC 4.2 candidate is byte-exact over all 1 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method250 in src/reconstructed/object_virtual_stubs.c matches all 1 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2410,12 +2410,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x00171260",
+   "PC RVA 0x00171260, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error8B is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193fe8. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method260 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2428,12 +2428,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x00171270",
+   "PC RVA 0x00171270, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error4A is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193fec. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method270 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2446,12 +2446,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x00171280",
+   "PC RVA 0x00171280, 6 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error0 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00193ff8. The MSVC 4.2 candidate is byte-exact over all 6 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method280 in src/reconstructed/object_virtual_stubs.c matches all 6 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2464,12 +2464,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x00171290",
+   "PC RVA 0x00171290, 3 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Empty8 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194004. The MSVC 4.2 candidate is byte-exact over all 3 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method290 in src/reconstructed/object_virtual_stubs.c matches all 3 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2482,12 +2482,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x001712a0",
+   "PC RVA 0x001712a0, 5 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Zero4 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x0019400c. The MSVC 4.2 candidate is byte-exact over all 5 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method2a0 in src/reconstructed/object_virtual_stubs.c matches all 5 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2500,12 +2500,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x001712b0",
+   "PC RVA 0x001712b0, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error4B is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194034. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method2b0 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2518,12 +2518,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x001712c0",
+   "PC RVA 0x001712c0, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error4C is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194038. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method2c0 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2536,12 +2536,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x001712d0",
+   "PC RVA 0x001712d0, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error24 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x0019403c. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method2d0 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2554,12 +2554,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x001712e0",
+   "PC RVA 0x001712e0, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error8C is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194040. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method2e0 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2572,12 +2572,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x001712f0",
+   "PC RVA 0x001712f0, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error8D is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194044. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method2f0 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2590,12 +2590,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x00171300",
+   "PC RVA 0x00171300, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error8E is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194048. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method300 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2608,12 +2608,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x00171310",
+   "PC RVA 0x00171310, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error16 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x0019404c. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method310 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2626,12 +2626,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x00171320",
+   "PC RVA 0x00171320, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error8F is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194050. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method320 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2644,12 +2644,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x00171330",
+   "PC RVA 0x00171330, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error12 is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194054. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method330 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -2662,12 +2662,12 @@
    "PILOT-001"
   ],
   "scope": [
-   "PC RVA 0x00171340",
+   "PC RVA 0x00171340, 8 bytes",
    "src/reconstructed/object_virtual_stubs.c",
-   "entry, ABI, constant/empty stub result and raw comparison evidence"
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Record the reference range, thiscall-shaped stub ABI, argument count, empty or constant result and compare_image_ranges exact result.",
-  "result": "Error8G is reconstructed in src/reconstructed/secondary_device_stubs.c. Its entry VA is embedded at .rdata RVA 0x00194058. The MSVC 4.2 candidate is byte-exact over all 9 reference bytes; see research/secondary-device-stubs.md and research/secondary-device-stubs-byteexact-report.json.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
+  "result": "Method340 in src/reconstructed/object_virtual_stubs.c matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv.",
   "status": "byteexact"
  },
  {
@@ -10461,13 +10461,13 @@
   "function_rva": "0x00163cc0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00163cc0 through 0x00163cf1",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00163cc0, 49 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 49 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ScanStrideC000563cc0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 49 reference bytes at [0x00163cc0,0x00163cf1) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "FindSecondKey in src/reconstructed/table_operations.cpp matches all 49 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00164FD0",
@@ -10477,13 +10477,13 @@
   "function_rva": "0x00164fd0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00164fd0 through 0x00164fff",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00164fd0, 47 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 47 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ScanStrideC000564fd0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 47 reference bytes at [0x00164fd0,0x00164fff) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "FindFirstKey in src/reconstructed/table_operations.cpp matches all 47 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0002C130",
@@ -10493,13 +10493,13 @@
   "function_rva": "0x0002c130",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0002c130 through 0x0002c146",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0002c130, 22 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 22 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ZeroByteTable00042c130 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 22 reference bytes at [0x0002c130,0x0002c146) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ClearTableBytes in src/reconstructed/table_operations.cpp matches all 22 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0001B5E0",
@@ -10509,13 +10509,13 @@
   "function_rva": "0x0001b5e0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0001b5e0 through 0x0001b60b",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0001b5e0, 43 bytes",
+   "src/reconstructed/player_tables.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 43 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CountDual00041b5e0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 43 reference bytes at [0x0001b5e0,0x0001b60b) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "CountPlayersWithoutValue in src/reconstructed/player_tables.cpp matches all 43 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0009CC10",
@@ -10525,13 +10525,13 @@
   "function_rva": "0x0009cc10",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0009cc10 through 0x0009cc27",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0009cc10, 23 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CondStore00049cc10 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 23 reference bytes at [0x0009cc10,0x0009cc27) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "RequestUpdate in src/reconstructed/mode_updates.cpp matches all 23 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0009CFA0",
@@ -10541,13 +10541,13 @@
   "function_rva": "0x0009cfa0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0009cfa0 through 0x0009cfb9",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0009cfa0, 25 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 25 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The NotAndCopy00049cfa0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 25 reference bytes at [0x0009cfa0,0x0009cfb9) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ClearSpeedMask in src/reconstructed/mode_updates.cpp matches all 25 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0009DA20",
@@ -10557,13 +10557,13 @@
   "function_rva": "0x0009da20",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0009da20 through 0x0009da33",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0009da20, 19 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 19 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CondByteCopy00049da20 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 19 reference bytes at [0x0009da20,0x0009da33) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "CopyActiveMode in src/reconstructed/mode_updates.cpp matches all 19 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0000D7D0",
@@ -10573,13 +10573,13 @@
   "function_rva": "0x0000d7d0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0000d7d0 through 0x0000d7fb",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0000d7d0, 43 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 43 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CondClearPtr00040d7d0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 43 reference bytes at [0x0000d7d0,0x0000d7fb) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "SelectTablePointer in src/reconstructed/table_operations.cpp matches all 43 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0000FD10",
@@ -10589,13 +10589,13 @@
   "function_rva": "0x0000fd10",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0000fd10 through 0x0000fd54",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0000fd10, 68 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 68 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ModeStore00040fd10 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 68 reference bytes at [0x0000fd10,0x0000fd54) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "StoreObjectMode in src/reconstructed/mode_updates.cpp matches all 68 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00017470",
@@ -10605,13 +10605,13 @@
   "function_rva": "0x00017470",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00017470 through 0x000174ab",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00017470, 59 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 59 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ClampSpeed000417470 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 59 reference bytes at [0x00017470,0x000174ab) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ClampSpeed in src/reconstructed/mode_updates.cpp matches all 59 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00017C00",
@@ -10621,13 +10621,13 @@
   "function_rva": "0x00017c00",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00017c00 through 0x00017c33",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00017c00, 51 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 51 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ModeReset000417c00 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 51 reference bytes at [0x00017c00,0x00017c33) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ResetModeFields in src/reconstructed/mode_updates.cpp matches all 51 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000194B0",
@@ -10637,13 +10637,13 @@
   "function_rva": "0x000194b0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000194b0 through 0x000194e5",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000194b0, 53 bytes",
+   "src/reconstructed/player_tables.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 53 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The TableProbe0004194b0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 53 reference bytes at [0x000194b0,0x000194e5) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "HasPlayerValue in src/reconstructed/player_tables.cpp matches all 53 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0001FAD0",
@@ -10653,13 +10653,13 @@
   "function_rva": "0x0001fad0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0001fad0 through 0x0001fb09",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0001fad0, 57 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 57 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ModeFlag00041fad0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 57 reference bytes at [0x0001fad0,0x0001fb09) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "SynchronizeModeFlag in src/reconstructed/mode_updates.cpp matches all 57 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0001B550",
@@ -10669,13 +10669,13 @@
   "function_rva": "0x0001b550",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0001b550 through 0x0001b571",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0001b550, 33 bytes",
+   "src/reconstructed/player_tables.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 33 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The Accum00041b550 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 33 reference bytes at [0x0001b550,0x0001b571) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "AddPlayerCounter in src/reconstructed/player_tables.cpp matches all 33 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00042480",
@@ -10685,13 +10685,13 @@
   "function_rva": "0x00042480",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00042480 through 0x000424ac",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00042480, 44 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 44 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CondWordUpdate000442480 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 44 reference bytes at [0x00042480,0x000424ac) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "UpdateSelectedWord in src/reconstructed/mode_updates.cpp matches all 44 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000236D0",
@@ -10701,13 +10701,13 @@
   "function_rva": "0x000236d0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000236d0 through 0x000236f5",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000236d0, 37 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 37 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The WordTableStore0004236d0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 37 reference bytes at [0x000236d0,0x000236f5) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "SetTableWord in src/reconstructed/table_operations.cpp matches all 37 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00042A60",
@@ -10717,13 +10717,13 @@
   "function_rva": "0x00042a60",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00042a60 through 0x00042aa6",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00042a60, 70 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 70 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ModeCopy000442a60 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 70 reference bytes at [0x00042a60,0x00042aa6) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "CopyMode in src/reconstructed/mode_updates.cpp matches all 70 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00042AB0",
@@ -10733,13 +10733,13 @@
   "function_rva": "0x00042ab0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00042ab0 through 0x00042ad2",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00042ab0, 34 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 34 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CondByteCopy000442ab0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 34 reference bytes at [0x00042ab0,0x00042ad2) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "CommitMode in src/reconstructed/mode_updates.cpp matches all 34 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00051B40",
@@ -10749,13 +10749,13 @@
   "function_rva": "0x00051b40",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00051b40 through 0x00051b79",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00051b40, 57 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 57 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ModeStore000451b40 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 57 reference bytes at [0x00051b40,0x00051b79) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "StoreModeValue in src/reconstructed/mode_updates.cpp matches all 57 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00051B80",
@@ -10765,13 +10765,13 @@
   "function_rva": "0x00051b80",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00051b80 through 0x00051b9d",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00051b80, 29 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The WordCmp000451b80 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 29 reference bytes at [0x00051b80,0x00051b9d) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "CompareTableWords in src/reconstructed/table_operations.cpp matches all 29 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00066F00",
@@ -10781,13 +10781,13 @@
   "function_rva": "0x00066f00",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00066f00 through 0x00066f22",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00066f00, 34 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 34 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CondSubWord000466f00 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 34 reference bytes at [0x00066f00,0x00066f22) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "SubtractDifferentType in src/reconstructed/table_operations.cpp matches all 34 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0007AC30",
@@ -10797,13 +10797,13 @@
   "function_rva": "0x0007ac30",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0007ac30 through 0x0007ac56",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0007ac30, 38 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 38 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The InitOrClear00047ac30 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 38 reference bytes at [0x0007ac30,0x0007ac56) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ClearBlockOrFlag in src/reconstructed/table_operations.cpp matches all 38 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0008C680",
@@ -10813,13 +10813,13 @@
   "function_rva": "0x0008c680",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0008c680 through 0x0008c6ab",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0008c680, 43 bytes",
+   "src/reconstructed/player_tables.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 43 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The TableGet00048c680 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 43 reference bytes at [0x0008c680,0x0008c6ab) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ReadPlayerTable in src/reconstructed/player_tables.cpp matches all 43 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0009CC30",
@@ -10829,13 +10829,13 @@
   "function_rva": "0x0009cc30",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0009cc30 through 0x0009cc47",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0009cc30, 23 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CondStore00049cc30 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 23 reference bytes at [0x0009cc30,0x0009cc47) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "RequestUpdate in src/reconstructed/mode_updates.cpp matches all 23 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000A3E80",
@@ -10845,13 +10845,13 @@
   "function_rva": "0x000a3e80",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000a3e80 through 0x000a3e97",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000a3e80, 23 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 23 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CondStore0004a3e80 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 23 reference bytes at [0x000a3e80,0x000a3e97) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "RequestAlternateUpdate in src/reconstructed/mode_updates.cpp matches all 23 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000A5EC0",
@@ -10861,13 +10861,13 @@
   "function_rva": "0x000a5ec0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000a5ec0 through 0x000a5edb",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000a5ec0, 27 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 27 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The FlagPairTest0004a5ec0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 27 reference bytes at [0x000a5ec0,0x000a5edb) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "TestModePair in src/reconstructed/mode_updates.cpp matches all 27 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000B36B0",
@@ -10877,13 +10877,13 @@
   "function_rva": "0x000b36b0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000b36b0 through 0x000b36da",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000b36b0, 42 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 42 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ModeBit0004b36b0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 42 reference bytes at [0x000b36b0,0x000b36da) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "SetScaleMode in src/reconstructed/mode_updates.cpp matches all 42 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000AFEB0",
@@ -10893,13 +10893,13 @@
   "function_rva": "0x000afeb0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000afeb0 through 0x000afedc",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000afeb0, 44 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 44 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The SelectGlobal0004afeb0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 44 reference bytes at [0x000afeb0,0x000afedc) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "SelectModeGlobal in src/reconstructed/mode_updates.cpp matches all 44 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000C50F0",
@@ -10909,13 +10909,13 @@
   "function_rva": "0x000c50f0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000c50f0 through 0x000c510d",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000c50f0, 29 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ModeMember0004c50f0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 29 reference bytes at [0x000c50f0,0x000c510d) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ReadHighModeBit in src/reconstructed/mode_updates.cpp matches all 29 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000C5260",
@@ -10925,13 +10925,13 @@
   "function_rva": "0x000c5260",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000c5260 through 0x000c527d",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000c5260, 29 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ModeMember0004c5260 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 29 reference bytes at [0x000c5260,0x000c527d) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ReadAlternateHighBit in src/reconstructed/mode_updates.cpp matches all 29 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000C4CB0",
@@ -10941,13 +10941,13 @@
   "function_rva": "0x000c4cb0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000c4cb0 through 0x000c4cd0",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000c4cb0, 32 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 32 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ClampByte0004c4cb0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 32 reference bytes at [0x000c4cb0,0x000c4cd0) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ClampModeByte in src/reconstructed/mode_updates.cpp matches all 32 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000C4CD0",
@@ -10957,13 +10957,13 @@
   "function_rva": "0x000c4cd0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000c4cd0 through 0x000c4ced",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000c4cd0, 29 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CondMember0004c4cd0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 29 reference bytes at [0x000c4cd0,0x000c4ced) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ReadModeSwitch in src/reconstructed/mode_updates.cpp matches all 29 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000C5110",
@@ -10973,13 +10973,13 @@
   "function_rva": "0x000c5110",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000c5110 through 0x000c5130",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000c5110, 32 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 32 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The OrAndMember0004c5110 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 32 reference bytes at [0x000c5110,0x000c5130) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "WriteModeSwitch in src/reconstructed/mode_updates.cpp matches all 32 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000C5130",
@@ -10989,13 +10989,13 @@
   "function_rva": "0x000c5130",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000c5130 through 0x000c514d",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000c5130, 29 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 29 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CondMemberInv0004c5133 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 29 reference bytes at [0x000c5130,0x000c514d) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ReadInverseSwitch in src/reconstructed/mode_updates.cpp matches all 29 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000C59D0",
@@ -11005,13 +11005,13 @@
   "function_rva": "0x000c59d0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000c59d0 through 0x000c59f2",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000c59d0, 34 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 34 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The CondStore20004c59d0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 34 reference bytes at [0x000c59d0,0x000c59f2) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "StoreModeUnlessLocked in src/reconstructed/mode_updates.cpp matches all 34 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000F25B0",
@@ -11021,13 +11021,13 @@
   "function_rva": "0x000f25b0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000f25b0 through 0x000f25d5",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000f25b0, 37 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 37 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The IndexedBitTest0004f25b0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 37 reference bytes at [0x000f25b0,0x000f25d5) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "TestTypeTable in src/reconstructed/table_operations.cpp matches all 37 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000FCF90",
@@ -11037,13 +11037,13 @@
   "function_rva": "0x000fcf90",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000fcf90 through 0x000fcfae",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000fcf90, 30 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 30 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The LazyInit0004fcf90 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 30 reference bytes at [0x000fcf90,0x000fcfae) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "InitializeCachedValue in src/reconstructed/table_operations.cpp matches all 30 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000FEED0",
@@ -11053,13 +11053,13 @@
   "function_rva": "0x000feed0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000feed0 through 0x000feeeb",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000feed0, 27 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 27 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The FlagPairTest0004feed0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 27 reference bytes at [0x000feed0,0x000feeeb) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "TestIdleMode in src/reconstructed/mode_updates.cpp matches all 27 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000FEEF0",
@@ -11069,13 +11069,13 @@
   "function_rva": "0x000feef0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000feef0 through 0x000fef1d",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000feef0, 45 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 45 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The TripleCond0004feef0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 45 reference bytes at [0x000feef0,0x000fef1d) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "TestAlternateMode in src/reconstructed/mode_updates.cpp matches all 45 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00008E30",
@@ -11181,13 +11181,13 @@
   "function_rva": "0x0001b4c0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0001b4c0 through 0x0001b4ed",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0001b4c0, 45 bytes",
+   "src/reconstructed/player_tables.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 45 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The StrideCompare000041b4c0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 45 reference bytes at [0x0001b4c0,0x0001b4ed) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "BelowPlayerLimit in src/reconstructed/player_tables.cpp matches all 45 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00032210",
@@ -11213,13 +11213,13 @@
   "function_rva": "0x000f44b0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000f44b0 through 0x000f44cf",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000f44b0, 31 bytes",
+   "src/reconstructed/mode_updates.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 31 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The WordFlagCopy00004f44b0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 31 reference bytes at [0x000f44b0,0x000f44cf) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "CopyFlaggedWord in src/reconstructed/mode_updates.cpp matches all 31 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000FDB80",
@@ -11229,13 +11229,13 @@
   "function_rva": "0x000fdb80",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000fdb80 through 0x000fdba3",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000fdb80, 35 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 35 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The ZeroGlobals00004fdb80 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 35 reference bytes at [0x000fdb80,0x000fdba3) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "ResetTableState in src/reconstructed/table_operations.cpp matches all 35 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0015B6D0",
@@ -11245,13 +11245,13 @@
   "function_rva": "0x0015b6d0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0015b6d0 through 0x0015b708",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0015b6d0, 56 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 56 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The FnTable000055b6d0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 56 reference bytes at [0x0015b6d0,0x0015b708) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "SetFunctionTable in src/reconstructed/table_operations.cpp matches all 56 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-001723C0",
@@ -11261,13 +11261,13 @@
   "function_rva": "0x001723c0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x001723c0 through 0x001723d4",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x001723c0, 20 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 20 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The TC_TagZero_5723c0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 20 reference bytes at [0x001723c0,0x001723d4) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "InitTagFields in src/reconstructed/table_operations.cpp matches all 20 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00171130",
@@ -11277,13 +11277,13 @@
   "function_rva": "0x00171130",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00171130 through 0x00171140",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00171130, 16 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 16 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The TC_Tag2_171130 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 16 reference bytes at [0x00171130,0x00171140) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "InitTagTwo in src/reconstructed/table_operations.cpp matches all 16 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-00184FD0",
@@ -11293,13 +11293,13 @@
   "function_rva": "0x00184fd0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x00184fd0 through 0x00184fe0",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x00184fd0, 16 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 16 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The TC_Tag1_184fd0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 16 reference bytes at [0x00184fd0,0x00184fe0) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "InitTagOne in src/reconstructed/table_operations.cpp matches all 16 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0016E730",
@@ -11309,13 +11309,13 @@
   "function_rva": "0x0016e730",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x0016e730 through 0x0016e758",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x0016e730, 53 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 40 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The TC_InitStr16e730 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 40 reference bytes at [0x0016e730,0x0016e758) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "InitStringFields in src/reconstructed/table_operations.cpp matches all 53 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-000206D0",
@@ -11325,13 +11325,13 @@
   "function_rva": "0x000206d0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x000206d0 through 0x000206d8",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x000206d0, 8 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 8 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The OrGlobal206d0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 8 reference bytes at [0x000206d0,0x000206d8) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "MarkTerrainDirty in src/reconstructed/table_operations.cpp matches all 8 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-001784D0",
@@ -11341,13 +11341,13 @@
   "function_rva": "0x001784d0",
   "depends_on": [],
   "scope": [
-   "PC RVA 0x001784d0 through 0x001784ea",
-   "src/reconstructed/global_memory_operations.c",
-   "global memory operation evidence"
+   "PC RVA 0x001784d0, 26 bytes",
+   "src/reconstructed/table_operations.cpp",
+   "PC operands and raw comparison"
   ],
-  "acceptance": "Require compare_image_ranges exact over all 26 reference bytes with no unmatched candidate bytes.",
+  "acceptance": "Check the full linked range with compare_image_ranges and retain the operand evidence.",
   "status": "byteexact",
-  "result": "The TC_ZeroTag1784d0 operation is reconstructed in src/reconstructed/global_memory_operations.c. The committed MSVC 4.2 diagnostic probe matches all 26 reference bytes at [0x001784d0,0x001784ea) with zero unmatched bytes; see research/global-memory-operations.md, research/global-setters-ranges.json, and research/global-setters-byteexact-report.json. The spanning-array layout is a probe model, so final source-level data decomposition remains open."
+  "result": "InitLinkFields in src/reconstructed/table_operations.cpp matches all 26 bytes in the integrated comparison. See research/source-integration.md and the mapping in config/gog-1.02-d3d/layout.csv."
  },
  {
   "id": "FUNC-0016C710",
@@ -27737,5 +27737,93 @@
   "acceptance": "Require compare_image_ranges exact over the full reference range.",
   "status": "byteexact",
   "result": "Reconstruction in src/reconstructed/init_sequence.cpp is byte-exact; see research/init-sequence.md."
+ },
+ {
+  "id": "FUNC-0003E890",
+  "title": "Reconstruct DispatchTurnPackets",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0003e890",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0003e890, 70 bytes",
+   "src/provisional/IO.cpp",
+   "PC call sites and ABI"
+  ],
+  "acceptance": "Require raw equality of the complete linked function with compare_image_ranges.",
+  "status": "byteexact",
+  "result": "DispatchTurnPackets in src/provisional/IO.cpp matches all 70 bytes. See research/source-integration.md and research/turn-packets-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00086350",
+  "title": "Reconstruct LoadLevelTables",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00086350",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00086350, 251 bytes",
+   "src/provisional/LEVEL.cpp",
+   "PC call sites and ABI"
+  ],
+  "acceptance": "Require raw equality of the complete linked function with compare_image_ranges.",
+  "status": "byteexact",
+  "result": "LoadLevelTables in src/provisional/LEVEL.cpp matches all 251 bytes. See research/source-integration.md and research/level-loaders-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00086450",
+  "title": "Reconstruct LoadObjectives",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00086450",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x00086450, 251 bytes",
+   "src/provisional/LEVEL.cpp",
+   "PC call sites and ABI"
+  ],
+  "acceptance": "Require raw equality of the complete linked function with compare_image_ranges.",
+  "status": "byteexact",
+  "result": "LoadObjectives in src/provisional/LEVEL.cpp matches all 251 bytes. See research/source-integration.md and research/level-loaders-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0009A5F0",
+  "title": "Reconstruct LoadWoodSearch",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009a5f0",
+  "depends_on": [
+   "PILOT-001"
+  ],
+  "scope": [
+   "PC RVA 0x0009a5f0, 60 bytes",
+   "src/provisional/WSEARCH.cpp",
+   "PC call sites and ABI"
+  ],
+  "acceptance": "Require raw equality of the complete linked function with compare_image_ranges.",
+  "status": "byteexact",
+  "result": "LoadWoodSearch in src/provisional/WSEARCH.cpp matches all 60 bytes. See research/source-integration.md and research/wood-search-byteexact-report.json."
+ },
+ {
+  "id": "BUILD-002",
+  "title": "Integrate mapped source contributions in a comparison image",
+  "state": "done",
+  "owner": "",
+  "depends_on": [
+   "BUILD-001"
+  ],
+  "scope": [
+   "tools/build_objects.py",
+   "tools/link_reconstruction.py",
+   "config/gog-1.02-d3d/layout.csv"
+  ],
+  "acceptance": "Rebuild all mapped intervals, check full raw bytes, account for shared tails and record gaps.",
+  "result": "All 1516 intervals match. See research/source-integration.md for build inputs, limitations and the comparison digest."
  }
 ]

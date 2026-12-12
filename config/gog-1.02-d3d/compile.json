@@ -1,0 +1,138 @@
+{
+  "adjust_pointer.c": [
+    "/TC"
+  ],
+  "bounded_length_operations.c": [
+    "/TC"
+  ],
+  "bump32_allocator.c": [
+    "/TC"
+  ],
+  "byte_list_operations.c": [
+    "/TC"
+  ],
+  "counted_memory_operations.c": [
+    "/TC"
+  ],
+  "counter_scope_init.cpp": [
+    "/GX"
+  ],
+  "eh_base_constructor.cpp": [
+    "/GX"
+  ],
+  "eh_derived_constructor.cpp": [
+    "/GX"
+  ],
+  "eh_derived_constructor_neg.cpp": [
+    "/GX"
+  ],
+  "eh_float_constructor.cpp": [
+    "/GX"
+  ],
+  "eh_tall_constructor.cpp": [
+    "/GX"
+  ],
+  "eh_wide_constructor.cpp": [
+    "/GX"
+  ],
+  "endian_decoders.c": [
+    "/TC"
+  ],
+  "fixed_memory_block_operations.c": [
+    "/TC"
+  ],
+  "framed_bounded_indirect_lookup.c": [
+    "/TC",
+    "/Oy-"
+  ],
+  "framed_bounded_lookup.c": [
+    "/TC",
+    "/Oy-"
+  ],
+  "framed_indexed_invocation.c": [
+    "/TC",
+    "/Oy-"
+  ],
+  "framed_small_index_lookup.c": [
+    "/TC",
+    "/Oy-"
+  ],
+  "global_block_initializers.c": [
+    "/TC"
+  ],
+  "global_countdown_operations.c": [
+    "/TC"
+  ],
+  "global_misc_operations.c": [
+    "/TC"
+  ],
+  "global_sequence_initializers.c": [
+    "/TC"
+  ],
+  "guarded_object_copies.c": [
+    "/TC"
+  ],
+  "guarded_scope_init.cpp": [
+    "/GX"
+  ],
+  "guarded_scope_init_second.cpp": [
+    "/GX"
+  ],
+  "indexed_item_scan.c": [
+    "/TC"
+  ],
+  "indexed_word_pair_copy_duplicate.c": [
+    "/TC"
+  ],
+  "indexed_word_pair_copy_second_duplicate.c": [
+    "/TC"
+  ],
+  "link_structure_operations.c": [
+    "/TC"
+  ],
+  "low_zero_bit_count.c": [
+    "/O1"
+  ],
+  "object_item_scan.c": [
+    "/TC"
+  ],
+  "object_relation_mask.c": [
+    "/TC"
+  ],
+  "range_checksum.c": [
+    "/TC"
+  ],
+  "record_bit_operations.c": [
+    "/TC"
+  ],
+  "record_string_copy.c": [
+    "/TC"
+  ],
+  "scoped_member_operation.cpp": [
+    "/GX"
+  ],
+  "scoped_object_operation.cpp": [
+    "/GX"
+  ],
+  "signed_byte_word_expansion.c": [
+    "/TC"
+  ],
+  "small_byte_operations.c": [
+    "/TC"
+  ],
+  "three_field_clear.c": [
+    "/TC"
+  ],
+  "three_word_copy.c": [
+    "/TC"
+  ],
+  "wide_string_length.c": [
+    "/TC"
+  ],
+  "word_string_copy_operations.c": [
+    "/TC"
+  ],
+  "zero_man_operations.c": [
+    "/TC"
+  ]
+}

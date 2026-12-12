@@ -1,5 +1,21 @@
 # Build and verification
 
+## Integrated comparison image
+
+Use a fresh output directory. With the pinned compiler unpacked in `local/msvc-src` and Wibo 1.2.0 at `local/wibo`, run from the repository root.
+
+```sh
+python3 tools/build_objects.py local/wibo local/msvc-src build/mapped
+python3 -m tools.link_reconstruction build/mapped
+python3 -m tools.compare_image_ranges original/D3DPopTB.exe \
+  --candidate build/mapped/partial.exe --ranges build/mapped/ranges.json \
+  --require-exact > build/mapped/report.json
+```
+
+The first command verifies the pinned MSVC inputs and compiles each source under `src/` with `/MT /Gy`. The default is `/TP /O2` because many legacy C++ probes have a `.c` extension. [Per-source switches](../config/gog-1.02-d3d/compile.json) select C, size optimization, frame pointers or exception handling where required. Object directories keep same-stem C and C++ sources distinct.
+
+The second command places complete code sections and applies i386 relocations using the checked-in [layout](../config/gog-1.02-d3d/layout.csv) and [external addresses](../config/gog-1.02-d3d/externals.csv). Both build steps run without a game binary. The comparison step reads the pinned reference and rejects missing, short, long or differing candidates. See the [integration record](../research/source-integration.md) for counts and omissions. Do not launch `partial.exe`. It is a PE32 container for comparing code, with zero-filled gaps and no startup path.
+
 ## Inputs
 
 Use a Windows x86-capable environment for the first probe. The reference package is the portable MSVC 4.2 snapshot pinned in the target manifest. The compiler candidate is `CL.EXE` 10.20.6166 and the linker candidate is `LINK.EXE` 4.20.6164. Runtime startup matches stock `LIBCMT.LIB`, and the PE import hints match pre-4.2b Win32 libraries. The game contains the DirectX 6.0 `DXGUID.LIB` data block. The archive's `DDRAW.LIB`, `DINPUT.LIB`, `DSOUND.LIB` and `DXGUID.LIB` are pinned as SDK inputs. Keep the SDK and compiler under separate directories so the library search order is explicit.

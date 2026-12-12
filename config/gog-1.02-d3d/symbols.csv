@@ -654,3 +654,6 @@ rva,kind,label,identity,evidence
 0x00184fd0,function,TC_Tag1_184fd0,descriptive,PC-GLOBAL-MEMORY-OPERATIONS
 0x0016c710,function,BoundedByteLengthDuplicate,descriptive,PC-BOUNDED-BYTE-LENGTH-DUPLICATE
 0x00002e70,function,UpdateMaskedObjectState,descriptive,PC-MASKED-OBJECT-STATE-UPDATE
+0x00086350,function,LoadLevelTables,descriptive,PC-ASSET-LOADERS
+0x00086450,function,LoadObjectives,descriptive,PC-ASSET-LOADERS
+0x0009a5f0,function,LoadWoodSearch,descriptive,PC-ASSET-LOADERS
