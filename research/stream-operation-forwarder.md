@@ -1,5 +1,7 @@
 # Stream operation forwarder
 
+Later evidence in [startup options](startup-options.md) identifies this as the CRT atoi wrapper. The original probe follows.
+
 Status: **raw byte-exact**, 14/14 bytes at `0x0015d4d0`. The operation names are descriptive; no historical ownership or CRT attribution is claimed.
 
 `InvokeStreamOperation` forwards one dword argument to the operation at `0x0015d420`, returns the downstream result, and cleans the stack argument. A direct-call scan found five callers, beginning at RVA `0x000a5452`.

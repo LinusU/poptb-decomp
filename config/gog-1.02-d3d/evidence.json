@@ -176,5 +176,6 @@
   "PC-ASSET-LOADERS": "PC calls, data VAs and source mapping for the three asset loaders. See research/source-integration.md.",
   "PC-STARTUP": "Pinned LIBCMT.LIB wincrt0.obj and the direct calls at PC RVAs 0x0015d819 and 0x0007fe9f. See research/startup.md.",
   "PC-STARTUP-SETTINGS": "Startup call at PC RVA 0x000a4471, registry API imports and setting names. See research/startup-settings.md.",
-  "PC-STARTUP-LOGON": "PC startup call at RVA 0x000a4483 and root table at VA 0x5e0990. See research/startup-logon.md."
+  "PC-STARTUP-LOGON": "PC startup call at RVA 0x000a4483 and root table at VA 0x5e0990. See research/startup-logon.md.",
+  "PC-STARTUP-OPTIONS": "Call at PC RVA 0x000a44bd, command strings and atox.obj. See research/startup-options.md."
 }

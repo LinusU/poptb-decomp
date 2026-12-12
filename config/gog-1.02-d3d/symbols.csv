@@ -667,3 +667,5 @@ rva,kind,label,identity,evidence
 0x000a42a0,function,ReadStartupSettings,descriptive,PC-STARTUP-SETTINGS
 0x000ffc20,function,ReadLogonName,descriptive,PC-STARTUP-LOGON
 0x00129f00,function,RegistryOpenPath,descriptive,PC-STARTUP-LOGON
+0x000a5310,function,ParseStartupOptions,descriptive,PC-STARTUP-OPTIONS
+0x0015d4d0,function,atoi,descriptive,PC-STARTUP-OPTIONS

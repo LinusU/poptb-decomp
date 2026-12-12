@@ -1,3 +1,4 @@
+#include "install_path.h"
 #include "registry.h"
 
 extern "C" {
@@ -10,12 +11,6 @@ extern const char *installKey;
 extern const char rateName[], driveName[], directoryName[], defaultDirectory[];
 extern const unsigned short installPrompt[], gameTitle[];
 extern unsigned char frameLimit;
-// VAs 0x89cc14 and 0x89cc15 are adjacent. The record name is inferred.
-struct InstallPath {
-    char drive;
-    char directory[270];
-};
-extern InstallPath installPath;
 
 // 0x000a42a0
 int ReadStartupSettings()

@@ -456,6 +456,7 @@ rva,size,source,symbol,coff,report
 0x000a3e80,23,mode_updates.cpp,RequestAlternateUpdate,?RequestAlternateUpdate@@YAHHH@Z,global-setters-byteexact-report.json
 0x000a41b0,34,configure_operations_batch.cpp,ConfigureStoreA41,?ConfigureStoreA41@@YAXPAX@Z,configure-operations-batch-byteexact-report.json
 0x000a42a0,420,startup_settings.cpp,ReadStartupSettings,?ReadStartupSettings@@YAHXZ,startup-settings-byteexact-report.json
+0x000a5310,637,startup_options.cpp,ParseStartupOptions,?ParseStartupOptions@@YAXE@Z,startup-options-byteexact-report.json
 0x000a59e0,3,zero_result.cpp,ReturnZero,?ReturnZero@@YAJXZ,zero-result-byteexact-report.json
 0x000a5b4b,10,static_thunk_tail_calls.cpp,StaticObjUA5B4B,?StaticObjUA5B4B@@YAXXZ,static-thunk-tail-calls-byteexact-report.json
 0x000a5b50,5,tail_calls_3.cpp,TailCallA5B50,?TailCallA5B50@@YAXXZ,tail-calls-3-byteexact-report.json

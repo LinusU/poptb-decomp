@@ -18466,7 +18466,7 @@
   ],
   "acceptance": "Require compare_image_ranges exact over the full 14-byte reference range with no unmatched candidate bytes.",
   "status": "byteexact",
-  "result": "InvokeStreamOperation is reconstructed in src/reconstructed/stream_operation_forwarder.cpp. Entry evidence includes five callers beginning at 0x000a5452. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/stream-operation-forwarder.md and research/stream-operation-forwarder-byteexact-report.json."
+  "result": "InvokeStreamOperation is reconstructed in src/reconstructed/stream_operation_forwarder.cpp. Entry evidence includes five callers beginning at 0x000a5452. The MSVC 4.2 candidate is byte-exact over all 14 reference bytes; see research/stream-operation-forwarder.md and research/stream-operation-forwarder-byteexact-report.json. The later comparison in research/startup-options.md identifies the pinned atox.obj atoi wrapper."
  },
  {
   "id": "FUNC-0015BBC0",
@@ -28028,5 +28028,22 @@
   "acceptance": "Compare the complete linked contribution without masking.",
   "status": "byteexact",
   "result": "All 176 bytes in src/reconstructed/startup_logon.cpp match. See research/startup-logon.md and research/startup-logon-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000A5310",
+  "title": "Parse startup command line options",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a5310",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a5310",
+   "Option names, argument widths and flags"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "All 637 bytes in src/reconstructed/startup_options.cpp match. See research/startup-options.md and research/startup-options-byteexact-report.json."
  }
 ]
