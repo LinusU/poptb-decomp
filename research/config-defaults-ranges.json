@@ -1,0 +1,9 @@
+[
+  {
+    "symbol": "ApplyConfigDefaults",
+    "reference_rva": "0x9a940",
+    "reference_size": 144,
+    "candidate_rva": "0x9a940",
+    "candidate_size": 144
+  }
+]

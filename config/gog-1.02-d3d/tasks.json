@@ -28096,5 +28096,22 @@
   "acceptance": "Compare the complete linked contribution without masking.",
   "status": "byteexact",
   "result": "EnsureDirectory matches all 214 bytes. See research/startup-directories.md and research/startup-directories-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0009A940",
+  "title": "Apply configuration defaults",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009a940",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0009a940",
+   "Configuration record stride and switch table"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "ApplyConfigDefaults matches all 144 bytes including the switch table. See research/config-defaults.md and research/config-defaults-byteexact-report.json."
  }
 ]

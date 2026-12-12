@@ -420,6 +420,7 @@ rva,size,source,symbol,coff,report
 0x0009a5d0,18,ring_slot_flag_reset.cpp,ResetRingFlag,?ResetRingFlag@@YAXE@Z,ring-slot-flag-reset-byteexact-report.json
 0x0009a5f0,60,WSEARCH.cpp,LoadWoodSearch,?LoadWoodSearch@@YAXXZ,wood-search-byteexact-report.json
 0x0009a670,30,signed_byte_word_expansion.c,ExpandSignedBytesToWords,_ExpandSignedBytesToWords,signed-byte-word-expansion-byteexact-report.json
+0x0009a940,144,config_defaults.cpp,ApplyConfigDefaults,?ApplyConfigDefaults@@YAXXZ,config-defaults-byteexact-report.json
 0x0009afb0,48,range_checksum.c,ChecksumRange,_ChecksumRange,range-checksum-byteexact-report.json
 0x0009b620,1,simple_leaf_stubs.c,EmptyLeaf0009B620,?EmptyLeaf0009b620@@YAXXZ,simple-leaf-stubs-byteexact-report.json
 0x0009b630,1,simple_leaf_stubs.c,EmptyLeaf0009B630,?EmptyLeaf0009b630@@YAXXZ,simple-leaf-stubs-byteexact-report.json

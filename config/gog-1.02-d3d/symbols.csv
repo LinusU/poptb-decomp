@@ -672,3 +672,4 @@ rva,kind,label,identity,evidence
 0x000ffce0,function,InitDirectories,descriptive,PC-STARTUP-DIRECTORIES
 0x00125ca0,function,SetBasePath,descriptive,PC-STARTUP-DIRECTORIES
 0x00125d20,function,EnsureDirectory,descriptive,PC-STARTUP-DIRECTORIES
+0x0009a940,function,ApplyConfigDefaults,descriptive,PC-CONFIG-DEFAULTS
