@@ -28113,5 +28113,413 @@
   "acceptance": "Compare the complete linked contribution without masking.",
   "status": "byteexact",
   "result": "ApplyConfigDefaults matches all 144 bytes including the switch table. See research/config-defaults.md and research/config-defaults-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0009A690",
+  "title": "Match ConvertStartupText",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009a690",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0009a690",
+   "Direct call at RVA 0x000a451c"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "ConvertStartupText matches 91 bytes from src/reconstructed/startup_messages.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012A7B0",
+  "title": "Match SetStartupText",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a7b0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0012a7b0",
+   "Direct call at RVA 0x000a452b"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "SetStartupText matches 48 bytes from src/reconstructed/startup_messages.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000FDAC0",
+  "title": "Match ReleaseResources",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000fdac0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000fdac0",
+   "Direct call at RVA 0x000a4560"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "ReleaseResources matches 70 bytes from src/reconstructed/startup_cleanup.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0008B850",
+  "title": "Match NotifyBeforePump",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0008b850",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0008b850",
+   "Direct call at RVA 0x000a45f7"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "NotifyBeforePump matches 49 bytes from src/reconstructed/startup_services.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00018810",
+  "title": "Match UpdateStartupMode",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00018810",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00018810",
+   "Direct call at RVA 0x000a4601"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "UpdateStartupMode matches 116 bytes from src/reconstructed/startup_modes.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012A710",
+  "title": "Match PumpStartupMessages",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a710",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0012a710",
+   "Direct call at RVA 0x000a460c"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "PumpStartupMessages matches 97 bytes from src/reconstructed/startup_messages.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00126C10",
+  "title": "Match ReadStartupEvent",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00126c10",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00126c10",
+   "Direct call at RVA 0x000a4615"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "ReadStartupEvent matches 248 bytes from src/reconstructed/startup_events.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000A9C50",
+  "title": "Match ResetStartupKeys",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a9c50",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a9c50",
+   "Direct call at RVA 0x000a4646"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "ResetStartupKeys matches 305 bytes from src/reconstructed/startup_keys.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0008B890",
+  "title": "Match NotifyAfterPump",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0008b890",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0008b890",
+   "Direct call at RVA 0x000a464b"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "NotifyAfterPump matches 49 bytes from src/reconstructed/startup_services.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012B1E0",
+  "title": "Match SendStartupEvent",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012b1e0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0012b1e0",
+   "Direct call at RVA 0x000a46d6"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "SendStartupEvent matches 38 bytes from src/reconstructed/startup_messages.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0009C9F0",
+  "title": "Match UpdateStartupClock",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009c9f0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0009c9f0",
+   "Direct call at RVA 0x000a46e1"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "UpdateStartupClock matches 211 bytes from src/reconstructed/startup_clock.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0007AD90",
+  "title": "Match PollStartupInput",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0007ad90",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0007ad90",
+   "Direct call at RVA 0x000a4701"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "PollStartupInput matches 108 bytes from src/reconstructed/startup_input.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0004FBD0",
+  "title": "Match CycleStartupPalette",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0004fbd0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0004fbd0",
+   "Direct call at RVA 0x000a4732"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "CycleStartupPalette matches 111 bytes from src/reconstructed/startup_modes.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0009C960",
+  "title": "Match UpdateStartupPoint",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0009c960",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0009c960",
+   "Direct call at RVA 0x000a4776"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "UpdateStartupPoint matches 130 bytes from src/reconstructed/startup_input.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000B25D0",
+  "title": "Match ResetStartupDisplay",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000b25d0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000b25d0",
+   "Direct call at RVA 0x000a478a"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "ResetStartupDisplay matches 122 bytes from src/reconstructed/startup_input.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000F1900",
+  "title": "Match DeleteStartupObject",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000f1900",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000f1900",
+   "Direct call at RVA 0x000a481c"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "DeleteStartupObject matches 39 bytes from src/reconstructed/startup_cleanup.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00100540",
+  "title": "Match StopSystemsOnce",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00100540",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00100540",
+   "Direct call at RVA 0x000a4826"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "StopSystemsOnce matches 50 bytes from src/reconstructed/startup_cleanup.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00059380",
+  "title": "Match ClearResourceState",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00059380",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00059380",
+   "Direct call at RVA 0x000a482b"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "ClearResourceState matches 157 bytes from src/reconstructed/startup_cleanup.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00053CB0",
+  "title": "Match ReleaseStartupBuffers",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00053cb0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00053cb0",
+   "Direct call at RVA 0x000a4830"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "ReleaseStartupBuffers matches 115 bytes from src/reconstructed/startup_cleanup.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00011220",
+  "title": "Match ReleaseRecordArrays",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00011220",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00011220",
+   "Direct call at RVA 0x000a4835"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "ReleaseRecordArrays matches 148 bytes from src/reconstructed/startup_cleanup.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00017140",
+  "title": "Match SaveStartupState",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00017140",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00017140",
+   "Direct call at RVA 0x000a483f"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "SaveStartupState matches 166 bytes from src/reconstructed/startup_save.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0008BD90",
+  "title": "Match StopStartupService",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0008bd90",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0008bd90",
+   "Direct call at RVA 0x000a4849"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "StopStartupService matches 185 bytes from src/reconstructed/startup_services.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0001FFF0",
+  "title": "Match FreeStartupPair",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0001fff0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0001fff0",
+   "Direct call at RVA 0x000a4863"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "FreeStartupPair matches 74 bytes from src/reconstructed/startup_cleanup.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-000A492E",
+  "title": "Match DestroyStartupRegistry",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a492e",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a492e",
+   "Direct call at RVA 0x000a48df"
+  ],
+  "acceptance": "Resolve entry and verify unmasked linked bytes. Separate local reassembly from independent source evidence.",
+  "status": "byteexact",
+  "result": "DestroyStartupRegistry matches 8 bytes from src/reconstructed/startup_frame.cpp. See research/startup-callees.md and research/startup-callees-byteexact-report.json."
  }
 ]

@@ -79,6 +79,7 @@ rva,size,source,symbol,coff,report
 0x00010b80,71,global_memory_operations.c,CountdownInit000410b80,?CountdownInit000410b80@@YAXXZ,global-setters-byteexact-report.json
 0x00010bd0,33,global_memory_operations.c,ZeroSix000410bd0,?ZeroSix000410bd0@@YAXXZ,global-setters-byteexact-report.json
 0x00010e00,23,global_memory_operations.c,ZeroQuad000410e00,?ZeroQuad000410e00@@YAXXZ,global-setters-byteexact-report.json
+0x00011220,148,startup_cleanup.cpp,ReleaseRecordArrays,?ReleaseRecordArrays@@YAXXZ,startup-callees-byteexact-report.json
 0x00011615,10,static_thunk_tail_calls.cpp,StaticObjU11615,?StaticObjU11615@@YAXXZ,static-thunk-tail-calls-byteexact-report.json
 0x00011620,11,vtable_tail_initialization.cpp,InitializeVtableTail,?Initialize@VtableTailObject@@QAEXXZ,vtable-tail-initialization-byteexact-report.json
 0x00011630,36,deleting_destructor_11630.cpp,DeletableD5::DeleteSelf,?DeleteSelf@DeletableD5@@QAEPAXH@Z,deleting-destructor-11630-byteexact-report.json
@@ -94,9 +95,11 @@ rva,size,source,symbol,coff,report
 0x000163e0,38,byte_command_wrappers.cpp,InvokeByteCommand22,?InvokeByteCommand22@@YAXE@Z,byte-command-wrappers-byteexact-report.json
 0x00016410,38,byte_command_wrappers.cpp,InvokeByteCommand23,?InvokeByteCommand23@@YAXE@Z,byte-command-wrappers-byteexact-report.json
 0x00016d70,50,object_relation_mask.c,TestObjectRelation,_TestObjectRelation,object-relation-mask-byteexact-report.json
+0x00017140,166,startup_save.cpp,SaveStartupState,?SaveStartupState@@YAXXZ,startup-callees-byteexact-report.json
 0x00017470,59,mode_updates.cpp,ClampSpeed,?ClampSpeed@@YAHXZ,global-setters-byteexact-report.json
 0x000174b0,90,scaled_mode_byte.c,CalculateScaledModeByte,?CalculateScaledModeByte@@YAJXZ,scaled-mode-byte-byteexact-report.json
 0x00017c00,51,mode_updates.cpp,ResetModeFields,?ResetModeFields@@YAXG@Z,global-setters-byteexact-report.json
+0x00018810,116,startup_modes.cpp,UpdateStartupMode,?UpdateStartupMode@@YAXXZ,startup-callees-byteexact-report.json
 0x00018d70,35,list_object_operations.c,CountHighBitListBytes,?CountHighBitListBytes@@YAHPAUHighBitObject@@@Z,list-object-operations-byteexact-report.json
 0x00018da0,58,list_scan_operations.cpp,CountMatches18da,?CountMatches18da@@YAHPAUObj18da@@I@Z,list-scan-operations-byteexact-report.json
 0x00018de0,73,global_memory_operations.c,OrSix000418de0,?OrSix000418de0@@YAXXZ,global-setters-byteexact-report.json
@@ -129,6 +132,7 @@ rva,size,source,symbol,coff,report
 0x0001fbc0,31,deleting_destructors.cpp,DeletableD1::DeleteSelf,?DeleteSelf@DeletableObjectA@@QAEPAXH@Z,deleting-destructors-byteexact-report.json
 0x0001fbe0,5,far_tail_calls_2.cpp,TailCall1FBE0,?TailCall1FBE0@@YAXXZ,far-tail-calls-2-byteexact-report.json
 0x0001ffd0,23,global_memory_operations.c,InitFlag00041ffd0,?InitFlag00041ffd0@@YAXXZ,global-setters-byteexact-report.json
+0x0001fff0,74,startup_cleanup.cpp,FreeStartupPair,?FreeStartupPair@@YAXXZ,startup-callees-byteexact-report.json
 0x000206d0,8,table_operations.cpp,MarkTerrainDirty,?MarkTerrainDirty@@YAXXZ,global-setters-byteexact-report.json
 0x00021ff0,47,global_arithmetic_operations.cpp,Op21ff0,?Op21ff0@@YAHXZ,global-arithmetic-operations-byteexact-report.json
 0x00022fa0,19,fixed_memory_block_operations.c,ZeroBlock6513e0,_ZeroBlock6513e0,fixed-memory-block-operations-byteexact-report.json
@@ -259,6 +263,7 @@ rva,size,source,symbol,coff,report
 0x0004cf80,11,global_memory_operations.c,ZeroOne00044cf80,?ZeroOne00044cf80@@YAXXZ,global-setters-byteexact-report.json
 0x0004ddc0,46,global_memory_operations.c,MemsetPair00044ddc0,?MemsetPair00044ddc0@@YAXXZ,global-setters-byteexact-report.json
 0x0004fa30,30,global_countdown_operations.c,ClearStridedFlagRecords,_ClearStridedFlagRecords,global-countdown-operations-byteexact-report.json
+0x0004fbd0,111,startup_modes.cpp,CycleStartupPalette,?CycleStartupPalette@@YAXXZ,startup-callees-byteexact-report.json
 0x00051330,18,global_memory_operations.c,OrStride12000451330,?OrStride12000451330@@YAXJ@Z,global-setters-byteexact-report.json
 0x00051350,20,small_global_operations.c,ClearRecordBit,?ClearRecordBit@@YAXJ@Z,small-global-operations-byteexact-report.json
 0x00051370,25,indexed_record_bit_test.c,TestIndexedRecordFlag,?TestIndexedRecordFlag@@YAJJ@Z,indexed-record-bit-test-byteexact-report.json
@@ -270,6 +275,7 @@ rva,size,source,symbol,coff,report
 0x000527c0,6,scalar_constant_stubs.c,Return24,?Return24@@YAJXZ,scalar-constant-stubs-byteexact-report.json
 0x000527d0,31,mode_byte_select.cpp,SelectModeByte,?SelectModeByte@@YAJG@Z,mode-byte-select-byteexact-report.json
 0x000527f0,8,global_memory_operations.c,GetByte0004527f0,?GetByte0004527f0@@YAJXZ,global-setters-byteexact-report.json
+0x00053cb0,115,startup_cleanup.cpp,ReleaseStartupBuffers,?ReleaseStartupBuffers@@YAXXZ,startup-callees-byteexact-report.json
 0x0005485e,12,flag_thunks.cpp,FlagThunk5485E,?FlagThunk5485E@@YAXXZ,flag-thunks-byteexact-report.json
 0x00054ac2,5,scalar_constant_stubs.c,ReturnZero16 duplicate,?ReturnZero16@@YGJJJJJ@Z,scalar-constant-stubs-byteexact-report.json
 0x00054f40,13,global_memory_operations.c,ZeroPair000454f40,?ZeroPair000454f40@@YAXXZ,global-setters-byteexact-report.json
@@ -285,6 +291,7 @@ rva,size,source,symbol,coff,report
 0x000590cd,12,flag_thunks.cpp,FlagThunk590CD,?FlagThunk590CD@@YAXXZ,flag-thunks-byteexact-report.json
 0x000590e1,12,flag_thunks.cpp,FlagThunk590E1,?FlagThunk590E1@@YAXXZ,flag-thunks-byteexact-report.json
 0x000590ed,12,flag_thunks.cpp,FlagThunk590ED,?FlagThunk590ED@@YAXXZ,flag-thunks-byteexact-report.json
+0x00059380,157,startup_cleanup.cpp,ClearResourceState,?ClearResourceState@@YAXXZ,startup-callees-byteexact-report.json
 0x00059ce0,27,forwarding_operation_batch.cpp,ConfigurePair59c,?ConfigurePair59c@@YAXXZ,forwarding-operation-batch-byteexact-report.json
 0x00059e50,5,tiny_value_methods.c,ReturnFirstArgument,_ReturnFirstArgument,tiny-value-methods-byteexact-report.json
 0x00059e60,10,inverted_range_index.c,InvertRangeIndex,?InvertRangeIndex@@YAJJ@Z,inverted-range-index-byteexact-report.json
@@ -333,6 +340,7 @@ rva,size,source,symbol,coff,report
 0x0007aaa0,24,global_word_initializers.c,Clear8922FlagsAndTwoWords,?Clear8922FlagsAndTwoWords@@YAXXZ,global-word-initializers-byteexact-report.json
 0x0007ac10,17,global_countdown_operations.c,ZeroTenBytesAt89798d,_ZeroTenBytesAt89798d,global-countdown-operations-byteexact-report.json
 0x0007ac30,38,table_operations.cpp,ClearBlockOrFlag,?ClearBlockOrFlag@@YAXXZ,global-setters-byteexact-report.json
+0x0007ad90,108,startup_input.cpp,PollStartupInput,?PollStartupInput@@YAXXZ,startup-callees-byteexact-report.json
 0x0007c6a0,37,dispatch_init_operations.cpp,M@Obj7c6,?M@Obj7c6@@QAEPAU1@XZ,dispatch-init-operations-byteexact-report.json
 0x0007c6d0,16,object16_initializer.c,ZeroedObject16::ZeroedObject16,??0ZeroedObject16@@QAE@XZ,object16-initializer-byteexact-report.json
 0x0007c770,31,object_release_calls.cpp,ReleaseGlobalObject,?ReleaseGlobalObject@@YAXXZ,object-release-calls-byteexact-report.json
@@ -371,6 +379,9 @@ rva,size,source,symbol,coff,report
 0x0008b480,47,global_list_methods.cpp,InvokeGlobalMethodForNodes2,?InvokeGlobalMethodForNodes2@@YAXXZ,global-list-methods-byteexact-report.json
 0x0008b4b0,47,global_list_methods.cpp,InvokeGlobalMethodForNodes6,?InvokeGlobalMethodForNodes6@@YAXXZ,global-list-methods-byteexact-report.json
 0x0008b4e0,32,global_method_five.cpp,InvokeGlobalMethodFive,?InvokeGlobalMethodFive@@YAXXZ,global-method-five-byteexact-report.json
+0x0008b850,49,startup_services.cpp,NotifyBeforePump,?NotifyBeforePump@@YAXXZ,startup-callees-byteexact-report.json
+0x0008b890,49,startup_services.cpp,NotifyAfterPump,?NotifyAfterPump@@YAXXZ,startup-callees-byteexact-report.json
+0x0008bd90,185,startup_services.cpp,StopStartupService,?StopStartupService@@YAXXZ,startup-callees-byteexact-report.json
 0x0008c060,31,object_release_calls.cpp,StoreMethod8Result,?StoreMethod8Result@OuterObject@@QAEXPAXPAUResultSlot@@@Z,object-release-calls-byteexact-report.json
 0x0008c420,26,state_init_operations.cpp,UpdateIfCurrent,?UpdateIfCurrent@@YGXPAXH@Z,state-init-operations-byteexact-report.json
 0x0008c620,41,global_memory_operations.c,MemsetTriple00048c620,?MemsetTriple00048c620@@YAXXZ,global-setters-byteexact-report.json
@@ -420,12 +431,15 @@ rva,size,source,symbol,coff,report
 0x0009a5d0,18,ring_slot_flag_reset.cpp,ResetRingFlag,?ResetRingFlag@@YAXE@Z,ring-slot-flag-reset-byteexact-report.json
 0x0009a5f0,60,WSEARCH.cpp,LoadWoodSearch,?LoadWoodSearch@@YAXXZ,wood-search-byteexact-report.json
 0x0009a670,30,signed_byte_word_expansion.c,ExpandSignedBytesToWords,_ExpandSignedBytesToWords,signed-byte-word-expansion-byteexact-report.json
+0x0009a690,91,startup_messages.cpp,ConvertStartupText,?ConvertStartupText@@YAXPADPAG@Z,startup-callees-byteexact-report.json
 0x0009a940,144,config_defaults.cpp,ApplyConfigDefaults,?ApplyConfigDefaults@@YAXXZ,config-defaults-byteexact-report.json
 0x0009afb0,48,range_checksum.c,ChecksumRange,_ChecksumRange,range-checksum-byteexact-report.json
 0x0009b620,1,simple_leaf_stubs.c,EmptyLeaf0009B620,?EmptyLeaf0009b620@@YAXXZ,simple-leaf-stubs-byteexact-report.json
 0x0009b630,1,simple_leaf_stubs.c,EmptyLeaf0009B630,?EmptyLeaf0009b630@@YAXXZ,simple-leaf-stubs-byteexact-report.json
 0x0009b640,33,global_memory_operations.c,InitPtrs00049b640,?InitPtrs00049b640@@YAXXZ,global-setters-byteexact-report.json
 0x0009bdf0,46,scan_record_operation.cpp,Scan9bdf0,?Scan9bdf0@@YADPAD@Z,scan-record-operation-byteexact-report.json
+0x0009c960,130,startup_input.cpp,UpdateStartupPoint,?UpdateStartupPoint@@YAXXZ,startup-callees-byteexact-report.json
+0x0009c9f0,211,startup_clock.cpp,UpdateStartupClock,?UpdateStartupClock@@YAXXZ,startup-callees-byteexact-report.json
 0x0009cc10,23,mode_updates.cpp,RequestUpdate,?RequestUpdate@@YAHHH@Z,global-setters-byteexact-report.json
 0x0009cc30,23,mode_updates.cpp,RequestUpdate,?RequestUpdate@@YAHHH@Z,global-setters-byteexact-report.json
 0x0009cf90,11,global_memory_operations.c,OrByte00049cf90,?OrByte00049cf90@@YAXD@Z,global-setters-byteexact-report.json
@@ -457,6 +471,7 @@ rva,size,source,symbol,coff,report
 0x000a3e80,23,mode_updates.cpp,RequestAlternateUpdate,?RequestAlternateUpdate@@YAHHH@Z,global-setters-byteexact-report.json
 0x000a41b0,34,configure_operations_batch.cpp,ConfigureStoreA41,?ConfigureStoreA41@@YAXPAX@Z,configure-operations-batch-byteexact-report.json
 0x000a42a0,420,startup_settings.cpp,ReadStartupSettings,?ReadStartupSettings@@YAHXZ,startup-settings-byteexact-report.json
+0x000a492e,8,startup_frame.cpp,DestroyStartupRegistry,?DestroyStartupRegistry@@YAXXZ,startup-callees-byteexact-report.json
 0x000a5310,637,startup_options.cpp,ParseStartupOptions,?ParseStartupOptions@@YAXE@Z,startup-options-byteexact-report.json
 0x000a59e0,3,zero_result.cpp,ReturnZero,?ReturnZero@@YAJXZ,zero-result-byteexact-report.json
 0x000a5b4b,10,static_thunk_tail_calls.cpp,StaticObjUA5B4B,?StaticObjUA5B4B@@YAXXZ,static-thunk-tail-calls-byteexact-report.json
@@ -471,6 +486,7 @@ rva,size,source,symbol,coff,report
 0x000a9bf0,62,list_teardown_operation.cpp,OpA9bf0,?OpA9bf0@@YAXXZ,list-teardown-operation-byteexact-report.json
 0x000a9c30,6,scalar_constant_stubs.c,ReturnOne,?ReturnOne@@YAJXZ,scalar-constant-stubs-byteexact-report.json
 0x000a9c40,8,global_memory_operations.c,ZeroByte0004a9c40,?ZeroByte0004a9c40@@YAXXZ,global-setters-byteexact-report.json
+0x000a9c50,305,startup_keys.cpp,ResetStartupKeys,?ResetStartupKeys@@YAXXZ,startup-callees-byteexact-report.json
 0x000a9dd9,12,flag_thunks.cpp,FlagThunkA9DD9,?FlagThunkA9DD9@@YAXXZ,flag-thunks-byteexact-report.json
 0x000a9de5,12,flag_thunks.cpp,FlagThunkA9DE5,?FlagThunkA9DE5@@YAXXZ,flag-thunks-byteexact-report.json
 0x000a9fd2,12,flag_thunks.cpp,FlagThunkA9FD2,?FlagThunkA9FD2@@YAXXZ,flag-thunks-byteexact-report.json
@@ -508,6 +524,7 @@ rva,size,source,symbol,coff,report
 0x000b2540,58,guarded_dispatch_operation.cpp,OpB2540,?OpB2540@@YAHXZ,guarded-dispatch-operation-byteexact-report.json
 0x000b25a0,31,global_forward_three.cpp,InvokeGlobalOperation,?InvokeGlobalOperation@@YAXJJJ@Z,global-forward-three-byteexact-report.json
 0x000b25c0,3,global_memory_operations.c,Zero0004b25c0,?Zero0004b25c0@@YAJXZ,global-setters-byteexact-report.json
+0x000b25d0,122,startup_input.cpp,ResetStartupDisplay,?ResetStartupDisplay@@YAHXZ,startup-callees-byteexact-report.json
 0x000b2650,9,global_memory_operations.c,GetPlusC0004b2650,?GetPlusC0004b2650@@YAJXZ,global-setters-byteexact-report.json
 0x000b2660,9,global_memory_operations.c,GetPlus5c0004b2660,?GetPlus5c0004b2660@@YAJXZ,global-setters-byteexact-report.json
 0x000b2670,18,guarded_global_value.c,GetGuardedGlobalValue,?GetGuardedGlobalValue@@YAKXZ,guarded-global-value-byteexact-report.json
@@ -659,6 +676,7 @@ rva,size,source,symbol,coff,report
 0x000f1590,60,object_flag_clear.c,ClearObjectFlags,?ClearObjectFlags@@YAXPAUObjectFlagView@@PAG@Z,object-flag-clear-byteexact-report.json
 0x000f17d0,39,global_object_release.cpp,OpF17D0,?OpF17D0@@YAXXZ,global-object-release-byteexact-report.json
 0x000f1800,29,guarded_dispatch_operations.cpp,GuardedForwardF18,?GuardedForwardF18@@YADPAX0@Z,guarded-dispatch-operations-byteexact-report.json
+0x000f1900,39,startup_cleanup.cpp,DeleteStartupObject,?DeleteStartupObject@@YAXXZ,startup-callees-byteexact-report.json
 0x000f1b90,24,conditional_object_operations.cpp,ClearFlagAndForward,?ClearFlagAndForward@@YAXPAX@Z,conditional-object-operations-byteexact-report.json
 0x000f20b0,21,compact_object_operations.c,GetShiftedIndexedByte53f,?GetShiftedIndexedByte53f@@YAKPAUObject53f@@K@Z,compact-object-operations-byteexact-report.json
 0x000f20d0,16,state_accessors.c,GetObjectFlag40000,?GetObjectFlag40000@@YAKPAUObject596Only@@@Z,state-accessors-byteexact-report.json
@@ -747,6 +765,7 @@ rva,size,source,symbol,coff,report
 0x000fd580,5,tail_calls_3.cpp,TailCallFD580,?TailCallFD580@@YAXXZ,tail-calls-3-byteexact-report.json
 0x000fd7a0,5,tail_calls_3.cpp,TailCallFD7A0,?TailCallFD7A0@@YAXXZ,tail-calls-3-byteexact-report.json
 0x000fd7b0,13,global_memory_operations.c,ZeroPair0004fd7b0,?ZeroPair0004fd7b0@@YAXXZ,global-setters-byteexact-report.json
+0x000fdac0,70,startup_cleanup.cpp,ReleaseResources,?ReleaseResources@@YAXXZ,startup-callees-byteexact-report.json
 0x000fdb80,35,table_operations.cpp,ResetTableState,?ResetTableState@@YAXXZ,global-setters-byteexact-report.json
 0x000fdbb0,11,global_memory_operations.c,ZeroOne0004fdbb0,?ZeroOne0004fdbb0@@YAXXZ,global-setters-byteexact-report.json
 0x000fe260,11,global_memory_operations.c,CopyGlobal0004fe260,?CopyGlobal0004fe260@@YAXXZ,global-setters-byteexact-report.json
@@ -780,6 +799,7 @@ rva,size,source,symbol,coff,report
 0x000ffc20,183,startup_logon.cpp,ReadLogonName,?ReadLogonName@@YAXXZ,startup-logon-byteexact-report.json
 0x000ffce0,755,startup_directories.cpp,InitDirectories,?InitDirectories@@YAXXZ,startup-directories-byteexact-report.json
 0x00100040,42,object_string_leaf_operations.c,CopyStringBytes,?CopyStringBytes@@YAXPAD0@Z,object-string-leaf-operations-byteexact-report.json
+0x00100540,50,startup_cleanup.cpp,StopSystemsOnce,?StopSystemsOnce@@YAHXZ,startup-callees-byteexact-report.json
 0x001009b0,43,halved_metrics_wrapper.cpp,Op1009B0,?Op1009B0@@YAXXZ,halved-metrics-wrapper-byteexact-report.json
 0x001009e0,52,shutdown_operations.cpp,Op1009e0,?Op1009e0@@YAXXZ,shutdown-operations-byteexact-report.json
 0x00100a20,8,global_memory_operations.c,OrByte000500a20,?OrByte000500a20@@YAXXZ,global-setters-byteexact-report.json
@@ -847,6 +867,7 @@ rva,size,source,symbol,coff,report
 0x001269fc,10,static_thunk_tail_calls.cpp,StaticObjU1269FC,?StaticObjU1269FC@@YAXXZ,static-thunk-tail-calls-byteexact-report.json
 0x00126a10,13,global_memory_operations.c,GetByteIndexed000526a10,?GetByteIndexed000526a10@@YAJJ@Z,global-setters-byteexact-report.json
 0x00126a20,87,flag_accumulation.cpp,Op126A20,?Op126A20@@YAHXZ,flag-accumulation-byteexact-report.json
+0x00126c10,248,startup_events.cpp,ReadStartupEvent,?ReadStartupEvent@@YAHPAUStartupEvent@@@Z,startup-callees-byteexact-report.json
 0x00126d10,6,global_memory_operations.c,Get000526d10,?Get000526d10@@YAJXZ,global-setters-byteexact-report.json
 0x00126d50,30,virtual_dispatch_operations.cpp,StaticInit126d,?StaticInit126d@@YAXXZ,virtual-dispatch-operations-byteexact-report.json
 0x00126d64,10,static_thunk_tail_calls.cpp,StaticObjU126D64,?StaticObjU126D64@@YAXXZ,static-thunk-tail-calls-byteexact-report.json
@@ -917,9 +938,11 @@ rva,size,source,symbol,coff,report
 0x0012a6e0,6,global_memory_operations.c,Get00052a6e0,?Get00052a6e0@@YAJXZ,global-setters-byteexact-report.json
 0x0012a6f0,10,global_memory_operations.c,Set00052a6f0,?Set00052a6f0@@YAXJ@Z,global-setters-byteexact-report.json
 0x0012a700,6,global_memory_operations.c,Get00052a700,?Get00052a700@@YAJXZ,global-setters-byteexact-report.json
+0x0012a710,97,startup_messages.cpp,PumpStartupMessages,?PumpStartupMessages@@YAXXZ,startup-callees-byteexact-report.json
 0x0012a780,6,global_memory_operations.c,Get00052a780,?Get00052a780@@YAJXZ,global-setters-byteexact-report.json
 0x0012a790,10,global_memory_operations.c,Set00052a790,?Set00052a790@@YAXJ@Z,global-setters-byteexact-report.json
 0x0012a7a0,14,global_memory_operations.c,StoreWordRet00052a7a0,?StoreWordRet00052a7a0@@YAJF@Z,global-setters-byteexact-report.json
+0x0012a7b0,48,startup_messages.cpp,SetStartupText,?SetStartupText@@YAHPBD@Z,startup-callees-byteexact-report.json
 0x0012a7e0,32,virtual_dispatch_operations.cpp,ForwardVirtual3,?ForwardVirtual3@@YAXPAX00@Z,virtual-dispatch-operations-byteexact-report.json
 0x0012a800,49,record_copy_operations.c,CopyFortyByteRecord,?CopyFortyByteRecord@@YAPAEPAE0@Z,record-copy-operations-byteexact-report.json
 0x0012a840,5,near_tail_calls.cpp,NearTail10,?NearTail10@@YAXXZ,near-tail-calls-byteexact-report.json
@@ -931,6 +954,7 @@ rva,size,source,symbol,coff,report
 0x0012aec0,5,near_tail_calls.cpp,NearTail12,?NearTail12@@YAXXZ,near-tail-calls-byteexact-report.json
 0x0012af10,5,near_tail_calls.cpp,NearTail13,?NearTail13@@YAXXZ,near-tail-calls-byteexact-report.json
 0x0012af60,5,near_tail_calls.cpp,NearTail14,?NearTail14@@YAXXZ,near-tail-calls-byteexact-report.json
+0x0012b1e0,38,startup_messages.cpp,SendStartupEvent,?SendStartupEvent@@YAHHH@Z,startup-callees-byteexact-report.json
 0x0012b490,20,drive_letter_helper.c,GetDriveLetter,?GetDriveLetter@@YGDPBD@Z,drive-letter-helper-byteexact-report.json
 0x0012b4b0,39,external_object_invocations.cpp,InvokeExternalOctupleBoolean,?InvokeExternalOctupleBoolean@@YGJJJJ@Z,external-object-invocations-byteexact-report.json
 0x0012b4e0,5,near_tail_calls.cpp,NearTail15,?NearTail15@@YAXXZ,near-tail-calls-byteexact-report.json

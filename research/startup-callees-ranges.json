@@ -1,0 +1,170 @@
+[
+  {
+    "symbol": "ReleaseRecordArrays",
+    "reference_rva": "0x11220",
+    "reference_size": 148,
+    "candidate_rva": "0x11220",
+    "candidate_size": 148
+  },
+  {
+    "symbol": "SaveStartupState",
+    "reference_rva": "0x17140",
+    "reference_size": 166,
+    "candidate_rva": "0x17140",
+    "candidate_size": 166
+  },
+  {
+    "symbol": "UpdateStartupMode",
+    "reference_rva": "0x18810",
+    "reference_size": 116,
+    "candidate_rva": "0x18810",
+    "candidate_size": 116
+  },
+  {
+    "symbol": "FreeStartupPair",
+    "reference_rva": "0x1fff0",
+    "reference_size": 74,
+    "candidate_rva": "0x1fff0",
+    "candidate_size": 74
+  },
+  {
+    "symbol": "CycleStartupPalette",
+    "reference_rva": "0x4fbd0",
+    "reference_size": 111,
+    "candidate_rva": "0x4fbd0",
+    "candidate_size": 111
+  },
+  {
+    "symbol": "ReleaseStartupBuffers",
+    "reference_rva": "0x53cb0",
+    "reference_size": 115,
+    "candidate_rva": "0x53cb0",
+    "candidate_size": 115
+  },
+  {
+    "symbol": "ClearResourceState",
+    "reference_rva": "0x59380",
+    "reference_size": 157,
+    "candidate_rva": "0x59380",
+    "candidate_size": 157
+  },
+  {
+    "symbol": "PollStartupInput",
+    "reference_rva": "0x7ad90",
+    "reference_size": 108,
+    "candidate_rva": "0x7ad90",
+    "candidate_size": 108
+  },
+  {
+    "symbol": "NotifyBeforePump",
+    "reference_rva": "0x8b850",
+    "reference_size": 49,
+    "candidate_rva": "0x8b850",
+    "candidate_size": 49
+  },
+  {
+    "symbol": "NotifyAfterPump",
+    "reference_rva": "0x8b890",
+    "reference_size": 49,
+    "candidate_rva": "0x8b890",
+    "candidate_size": 49
+  },
+  {
+    "symbol": "StopStartupService",
+    "reference_rva": "0x8bd90",
+    "reference_size": 185,
+    "candidate_rva": "0x8bd90",
+    "candidate_size": 185
+  },
+  {
+    "symbol": "ConvertStartupText",
+    "reference_rva": "0x9a690",
+    "reference_size": 91,
+    "candidate_rva": "0x9a690",
+    "candidate_size": 91
+  },
+  {
+    "symbol": "UpdateStartupPoint",
+    "reference_rva": "0x9c960",
+    "reference_size": 130,
+    "candidate_rva": "0x9c960",
+    "candidate_size": 130
+  },
+  {
+    "symbol": "UpdateStartupClock",
+    "reference_rva": "0x9c9f0",
+    "reference_size": 211,
+    "candidate_rva": "0x9c9f0",
+    "candidate_size": 211
+  },
+  {
+    "symbol": "DestroyStartupRegistry",
+    "reference_rva": "0xa492e",
+    "reference_size": 8,
+    "candidate_rva": "0xa492e",
+    "candidate_size": 8
+  },
+  {
+    "symbol": "ResetStartupKeys",
+    "reference_rva": "0xa9c50",
+    "reference_size": 305,
+    "candidate_rva": "0xa9c50",
+    "candidate_size": 305
+  },
+  {
+    "symbol": "ResetStartupDisplay",
+    "reference_rva": "0xb25d0",
+    "reference_size": 122,
+    "candidate_rva": "0xb25d0",
+    "candidate_size": 122
+  },
+  {
+    "symbol": "DeleteStartupObject",
+    "reference_rva": "0xf1900",
+    "reference_size": 39,
+    "candidate_rva": "0xf1900",
+    "candidate_size": 39
+  },
+  {
+    "symbol": "ReleaseResources",
+    "reference_rva": "0xfdac0",
+    "reference_size": 70,
+    "candidate_rva": "0xfdac0",
+    "candidate_size": 70
+  },
+  {
+    "symbol": "StopSystemsOnce",
+    "reference_rva": "0x100540",
+    "reference_size": 50,
+    "candidate_rva": "0x100540",
+    "candidate_size": 50
+  },
+  {
+    "symbol": "ReadStartupEvent",
+    "reference_rva": "0x126c10",
+    "reference_size": 248,
+    "candidate_rva": "0x126c10",
+    "candidate_size": 248
+  },
+  {
+    "symbol": "PumpStartupMessages",
+    "reference_rva": "0x12a710",
+    "reference_size": 97,
+    "candidate_rva": "0x12a710",
+    "candidate_size": 97
+  },
+  {
+    "symbol": "SetStartupText",
+    "reference_rva": "0x12a7b0",
+    "reference_size": 48,
+    "candidate_rva": "0x12a7b0",
+    "candidate_size": 48
+  },
+  {
+    "symbol": "SendStartupEvent",
+    "reference_rva": "0x12b1e0",
+    "reference_size": 38,
+    "candidate_rva": "0x12b1e0",
+    "candidate_size": 38
+  }
+]

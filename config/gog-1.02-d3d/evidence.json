@@ -179,5 +179,6 @@
   "PC-STARTUP-LOGON": "PC startup call at RVA 0x000a4483 and root table at VA 0x5e0990. See research/startup-logon.md.",
   "PC-STARTUP-OPTIONS": "Call at PC RVA 0x000a44bd, command strings and atox.obj. See research/startup-options.md.",
   "PC-STARTUP-DIRECTORIES": "Startup call at PC RVA 0x000a44ca and path format strings. See research/startup-directories.md.",
-  "PC-CONFIG-DEFAULTS": "Call at PC RVA 0x000a44e9 and switch at 0x0009a973. See research/config-defaults.md."
+  "PC-CONFIG-DEFAULTS": "Call at PC RVA 0x000a44e9 and switch at 0x0009a973. See research/config-defaults.md.",
+  "PC-STARTUP-CALLEES": "Direct calls from PC RVA 0x000a4450. See research/startup-callees.md."
 }
