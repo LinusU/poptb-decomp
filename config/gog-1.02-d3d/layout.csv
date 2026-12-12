@@ -775,6 +775,7 @@ rva,size,source,symbol,coff,report
 0x000ffa90,23,global_memory_operations.c,CopyPair0004ffa90,?CopyPair0004ffa90@@YAXXZ,global-setters-byteexact-report.json
 0x000ffab0,33,global_memory_operations.c,InitQuad0004ffab0,?InitQuad0004ffab0@@YAXXZ,global-setters-byteexact-report.json
 0x000ffc10,1,empty_operations.cpp,EmptyOperation25,?EmptyOperation25@@YAXXZ,empty-operations-byteexact-report.json
+0x000ffc20,183,startup_logon.cpp,ReadLogonName,?ReadLogonName@@YAXXZ,startup-logon-byteexact-report.json
 0x00100040,42,object_string_leaf_operations.c,CopyStringBytes,?CopyStringBytes@@YAXPAD0@Z,object-string-leaf-operations-byteexact-report.json
 0x001009b0,43,halved_metrics_wrapper.cpp,Op1009B0,?Op1009B0@@YAXXZ,halved-metrics-wrapper-byteexact-report.json
 0x001009e0,52,shutdown_operations.cpp,Op1009e0,?Op1009e0@@YAXXZ,shutdown-operations-byteexact-report.json
@@ -895,6 +896,7 @@ rva,size,source,symbol,coff,report
 0x00129c50,25,indirect_object_operations.cpp,ReleaseInnerObject,?ReleaseInnerObject@@YAJPAUOuterObject@@@Z,indirect-object-operations-byteexact-report.json
 0x00129e60,28,object_result_operations.cpp,NotifyInnerObject,?NotifyInnerObject@@YAXPAUNotifyRecord@@@Z,object-result-operations-byteexact-report.json
 0x00129e80,115,registry.cpp,RegistryOpen,?open@Registry@@QAEHPBDH@Z,startup-settings-byteexact-report.json
+0x00129f00,176,startup_logon.cpp,RegistryOpenPath,?openPath@Registry@@QAEHPBD@Z,startup-logon-byteexact-report.json
 0x00129fb0,5,tail_calls_3.cpp,TailCall129FB0,?TailCall129FB0@@YAXXZ,tail-calls-3-byteexact-report.json
 0x00129fc0,37,callback_object_operations.cpp,CloseAndClear,?CloseAndClear@Holder129@@QAEHXZ,callback-object-operations-byteexact-report.json
 0x00129ff0,7,tiny_initializers_constants.c,FirstDwordZeroObject::Initialize,?Initialize@FirstDwordZeroObject@@QAEXXZ,tiny-initializers-constants-byteexact-report.json

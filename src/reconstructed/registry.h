@@ -10,4 +10,6 @@ struct Registry {
     int read(const char *name, void *out, unsigned long bytes);
     int string(const char *name, char *out, unsigned long limit, const char *fallback);
     int number(const char *name, unsigned long *out);
+    void clear();
+    int openPath(const char *path);
 };

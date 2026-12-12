@@ -1,0 +1,16 @@
+[
+  {
+    "symbol": "ReadLogonName",
+    "reference_rva": "0xffc20",
+    "reference_size": 183,
+    "candidate_rva": "0xffc20",
+    "candidate_size": 183
+  },
+  {
+    "symbol": "RegistryOpenPath",
+    "reference_rva": "0x129f00",
+    "reference_size": 176,
+    "candidate_rva": "0x129f00",
+    "candidate_size": 176
+  }
+]

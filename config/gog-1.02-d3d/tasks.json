@@ -27994,5 +27994,39 @@
   ],
   "acceptance": "Recreate headers and imports from declared inputs, verify all contributions, and report gaps separately.",
   "result": "Header and .idata contributions match 1,024 and 8,192 bytes. All remaining file gaps are reported. See docs/build.md."
+ },
+ {
+  "id": "FUNC-000FFC20",
+  "title": "Read the Windows logon name at startup",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000ffc20",
+  "depends_on": [
+   "FUNC-0012A2E0"
+  ],
+  "scope": [
+   "PC RVA 0x000ffc20",
+   "Startup registry calls and ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "All 183 bytes in src/reconstructed/startup_logon.cpp match. See research/startup-logon.md and research/startup-logon-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00129F00",
+  "title": "Resolve a named registry root and open its subkey",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00129f00",
+  "depends_on": [
+   "FUNC-0012A2E0"
+  ],
+  "scope": [
+   "PC RVA 0x00129f00",
+   "Startup registry calls and ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "All 176 bytes in src/reconstructed/startup_logon.cpp match. See research/startup-logon.md and research/startup-logon-byteexact-report.json."
  }
 ]

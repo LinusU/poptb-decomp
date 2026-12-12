@@ -1,0 +1,34 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "e79e24919627924734e6d93ad739c385a7e6054da5f371e2a964a23fffbd3c7b",
+  "matched_bytes": 359,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ReadLogonName",
+      "status": "exact",
+      "reference_rva": "0xffc20",
+      "reference_bytes": 183,
+      "candidate_rva": "0xffc20",
+      "candidate_bytes": 183,
+      "matched_bytes": 183,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "RegistryOpenPath",
+      "status": "exact",
+      "reference_rva": "0x129f00",
+      "reference_bytes": 176,
+      "candidate_rva": "0x129f00",
+      "candidate_bytes": 176,
+      "matched_bytes": 176,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

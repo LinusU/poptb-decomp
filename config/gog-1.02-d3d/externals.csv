@@ -6,8 +6,8 @@ symbol,va,operand_rva
 0x0002cf00|?TailTarget2@@YAXXZ,0x4fe260,0x2cf22
 0x0002cf90|?TailTarget1@@YAXXZ,0x4fea00,0x2cf9a
 0x0002cf90|?TailTarget2@@YAXXZ,0x4fe260,0x2cfb2
-0x000a42a0|$L243,0x4a4432,0xa42ac
-0x000a42a0|$T250,0x595538,0xa4433
+0x000a42a0|$L246,0x4a4432,0xa42ac
+0x000a42a0|$T253,0x595538,0xa4433
 0x000b6750|?InvokeStaticObjectOperation@@YIXPAUStaticObject@@@Z,0x4ff560,0xb6756
 0x000b6760|?InvokeStaticObjectOperation@@YIXPAUStaticObject@@@Z,0x4ff560,0xb6766
 0x000b6790|?InvokeStaticObjectOperation@@YIXPAUStaticObject@@@Z,0x4ff560,0xb6796
@@ -18,6 +18,8 @@ symbol,va,operand_rva
 0x000fd2f0|$T185,0x5959b0,0xfd35c
 0x000fd510|$L180,0x4fd57b,0xfd51c
 0x000fd510|$T185,0x595a00,0xfd57c
+0x000ffc20|$L229,0x4ffcc5,0xffc2c
+0x000ffc20|$T234,0x595ac8,0xffcc6
 0x001168c0|?ForwardTarget@@YAXJJJ@Z,0x5168e0,0x1168d0
 0x001169e0|?ForwardTarget@@YAXJJJ@Z,0x516a00,0x1169f0
 0x001231c0|?ProcessMode@@YAXE@Z,0x522c00,0x1231cb
@@ -206,6 +208,7 @@ symbol,va,operand_rva
 ?Op@Sub16cB@@QAEXXZ,0x56e7b0,0x16ccff
 ?Op@Sub16cC@@QAEXXZ,0x56e780,0x16cd07
 ?Op@Sub230@@QAEXXZ,0x529400,0xb0249
+?OpenRegistryKey@@YAKPBDK@Z,0x52a000,0x129f94
 ?Operation@GlobalController@@QAEXJJJ@Z,0x4b1850,0xb25ba
 ?Operation@ItemB10@@QAEXXZ,0x576890,0x170b22
 ?Operation@ItemB30@@QAEXXZ,0x576570,0x170b42
@@ -620,6 +623,7 @@ symbol,va,operand_rva
 ?ValidateModePair@@YAXPAXJ@Z,0x55c230,0x15aca8
 ?ValidateObjectArgument@@YAJPAX@Z,0x55c210,0x12663d
 ?bullfrogKey@@3PBDB,0x5e0948,0x129ea4
+?clear@Registry@@QAEXXZ,0x529ff0,0x129f1e
 ?close@Registry@@QAEHXZ,0x529fc0,0x129e8a
 ?defaultDirectory@@3PBDB,0x5cd9ac,0xa43f2
 ?directoryName@@3PBDB,0x5cda64,0xa436e
@@ -634,15 +638,19 @@ symbol,va,operand_rva
 ?installKey@@3PBDB,0x5cd954,0xa42d6
 ?installPath@@3UInstallPath@@A,0x89cc14,0xa435d
 ?installPrompt@@3PBGB,0x5cd9b4,0xa43c2
+?logonName@@3PADA,0x89c5ae,0xffc56
+?logonPath@@3PBDB,0x5d6ab0,0xffc46
 ?mode_one_handler@@3P6AXXZA,0x98c9dc,0x86b57
 ?mode_zero_handler@@3P6AXXZA,0x98c9ac,0x86b51
 ?object_active@@3KA,0xafc2f4,0xb2672
 ?object_value@@3KA,0x5cdc40,0xb267d
 ?rateName@@3PBDB,0x5cda88,0xa42ec
+?rootNames@@3PAY0BG@$$CBDA,0x5e0990,0x129f28
 ?scaled_mode_storage@@3UScaledModeStorage@@A,0x402000,model
 ?size@Registry@@QAEKPBD@Z,0x52a130,0x12a2f4
 ?type_byte_storage@@3UTypeByteStorage@@A,0x402000,model
 ?type_word_storage@@3UTypeWordStorage@@A,0x402000,model
+?userNameValue@@3PBDB,0x5d6aa4,0xffc70
 _InvokeFramedIndexed,0x55e080,0x15e132
 _LookupBoundedHelper,0x55e010,0x15e0c2
 ___CxxFrameHandler,0x55b7f0,0xfd2d9
@@ -651,6 +659,7 @@ __imp__MessageBoxW@16,0xd0c8c4,0xa43ca
 __imp__RegCloseKey@4,0xd0c588,0x129ed9
 __imp__RegOpenKeyA@12,0xd0c580,0x12a44b
 __imp__RegQueryValueExA@24,0xd0c58c,0x12a42c
+__strnicmp,0x55dc00,0x129f4b
 _dta_58f150,0x58f150,model
 _relation_mask_table,0x9608b6,model
 _strncpy,0x55c9f0,0x12a354
