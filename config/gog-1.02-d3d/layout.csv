@@ -455,6 +455,7 @@ rva,size,source,symbol,coff,report
 0x000a3e50,46,mode_flag_leaves.cpp,SelectModeStore,?SelectModeStore@@YAHHH@Z,mode-flag-leaves-byteexact-report.json
 0x000a3e80,23,mode_updates.cpp,RequestAlternateUpdate,?RequestAlternateUpdate@@YAHHH@Z,global-setters-byteexact-report.json
 0x000a41b0,34,configure_operations_batch.cpp,ConfigureStoreA41,?ConfigureStoreA41@@YAXPAX@Z,configure-operations-batch-byteexact-report.json
+0x000a42a0,420,startup_settings.cpp,ReadStartupSettings,?ReadStartupSettings@@YAHXZ,startup-settings-byteexact-report.json
 0x000a59e0,3,zero_result.cpp,ReturnZero,?ReturnZero@@YAJXZ,zero-result-byteexact-report.json
 0x000a5b4b,10,static_thunk_tail_calls.cpp,StaticObjUA5B4B,?StaticObjUA5B4B@@YAXXZ,static-thunk-tail-calls-byteexact-report.json
 0x000a5b50,5,tail_calls_3.cpp,TailCallA5B50,?TailCallA5B50@@YAXXZ,tail-calls-3-byteexact-report.json
@@ -893,13 +894,18 @@ rva,size,source,symbol,coff,report
 0x00129910,45,interface_test_operation.cpp,Test129910,?Test129910@@YAHPAUObj129910@@@Z,interface-test-operation-byteexact-report.json
 0x00129c50,25,indirect_object_operations.cpp,ReleaseInnerObject,?ReleaseInnerObject@@YAJPAUOuterObject@@@Z,indirect-object-operations-byteexact-report.json
 0x00129e60,28,object_result_operations.cpp,NotifyInnerObject,?NotifyInnerObject@@YAXPAUNotifyRecord@@@Z,object-result-operations-byteexact-report.json
+0x00129e80,115,registry.cpp,RegistryOpen,?open@Registry@@QAEHPBDH@Z,startup-settings-byteexact-report.json
 0x00129fb0,5,tail_calls_3.cpp,TailCall129FB0,?TailCall129FB0@@YAXXZ,tail-calls-3-byteexact-report.json
 0x00129fc0,37,callback_object_operations.cpp,CloseAndClear,?CloseAndClear@Holder129@@QAEHXZ,callback-object-operations-byteexact-report.json
 0x00129ff0,7,tiny_initializers_constants.c,FirstDwordZeroObject::Initialize,?Initialize@FirstDwordZeroObject@@QAEXXZ,tiny-initializers-constants-byteexact-report.json
 0x0012a000,46,api_wrapper_operations.cpp,Op12a000,?Op12a000@@YAHHH@Z,api-wrapper-operations-byteexact-report.json
 0x0012a030,69,api_wrapper_operations.cpp,Op12a030,?Op12a030@@YAHHHH@Z,api-wrapper-operations-byteexact-report.json
+0x0012a0e0,78,registry.cpp,RegistryRead,?read@Registry@@QAEHPBDPAXK@Z,startup-settings-byteexact-report.json
 0x0012a130,66,import_resolve_operations.cpp,Obj12a13_M,?M@Obj12a13@@QAEHPAX@Z,import-resolve-operations-byteexact-report.json
 0x0012a2b0,43,string_operation_wrapper.cpp,MeasureAndInvokeString,?MeasureAndInvokeString@StringObject@@QAEXJPBD@Z,string-operation-wrapper-byteexact-report.json
+0x0012a2e0,168,registry.cpp,RegistryString,?string@Registry@@QAEHPBDPADK0@Z,startup-settings-byteexact-report.json
+0x0012a390,122,registry.cpp,RegistryNumber,?number@Registry@@QAEHPBDPAK@Z,startup-settings-byteexact-report.json
+0x0012a410,104,registry.cpp,RegistryType,?type@Registry@@QAEHPBD@Z,startup-settings-byteexact-report.json
 0x0012a480,12,member_wrapper_operations.cpp,Chain12a480,?Chain@Obj12a@@QAEPAXXZ,member-wrapper-operations-byteexact-report.json
 0x0012a6e0,6,global_memory_operations.c,Get00052a6e0,?Get00052a6e0@@YAJXZ,global-setters-byteexact-report.json
 0x0012a6f0,10,global_memory_operations.c,Set00052a6f0,?Set00052a6f0@@YAXJ@Z,global-setters-byteexact-report.json

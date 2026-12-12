@@ -1,0 +1,44 @@
+[
+  {
+    "symbol": "ReadStartupSettings",
+    "reference_rva": "0xa42a0",
+    "reference_size": 420,
+    "candidate_rva": "0xa42a0",
+    "candidate_size": 420
+  },
+  {
+    "symbol": "RegistryOpen",
+    "reference_rva": "0x129e80",
+    "reference_size": 115,
+    "candidate_rva": "0x129e80",
+    "candidate_size": 115
+  },
+  {
+    "symbol": "RegistryRead",
+    "reference_rva": "0x12a0e0",
+    "reference_size": 78,
+    "candidate_rva": "0x12a0e0",
+    "candidate_size": 78
+  },
+  {
+    "symbol": "RegistryString",
+    "reference_rva": "0x12a2e0",
+    "reference_size": 168,
+    "candidate_rva": "0x12a2e0",
+    "candidate_size": 168
+  },
+  {
+    "symbol": "RegistryNumber",
+    "reference_rva": "0x12a390",
+    "reference_size": 122,
+    "candidate_rva": "0x12a390",
+    "candidate_size": 122
+  },
+  {
+    "symbol": "RegistryType",
+    "reference_rva": "0x12a410",
+    "reference_size": 104,
+    "candidate_rva": "0x12a410",
+    "candidate_size": 104
+  }
+]

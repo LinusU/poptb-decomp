@@ -1,0 +1,82 @@
+{
+  "comparison": "raw",
+  "reference_sha256": "815ba8a550f571c38b602cf3386f65aab942667a4a2d9c7096b3660deac2eacd",
+  "candidate_sha256": "a8b40645151e3ab60a163f3cdb6e9ed3bcb7b47e12cee2fae36b96fc4e085556",
+  "matched_bytes": 1007,
+  "unmatched_reference_bytes": 0,
+  "unmatched_candidate_bytes": 0,
+  "ranges": [
+    {
+      "symbol": "ReadStartupSettings",
+      "status": "exact",
+      "reference_rva": "0xa42a0",
+      "reference_bytes": 420,
+      "candidate_rva": "0xa42a0",
+      "candidate_bytes": 420,
+      "matched_bytes": 420,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "RegistryOpen",
+      "status": "exact",
+      "reference_rva": "0x129e80",
+      "reference_bytes": 115,
+      "candidate_rva": "0x129e80",
+      "candidate_bytes": 115,
+      "matched_bytes": 115,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "RegistryRead",
+      "status": "exact",
+      "reference_rva": "0x12a0e0",
+      "reference_bytes": 78,
+      "candidate_rva": "0x12a0e0",
+      "candidate_bytes": 78,
+      "matched_bytes": 78,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "RegistryString",
+      "status": "exact",
+      "reference_rva": "0x12a2e0",
+      "reference_bytes": 168,
+      "candidate_rva": "0x12a2e0",
+      "candidate_bytes": 168,
+      "matched_bytes": 168,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "RegistryNumber",
+      "status": "exact",
+      "reference_rva": "0x12a390",
+      "reference_bytes": 122,
+      "candidate_rva": "0x12a390",
+      "candidate_bytes": 122,
+      "matched_bytes": 122,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    },
+    {
+      "symbol": "RegistryType",
+      "status": "exact",
+      "reference_rva": "0x12a410",
+      "reference_bytes": 104,
+      "candidate_rva": "0x12a410",
+      "candidate_bytes": 104,
+      "matched_bytes": 104,
+      "unmatched_reference_bytes": 0,
+      "unmatched_candidate_bytes": 0,
+      "unmatched": []
+    }
+  ]
+}

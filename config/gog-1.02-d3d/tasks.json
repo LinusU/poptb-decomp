@@ -27877,5 +27877,107 @@
   ],
   "acceptance": "Place complete pinned library contributions without reading game bytes at link time. Require exact raw matches and separate the CRT total.",
   "result": "246 complete sections from 151 library members match 61,871 bytes. See research/startup.md."
+ },
+ {
+  "id": "FUNC-000A42A0",
+  "title": "Read startup registry settings",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x000a42a0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x000a42a0",
+   "Startup registry calls and ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "ReadStartupSettings in src/reconstructed/startup_settings.cpp matches all 420 bytes. See research/startup-settings.md and research/startup-settings-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-00129E80",
+  "title": "Open the install registry key",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x00129e80",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x00129e80",
+   "Startup registry calls and ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "RegistryOpen in src/reconstructed/registry.cpp matches all 115 bytes. See research/startup-settings.md and research/startup-settings-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012A390",
+  "title": "Query a registry DWORD",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a390",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0012a390",
+   "Startup registry calls and ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "RegistryNumber in src/reconstructed/registry.cpp matches all 122 bytes. See research/startup-settings.md and research/startup-settings-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012A2E0",
+  "title": "Query a registry string",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a2e0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0012a2e0",
+   "Startup registry calls and ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "RegistryString in src/reconstructed/registry.cpp matches all 168 bytes. See research/startup-settings.md and research/startup-settings-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012A0E0",
+  "title": "Read registry bytes",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a0e0",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0012a0e0",
+   "Startup registry calls and ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "RegistryRead in src/reconstructed/registry.cpp matches all 78 bytes. See research/startup-settings.md and research/startup-settings-byteexact-report.json."
+ },
+ {
+  "id": "FUNC-0012A410",
+  "title": "Identify registry value or subkey",
+  "state": "done",
+  "owner": "",
+  "function_rva": "0x0012a410",
+  "depends_on": [
+   "BUILD-003"
+  ],
+  "scope": [
+   "PC RVA 0x0012a410",
+   "Startup registry calls and ABI"
+  ],
+  "acceptance": "Compare the complete linked contribution without masking.",
+  "status": "byteexact",
+  "result": "RegistryType in src/reconstructed/registry.cpp matches all 104 bytes. See research/startup-settings.md and research/startup-settings-byteexact-report.json."
  }
 ]

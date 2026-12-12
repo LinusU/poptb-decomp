@@ -120,6 +120,9 @@
   "small_byte_operations.c": [
     "/TC"
   ],
+  "startup_settings.cpp": [
+    "/GX"
+  ],
   "three_field_clear.c": [
     "/TC"
   ],

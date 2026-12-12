@@ -659,3 +659,9 @@ rva,kind,label,identity,evidence
 0x0009a5f0,function,LoadWoodSearch,descriptive,PC-ASSET-LOADERS
 0x00029ff0,function,InitializeStartupState,descriptive,PC-STARTUP
 0x00183ef0,function,WinMain,descriptive,PC-STARTUP
+0x0012a2e0,function,RegistryString,descriptive,PC-STARTUP-SETTINGS
+0x00129e80,function,RegistryOpen,descriptive,PC-STARTUP-SETTINGS
+0x0012a390,function,RegistryNumber,descriptive,PC-STARTUP-SETTINGS
+0x0012a410,function,RegistryType,descriptive,PC-STARTUP-SETTINGS
+0x0012a0e0,function,RegistryRead,descriptive,PC-STARTUP-SETTINGS
+0x000a42a0,function,ReadStartupSettings,descriptive,PC-STARTUP-SETTINGS
